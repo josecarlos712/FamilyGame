@@ -54,6 +54,8 @@ class ReviewEditor:
             if variant and action == "edit":
                 replaced = self._validated(text, entry["key"].partition(":")[0])
                 cls = self.service.registry.get(replaced.get("tipo", "test"))
+                if "id" in replaced:
+                    raise EditorError("No añadas un id a la variante. Se conserva el vínculo con su origen.")
                 if cls is None or cls.type_id != entry["type"]:
                     raise EditorError("Conserva la mecánica de la variante")
                 db.execute("UPDATE reviews SET status='corrected', raw=?, reason='' WHERE key=?",
@@ -93,6 +95,10 @@ class ReviewEditor:
         if len(positions) != 1:
             raise EditorError("La pregunta de origen ha cambiado o está duplicada en la categoría")
         match = positions[0]
+        if originals[match] != json.loads(entry["raw"]):
+            raise EditorError("El original cambió desde el rechazo. Revisa la categoría antes de modificarlo.")
+        if replacement and replacement.get("id") != originals[match].get("id"):
+            raise EditorError("Conserva el identificador de la pregunta original")
         if replacement and before.get("categoria", {}).get("especialista"):
             cls = self.service.registry.get(replacement.get("tipo", "test"))
             if not cls.standalone:

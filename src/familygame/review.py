@@ -74,4 +74,7 @@ class ReviewBank:
         replacement.source_keys = question.source_keys
         if replacement.prompt == question.prompt:
             replacement.reading_key = question.reading_key
+        else:
+            from familygame.categories import question_key
+            replacement.reading_key = question_key(question.key.partition(":")[0], replacement.prompt)
         return replacement

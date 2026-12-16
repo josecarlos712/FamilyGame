@@ -47,7 +47,11 @@ def test_reject_in_game_and_restore_in_editor(root, tmp_path, queue, settled):
     with pytest.raises(GameError):
         asyncio.run(server.handle_phone(host, dict(msg, readingId="otra")))
     assert not editor.pending()
+    asyncio.run(server.handle_phone(host, dict(msg, t="reviewPause")))
+    assert g.paused and g.paused_reason == "review"
     asyncio.run(server.handle_phone(host, msg))
+    asyncio.run(server.handle_phone(host, dict(msg, t="reviewResume")))
+    assert not g.paused
     assert q not in cat.questions
     assert [g.players[pid].points for pid in ids] == points
     assert g.phase == ("reveal" if settled else "choosing")

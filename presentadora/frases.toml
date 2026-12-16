@@ -698,3 +698,11 @@ a2 = { texto = "Antes, {otro} le quitó el primer puesto a {nombre}. Ahora han v
 a3 = { texto = "{nombre} vuelve a ponerse por delante de {otro}. Parece que os estáis disputando el último polvorón.", audio = "audio/recuerdo/rivalidad/a3.mp3" }
 a4 = { texto = "{otro}, ya has visto lo que le ha durado a {nombre} el disgusto de perder el primer puesto.", audio = "audio/recuerdo/rivalidad/a4.mp3" }
 a5 = { texto = "Otra vez arriba, {nombre}. A este paso voy a ponerle ruedas al primer puesto para que se lo lleve {otro}.", audio = "audio/recuerdo/rivalidad/a5.mp3" }
+
+[final.ceremonia]
+a1 = { texto = "Ya sabemos quién ha ganado. Ahora vamos a ver qué ha hecho cada cual para que esta partida dé tanto que hablar.", audio = "audio/final/ceremonia/a1.mp3" }
+a2 = { texto = "Antes de recoger la mesa, tenemos premios. Que levante la mano quien ya se haya adjudicado alguno.", audio = "audio/final/ceremonia/a2.mp3" }
+
+[final.premio]
+a1 = { texto = "El premio «{premio}» es para {nombre}. A ver cómo igualáis eso la próxima vez.", audio = "audio/final/premio/a1.mp3" }
+a2 = { texto = "Apuntad el nombre, que «{premio}» se lo lleva {nombre}.", audio = "audio/final/premio/a2.mp3" }

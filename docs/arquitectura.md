@@ -31,10 +31,9 @@ recorren partidas enteras en milisegundos (`tests/test_engine.py`).
 ## Fases
 
 ```
-lobby ─► [picking] ─► choosing ─► [briefing] ─► reading ─► answering ─► reveal ─► interlude ─┬─► choosing …
-                                                                  └─► finished
-                     empate al final ─► tiebreak ─► reading ─► answering ─► reveal ─┬─► finished
-                                                                                    └─► tiebreak
+lobby → [picking] → choosing → [briefing] → reading → answering → reveal → interlude
+interlude → choosing | finished | tiebreak
+tiebreak → [briefing] → reading → answering → reveal → finished | tiebreak
 ```
 
 | Fase | Termina cuando |
@@ -44,8 +43,8 @@ lobby ─► [picking] ─► choosing ─► [briefing] ─► reading ─► a
 | `choosing` | Se sortea una mecánica (ruleta, moneda, rival, elección; ver `docs/mecanicas-categoria.md`); quien actúa tiene `elegir_categoria` s tras la intro, o el motor actúa por él (1,5 s si está desconectado). |
 | `reading` | La tele comunica `readingStart` y `readingEnd` con el identificador de lectura. Sin voz se usa el plazo previsto. Si se pierde la tele hay un tiempo de respaldo. |
 | `answering` | Todos los conectados respondieron (o están exentos), o se acaba `tiempo` + 0,6 s de margen de red. Sin límite el anfitrión puede cerrar las respuestas. |
-| `reveal` | Pasan `revelar` s (el anfitrión o quien elige a continuación pueden saltarlo con «Continuar»). |
-| `interlude` | Marcador entre preguntas: `intermedio` s (de `config.toml`) y luego **se espera sin límite** a que el anfitrión o quien elige a continuación pulse «Continuar» (`waitingNext`). Al terminar una ronda se reparten los premios. Si alguien ha ganado, se pasa al podio sin esperar. |
+| `reveal` | Se pulsa «Continuar» o se agota el plazo si el avance automático está activo. |
+| `interlude` | Marcador entre preguntas: `intermedio` s y después «Continuar» del anfitrión o de quien elige a continuación (`waitingNext`), salvo avance automático. Al terminar una ronda se reparten los premios. |
 | `tiebreak` | Tras la presentación empieza el desempate. Sus ganadores encabezan la clasificación aunque se mantenga el empate a puntos. |
 
 Si no queda ningún móvil conectado, todos los relojes se congelan.
@@ -60,7 +59,7 @@ La repetición durante las respuestas conserva lo enviado y no reinicia el tiemp
 
 | Concepto | Valor |
 |---|---|
-| Acierto | puntos base × (1 + 0,5 × tiempo restante / tiempo total) |
+| Acierto | puntos base × (1 + factor × tiempo restante / tiempo total). Factor normal 0,5, reducido 0,25 y sin rapidez 0 |
 | Puntos base | dificultad 1/2/3 → 100/150/200, o `puntos` |
 | Cerrar categoría | +100 |
 | «¿Lo conoces?» | amigo que acierta +100; conocido +100 por acierto ajeno y −50 por fallo; −50 si no elige |
@@ -71,6 +70,14 @@ Constantes en la cabecera de `engine.py`.
 
 Una ronda termina cuando cada jugador conectado ha elegido categoría una vez (orden de llegada).
 En el modo «rondas», la partida acaba al terminar la última.
+
+## Revisión y ceremonia
+
+El anfitrión abre y cierra la revisión con `reviewPause` y `reviewResume`. Se verifica la lectura
+vigente y la especialidad en `rejectQuestion`. La revisión se guarda antes de anular el turno.
+Si ya se ha puntuado se conserva el resultado. Ver [editor](editor.md).
+En `finished` el anfitrión envía `ceremony` con `page`. El valor −1 vuelve al podio y 0 abre
+la primera página. Ver [ceremonia](ceremonia.md).
 
 ## Protocolo WebSocket
 
@@ -83,13 +90,18 @@ Mensajes JSON con un campo `t`.
 | `hello` | `token` (o `null`) | todos, al conectar |
 | `join` | `name`, `color`, `avatar` (`{kind:"icon", value}` o `{kind:"photo", data:"data:image/jpeg;base64,..."}`) | sin jugador |
 | `profile` | igual que `join` | jugador, fuera de partida |
-| `settings` | `changes`: `presenter`, `presenterVoice` (también durante la partida), `mode`, `targetPoints`, `rounds`, `categoriesToClose`, `hitsToClose`, `toggleMechanic`, `toggleCategory`, `disabled` (mecánicas: `docs/mecanicas-categoria.md`) | anfitrión, en el lobby |
+| `settings` | `changes` con las reglas de victoria y `picks` | anfitrión en el lobby |
+| `settings` | `changes` con sonido, presentadora, ritmo, director, accesibilidad, `toggleMechanic`, `toggleType` o `toggleCategory` | anfitrión, también durante la partida |
+| `picks` | `star`, `worst`, `specialist` | cada jugador durante la elección personal |
+| `reviewPause`, `reviewResume`, `repeat`, `skipReading`, `closeAnswers` | `readingId` | anfitrión |
+| `rejectQuestion` | `readingId`, `category`, `reason`, `settled` | anfitrión |
+| `ceremony` | `page` | anfitrión tras acabar |
 | `start` | — | anfitrión |
 | `choose` | `category` (id) | quien actúa en `rival`/`eleccion` (ver `docs/mecanicas-categoria.md`) |
 | `spin` | — | quien actúa en `ruleta`/`moneda` |
 | `answer` | `value` (lo que valide el tipo) | participantes |
 | `unavailable` | `reason` | participantes |
-| `next` | — | anfitrión (salta revelación/marcador) |
+| `next` | — | anfitrión o siguiente jugador según la fase |
 | `kick` | `player` | anfitrión |
 | `leave` | — | jugador |
 | `lobby` | — | anfitrión (termina y vuelve al lobby) |
@@ -105,7 +117,7 @@ Mensajes JSON con un campo `t`.
 | `error` | `msg` para mostrar |
 | `kicked` / `left` / `replaced` | el móvil vuelve a la pantalla de perfil |
 
-La tele (`/ws/tv`) solo recibe `welcome` y `state` con la vista completa (categorías, marcador
+La tele (`/ws/tv`) recibe `welcome` y `state` con la vista completa (categorías, marcador
 entre preguntas en `interlude`, lo que dice la presentadora en `host` —`{seq, lines}`, `null` en el lobby—,
 registro de eventos). Las respuestas de los demás jugadores nunca viajan a un móvil
 antes de la revelación.
@@ -148,7 +160,7 @@ elige otra al azar (`MusicLibrary.pick_next`) y la publica en el siguiente `stat
 avisan a la vez, solo cuenta la primera. `musicVolume` (0-100) escala solo el bus de música. Solo suena
 la tele: `web/js/tv.js` compara el estado anterior con el nuevo y decide qué efecto toca
 (`soundCues`). Los ajustes `music`, `sfx` y `volume` viven en `Settings` del motor, los cambia el
-anfitrión con el mensaje `settings` **en cualquier fase** (el resto de opciones solo en el lobby) y
+anfitrión con el mensaje `settings` **en cualquier fase** y
 llegan a la tele en cada `state`.
 
 ## Salidas, reconexión y pausa

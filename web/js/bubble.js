@@ -36,13 +36,14 @@ export function createBubble() {
 
   function tick() {
     const line = lines[index];
-    const shown = Math.floor(((performance.now() - start) / 1000) * CPS);
+    const reduced = document.documentElement.dataset.motion === "reduced";
+    const shown = reduced ? line.length : Math.floor(((performance.now() - start) / 1000) * CPS);
     text.textContent = line.slice(0, shown);
     if (shown < line.length) return;
     clearInterval(timer);
     text.textContent = line;
     const last = index === lines.length - 1;
-    timer = setTimeout(() => (last ? hide() : playLine(index + 1)), last ? LINGER : GAP);
+    timer = setTimeout(() => (last ? hide() : playLine(index + 1)), (last ? LINGER : GAP) + (reduced ? line.length * 1000 / CPS : 0));
   }
 
   function playLine(i) {

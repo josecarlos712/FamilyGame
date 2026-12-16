@@ -242,3 +242,9 @@ Mal:
 - «¡Increíble respuesta, campeón!» (muletilla de IA y con género).
 - «Esta es fácil, es de un año acabado en 9.» (da pista).
 - «{nombre}, con esa cabeza no me extraña.» (se mete con la persona, no con el juego).
+
+## Ceremonia
+
+Al abrir el resumen, `final.ceremonia` introduce los premios. Si en la página hay un premio con un
+único ganador o una pareja ganadora, `final.premio` recibe `{nombre}` y `{premio}`. Si hay empate
+se muestran todos los nombres en pantalla. El resumen no cambia los puntos.

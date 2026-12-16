@@ -6,6 +6,7 @@ import {
 } from "./ui.js";
 import { sound } from "./sound.js";
 import { voice } from "./voice.js";
+import { ceremonyScreen } from "./ceremony.js";
 import { createBubble } from "./bubble.js";
 import { choiceStage, choiceOf } from "./choice.js";
 
@@ -78,6 +79,7 @@ function render(s) {
   screen.update(s);
   showPause(s);
   showToasts(s.log);
+  toasts.hidden = s.ceremonyPage >= 0;
 }
 
 // ----- pause overlay ------------------------------------------------------------------------
@@ -90,7 +92,7 @@ function showPause(s) {
   const afk = s.afk.map(playerById).filter(Boolean);
   fill(pauseEl, h("div.pause-tv-card",
     h("p.pause-tv-icon", "⏸"),
-    h("h1", "Partida en pausa"),
+    h("h1", s.pausedReason === "review" ? "Revisando la pregunta" : "Partida en pausa"),
     s.pausedReason === "afk"
       ? h("p", afk.length ? afk.map((p) => h("span.pause-name", { style: { "--c": p.color } }, avatar(p, 48), nameTag(p))) : "Alguien no responde",
         h("small", "no responde: móvil bloqueado, pestaña oculta o sin conexión"))
@@ -318,7 +320,7 @@ function rankRows(s, { compact = false } = {}) {
       ? h("span.closed", p.closed.map((cid) => { const c = catById(cid); return h("span.closed-dot", { style: { "--cc": c?.color || "#888" }, title: c?.name }, c?.icon || "•"); }))
       : null;
     return h("div.rank-row", { style: { "--c": p.color }, class: s.chooserId === p.id ? "is-chooser" : "" },
-      h("span.rank-pos", i + 1), avatar(p, compact ? 48 : 56),
+      h("span.rank-pos", s.ranks[p.id]), avatar(p, compact ? 48 : 56),
       h("span.rank-name", nameTag(p), badges, closed),
       h("span.rank-pts", fmt(p.points)));
   });
@@ -538,7 +540,7 @@ function interludeScreen() {
           const moved = ch ? ch.from - ch.to : 0;
           const streak = p.streak || 0;
           return h("div.il-row", { dataset: { pid: p.id }, style: { "--c": p.color }, class: s.chooserId === p.id ? "is-chooser" : "" },
-            h("span.il-pos", ch ? ch.to : i + 1), avatar(p, size),  // ties share the place
+            h("span.il-pos", ch ? ch.to : s.ranks[p.id]), avatar(p, size),  // ties share the place
             h("span.il-name", nameTag(p), tasteMark(s.reveal?.results?.[p.id]),
               streak >= 3 ? h("span.il-streak.is-hot", "🔥", streak) : null,
               streak <= -3 ? h("span.il-streak.is-cold", "❄", -streak) : null),
@@ -680,7 +682,9 @@ function questionScreen() {
 function tiebreakScreen() {
   const faces = h("div.tb-faces");
   const el = h("div.tiebreak", h("p.kicker", "Hay empate"), h("h1.tb-title", "¡Desempate!"), faces,
-    h("p.tb-rule", "Muerte súbita: gana quien acierte antes, o quien más se acerque"));
+    h("p.tb-rule", state.settings.answerTime === "unlimited" || state.settings.speedBonus === "off"
+      ? "Gana quien acierte o más se acerque. La rapidez no cuenta."
+      : "Gana quien acierte o más se acerque. A igual precisión gana la respuesta más rápida."));
   return {
     el,
     update(s) {
@@ -696,6 +700,15 @@ function finishedScreen() {
   return {
     el,
     update(s) {
+      if (s.ceremonyPage >= 0) {
+        const card = ceremonyScreen(s, { h, playerById });
+        fill(el, card);
+        // Long shared prizes must fit the fixed TV stage, even with six long names.
+        for (let size = 32; card.scrollHeight > card.clientHeight + 1 && size >= 18; size -= 2) {
+          card.style.fontSize = size + "px";
+        }
+        return;
+      }
       const ranked = s.ranking.map(playerById).filter(Boolean);
       const winners = s.winners.map(playerById).filter(Boolean);
       const podium = [ranked[1], ranked[0], ranked[2]];
@@ -706,10 +719,10 @@ function finishedScreen() {
         h("div.podium", podium.map((p, i) => p ? h("div.step", { style: { "--c": p.color, "--hgt": heights[i] + "px" }, class: s.winners.includes(p.id) ? "is-winner" : "" },
           s.winners.includes(p.id) ? h("span.crown", "👑") : null,
           avatar(p, i === 1 ? 170 : 130), h("span.step-name", nameTag(p)),
-          h("div.step-block", h("b", s.winners.includes(p.id) ? 1 : [2, 1, 3][i]), h("span", `${fmt(p.points)} pts`), h("small", `${p.correct}/${p.asked} aciertos`)))
+          h("div.step-block", h("b", s.ranks[p.id]), h("span", `${fmt(p.points)} pts`), h("small", `${p.correct}/${p.asked} aciertos`)))
           : h("div.step.is-empty"))),
-        ranked.length > 3 ? h("div.rest", ranked.slice(3).map((p, i) => h("span.rest-item", `${i + 4}.`, avatar(p, 44), nameTag(p), h("small", fmt(p.points))))) : null,
-        h("p.finish-hint", "El anfitrión puede volver al lobby desde su móvil"));
+        ranked.length > 3 ? h("div.rest", ranked.slice(3).map((p, i) => h("span.rest-item", `${s.ranks[p.id]}.`, avatar(p, 44), nameTag(p), h("small", fmt(p.points))))) : null,
+        h("p.finish-hint", "El anfitrión puede abrir los premios y el resumen desde su móvil"));
     },
   };
 }

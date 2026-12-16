@@ -227,7 +227,12 @@ function reviewButton(s) {
         dialog.close();
       } }, "Apartar para revisión"),
       h("button.btn.ghost.block", { type: "button", onclick: () => dialog.close() }, "Cancelar"));
-    dialog.addEventListener("close", () => dialog.remove(), { once: true });
+    // Give the host time to explain the problem even during an automatic phase.
+    net.sendLive({ t: "reviewPause", readingId: q.readingId });
+    dialog.addEventListener("close", () => {
+      net.sendLive({ t: "reviewResume", readingId: q.readingId });
+      dialog.remove();
+    }, { once: true });
     document.body.append(dialog);
     dialog.showModal();
   } }, "Rechazar pregunta");
@@ -496,7 +501,7 @@ const tasteBadge = (r) => r?.taste && TASTE[r.taste] ? h("span.taste-badge", { c
 
 function header(s, extra) {
   const me = s.me;
-  const rank = s.ranking.indexOf(me.id) + 1;
+  const rank = s.ranks[me.id];
   return h("header.bar", { style: { "--c": me.color } },
     avatar(me, 44),
     h("div.bar-who", nameTag(me), h("small", s.phase === "lobby" ? (me.host ? "👑 Anfitrión" : "En el lobby") : `#${rank} · ${fmt(me.points)} pts`)),
@@ -1041,7 +1046,7 @@ function interludeScreen() {
     update(s) {
       const il = s.interlude || {};
       const ch = il.changes?.[s.me.id];
-      const rank = ch ? ch.to : s.ranking.indexOf(s.me.id) + 1;  // ties share the place
+      const rank = ch ? ch.to : s.ranks[s.me.id];  // ties share the place
       const moved = ch ? ch.from - ch.to : 0;
       const streak = s.me.streak || 0;
       const awards = (il.awards || []).filter((a) => a.player === s.me.id);
@@ -1067,7 +1072,7 @@ function tiebreakScreen() {
       const names = s.tiebreakPlayers.map(playerById).filter(Boolean);
       fill(el, header(s), h("div.center-msg",
         h("p.big", inIt ? "¡Desempate!" : "Desempate"),
-        h("p", inIt ? "Prepárate: gana quien acierte antes o se acerque más." : "Entre ", names.map((p, i) => [i ? " y " : "", nameTag(p)]))),
+        h("p", inIt ? "Gana quien acierte o más se acerque." : "Entre ", names.map((p, i) => [i ? " y " : "", nameTag(p)]))),
         hostBar(s, "Empezar ya ▸"));
     },
   };
@@ -1079,15 +1084,27 @@ function finishedScreen() {
   return {
     el,
     update(s) {
-      const pos = s.ranking.indexOf(s.me.id) + 1;
+      const pos = s.ranks[s.me.id];
+      const page = s.ceremonyPage;
+      const pages = s.ceremony.pages;
+      const go = (n, label, primary = false) => h(primary ? "button.btn.primary.block.big" : "button.btn.ghost.block",
+        { type: "button", onclick: () => net.sendLive({ t: "ceremony", page: n }) }, label);
+      if (page >= 0) {
+        fill(el, header(s), h("div.center-msg", h("p.big", "Así ha sido la partida"),
+          h("p", "Mira la tele · Página " + (page + 1) + " de " + pages)),
+          s.me.host && [page + 1 < pages && go(page + 1, "Siguiente", true),
+            page > 0 && go(page - 1, "Anterior"), go(-1, "Volver al podio", page + 1 === pages)]);
+        return;
+      }
       const won = s.winners.includes(s.me.id);
       const winners = s.winners.map(playerById).filter(Boolean);
       fill(el, header(s), h("div.center-msg",
         h("p.big", won ? "🏆 ¡Has ganado!" : `Quedas ${pos}º`),
         !won && winners.length ? h("p", "Gana ", winners.map((p, i) => [i ? " y " : "", nameTag(p)])) : null,
         h("p.hint", `${s.me.correct} aciertos de ${s.me.asked} preguntas · ${fmt(s.me.points)} puntos`)),
+        s.me.host && s.ceremony.chart.length > 0 && go(0, "Premios y resumen", true),
         s.me.host
-          ? h("button.btn.primary.block.big", { type: "button", onclick: () => net.send({ t: "lobby" }) }, "Volver al lobby")
+          ? h("button.btn.ghost.block", { type: "button", onclick: () => net.send({ t: "lobby" }) }, "Volver al lobby")
           : h("p.waiting", "El anfitrión decidirá si echáis otra"));
     },
   };

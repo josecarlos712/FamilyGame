@@ -5,7 +5,7 @@ Pure logic: no sockets, no clock. Every method that depends on time receives
 
 Phases::
 
-    lobby -> choosing -> briefing -> reading -> answering -> reveal -> interlude -> choosing ...
+    lobby -> [picking] -> choosing -> [briefing] -> reading -> answering -> reveal -> interlude -> choosing ...
                                                      \\-> finished
     tie at the end -> tiebreak (intro) -> reading -> answering -> reveal -> ...
 """
@@ -21,6 +21,7 @@ from typing import Any, Callable, Iterable
 from familygame.categories import Category, CategoryLibrary
 from familygame.config import TimingConfig
 from familygame.game.director import ShowDirector
+from familygame.game.ceremony import Ceremony
 from familygame.game.picker import QuestionHistory, pick_question
 from familygame.game.players import PALETTE, PALETTE_COLORS, Player, clean_name, name_key
 from familygame.host.director import Outcome, Standing, interlude_cues, reveal_cues
@@ -271,6 +272,8 @@ class Game:
     def _reset_match(self) -> None:
         self.phase = LOBBY
         self.host_line: dict[str, Any] | None = None  # what the presenter is saying now
+        self.ceremony = Ceremony()
+        self.ceremony_page = -1
         self.memory = MatchMemory()
         self.director = ShowDirector()
         self.shown_rules: set[str] = set()
@@ -967,6 +970,7 @@ class Game:
                 "family": s.family, "picks": s.picks, "disabledTypes": sorted(s.disabled_types),
                 "lateJoin": s.late_join, "latePoints": s.late_points,
             },
+            "ceremony": self.ceremony.snapshot(),
             "shownRules": sorted(self.shown_rules),
             "used": sorted(self.used),
             "director": self.director.snapshot(),
@@ -1075,6 +1079,7 @@ class Game:
         s.disabled = {c for c in cfg["disabled"] if c in self.library.categories}
         s.late_join, s.late_points = cfg.get("lateJoin", s.late_join), cfg.get("latePoints", s.late_points)
         self._reset_match()
+        self.ceremony = Ceremony.restore(data.get("ceremony"))
         self.shown_rules = set(data.get("shownRules", []))
         self.used = set(data["used"])
         self.director = ShowDirector(**(data.get("director") or {}))
@@ -1657,6 +1662,7 @@ class Game:
         if not cur.tiebreak:
             if not cur.parts:
                 self.director.record(q, [r.correct for r in cur.results.values() if not r.exempt])
+            self.ceremony.record(cur, self._ranks(), self._qs)
             self._comment_reveal(cur, previous_streaks)
         self.phase = REVEAL
         self.deadline = None if cur.advance == "manual" or (cur.advance == "default" and cur.family) else now + self.timing.reveal
@@ -1893,6 +1899,25 @@ class Game:
         else:
             self._start_tiebreak(contenders if len(contenders) > 1 else players, now)
 
+    def show_ceremony(self, pid: str, page: int) -> None:
+        self._require_host(pid)
+        if self.phase != FINISHED:
+            raise GameError("La partida aún no ha terminado")
+        summary = self.ceremony.public(self.players)
+        if type(page) is not int or not -1 <= page < summary["pages"]:
+            raise GameError("Esa página del resumen no existe")
+        if page == self.ceremony_page:
+            return
+        opening = self.ceremony_page < 0
+        self.ceremony_page = page
+        if page >= 0:
+            awards = summary["awards"][page * 4:page * 4 + 4]
+            line = self._line("final.ceremonia") if opening else None
+            award = next((a for a in awards if len(a["winners"]) == 1), None)
+            names = " y ".join(self.players[p].name for p in award["winners"][0]) if award else ""
+            self._host(line, self._line("final.premio", nombre=names, premio=award["title"]) if award else None)
+        self._touch()
+
     def _finish(self, winners: list[str], now: float) -> None:
         self.phase = FINISHED
         self.checkpoint = "clear"  # nothing left to recover
@@ -2041,7 +2066,7 @@ class Game:
         if not cur or cur.reading_id != reading_id or self.phase not in (BRIEFING, READING, ANSWERING, REVEAL, INTERLUDE):
             raise GameError("La pregunta ya ha cambiado")
         part = cur.parts.get(category_id) if isinstance(category_id, str) else None
-        if cur.parts and not part or not cur.parts and category_id != cur.category.id:
+        if (cur.parts and not part) or (not cur.parts and category_id != cur.category.id):
             raise GameError("Selecciona la pregunta que hay que revisar")
         if category_id in cur.rejected:
             raise GameError("La pregunta ya está apartada")
@@ -2302,7 +2327,10 @@ class Game:
             "question": self._question_public(pid),
             "reveal": self._reveal_public(pid),
             "winners": self.winners,
+            **({"ceremony": self.ceremony.public(self.players), "ceremonyPage": self.ceremony_page}
+               if self.phase == FINISHED else {}),
             "ranking": self._ranking_ids(),
+            "ranks": self._ranks(),
             "tiebreakPlayers": self.tiebreak_players if in_tiebreak else [],
             "maxPlayers": self.max_players,
             "chooseTime": self.timing.choose,

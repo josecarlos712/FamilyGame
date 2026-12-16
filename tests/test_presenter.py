@@ -294,6 +294,8 @@ ALLOWED = [  # longest prefix first
     ("pregunta", {"categoria", "tipo", "nombre"}),
     ("revelar", {"nombre", "categoria"}),
     ("intermedio", {"nombre", "otro", "categoria", "racha", "ronda"}),
+    ("final.ceremonia", set()),
+    ("final.premio", {"nombre", "premio"}),
     ("final.ganador", {"nombre"}),
     ("final.empate", {"nombres"}),
 ]

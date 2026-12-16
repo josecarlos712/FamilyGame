@@ -98,12 +98,18 @@ el ritmo del concurso. Al empezar una nueva se reinician.
 
 ### Rechazar una pregunta
 
-El anfitrión puede pulsar **Rechazar pregunta** en su móvil, elegir un motivo y añadir una nota.
+Al pulsar **Rechazar pregunta** se pausa la partida para que el anfitrión elija un motivo y añada una nota.
 Antes de puntuar se anula el turno y se vuelve a elegir. Al ver la solución o el marcador se respetan
 los puntos ya otorgados. En especialistas se indica qué especialidad se aparta.
 La pregunta queda fuera del juego hasta revisarla en **Preguntas apartadas** de `editor.bat`.
 Allí se puede recuperar, corregir o eliminar con confirmación. Usa **Recargar** en el vestíbulo
 para incorporar los cambios. [Detalles del banco de revisión](docs/editor.md).
+
+### Premios y resumen
+
+Al acabar la partida, el anfitrión puede abrir **Premios y resumen** desde el podio y pasar las
+páginas de la tele. Alicia anuncia premios, se ve cómo han cambiado los puestos y se recuerdan
+respuestas destacadas. [Criterios de la ceremonia](docs/ceremonia.md).
 
 ### Especialidades
 
@@ -112,7 +118,7 @@ Son 46 preguntas en total. [Temas y fuentes](docs/especialistas.md).
 
 ### Variantes de las preguntas
 
-El juego aprovecha el banco de tests y fechas para ofrecer [1.475 variantes en doce mecánicas](docs/adaptaciones.md).
+El juego aprovecha el banco de tests y fechas para ofrecer [1.730 variantes en doce mecánicas](docs/adaptaciones.md).
 Si sale una variante, se reservan sus preguntas de origen para que no vuelvan a salir en esa partida.
 El menú muestra por separado las preguntas originales y sus variantes.
 

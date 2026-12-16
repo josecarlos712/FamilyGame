@@ -409,6 +409,15 @@ class GameServer:
             game.report_unavailable(pid, now)
         elif kind in ("repeat", "closeAnswers", "skipReading"):
             game.host_question_action(pid, kind, msg.get("readingId"), now)
+        elif kind in ("reviewPause", "reviewResume"):
+            if game.current and pid == game.host_id and game.current.reading_id == msg.get("readingId"):
+                if kind == "reviewPause" and not game.paused and game.phase in (
+                    "briefing", "reading", "answering", "reveal", "interlude"
+                ):
+                    game._freeze(pid, "review", now)
+                    game._touch()
+                elif kind == "reviewResume" and game.paused_reason == "review":
+                    game.unpause(pid, now)
         elif kind == "rejectQuestion":
             cat, question = game.review_target(pid, msg.get("readingId"), msg.get("category"))
             settled = game.phase in ("reveal", "interlude")
@@ -427,6 +436,8 @@ class GameServer:
             game.cancel_question(pid, now)
         elif kind == "next":
             game.skip_wait(pid, now)
+        elif kind == "ceremony":
+            game.show_ceremony(pid, msg.get("page"))
         elif kind == "lobby":
             game.back_to_lobby(pid)
         elif kind == "save":
