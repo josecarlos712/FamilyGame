@@ -23,7 +23,7 @@ Peticiones del usuario en `proximos pasos.txt`:
    `web/js/olvidados/board.js`, `docs/img/olvidados/tv-board.png`. Config: `[tiempos] intermedio`
    (lee `tablero` como alias antiguo). Autoguardados viejos con `board`/`pendingDuels`/`position` se
    reanudan ignorando esas claves.
-3. **Presentadora** «tía Puri» (tía cotilla de Navidad, picante familiar):
+3. **Presentadora** Alicia (tía cotilla de Navidad, picante familiar):
    - Personalidad, señales, formato y plan de audio: `docs/presentadora.md` (léelo antes de tocar frases).
    - Frases: `presentadora/frases.toml` (sección = señal, clave = id estable para audios futuros).
    - Selección: `src/familygame/host/presenter.py` (sin repetir, rng propio para no cambiar los

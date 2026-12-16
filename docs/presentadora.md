@@ -7,7 +7,7 @@ un bocadillo.
 
 ## Quién es
 
-**La tía Puri** (nombre provisional). Es la tía que llega a la cena de Navidad con el turrón de la
+**Alicia**. Es la tía que llega a la cena de Navidad con el turrón de la
 marca blanca y se sienta en el centro de la mesa para no perderse nada. Lo sabe todo de todos, lleva
 la cuenta del marcador como quien lleva la cuenta de quién no ha llamado a la abuela, y no se calla
 una. Es cariñosa y metomentodo a partes iguales: te pellizca el moflete y, en el mismo movimiento, le

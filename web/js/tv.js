@@ -120,7 +120,7 @@ function soundCues(prev, s) {
   }
 }
 
-// ----- presenter (Tía Puri): voice + speech bubble ----------------------------------------------
+// ----- presenter (Alicia): voice + speech bubble ----------------------------------------------
 // Like soundCues, driven by comparing the previous and the new state. Nothing is spoken on the
 // first state after (re)connecting: we only remember where we are.
 let fresh = true; // set again on every reconnect

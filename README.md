@@ -55,7 +55,7 @@ A mano: `.venv\Scripts\python src\main.py [--puerto 8765] [--sin-internet]`.
 
 ## Presentadora
 
-**La tía Puri** (cotilla y cariñosa, como en una cena de Navidad, con bromas aptas para toda la
+**Alicia**, la presentadora (cotilla y cariñosa, como en una cena de Navidad, con bromas aptas para toda la
 familia) habla en la tele con la voz del navegador y un bocadillo de texto: lee una frase de
 introducción y luego la pregunta tal cual, y comenta los resultados y el marcador.
 

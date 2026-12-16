@@ -10,7 +10,7 @@ const GAP = 700; // between lines
 export function createBubble() {
   const text = h("p.pres-text");
   const el = h("div.pres-bubble", { hidden: true },
-    h("span.pres-label", h("span.pres-icon", "👵"), "Tía Puri"), text);
+    h("span.pres-label", h("span.pres-icon", "🎙"), "Alicia"), text);
   const layer = h("div.stage-layer", el);
   document.body.append(layer);
 
