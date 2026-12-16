@@ -1,0 +1,102 @@
+[categoria]
+nombre = "Historia de Madrid y Barça"
+icono = "⚽"
+color = "#49b992"
+descripcion = "Preguntas de especialidad contrastadas con fuentes públicas"
+especialista = true
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué año se constituyó oficialmente el Madrid Football Club?"
+opciones = ["1902", "1899", "1910", "1920"]
+correcta = "1902"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué día de marzo se constituyó oficialmente el Madrid Football Club en 1902?"
+opciones = ["6", "1", "15", "29"]
+correcta = "6"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién presidió la directiva del Madrid Football Club en su constitución de 1902?"
+opciones = ["Juan Padrós", "Joan Gamper", "Santiago Bernabéu", "Johan Cruyff"]
+correcta = "Juan Padrós"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué nombre aparece en la constitución de 1902 del actual Real Madrid?"
+opciones = ["Madrid Football Club", "Real Madrid Club", "Madrid Balompié", "Club Atlético Madrid"]
+correcta = "Madrid Football Club"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué década se constituyó oficialmente el Madrid Football Club?"
+opciones = ["1900-1909", "1890-1899", "1910-1919", "1920-1929"]
+correcta = "1900-1909"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué año se fundó el FC Barcelona?"
+opciones = ["1899", "1902", "1910", "1929"]
+correcta = "1899"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién impulsó la fundación del FC Barcelona?"
+opciones = ["Joan Gamper", "Juan Padrós", "Alfredo Di Stéfano", "Vicente del Bosque"]
+correcta = "Joan Gamper"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué mes se fundó el FC Barcelona?"
+opciones = ["Noviembre", "Marzo", "Agosto", "Enero"]
+correcta = "Noviembre"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué día de noviembre se fundó el FC Barcelona en 1899?"
+opciones = ["29", "6", "15", "1"]
+correcta = "29"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué gimnasio se reunieron los fundadores del Barça?"
+opciones = ["Gimnàs Solé", "Gimnasio Bernabéu", "Gimnasio Chamartín", "Gimnasio Montjuïc"]
+correcta = "Gimnàs Solé"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué revista publicó Gamper el anuncio para formar un equipo en 1899?"
+opciones = ["Los Deportes", "Marca", "As", "Don Balón"]
+correcta = "Los Deportes"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué pareja de colores da al Barça su apodo azulgrana?"
+opciones = ["Azul y grana", "Azul y blanco", "Rojo y blanco", "Verde y blanco"]
+correcta = "Azul y grana"
+tiempo = 25
+dificultad = 2

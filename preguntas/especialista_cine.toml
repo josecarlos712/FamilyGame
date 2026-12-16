@@ -1,0 +1,102 @@
+[categoria]
+nombre = "Cine y Goyas"
+icono = "🎬"
+color = "#ed9273"
+descripcion = "Preguntas de especialidad contrastadas con fuentes públicas"
+especialista = true
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién dirigió Volver, ganadora de cinco Goyas?"
+opciones = ["Pedro Almodóvar", "Alejandro Amenábar", "Fernando Trueba", "Guillermo del Toro"]
+correcta = "Pedro Almodóvar"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién ganó el Goya a actriz protagonista por Volver?"
+opciones = ["Penélope Cruz", "Carmen Maura", "Maribel Verdú", "Ariadna Gil"]
+correcta = "Penélope Cruz"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién ganó el Goya a actriz de reparto por Volver?"
+opciones = ["Carmen Maura", "Penélope Cruz", "Lola Dueñas", "Blanca Portillo"]
+correcta = "Carmen Maura"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién dirigió Mar adentro?"
+opciones = ["Alejandro Amenábar", "Pedro Almodóvar", "Fernando Trueba", "Luis García Berlanga"]
+correcta = "Alejandro Amenábar"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién ganó el Goya a actor protagonista por Mar adentro?"
+opciones = ["Javier Bardem", "Sergi López", "Jorge Sanz", "Antonio Banderas"]
+correcta = "Javier Bardem"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién ganó el Goya a actriz revelación por Mar adentro?"
+opciones = ["Belén Rueda", "Penélope Cruz", "Mabel Rivera", "Ariadna Gil"]
+correcta = "Belén Rueda"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién dirigió Belle époque?"
+opciones = ["Fernando Trueba", "Pedro Almodóvar", "Alejandro Amenábar", "Guillermo del Toro"]
+correcta = "Fernando Trueba"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién ganó el Goya a actriz protagonista por Belle époque?"
+opciones = ["Ariadna Gil", "Maribel Verdú", "Penélope Cruz", "Chus Lampreave"]
+correcta = "Ariadna Gil"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién ganó el Goya a actor de reparto por Belle époque?"
+opciones = ["Fernando Fernán-Gómez", "Jorge Sanz", "Gabino Diego", "Agustín González"]
+correcta = "Fernando Fernán-Gómez"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién dirigió El laberinto del fauno?"
+opciones = ["Guillermo del Toro", "Alejandro Amenábar", "Pedro Almodóvar", "Fernando Trueba"]
+correcta = "Guillermo del Toro"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién ganó el Goya a actriz revelación por El laberinto del fauno?"
+opciones = ["Ivana Baquero", "Maribel Verdú", "Ariadna Gil", "Belén Rueda"]
+correcta = "Ivana Baquero"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién escribió el guion de El laberinto del fauno?"
+opciones = ["Guillermo del Toro", "Mateo Gil", "Rafael Azcona", "Pedro Almodóvar"]
+correcta = "Guillermo del Toro"
+tiempo = 25
+dificultad = 2

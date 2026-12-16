@@ -1,0 +1,102 @@
+[categoria]
+nombre = "Sistema solar"
+icono = "🪐"
+color = "#7b8cff"
+descripcion = "Preguntas de especialidad contrastadas con fuentes públicas"
+especialista = true
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta ocupa el primer puesto al alejarnos del Sol?"
+opciones = ["Mercurio", "Venus", "Marte", "Tierra"]
+correcta = "Mercurio"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta está entre Mercurio y la Tierra?"
+opciones = ["Venus", "Marte", "Urano", "Saturno"]
+correcta = "Venus"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta es el tercero desde el Sol?"
+opciones = ["Tierra", "Marte", "Venus", "Neptuno"]
+correcta = "Tierra"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta ocupa el cuarto puesto desde el Sol?"
+opciones = ["Marte", "Júpiter", "Tierra", "Urano"]
+correcta = "Marte"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta ocupa el quinto puesto desde el Sol?"
+opciones = ["Júpiter", "Saturno", "Marte", "Neptuno"]
+correcta = "Júpiter"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta está inmediatamente después de Júpiter al alejarnos del Sol?"
+opciones = ["Saturno", "Urano", "Neptuno", "Marte"]
+correcta = "Saturno"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta está entre Saturno y Neptuno?"
+opciones = ["Urano", "Júpiter", "Venus", "Mercurio"]
+correcta = "Urano"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de los ocho planetas está más lejos del Sol?"
+opciones = ["Neptuno", "Urano", "Saturno", "Júpiter"]
+correcta = "Neptuno"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuántos planetas tiene el sistema solar según la clasificación actual?"
+opciones = ["8", "7", "9", "10"]
+correcta = "8"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el planeta más grande del sistema solar?"
+opciones = ["Júpiter", "Saturno", "Neptuno", "Tierra"]
+correcta = "Júpiter"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es la estrella de nuestro sistema planetario?"
+opciones = ["Sol", "Sirio", "Vega", "Polaris"]
+correcta = "Sol"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estos cuerpos está clasificado como planeta enano?"
+opciones = ["Plutón", "Marte", "Venus", "Mercurio"]
+correcta = "Plutón"
+tiempo = 25
+dificultad = 2

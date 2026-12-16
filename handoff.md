@@ -111,13 +111,13 @@ claro; la presentadora solo habla del líder o del último si lo son sin empate.
   carga plugin: pantalla `specialistScreen` en `tv.js`; Alicia no lee el enunciado (señal `especialista`).
   Las vistas: `_specialist_public` y la rama `parts` de `_reveal_public` (con `answerTexts`, que salen del
   nuevo gancho `QuestionType.answer_text`).
-- Ejemplo: `preguntas/especialista_pokemon.toml` (10 preguntas test, sin contrastar con fuentes).
+- F5 con 46 preguntas de Pokémon, astronomía, fútbol y cine. Fuentes en `docs/especialistas.md`.
 - Tests: `tests/test_picks.py` (marcados `@pytest.mark.picks`). `tests/conftest.py` apaga `picks` en el resto
   de tests para que sigan empezando directamente en el primer turno.
 
 ## Pendiente / ideas
 
-- Pasan 235 pruebas con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`. Hay 7.618 originales
+- Pasan 235 pruebas con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`. Hay 7.654 originales
   contando mapas. Las 12 mecánicas suman 40 originales y 1.475 variantes en 11 categorías normales.
   F4 incluye el segundo catálogo `questions/extra.py`. Ver `docs/adaptaciones.md` y `tests/test_adaptations.py`. Solo `load_library` genera variantes.
   El editor sigue trabajando con originales. El motor reserva las claves de origen y reutiliza

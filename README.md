@@ -105,6 +105,11 @@ La pregunta queda fuera del juego hasta revisarla en **Preguntas apartadas** de 
 Allí se puede recuperar, corregir o eliminar con confirmación. Usa **Recargar** en el vestíbulo
 para incorporar los cambios. [Detalles del banco de revisión](docs/editor.md).
 
+### Especialidades
+
+Cada jugador puede elegir Pokémon, el sistema solar, la historia de Madrid y Barça o cine y Goyas.
+Son 46 preguntas en total. [Temas y fuentes](docs/especialistas.md).
+
 ### Variantes de las preguntas
 
 El juego aprovecha el banco de tests y fechas para ofrecer [1.475 variantes en doce mecánicas](docs/adaptaciones.md).
