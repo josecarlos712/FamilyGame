@@ -40,23 +40,25 @@ function playerById(id) { return state?.players.find((p) => p.id === id); }
 function catById(id) { return state?.categories.find((c) => c.id === id); }
 
 function keyFor(s) {
+  if (s.phase === "briefing") return "briefing";
+  if (s.phase === "board" && s.waitingNext && s.question?.family) return "scores";
   if (s.phase === "lobby") return "lobby";
   if (s.phase === "finished") return "finished";
   if (s.phase === "tiebreak") return "tiebreak:" + s.tiebreakPlayers.join(",");
-  if (["reading", "answering", "reveal"].includes(s.phase)) return "q:" + s.question.key + ":" + s.question.number + ":" + s.question.tiebreak;
+  if (["reading", "answering", "reveal"].includes(s.phase)) return "q:" + s.question.key + ":" + s.question.number + ":" + s.question.tiebreak + ":" + s.question.stage;
   return "board";
 }
 
 function render(s) {
   const prev = state;
   state = s;
-  sound.apply(s.settings);
+  sound.apply(s.question?.quietMusic && s.phase === "answering" ? { ...s.settings, musicVolume: 0, sfx: false } : s.settings);
   soundCues(prev, s);
   const key = keyFor(s);
   if (key !== screenKey) {
     screen?.destroy?.();
     screenKey = key;
-    const make = { lobby: lobbyScreen, finished: finishedScreen, board: boardScreen }[key.split(":")[0]]
+    const make = { briefing: briefingScreen, scores: scoreScreen, lobby: lobbyScreen, finished: finishedScreen, board: boardScreen }[key.split(":")[0]]
       || (key.startsWith("q:") ? questionScreen : tiebreakScreen);
     screen = make();
     fill(stage, screen.el);
@@ -330,7 +332,59 @@ function boardScreen() {
 }
 
 // ----- question -------------------------------------------------------------------------
+function briefingScreen() {
+  const q = state.question;
+  const cat = q.category;
+  const foot = h("footer");
+  const el = h("main.briefing", { style: { "--cc": cat.color } },
+    h("div.brief-top", h("span", cat.icon, " ", cat.name),
+      h("span", q.tiebreak ? "Desempate" : "Pregunta " + q.number)),
+    h("h1", q.title),
+    h("div.brief-steps", q.rules.map((rule, i) =>
+      h("div.brief-step", h("b", i + 1), h("span", rule)))),
+    foot);
+  return { el, update(s) {
+    const host = playerById(s.hostId);
+    fill(foot, h("strong", q.time + " s para responder"),
+      host && h("span", nameTag(host), ", pulsa «Empezar» cuando estéis listos"));
+  } };
+}
+
+function scoreScreen() {
+  const rows = h("div.score-list");
+  const foot = h("footer");
+  const signed = n => (n > 0 ? "+" : "") + fmt(n);
+  const el = h("main.score-sheet",
+    h("div.brief-top", h("span", "Pregunta " + state.round.question), h("span", "Ronda " + state.round.round)),
+    h("h1", "Así queda la clasificación"),
+    h("div.score-grid.score-labels", ["Puesto", "Jugador", "Pregunta", "Tablero", "Cambio", "Total"].map(label => h("span", label))),
+    rows, foot);
+  return { el, update(s) {
+    fill(rows, s.ranking.map((id, i) => {
+      const p = playerById(id);
+      const old = s.before[id];
+      const rank = old ? old[0] - i - 1 : 0;
+      const r = s.reveal.results[id];
+      const earned = r ? r.points + r.bonus : 0;
+      const delta = old ? p.points - old[1] : 0;
+      const detail = s.moves.filter(m => m.player === id).flatMap(m => m.texts);
+      const note = [r?.closed && "★ " + r.closed, r?.doubled && "Puntos dobles", ...detail].filter(Boolean).join(" · ");
+      return h("div.score-grid.score-line",
+        h("span", i + 1, "º ", h(rank > 0 ? "b.up" : rank < 0 ? "b.down" : "b.same",
+          rank ? (rank > 0 ? "↑" : "↓") + Math.abs(rank) : "–")),
+        h("div.score-person", avatar(p, 60), h("div", nameTag(p), note && h("small", note))),
+        h("span", r && !r.exempt ? signed(earned) : "–"),
+        h("span", signed(delta - earned)),
+        h(delta > 0 ? "b.up" : delta < 0 ? "b.down" : "b.same", signed(delta)),
+        h("strong", fmt(p.points)));
+    }));
+    const next = playerById(s.nextChooser) || playerById(s.hostId);
+    fill(foot, next && nameTag(next), " o el anfitrión pueden pulsar «Continuar»");
+  } };
+}
+
 function questionScreen() {
+  let disposed = false;
   let mod = null;
   let loading = false;
   let revealed = false;
@@ -357,7 +411,8 @@ function questionScreen() {
     loading = true;
     try {
       const m = await loadType(q.type, "tv", info.types);
-      mod = m.renderTV(canvas, state.question, ctx());
+      if (disposed) return;
+      mod = m.renderTV(canvas, q, ctx());
     } catch (err) {
       console.error(err);
       canvas.append(h("p.q-error", "No se pudo cargar este tipo de pregunta en la tele"));
@@ -368,7 +423,8 @@ function questionScreen() {
   }
 
   function ctx() {
-    return { h, fmt, snap, avatar, OPTION_COLORS, OPTION_LETTERS, mapsKey: info.mapsKey, players: state.players };
+    return { h, fmt, snap, avatar, OPTION_COLORS, OPTION_LETTERS, mapsKey: info.mapsKey, players: state.players,
+      get volume() { return state.settings.volume / 100; }, muted: sound.muted };
   }
 
   function sideRows(s) {
@@ -380,13 +436,13 @@ function questionScreen() {
       const isSubject = p.id === s.question.subject;
       if (r) {
         if (r.exempt) status = h("span.st.st-skip", "—");
-        else if (isSubject) {
+        else if (isSubject || (!q.tiebreak && (r.points || r.bonus))) {
           const total = r.points + r.bonus;
           status = h(total >= 0 ? "span.st.st-good" : "span.st.st-bad", `${total >= 0 ? "+" : "−"}${Math.abs(total)}`);
         } else if (r.correct) status = h("span.st.st-good", q.tiebreak ? "✓" : `+${r.points + Math.max(0, r.bonus)}`);
         else status = h("span.st.st-bad", r.answered ? "✗" : "⏱");
       } else if (!p.participant) status = h("span.st.st-skip", "espera");
-      else if (p.exempt) status = h("span.st.st-skip", "sin mapa");
+      else if (p.exempt) status = h("span.st.st-skip", "exento");
       else if (s.question.stage === "subject" && !isSubject) status = h("span.st.st-skip", "espera");
       else if (p.answered) status = h("span.st.st-done", isSubject ? "🔒" : "✓");
       else status = h("span.st.st-wait", h("i"), h("i"), h("i"));
@@ -411,10 +467,17 @@ function questionScreen() {
   }
 
   function update(s) {
-    if (!s.question) return;
+    if (disposed || !s.question) return;
+    Object.assign(q, s.question);
     el.classList.toggle("is-reading", s.phase === "reading");
     el.classList.toggle("is-reveal", s.phase === "reveal");
     fill(side, h("p.side-title", s.phase === "reveal" ? "Resultados" : "Respuestas"), sideRows(s));
+    if (q.family) {
+      fill(meta, q.tiebreak ? "Desempate" : "Pregunta " + q.number,
+        "   ·   ", { reading: "Leemos juntos", answering: "Responde en el móvil", reveal: "Solución" }[s.phase]);
+      if (s.phase === "reveal") side.append(h("p.side-next", "Cuando estéis listos, pulsad «Ver tablero» en el móvil."));
+      if (s.phase === "reading") side.append(h("p.side-next", "Espera a que aparezcan los controles en tu móvil."));
+    }
     fill(about, aboutLine(s));
     timers.clear();
     if (s.phase === "reading") timer(bar, num, () => [s.question.openAt - s.question.read, s.question.openAt]);
@@ -428,7 +491,7 @@ function questionScreen() {
     }
   }
 
-  return { el, update, destroy() { timers.clear(); mod?.destroy?.(); } };
+  return { el, update, destroy() { disposed = true; timers.clear(); mod?.destroy?.(); } };
 }
 
 // ----- tie-break intro -------------------------------------------------------------------

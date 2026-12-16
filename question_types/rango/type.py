@@ -33,6 +33,7 @@ class RangeQuestion(QuestionType):
 
     type_id = "rango"
     aliases = ("doble slider", "doble_slider", "range")
+    rules = ('Busca el intervalo que encaja con la pregunta.', 'Ajusta los dos extremos y confirma tu intervalo.')
     display_name = "Doble slider"
     default_time = 25
     tiebreak_priority = 8

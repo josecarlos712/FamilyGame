@@ -5,7 +5,7 @@ Pure logic: no sockets, no clock. Every method that depends on time receives
 
 Phases::
 
-    lobby -> choosing -> reading -> answering -> reveal -> board -> choosing ...
+    lobby -> choosing -> briefing -> reading -> answering -> reveal -> board -> choosing ...
                                                      \\-> finished
     tie at the end -> tiebreak (intro) -> reading -> answering -> reveal -> ...
 """
@@ -26,7 +26,8 @@ from familygame.questions.base import AnswerError, Evaluation, QuestionType
 
 LOBBY, CHOOSING, READING, ANSWERING = "lobby", "choosing", "reading", "answering"
 REVEAL, BOARD, TIEBREAK, FINISHED = "reveal", "board", "tiebreak", "finished"
-PLAYING_PHASES = (CHOOSING, READING, ANSWERING, REVEAL, BOARD, TIEBREAK)
+BRIEFING = "briefing"
+PLAYING_PHASES = (BRIEFING, CHOOSING, READING, ANSWERING, REVEAL, BOARD, TIEBREAK)
 
 MODES = ("points", "rounds", "categories")
 MECHANICS = ("ruleta", "moneda", "rival", "eleccion")  # how the category is picked, see docs/mecanicas-categoria.md
@@ -70,6 +71,8 @@ class Settings:
     hits_to_close: int = 3
     mechanics: list[str] = field(default_factory=lambda: list(MECHANICS))
     disabled: set[str] = field(default_factory=set)
+    family: bool = True
+    disabled_types: set[str] = field(default_factory=set)
     music: bool = True  # False = the background music is paused
     track: str = ""  # background music: a file in musica/ ("" = the built-in tune)
     track_play: int = 0  # goes up each time a song starts, so the TV restarts it even if it is the same
@@ -88,6 +91,8 @@ class Settings:
             "hitsToClose": self.hits_to_close,
             "mechanics": list(self.mechanics),
             "disabled": sorted(self.disabled),
+            "family": self.family,
+            "disabledTypes": sorted(self.disabled_types),
             "music": self.music,
             "track": self.track,
             "trackPlay": self.track_play,
@@ -168,6 +173,10 @@ class AskedQuestion:
     open_at: float
     deadline: float
     participants: list[str]
+    family: bool = False
+    read: float = 0
+    duration: float = 0
+    before: dict[str, tuple[int, int]] = field(default_factory=dict)
     tiebreak: bool = False
     answers: dict[str, Answer] = field(default_factory=dict)
     exempt: set[str] = field(default_factory=set)
@@ -193,6 +202,7 @@ class Game:
         max_players: int = 6,
     ) -> None:
         self.library = library
+        self._index_types()
         self.timing = timing or TimingConfig()
         self.history = history or QuestionHistory()
         self.rng = rng or Random()
@@ -523,11 +533,29 @@ class Game:
         self._touch()
         return True
 
-    def set_settings(self, pid: str, changes: dict[str, Any]) -> None:
+    def _index_types(self) -> None:
+        self.types = {q.type_id: q for c in self.library.playable() for q in c.questions}
+
+    def _check_filters(self, pid: str) -> None:
+        allowed = self._allowed(pid)
+        active = [c for c in self.enabled_categories() if any(allowed(q) for q in c.questions)]
+        if not active:
+            raise GameError("Deja alguna pregunta disponible para los jugadores conectados")
+        if self.settings.mode == "categories" and len(active) < self.settings.categories_to_close:
+            raise GameError("Faltarían categorías para poder ganar la partida")
+
+    def set_settings(self, pid: str, changes: dict[str, Any], now: float | None = None) -> None:
         """Host changes lobby options. Unknown keys are ignored."""
         self._require_host(pid)
         s = self.settings
-        # sound can be changed at any moment, the rest only between games
+        live = self.phase in PLAYING_PHASES
+        if live and set(changes) - {"music", "track", "sfx", "volume", "musicVolume", "lateJoin",
+                                    "latePoints", "toggleCategory", "toggleMechanic", "toggleType", "family"}:
+            raise GameError("Las opciones se cambian antes de empezar")
+        if "family" in changes:
+            if not isinstance(changes["family"], bool):
+                raise GameError("Ritmo no válido")
+            s.family = changes["family"]
         for key in ("music", "sfx"):
             if key in changes:
                 if not isinstance(changes[key], bool):
@@ -558,11 +586,6 @@ class Game:
             if isinstance(value, bool) or not isinstance(value, (int, float)):
                 raise GameError("Valor no válido para latePoints")
             s.late_points = max(0, min(100_000, int(value)))
-        if self.phase not in (LOBBY, FINISHED):
-            if set(changes) - {"music", "track", "sfx", "volume", "musicVolume", "lateJoin", "latePoints"}:
-                raise GameError("Las opciones se cambian antes de empezar")
-            self._touch()
-            return
 
         def number(key: str, low: int, high: int) -> int | None:
             if key not in changes:
@@ -584,6 +607,26 @@ class Game:
             s.categories_to_close = v
         if (v := number("hitsToClose", 1, 10)) is not None:
             s.hits_to_close = v
+        if "toggleType" in changes or "toggleCategory" in changes:
+            cats, types = s.disabled.copy(), s.disabled_types.copy()
+            if "toggleCategory" in changes:
+                cid = changes["toggleCategory"]
+                if not isinstance(cid, str) or cid not in self.library.categories:
+                    raise GameError("Categoría desconocida")
+                cats.symmetric_difference_update({cid})
+            if "toggleType" in changes:
+                tid = changes["toggleType"]
+                if not isinstance(tid, str) or tid not in self.types:
+                    raise GameError("Tipo de pregunta desconocido")
+                types.symmetric_difference_update({tid})
+            old = s.disabled, s.disabled_types
+            s.disabled, s.disabled_types = cats, types
+            if live:
+                try:
+                    self._check_filters(pid)
+                except GameError:
+                    s.disabled, s.disabled_types = old
+                    raise
         if "toggleMechanic" in changes:
             mid = changes["toggleMechanic"]
             if mid not in MECHANICS:
@@ -594,11 +637,8 @@ class Game:
                 s.mechanics.remove(mid)
             else:
                 s.mechanics = [m for m in MECHANICS if m in s.mechanics or m == mid]
-        if "toggleCategory" in changes:
-            cid = changes["toggleCategory"]
-            if cid not in self.library.categories:
-                raise GameError("Categoría desconocida")
-            s.disabled.symmetric_difference_update({cid})
+        if self.phase == CHOOSING and {"toggleCategory", "toggleType", "toggleMechanic"} & changes.keys():
+            self._begin_choosing(self.chooser_id, self.pause_started if self.paused else (now or self._last_tick or 0))
         if "disabled" in changes:
             ids = changes["disabled"]
             if not isinstance(ids, list):
@@ -611,6 +651,7 @@ class Game:
         if self.phase not in (LOBBY, FINISHED):
             raise GameError("Las preguntas se recargan fuera de la partida")
         self.library = library
+        self._index_types()
         self.settings.disabled &= set(library.categories)
         self._touch()
 
@@ -631,6 +672,7 @@ class Game:
                 f"Hay que cerrar {self.settings.categories_to_close} categorías pero solo "
                 f"hay {len(enabled)} activas"
             )
+        self._check_filters(pid)
         self._reset_match()
         self._say("¡Empieza la partida!", None, "start")
         self._begin_choosing(self._next_chooser(), now)
@@ -675,7 +717,7 @@ class Game:
             raise GameError("No se puede guardar durante un desempate; termina antes la pregunta")
         chooser = self.chooser_id
         duels = list(self.pending_duels)
-        if self.phase in (READING, ANSWERING) and cur:
+        if self.phase in (BRIEFING, READING, ANSWERING) and cur:
             chooser = cur.chooser_id
             if chooser:
                 self.chosen_this_round.discard(chooser)
@@ -698,6 +740,7 @@ class Game:
                 "mode": s.mode, "targetPoints": s.target_points, "rounds": s.rounds,
                 "categoriesToClose": s.categories_to_close, "hitsToClose": s.hits_to_close,
                 "mechanics": list(s.mechanics), "disabled": sorted(s.disabled),
+                "family": s.family, "disabledTypes": sorted(s.disabled_types),
                 "lateJoin": s.late_join, "latePoints": s.late_points,
             },
             "board": list(self.board.spaces),
@@ -797,6 +840,8 @@ class Game:
         s.mode, s.target_points, s.rounds = cfg["mode"], cfg["targetPoints"], cfg["rounds"]
         s.categories_to_close, s.hits_to_close = cfg["categoriesToClose"], cfg["hitsToClose"]
         s.mechanics = [m for m in MECHANICS if m in cfg.get("mechanics", MECHANICS)] or list(MECHANICS)
+        s.family = cfg.get("family", True)
+        s.disabled_types = set(cfg.get("disabledTypes", [])) & self.types.keys()
         s.disabled = {c for c in cfg["disabled"] if c in self.library.categories}
         s.late_join, s.late_points = cfg.get("lateJoin", s.late_join), cfg.get("latePoints", s.late_points)
         self._reset_match()
@@ -875,7 +920,9 @@ class Game:
             chooser and chooser in self.players and self.players[chooser].connected
             and len(self._connected()) >= 2
         )
-        return lambda q: can_be_subject or not q.about_chooser
+        count = len(self._connected())
+        return lambda q: (q.type_id not in self.settings.disabled_types and count >= q.min_players
+                          and (can_be_subject or not q.about_chooser))
 
     def _offer_categories(self, chooser: str | None) -> list[str]:
         allowed = self._allowed(chooser)
@@ -1077,7 +1124,10 @@ class Game:
         self.used.add(question.key)
         self.history.mark(question.key, now)
         self.question_no += 0 if tiebreak else 1
-        open_at = now + question.read_time
+        family = self.settings.family
+        read = max(question.read_time, 5 + len(question.prompt) / 18) if family else question.read_time
+        duration = max(20, round(question.time_limit * 1.5)) if family else question.time_limit
+        open_at = now + read
         subject = None
         if question.about_chooser and not tiebreak and self.chooser_id in participants:
             subject = self.chooser_id
@@ -1088,7 +1138,8 @@ class Game:
             state=question.prepare(self.rng),
             chooser_id=None if tiebreak else self.chooser_id,
             open_at=open_at,
-            deadline=open_at + question.time_limit,
+            deadline=open_at + duration, family=family, read=read, duration=duration,
+            before={pid: (i, self.players[pid].points) for i, pid in enumerate(self._ranking_ids(), 1)},
             participants=participants,
             tiebreak=tiebreak,
             subject_id=subject,
@@ -1101,9 +1152,12 @@ class Game:
             }
             asked.duels = [d for d in self.pending_duels if d[0] in participants and d[1] in participants]
             self.pending_duels = []
+        if question.collective:
+            question.begin(asked.state, {p: self.players[p].name for p in participants}, self.rng)
+            asked.stage = asked.state["stage"]
         self.current = asked
-        self.phase = READING
-        self.deadline = open_at
+        self.phase = BRIEFING if family else READING
+        self.deadline = None if family else open_at
         self._touch()
 
     # ------------------------------------------------------------------ answering
@@ -1119,6 +1173,8 @@ class Game:
             raise GameError("No participas en esta pregunta")
         if pid in cur.answers or pid in cur.exempt:
             raise GameError("Ya has respondido")
+        if now < cur.open_at + cur.question.answer_delay:
+            raise GameError("Espera a que termine la presentación")
         choosing_self = cur.stage == "subject"
         if choosing_self and pid != cur.subject_id:
             subject = self.players.get(cur.subject_id or "")
@@ -1126,17 +1182,18 @@ class Game:
         if now > cur.deadline + ANSWER_GRACE:
             raise GameError("¡Se acabó el tiempo!")
         try:
-            value = cur.question.normalize_answer(raw, cur.state)
+            value = (cur.question.normalize_player(raw, cur.state, pid) if cur.question.collective
+                     else cur.question.normalize_answer(raw, cur.state))
         except AnswerError as exc:
             raise GameError(str(exc)) from exc
         if choosing_self:
             cur.question.set_reference(value, cur.state)
-        elapsed = max(0.0, min(now - cur.open_at, float(cur.question.time_limit)))
+        elapsed = max(0.0, min(now - cur.open_at, cur.duration))
         cur.answers[pid] = Answer(
             value,
             cur.question.answer_for_display(value, cur.state),
             elapsed,
-            cur.question.evaluate(value, cur.state),
+            Evaluation(False) if cur.question.collective else cur.question.evaluate(value, cur.state),
         )
         if choosing_self:
             self._begin_guessing(now)
@@ -1148,7 +1205,7 @@ class Game:
         assert cur is not None
         cur.stage = "guess"
         cur.open_at = now
-        cur.deadline = now + cur.question.time_limit
+        cur.deadline = now + cur.duration
         self.deadline = cur.deadline
         subject = self.players[cur.subject_id or ""]
         self._say(f"{subject.name} ya ha elegido: ¿lo conocéis?", subject.id, "info")
@@ -1172,7 +1229,7 @@ class Game:
             name = subject.name if subject else "el jugador"
             self._say(f"Pregunta anulada: {name} no puede responder", cur.subject_id, "warn")
         self.phase = REVEAL
-        self.deadline = now + self.timing.reveal
+        self.deadline = None if cur.family else now + self.timing.reveal
         self._touch()
 
     def report_unavailable(self, pid: str, now: float) -> None:
@@ -1205,8 +1262,22 @@ class Game:
         assert cur is not None
         q = cur.question
         subject = cur.subject_id
+        custom = {}
+        if q.collective:
+            answers = {pid: a.value for pid, a in cur.answers.items()}
+            if q.advance(cur.state, answers, self.rng):
+                cur.answers.clear()
+                cur.stage = cur.state["stage"]
+                cur.open_at = now
+                cur.deadline = self.deadline = now + cur.duration
+                self._touch()
+                return
+            results = q.resolve(cur.state, answers)
+            custom = cur.state.get("points", {})
+            for pid, answer in cur.answers.items():
+                answer.evaluation = results.get(pid, Evaluation(False))
         correct_times = [a.elapsed for pid, a in cur.answers.items() if a.evaluation.correct and pid != subject]
-        fastest = min(correct_times) if correct_times else None
+        fastest = min(correct_times) if correct_times and not q.collective else None
         hits = misses = 0
         for pid in cur.participants:
             player = self.players.get(pid)
@@ -1233,12 +1304,15 @@ class Game:
                 if subject:
                     hits += 1
                     res.points = GUESS_POINTS
+                elif q.collective:
+                    res.points = custom.get(pid, q.base_points)
                 else:
-                    speed = max(0.0, 1 - answer.elapsed / q.time_limit)
+                    speed = max(0.0, 1 - answer.elapsed / cur.duration)
                     res.points = q.base_points + round(q.base_points * SPEED_BONUS * speed)
                 self._credit_hit(cur, player, res, fastest=answer.elapsed == fastest)
-            elif res.answered:
-                misses += 1
+            else:
+                res.points = custom.get(pid, 0)
+                misses += int(res.answered)
             player.double_next = False
             player.points += res.points + res.bonus
         if subject:
@@ -1246,7 +1320,7 @@ class Game:
         if not cur.tiebreak:
             self._resolve_duels(cur)
         self.phase = REVEAL
-        self.deadline = now + self.timing.reveal
+        self.deadline = None if cur.family else now + self.timing.reveal
         self._touch()
 
     def _credit_hit(self, cur: AskedQuestion, player: Player, res: Result, fastest: bool) -> None:
@@ -1484,7 +1558,8 @@ class Game:
         self._say(f"¡Empate entre {names}! Pregunta de desempate", None, "tiebreak")
 
     def _ask_tiebreak(self, now: float) -> None:
-        pool = [(c, q) for c in self.enabled_categories() for q in c.questions if not q.about_chooser]
+        pool = [(c, q) for c in self.enabled_categories() for q in c.questions
+                if not q.about_chooser and not q.collective and q.type_id not in self.settings.disabled_types]
         fresh = [(c, q) for c, q in pool if q.key not in self.used] or pool
         players = [p for p in self.tiebreak_players if p in self.players]
         if not fresh or len(players) < 2:
@@ -1571,7 +1646,7 @@ class Game:
             return True
         if self.phase == BOARD and not self.waiting_next and self.deadline is not None and now >= self.deadline:
             # the match never moves on by itself: the host or whoever chooses next continues
-            if not self._check_end(end_of_round=False, now=now):
+            if (cur and cur.family) or not self._check_end(end_of_round=False, now=now):
                 self.waiting_next = True
                 self.deadline = None
                 self._touch()
@@ -1615,13 +1690,39 @@ class Game:
         self._player(pid)
         if not self._can_continue(pid):
             raise GameError("Solo el anfitrión o quien elige ahora puede continuar")
-        if self.paused or self.phase not in (REVEAL, BOARD, TIEBREAK):
+        if self.paused or self.phase not in (BRIEFING, REVEAL, BOARD, TIEBREAK):
+            return
+        cur = self.current
+        if self.phase == BRIEFING and cur:
+            self.phase = READING
+            cur.open_at = self.deadline = now + cur.read
+            cur.deadline = cur.open_at + cur.duration
+            self._touch()
+            return
+        if self.phase == BOARD and cur and cur.family and not self.waiting_next:
             return
         if self.phase == BOARD:
             self._after_board(now)  # skips any movement left and starts the next turn
             return
         self.deadline = now
         self.tick(now)
+
+    def cancel_question(self, pid: str, now: float) -> None:
+        """Replay the turn with no score or board change, even if a plugin failed."""
+        self._require_host(pid)
+        cur = self.current
+        if self.phase not in (BRIEFING, READING, ANSWERING) or not cur:
+            raise GameError("Esta pregunta ya no se puede anular")
+        if self.paused:
+            self.unpause(pid, now)
+        self._say("Pregunta anulada sin puntuar. Volvemos a elegir.", pid, "warn")
+        if cur.tiebreak:
+            self._ask_tiebreak(now)
+            return
+        self.question_no -= 1
+        self.pending_duels.extend(cur.duels)
+        self.chosen_this_round.discard(cur.chooser_id)
+        self._begin_choosing(cur.chooser_id if cur.chooser_id in self.players else self._next_chooser(), now)
 
     def pause(self, pid: str, now: float) -> None:
         """Any player freezes the match (a phone died, someone has to leave for a minute...)."""
@@ -1717,15 +1818,25 @@ class Game:
             out.append(info)
         return out
 
-    def _question_public(self, for_phone: bool) -> dict[str, Any] | None:
+    def _question_public(self, pid: str | None = None) -> dict[str, Any] | None:
         cur = self.current
-        if cur is None or self.phase not in (READING, ANSWERING, REVEAL, BOARD):
+        if cur is None or self.phase not in (BRIEFING, READING, ANSWERING, REVEAL, BOARD):
             return None
-        info = cur.question.to_public(cur.state)
-        if self.phase == READING:
+        q = cur.question
+        info = q.to_public(cur.state)
+        info.update(read=cur.read, time=cur.duration, flash=q.flash and not cur.family)
+        if self.phase == BRIEFING:
+            info = {k: info[k] for k in ("key", "type", "points", "time")}
+        elif self.phase == READING:
             info = {k: info[k] for k in ("key", "type", "prompt", "time", "read", "flash", "image", "points")}
+        elif pid is None:
+            info["data"] = {**info["data"], **q.tv_data(cur.state)}
+        elif pid in cur.participants:
+            info["data"] = {**info["data"], **q.private_data(cur.state, pid)}
         info.update(
             {
+                "title": q.display_name, "rules": q.rules, "family": cur.family,
+                "quietMusic": q.quiet_music, "collective": q.collective,
                 "number": cur.number,
                 "openAt": cur.open_at,
                 "deadline": cur.deadline,
@@ -1759,10 +1870,10 @@ class Game:
             "chosenThisRound": sorted(self.chosen_this_round),
         }
 
-    def _common_view(self) -> dict[str, Any]:
+    def _common_view(self, pid: str | None = None) -> dict[str, Any]:
         cur = self.current
         in_tiebreak = self.phase == TIEBREAK or bool(
-            cur and cur.tiebreak and self.phase in (READING, ANSWERING, REVEAL)
+            cur and cur.tiebreak and self.phase in (BRIEFING, READING, ANSWERING, REVEAL)
         )
         return {
             "phase": self.phase,
@@ -1774,7 +1885,7 @@ class Game:
             "round": self._round_info(),
             "chooserId": self.chooser_id if self.phase == CHOOSING else None,
             "choice": dict(self.choice) if self.phase == CHOOSING and self.choice else None,
-            "question": self._question_public(for_phone=False),
+            "question": self._question_public(pid),
             "reveal": self._reveal_public(),
             "winners": self.winners,
             "ranking": self._ranking_ids(),
@@ -1801,6 +1912,7 @@ class Game:
         view = self._common_view()
         view.update(
             {
+                "before": self.current.before if self.current else {},
                 "board": self.board.spaces,
                 "categories": self._category_list(),
                 "offered": self.offered if self.phase == CHOOSING else [],
@@ -1812,7 +1924,12 @@ class Game:
 
     def phone_view(self, pid: str) -> dict[str, Any]:
         """What one phone needs (other players' answers are never included early)."""
-        view = self._common_view()
+        view = self._common_view(pid)
+        if pid == self.host_id:
+            view["questionTypes"] = [
+                {"id": key, "name": q.display_name, "minimum": max(q.min_players, 2 if q.about_chooser else 1)}
+                for key, q in sorted(self.types.items())
+            ]
         player = self.players.get(pid)
         cur = self.current
         me = player.public() if player else None
@@ -1830,7 +1947,7 @@ class Game:
                 "exempt": bool(cur and pid in cur.exempt),
                 "participant": bool(cur and pid in cur.participants),
                 "offered": self.offered if actor else [],
-                "categories": self._category_list() if self.phase in (LOBBY, FINISHED, CHOOSING) else [],
+                "categories": self._category_list() if pid == self.host_id or self.phase in (LOBBY, FINISHED, CHOOSING) else [],
                 "myMoves": [m for m in self.moves if m["player"] == pid] if self.phase == BOARD else [],
                 "palette": [{"color": c, "name": n} for c, n in PALETTE],
                 "takenColors": sorted(self.taken_colors(pid)),

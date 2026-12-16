@@ -50,6 +50,7 @@ def main() -> None:
     app = create_app(config, paths, check_internet=False)
     app.state.server.join_url = "http://192.168.1.20:8765/"
     game = app.state.server.game
+    game.settings.family = False  # frozen scenes jump straight to answering
     game.rng = Random(4)
     ids = [game.join(n, c, {"kind": "icon", "value": i}, T0).id for n, c, i in PLAYERS]
     ana, luis, marta, carmen = ids

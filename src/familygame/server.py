@@ -374,7 +374,7 @@ class GameServer:
             track = changes.get("track")
             if "track" in changes and (not isinstance(track, str) or not self.music.exists(track)):
                 raise GameError("Esa canción ya no está en la carpeta de música")
-            game.set_settings(pid, changes)
+            game.set_settings(pid, changes, now)
             if isinstance(track, str):
                 self._played(track)
         elif kind in ("music", "musicFav"):  # the host's list of songs, and marking favourites
@@ -396,6 +396,8 @@ class GameServer:
             game.submit_answer(pid, msg.get("value"), now)
         elif kind == "unavailable":
             game.report_unavailable(pid, now)
+        elif kind == "cancelQuestion":
+            game.cancel_question(pid, now)
         elif kind == "next":
             game.skip_wait(pid, now)
         elif kind == "lobby":

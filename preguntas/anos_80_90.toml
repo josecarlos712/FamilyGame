@@ -1,0 +1,1501 @@
+# Categoría propia: nostalgia de los años 80 y 90 (España y cultura pop).
+# Pensada para jugar en familia (padres de los 80 y hijos de los 90).
+[categoria]
+nombre = "Años 80 y 90"
+icono = "📼"
+color = "#fd7e14"
+descripcion = "Música, tele, cine, juguetes y tecnología de dos décadas"
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se celebraron los Juegos Olímpicos en Barcelona?"
+min = 1980
+max = 2000
+paso = 1
+respuesta = 1992
+tolerancia = 0
+inicio = 1988
+dificultad = 1
+tiempo = 15
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se inauguró el AVE Madrid-Sevilla?"
+min = 1980
+max = 2000
+paso = 1
+respuesta = 1992
+tolerancia = 0
+inicio = 1988
+dificultad = 2
+tiempo = 15
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año salió el Windows del menú Inicio y la barra de tareas?"
+min = 1985
+max = 2005
+paso = 1
+respuesta = 1995
+tolerancia = 0
+inicio = 1990
+dificultad = 1
+tiempo = 15
+explicacion = "Windows 95. Antes, en el 3.1, no había menú Inicio."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se estrenó «Titanic»?"
+min = 1985
+max = 2005
+paso = 1
+respuesta = 1997
+tolerancia = 0
+inicio = 1992
+dificultad = 1
+tiempo = 15
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año llegó «Matrix» a los cines?"
+min = 1985
+max = 2005
+paso = 1
+respuesta = 1999
+tolerancia = 0
+inicio = 1995
+dificultad = 2
+tiempo = 15
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año empezó «Friends»?"
+min = 1985
+max = 2005
+paso = 1
+respuesta = 1994
+tolerancia = 0
+inicio = 1990
+dificultad = 2
+tiempo = 15
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año llegó la primera PlayStation a Europa?"
+min = 1988
+max = 2002
+paso = 1
+respuesta = 1995
+tolerancia = 0
+inicio = 1992
+dificultad = 2
+tiempo = 20
+explicacion = "En Japón salió en 1994; en Europa, en 1995."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año llegó la Game Boy a España, más o menos?"
+min = 1985
+max = 1998
+paso = 1
+respuesta = 1990
+tolerancia = 1
+inicio = 1992
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas pesetas costaba, aprox., un día completo de adulto en la Expo de Sevilla?"
+min = 500
+max = 10000
+paso = 500
+unidad = "ptas"
+respuesta = 4000
+tolerancia = 500
+inicio = 2000
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos Tours consecutivos encadenó Induráin en los 90?"
+min = 1
+max = 8
+paso = 1
+respuesta = 5
+tolerancia = 0
+dificultad = 1
+tiempo = 15
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se adhirió España a la CEE?"
+min = 1975
+max = 1995
+paso = 1
+respuesta = 1986
+tolerancia = 0
+inicio = 1982
+dificultad = 2
+tiempo = 15
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año fue el Mundial de fútbol de España?"
+min = 1970
+max = 1994
+paso = 1
+respuesta = 1982
+tolerancia = 0
+inicio = 1986
+dificultad = 1
+tiempo = 15
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año pegó «Macarena» en todo el mundo?"
+min = 1988
+max = 2002
+paso = 1
+respuesta = 1996
+tolerancia = 0
+inicio = 1992
+dificultad = 2
+tiempo = 15
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se estrenó «Parque Jurásico»?"
+min = 1985
+max = 2000
+paso = 1
+respuesta = 1993
+tolerancia = 0
+inicio = 1990
+dificultad = 2
+tiempo = 15
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Aproximadamente cuántas pesetas eran 1 euro?"
+min = 50
+max = 300
+paso = 1
+respuesta = 166
+tolerancia = 10
+inicio = 100
+dificultad = 2
+tiempo = 20
+explicacion = "Exactamente 166,386 pesetas."
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué años se suelen situar «los años 80»?"
+min = 1970
+max = 2000
+respuesta = [1980, 1989]
+criterio = "coincidir"
+margen = 0
+dificultad = 1
+tiempo = 20
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué años, más o menos, Induráin ganó sus cinco Tours?"
+min = 1985
+max = 2000
+respuesta = [1991, 1995]
+criterio = "coincidir"
+margen = 0
+dificultad = 2
+tiempo = 25
+explicacion = "De 1991 a 1995 inclusive."
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué años estuvo Felipe González como presidente?"
+min = 1975
+max = 2004
+respuesta = [1982, 1996]
+criterio = "coincidir"
+margen = 1
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+enunciado = "¿Qué trío formaban Ana Torroja, Nacho Cano y José María Cano?"
+opciones = ["Mecano", "OBK", "Hombres G", "Presuntos Implicados"]
+correcta = "Mecano"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué canción de Mecano habla de un torero y la Luna?"
+opciones = ["Hijo de la luna", "Un año más", "Cruz de navajas", "Mujer contra mujer"]
+correcta = "Hijo de la luna"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién cantaba «A quién le importa»?"
+opciones = ["Alaska", "Ana Torroja", "Martirio", "Azúcar Moreno"]
+correcta = "Alaska"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué grupo cantaba «Devuélveme a mi chica»?"
+opciones = ["Hombres G", "Radio Futura", "Duncan Dhu", "Los Secretos"]
+correcta = "Hombres G"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué dúo cantaba «En algún lugar»?"
+opciones = ["Duncan Dhu", "Amistades Peligrosas", "Ella Baila Sola", "Cómplices"]
+correcta = "Duncan Dhu"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué canción de Nacha Pop se convirtió en himno de los 80?"
+opciones = ["La chica de ayer", "Lucha de gigantes", "Bailando", "Veneno"]
+correcta = "La chica de ayer"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué grupo cantaba «Lucha de gigantes»?"
+opciones = ["Nacha Pop", "Mecano", "Hombres G", "Extremoduro"]
+correcta = "Nacha Pop"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué canción de Jarabe de Palo pegó en 1996?"
+opciones = ["La flaca", "Depende", "Eso que tú me das", "Grita"]
+correcta = "La flaca"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Quiénes cantaban «La puerta de Alcalá»?"
+opciones = ["Víctor Manuel y Ana Belén", "Mecano", "Miguel Bosé", "Joan Manuel Serrat"]
+correcta = "Víctor Manuel y Ana Belén"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué canción de Alejandro Sanz pegó a mediados/finales de los 90?"
+opciones = ["Corazón partío", "La flaca", "Salomé", "Aserejé"]
+correcta = "Corazón partío"
+dificultad = 1
+tiempo = 10
+explicacion = "Del disco «Más» (1997)."
+
+[[pregunta]]
+enunciado = "¿Qué canción de Los del Río se hizo hit mundial en 1996?"
+opciones = ["Macarena", "Aserejé", "La bomba", "Salomé"]
+correcta = "Macarena"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué dúo electrónico cantaba «Oculta realidad»?"
+opciones = ["OBK", "Amistades Peligrosas", "Fangoria", "Presuntos Implicados"]
+correcta = "OBK"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué grupo cantaba «Me colé en una fiesta»?"
+opciones = ["Mecano", "Hombres G", "Duncan Dhu", "Tam Tam Go!"]
+correcta = "Mecano"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué grupo cantaba «20 de abril»?"
+opciones = ["Celtas Cortos", "Extremoduro", "Platero y Tú", "M-Clan"]
+correcta = "Celtas Cortos"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué dúo de Cornellà debutó a finales de los 90 con «La raja de tu falda»?"
+opciones = ["Estopa", "Ella Baila Sola", "Amistades Peligrosas", "Cómplices"]
+correcta = "Estopa"
+dificultad = 2
+tiempo = 10
+explicacion = "El disco es de 1999."
+
+[[pregunta]]
+enunciado = "¿Qué canción de Ricky Martin fue himno mundial en 1999?"
+opciones = ["Livin' la vida loca", "Macarena", "Aserejé", "Maria"]
+correcta = "Livin' la vida loca"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué grupo cantaba «Voy a pasármelo bien»?"
+opciones = ["Hombres G", "Mecano", "Radio Futura", "Los Toreros Muertos"]
+correcta = "Hombres G"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué cantante sacó «Morena mía»?"
+opciones = ["Miguel Bosé", "Alejandro Sanz", "Luis Miguel", "Manolo García"]
+correcta = "Miguel Bosé"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué canción de Whitney Houston pegó con «El guardaespaldas» (1992)?"
+opciones = ["I Will Always Love You", "My Heart Will Go On", "Nothing Compares 2 U", "Like a Prayer"]
+correcta = "I Will Always Love You"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué grupo cantaba «Smells Like Teen Spirit»?"
+opciones = ["Nirvana", "Pearl Jam", "Oasis", "Blur"]
+correcta = "Nirvana"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué grupo cantaba «Wannabe»?"
+opciones = ["Spice Girls", "All Saints", "TLC", "Destiny's Child"]
+correcta = "Spice Girls"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Cuántas eran las Spice Girls?"
+opciones = ["5", "3", "4", "6"]
+correcta = "5"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué boy band cantaba «Bye Bye Bye»?"
+opciones = ["*NSYNC", "Backstreet Boys", "Westlife", "Take That"]
+correcta = "*NSYNC"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué canción de Madonna habla de una oración?"
+opciones = ["Like a Prayer", "Material Girl", "Vogue", "Holiday"]
+correcta = "Like a Prayer"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué canción-baile de Madonna pegó a principios de los 90?"
+opciones = ["Vogue", "Hung Up", "La Isla Bonita", "Papa Don't Preach"]
+correcta = "Vogue"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué canción de Survivor fue el tema de «Rocky III»?"
+opciones = ["Eye of the Tiger", "Gonna Fly Now", "We Are the Champions", "The Final Countdown"]
+correcta = "Eye of the Tiger"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué dúo noruego cantaba «Take On Me»?"
+opciones = ["A-ha", "Roxette", "Eurythmics", "Wham!"]
+correcta = "A-ha"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué dúo sueco cantaba «The Look»?"
+opciones = ["Roxette", "A-ha", "Ace of Base", "ABBA"]
+correcta = "Roxette"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué canción de Guns N' Roses da la bienvenida a la jungla?"
+opciones = ["Welcome to the Jungle", "Sweet Child o' Mine", "November Rain", "Patience"]
+correcta = "Welcome to the Jungle"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué banda británica rivalizaba con Blur en los 90?"
+opciones = ["Oasis", "Radiohead", "Pulp", "Suede"]
+correcta = "Oasis"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué canción de Oasis habla de una «Wonderwall»?"
+opciones = ["Wonderwall", "Don't Look Back in Anger", "Champagne Supernova", "Live Forever"]
+correcta = "Wonderwall"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué canción de Cher usó Auto-Tune de forma icónica en 1998?"
+opciones = ["Believe", "If I Could Turn Back Time", "The Shoop Shoop Song", "Strong Enough"]
+correcta = "Believe"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué grupo cantaba «Cotton Eye Joe»?"
+opciones = ["Rednex", "Aqua", "Vengaboys", "Lou Bega"]
+correcta = "Rednex"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué grupo cantaba «Barbie Girl»?"
+opciones = ["Aqua", "Spice Girls", "All Saints", "No Doubt"]
+correcta = "Aqua"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué grupo cantaba «Zombie»?"
+opciones = ["The Cranberries", "Nirvana", "No Doubt", "Garbage"]
+correcta = "The Cranberries"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué grupo cantaba «Mmmbop»?"
+opciones = ["Hanson", "Backstreet Boys", "*NSYNC", "Spice Girls"]
+correcta = "Hanson"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién presentaba «El precio justo»?"
+opciones = ["Joaquín Prat", "Mayra Gómez Kemp", "Ramón García", "Constantino Romero"]
+correcta = "Joaquín Prat"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién presenta «Saber y ganar» desde 1997?"
+opciones = ["Jordi Hurtado", "Ramón García", "Carlos Herrera", "Constantino Romero"]
+correcta = "Jordi Hurtado"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué dúo cómico formaban José Mota y Juan Muñoz?"
+opciones = ["Cruz y Raya", "Martes y Trece", "Tip y Coll", "Los Morancos"]
+correcta = "Cruz y Raya"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué serie de TVE contaba veranos con Chanquete?"
+opciones = ["Verano azul", "Médico de familia", "Farmacia de guardia", "Los Serrano"]
+correcta = "Verano azul"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué serie de Antena 3 se ambientaba en una farmacia de barrio?"
+opciones = ["Farmacia de guardia", "Médico de familia", "Periodistas", "Compañeros"]
+correcta = "Farmacia de guardia"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Cómo se llamaba el médico de «Médico de familia»?"
+opciones = ["Nacho Martín", "Juan Cuesta", "Diego Serrano", "Carlos"]
+correcta = "Nacho Martín"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué serie de instituto emitió Antena 3 a finales de los 90?"
+opciones = ["Compañeros", "Al salir de clase", "Física o Química", "Élite"]
+correcta = "Compañeros"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué programa matinal presentaba María Teresa Campos en Telecinco?"
+opciones = ["Día a día", "El programa de Ana Rosa", "Hoy por hoy", "Tardes"]
+correcta = "Día a día"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué late night presentaba Pepe Navarro?"
+opciones = ["Esta noche cruzamos el Mississippi", "Crónicas marcianas", "Lo + Plus", "La noche de Fiesta"]
+correcta = "Esta noche cruzamos el Mississippi"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué late night presentaba Javier Sardá a finales de los 90?"
+opciones = ["Crónicas marcianas", "Esta noche cruzamos el Mississippi", "Lo + Plus", "Buenafuente"]
+correcta = "Crónicas marcianas"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué reality llegó a España en 2000, cerrando la era 90?"
+opciones = ["Gran Hermano", "Supervivientes", "Operación Triunfo", "Big Brother VIP"]
+correcta = "Gran Hermano"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué serie de un príncipe de Bel-Air pegó en los 90?"
+opciones = ["El príncipe de Bel-Air", "Friends", "Seinfeld", "Martin"]
+correcta = "El príncipe de Bel-Air"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Cómo se llamaba el primo pijo de Will en «El príncipe de Bel-Air»?"
+opciones = ["Carlton", "Jazz", "Hilary", "Geoffrey"]
+correcta = "Carlton"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la cafetería de «Friends»?"
+opciones = ["Central Perk", "Monk's", "MacLaren's", "Luke's"]
+correcta = "Central Perk"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué dibujos del erizo azul eran la mascota de Sega?"
+opciones = ["Sonic", "Mario", "Crash", "Spyro"]
+correcta = "Sonic"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué anime de un niño saiyajin sonaba en los 90 en España?"
+opciones = ["Dragon Ball", "Naruto", "One Piece", "Bleach"]
+correcta = "Dragon Ball"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué canal musical estadounidense llenó de videoclips los 80 y 90?"
+opciones = ["MTV", "CNN", "Discovery", "Nickelodeon"]
+correcta = "MTV"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué presentadora era «la reina de las mañanas» en los 90?"
+opciones = ["María Teresa Campos", "Ana Rosa Quintana", "Anne Igartiburu", "Carmen Sevilla"]
+correcta = "María Teresa Campos"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué película de 1997 hundió un barco y llenó los cines?"
+opciones = ["Titanic", "Armageddon", "Independence Day", "Matrix"]
+correcta = "Titanic"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué película de 1999 preguntaba si tomabas la pastilla roja o la azul?"
+opciones = ["Matrix", "El sexto sentido", "Fight Club", "American Beauty"]
+correcta = "Matrix"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué película de Spielberg de 1993 llenó la pantalla de dinosaurios?"
+opciones = ["Parque Jurásico", "E.T.", "Tiburón", "La lista de Schindler"]
+correcta = "Parque Jurásico"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué película de Disney de 1994 es de leones en la sabana?"
+opciones = ["El rey león", "Aladdín", "La sirenita", "Pocahontas"]
+correcta = "El rey león"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué película de 1990 mezclaba gángsters y Joe Pesci?"
+opciones = ["Uno de los nuestros", "Scarface", "El padrino III", "Casino"]
+correcta = "Uno de los nuestros"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué frase repite Forrest Gump sobre la vida?"
+opciones = ["La vida es como una caja de bombones", "Hakuna Matata", "I'll be back", "Houston, tenemos un problema"]
+correcta = "La vida es como una caja de bombones"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué película de Tarantino de 1994 salta en el tiempo con maletín misterioso?"
+opciones = ["Pulp Fiction", "Reservoir Dogs", "Jackie Brown", "Kill Bill"]
+correcta = "Pulp Fiction"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué película de 1991 reinventó a la Belleza y la Bestia en animación Disney?"
+opciones = ["La bella y la bestia", "La sirenita", "Aladdín", "Mulán"]
+correcta = "La bella y la bestia"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué película de 1996 tenía alienígenas destruyendo la Casa Blanca?"
+opciones = ["Independence Day", "Hombres de negro", "Marte ataca!", "Armageddon"]
+correcta = "Independence Day"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué película de 1997 salvaba la Tierra de un asteroide con Bruce Willis?"
+opciones = ["Armageddon", "Deep Impact", "Independence Day", "Twister"]
+correcta = "Armageddon"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué película de 1990 convertía a Julia Roberts en Cinderella de lujo?"
+opciones = ["Pretty Woman", "Ghost", "Notting Hill", "Runaway Bride"]
+correcta = "Pretty Woman"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el niño de «Solo en casa»?"
+opciones = ["Kevin", "Harry", "Marv", "Buzz"]
+correcta = "Kevin"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué película de 1995 mezclaba tablero y jungla con Robin Williams?"
+opciones = ["Jumanji", "Hook", "Aladdín", "Flubber"]
+correcta = "Jumanji"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué película de Almodóvar de 1988 es de mujeres al borde?"
+opciones = ["Mujeres al borde de un ataque de nervios", "Átame", "Tacones lejanos", "La ley del deseo"]
+correcta = "Mujeres al borde de un ataque de nervios"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué película de 1992 enfrentaba a Batman con el Pingüino?"
+opciones = ["Batman vuelve", "Batman", "Batman Forever", "Batman & Robin"]
+correcta = "Batman vuelve"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué película de 1989 estrenó a Tim Burton con Batman?"
+opciones = ["Batman", "Batman vuelve", "Beetlejuice", "Eduardo Manostijeras"]
+correcta = "Batman"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué película de 1994 encerraba a Morgan Freeman y Tim Robbins en la cárcel?"
+opciones = ["Cadena perpetua", "Pulp Fiction", "Seven", "El fugitivo"]
+correcta = "Cadena perpetua"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué mascota digital de Bandai había que cuidar en los 90?"
+opciones = ["Tamagotchi", "Furby", "Nano Pet", "Pikachu"]
+correcta = "Tamagotchi"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué muñeco peludo de Hasbro hablaba y fue fiebre a finales de los 90?"
+opciones = ["Furby", "Tamagotchi", "Nenuco", "Barney"]
+correcta = "Furby"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué muñecas diminutas de Famosa cabían en la mano?"
+opciones = ["Barriguitas", "Nenuco", "Polly Pocket", "Pinypon"]
+correcta = "Barriguitas"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué muñeca española de Feber rivalizaba con Barbie en los 80?"
+opciones = ["Chabel", "Nancy", "Barriguitas", "Bratz"]
+correcta = "Chabel"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué muñeca clásica española es anterior, pero seguía en los 80?"
+opciones = ["Nancy", "Chabel", "Bratz", "Monster High"]
+correcta = "Nancy"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué proyector de películas infantiles era de Exin?"
+opciones = ["Cinexin", "View-Master", "Super 8", "VHS"]
+correcta = "Cinexin"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué coches de slot corrían en pistas eléctricas?"
+opciones = ["Scalextric", "Hot Wheels", "Micro Machines", "Matchbox"]
+correcta = "Scalextric"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué coches diminutos de Galoob fueron fiebre en los 90?"
+opciones = ["Micro Machines", "Hot Wheels", "Scalextric", "Matchbox"]
+correcta = "Micro Machines"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué marca de muñecas anunciaba «se dirigen al Portal» en Navidad?"
+opciones = ["Famosa", "Mattel", "Feber", "Hasbro"]
+correcta = "Famosa"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué magdalena escondía una muñeca olorosa?"
+opciones = ["Cupcake Surprise (muñecas magdalena)", "Polly Pocket", "Kinder Sorpresa", "Pinypon"]
+correcta = "Cupcake Surprise (muñecas magdalena)"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué figuras verdes de soldados y far west eran de Comansi?"
+opciones = ["Comansi", "Playmobil", "Airgam", "Exin"]
+correcta = "Comansi"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿De qué color era la pantalla original de la Game Boy?"
+opciones = ["Verde monocromo", "A color", "Azul", "Blanco y negro puro"]
+correcta = "Verde monocromo"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué consola de 16 bits de Nintendo rivalizaba con Mega Drive?"
+opciones = ["Super Nintendo", "NES", "Nintendo 64", "GameCube"]
+correcta = "Super Nintendo"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué consola de 16 bits era de Sega?"
+opciones = ["Mega Drive", "Master System", "Saturn", "Dreamcast"]
+correcta = "Mega Drive"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué consola de Nintendo usaba cartuchos en 3D a finales de los 90?"
+opciones = ["Nintendo 64", "Super Nintendo", "Game Boy", "GameCube"]
+correcta = "Nintendo 64"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué juego de Game Boy te hacía cazar criaturas en 1996-99?"
+opciones = ["Pokémon", "Digimon", "Tamagotchi", "Sonic"]
+correcta = "Pokémon"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué dos versiones iniciales de Pokémon había que intercambiar?"
+opciones = ["Rojo y Azul", "Negro y Blanco", "Sol y Luna", "Diamante y Perla"]
+correcta = "Rojo y Azul"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué juego de lucha de Capcom enfrentaba a Ryu y Ken?"
+opciones = ["Street Fighter II", "Mortal Kombat", "Tekken", "King of Fighters"]
+correcta = "Street Fighter II"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué juego de Nintendo 64 te hacía recoger estrellas en un castillo?"
+opciones = ["Super Mario 64", "Mario Kart 64", "Zelda: Ocarina of Time", "GoldenEye"]
+correcta = "Super Mario 64"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué Zelda de Nintendo 64 se considera de las mejores de la historia?"
+opciones = ["Ocarina of Time", "Majora's Mask", "Wind Waker", "Twilight Princess"]
+correcta = "Ocarina of Time"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué juego de PlayStation era de un marsupial que rompía cajas?"
+opciones = ["Crash Bandicoot", "Spyro", "Jak and Daxter", "Rayman"]
+correcta = "Crash Bandicoot"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué aventurera británica de PlayStation exploraba tumbas?"
+opciones = ["Lara Croft (Tomb Raider)", "Samus", "Jill Valentine", "Aya Brea"]
+correcta = "Lara Croft (Tomb Raider)"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué juego de PC era un shooter en laberintos de demonios?"
+opciones = ["Doom", "Mario", "Tetris", "SimCity"]
+correcta = "Doom"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué aparato de Sony permitía oír cintas por la calle?"
+opciones = ["Walkman", "Discman", "iPod", "Radiocasete"]
+correcta = "Walkman"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué formato de cinta grababa películas en casa?"
+opciones = ["VHS", "Betamax", "DVD", "Blu-ray"]
+correcta = "VHS"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué rival de VHS perdió la guerra de formatos?"
+opciones = ["Betamax", "DVD", "LaserDisc", "Video 2000"]
+correcta = "Betamax"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué había que hacer a veces con la cinta de VHS al acabar?"
+opciones = ["Rebobinarla", "Echarla al microondas", "Meterla en el frigorífico", "Romperla"]
+correcta = "Rebobinarla"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué capacidad típica tenía un disquete de 3,5''?"
+opciones = ["1,44 MB", "700 MB", "4 GB", "64 KB"]
+correcta = "1,44 MB"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué tono de Nokia era el más famoso del mundo?"
+opciones = ["El Nokia tune", "Crazy Frog", "Macarena", "Eye of the Tiger"]
+correcta = "El Nokia tune"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué marca de ordenadores caseros pegó fuerte con CPC e Indescomp en España?"
+opciones = ["Amstrad", "Apple", "IBM", "Dell"]
+correcta = "Amstrad"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué cámara instantánea sacaba la foto al momento?"
+opciones = ["Polaroid", "Kodak", "Canon", "GoPro"]
+correcta = "Polaroid"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué red de mensajería por módem usaban muchos en los 90?"
+opciones = ["MSN Messenger", "WhatsApp", "Telegram", "Discord"]
+correcta = "MSN Messenger"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué sonido acompañaba al arranque de Windows 95?"
+opciones = ["Una fanfarria corta", "El Nokia tune", "Super Mario", "El himno de la UE"]
+correcta = "Una fanfarria corta"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué turrón pedía «vuelve a casa por Navidad»?"
+opciones = ["El Almendro", "Suchard", "1880", "Delaviuda"]
+correcta = "El Almendro"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué yogur decía «debajo de esta camiseta hay un cuerpo Danone»?"
+opciones = ["Danone", "Nestlé", "Clesa", "Asturiana"]
+correcta = "Danone"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién decía esa frase del Ariel?"
+opciones = ["Manuel Luque", "Karlos Arguiñano", "Bertín Osborne", "Ramón García"]
+correcta = "Manuel Luque"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué merienda de pan y chocolate era de Bimbo?"
+opciones = ["Bollycao", "Pantera Rosa", "Tigretón", "Phoskitos"]
+correcta = "Bollycao"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué bollito rosa era de Bimbo?"
+opciones = ["Pantera Rosa", "Bollycao", "Tigretón", "Donuts"]
+correcta = "Pantera Rosa"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué cacahuetes con chocolate eran Conguitos?"
+opciones = ["Conguitos", "M&M's", "Lacasa", "Suchard"]
+correcta = "Conguitos"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué marca de cacao rivalizaba con Cola Cao?"
+opciones = ["Nesquik", "Puleva", "Cacaolat", "Milka"]
+correcta = "Nesquik"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué chicle venía en caja amarilla y hacía anillos?"
+opciones = ["Cheiw", "Orbit", "Trident", "Donguitos"]
+correcta = "Cheiw"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué Renfe vendía «días azules»?"
+opciones = ["Renfe", "Iberia", "Aviaco", "Feve"]
+correcta = "Renfe"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿En qué ciudad fueron los Juegos Olímpicos de 1992?"
+opciones = ["Barcelona", "Madrid", "Sevilla", "Valencia"]
+correcta = "Barcelona"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Cómo se llamaba la mascota de los Juegos Olímpicos de Barcelona?"
+opciones = ["Cobi", "Petra", "Curro", "Naranjito"]
+correcta = "Cobi"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué exposición universal se celebró en Sevilla en 1992?"
+opciones = ["Expo '92", "Expo '98", "Expo Zaragoza", "Expo Lisboa"]
+correcta = "Expo '92"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué tren de alta velocidad se inauguró en 1992 entre Madrid y Sevilla?"
+opciones = ["AVE", "Euromed", "Talgo", "Alvia"]
+correcta = "AVE"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué centenario se celebraba en 1992 además de la Expo?"
+opciones = ["El V Centenario del descubrimiento de América", "La Constitución", "La Guerra Civil", "La llegada del euro"]
+correcta = "El V Centenario del descubrimiento de América"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién era presidente del Gobierno durante gran parte de los 80 y principios de los 90?"
+opciones = ["Felipe González", "José María Aznar", "Adolfo Suárez", "Leopoldo Calvo-Sotelo"]
+correcta = "Felipe González"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿En qué año entró España en la CEE (hoy UE)?"
+opciones = ["1986", "1982", "1992", "1999"]
+correcta = "1986"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué moneda se usaba en España en los 80 y 90?"
+opciones = ["Peseta", "Euro", "Escudo", "Franco"]
+correcta = "Peseta"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué Mundial de fútbol se celebró en España en 1982?"
+opciones = ["España '82", "México '86", "Italia '90", "Francia '98"]
+correcta = "España '82"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Quién ganó el Mundial de 1982?"
+opciones = ["Italia", "España", "Alemania", "Brasil"]
+correcta = "Italia"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué ciclista navarro ganó cinco Tours en los 90?"
+opciones = ["Miguel Induráin", "Pedro Delgado", "Perico", "Alberto Contador"]
+correcta = "Miguel Induráin"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué selección ganó el Mundial de 1998?"
+opciones = ["Francia", "Brasil", "Italia", "Alemania"]
+correcta = "Francia"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué equipo de baloncesto español ganó la Copa de Europa en 1994?"
+opciones = ["Joventut de Badalona", "Real Madrid", "Barça", "Estudiantes"]
+correcta = "Joventut de Badalona"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué piloto brasileño murió en Imola en 1994?"
+opciones = ["Ayrton Senna", "Prost", "Piquet", "Mansell"]
+correcta = "Ayrton Senna"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué prenda de hombros marcó la moda de los 80?"
+opciones = ["Las hombreras", "Los leggings", "Los crocs", "Las gorras trucker"]
+correcta = "Las hombreras"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué película de 1986 de pilotos de combate lanzó esa moda?"
+opciones = ["Top Gun", "Rambo", "Rocky IV", "Karate Kid"]
+correcta = "Top Gun"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Cómo se llamaban los patines con una sola fila de ruedas, fiebre en los 90?"
+opciones = ["Patines en línea / rollers", "Patines de hielo", "Hoverboards", "Monopatines eléctricos"]
+correcta = "Patines en línea / rollers"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué cadena de hamburguesas abrió masivamente en España en los 80-90?"
+opciones = ["McDonald's", "Five Guys", "Taco Bell", "Chipotle"]
+correcta = "McDonald's"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué chicles esféricos azules eran típicos del kiosko?"
+opciones = ["Boomer", "Orbit White", "Trident Bio", "Smint"]
+correcta = "Boomer"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué espacio infantil de los 80 presentaba Alaska y a Electroduende?"
+opciones = ["La bola de cristal", "Barrio Sésamo", "Los Lunnis", "Clan"]
+correcta = "La bola de cristal"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué payasos de la tele eran Gaby, Fofó y Miliki?"
+opciones = ["Los Payasos de la Tele", "Los Morancos", "Cruz y Raya", "Martes y Trece"]
+correcta = "Los Payasos de la Tele"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué cassette grababas de la radio con el dedo en «pause»?"
+opciones = ["Una mixtape de cassette", "Un CD-R", "Un MP3", "Un vinilo"]
+correcta = "Una mixtape de cassette"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué había que hacer para no grabar la publicidad en la mixtape?"
+opciones = ["Pulsar pause a tiempo", "Usar el mando a distancia del DVD", "Gritar", "Apagar la tele"]
+correcta = "Pulsar pause a tiempo"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué película de 1985 manda a Marty McFly al pasado?"
+opciones = ["Regreso al futuro", "Los Goonies", "ET", "Cazafantasmas"]
+correcta = "Regreso al futuro"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué coche es la máquina del tiempo en «Regreso al futuro»?"
+opciones = ["DeLorean", "Ferrari", "Batmóvil", "Ecto-1"]
+correcta = "DeLorean"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué película de 1985 es de un grupo de niños buscando un tesoro?"
+opciones = ["Los Goonies", "ET", "Gremlins", "Karate Kid"]
+correcta = "Los Goonies"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el maestro de «Karate Kid»?"
+opciones = ["Mr. Miyagi", "Mr. Miyazaki", "Sensei Bobby", "Master Roshi"]
+correcta = "Mr. Miyagi"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué película de 1988 es de un policía de L.A. en Navidad?"
+opciones = ["Jungla de cristal (Die Hard)", "Lethal Weapon", "El último boy scout", "Speed"]
+correcta = "Jungla de cristal (Die Hard)"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué actor protagoniza «Jungla de cristal»?"
+opciones = ["Bruce Willis", "Mel Gibson", "Arnold Schwarzenegger", "Sylvester Stallone"]
+correcta = "Bruce Willis"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Cómo se titula la secuela de Terminator con el T-1000 de metal líquido?"
+opciones = ["El juicio final", "Depredador 2", "Alien 3", "RoboCop 2"]
+correcta = "El juicio final"
+dificultad = 1
+tiempo = 10
+explicacion = "«Terminator 2: El juicio final» (1991)."
+
+[[pregunta]]
+enunciado = "¿Qué película de 1987 es de un policía robot en Detroit?"
+opciones = ["RoboCop", "Terminator", "Judge Dredd", "Total Recall"]
+correcta = "RoboCop"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién protagoniza «Big» (1988), el niño en cuerpo de adulto?"
+opciones = ["Tom Hanks", "Robin Williams", "Michael J. Fox", "Steve Martin"]
+correcta = "Tom Hanks"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién pone la voz en inglés al Genio de «Aladdín» (1992)?"
+opciones = ["Robin Williams", "Jim Carrey", "Eddie Murphy", "Mike Myers"]
+correcta = "Robin Williams"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué película de 1996 enfrenta a Michael Jordan y dibujos de Warner?"
+opciones = ["Space Jam", "Toy Story", "Casper", "Jumanji"]
+correcta = "Space Jam"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué canción de House of Pain invita a saltar?"
+opciones = ["Jump Around", "Jump", "Jumping Jack Flash", "Get Busy"]
+correcta = "Jump Around"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién cantaba «Gangsta's Paradise»?"
+opciones = ["Coolio", "2Pac", "Notorious B.I.G.", "Dr. Dre"]
+correcta = "Coolio"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué grupo cantaba «Enjoy the Silence»?"
+opciones = ["Depeche Mode", "Pet Shop Boys", "New Order", "The Cure"]
+correcta = "Depeche Mode"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué cantante sacó «Black or White» en 1991?"
+opciones = ["Michael Jackson", "Prince", "Madonna", "George Michael"]
+correcta = "Michael Jackson"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué canción de Los Rembrandts era la sintonía de Friends?"
+opciones = ["I'll Be There for You", "Wonderwall", "Don't Speak", "Torn"]
+correcta = "I'll Be There for You"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién cantaba «Ironic»?"
+opciones = ["Alanis Morissette", "Natalie Imbruglia", "Liz Phair", "Fiona Apple"]
+correcta = "Alanis Morissette"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién cantaba «Mambo No. 5»?"
+opciones = ["Lou Bega", "Ricky Martin", "Los del Río", "King África"]
+correcta = "Lou Bega"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué película de 1999 tiene a un padre de bolsa que se revela?"
+opciones = ["American Beauty", "Fight Club", "El indomable Will Hunting", "Magnolia"]
+correcta = "American Beauty"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué película de 1990 es de Kevin Costner y lobos?"
+opciones = ["Bailando con lobos", "El último mohicano", "Robin Hood", "JFK"]
+correcta = "Bailando con lobos"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué película de 1995 es de Brad Pitt, Morgan Freeman y pecados capitales?"
+opciones = ["Seven", "El club de la lucha", "Pesadilla", "Zodiac"]
+correcta = "Seven"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Quién cantaba «Ice Ice Baby»?"
+opciones = ["Vanilla Ice", "MC Hammer", "Will Smith", "Coolio"]
+correcta = "Vanilla Ice"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué canción era la sintonía de «Friends»?"
+opciones = ["I'll Be There for You", "Wonderwall", "Don't Speak", "Torn"]
+correcta = "I'll Be There for You"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién cantaba «La bomba» a finales de los 90?"
+opciones = ["King África", "Los del Río", "Azúcar Moreno", "Ricky Martin"]
+correcta = "King África"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué película de 1999 ganó el Óscar con Kevin Spacey de padre en crisis?"
+opciones = ["American Beauty", "El club de la lucha", "El indomable Will Hunting", "Magnolia"]
+correcta = "American Beauty"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué película de 1998 narra el Desembarco de Normandía con Spielberg?"
+opciones = ["Salvar al soldado Ryan", "La delgada línea roja", "Pearl Harbor", "Enemigo a las puertas"]
+correcta = "Salvar al soldado Ryan"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué thriller de 1992 protagonizan Michael Douglas y Sharon Stone?"
+opciones = ["Instinto básico", "El silencio de los corderos", "Seven", "Sospechosos habituales"]
+correcta = "Instinto básico"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué película de 1984 es de cazafantasmas en Nueva York?"
+opciones = ["Los cazafantasmas", "Los Goonies", "Regreso al futuro", "Gremlins"]
+correcta = "Los cazafantasmas"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el científico loco de «Regreso al futuro»?"
+opciones = ["Doc Emmett Brown", "Doc Holliday", "Dr. Jones", "Dr. Venkman"]
+correcta = "Doc Emmett Brown"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué película de 1984 es de un adolescente que aprende kárate?"
+opciones = ["Karate Kid", "Rocky IV", "Top Gun", "Footloose"]
+correcta = "Karate Kid"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué película de 1988 es de un policía en un rascacielos en Navidad?"
+opciones = ["Jungla de cristal", "Arma letal", "Speed", "El último boy scout"]
+correcta = "Jungla de cristal"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién interpreta al Terminator?"
+opciones = ["Arnold Schwarzenegger", "Bruce Willis", "Sylvester Stallone", "Jean-Claude Van Damme"]
+correcta = "Arnold Schwarzenegger"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué película de 1995 es el primer largometraje de Pixar?"
+opciones = ["Toy Story", "Space Jam", "Antz", "Bichos"]
+correcta = "Toy Story"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Cómo se llaman el vaquero y el astronauta de «Toy Story»?"
+opciones = ["Woody y Buzz", "Mike y Sully", "Shrek y Burro", "Simba y Timón"]
+correcta = "Woody y Buzz"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué grupo cantaba «I Don't Want to Miss a Thing»?"
+opciones = ["Aerosmith", "Bon Jovi", "Queen", "Europe"]
+correcta = "Aerosmith"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué programa infantil de la Movida presentaba Alaska?"
+opciones = ["La bola de cristal", "Barrio Sésamo", "Los Lunnis", "Club Disney"]
+correcta = "La bola de cristal"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué payasos eran Gaby, Fofó y Miliki?"
+opciones = ["Los Payasos de la Tele", "Los Morancos", "Cruz y Raya", "Martes y Trece"]
+correcta = "Los Payasos de la Tele"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué había que hacer al acabar de ver un VHS de alquiler?"
+opciones = ["Rebobinarlo", "Tirarlo", "Grabarle encima siempre", "Meterlo en el microondas"]
+correcta = "Rebobinarlo"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? En los videoclubs te cobraban si no rebobinabas."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 2
+tiempo = 8
+explicacion = "En muchos sí; el cartel «Sea cortés, rebobine» era un clásico."
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? La peseta dejó de circular en los años 80."
+opciones = ["Verdadero", "Falso"]
+correcta = "Falso"
+barajar = false
+dificultad = 1
+tiempo = 8
+explicacion = "La peseta convivió hasta la llegada física del euro en 2002."
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Cobi fue la mascota de la Expo de Sevilla."
+opciones = ["Verdadero", "Falso"]
+correcta = "Falso"
+barajar = false
+dificultad = 1
+tiempo = 8
+explicacion = "Cobi era de Barcelona 92; Curro, de la Expo."
+
+[[pregunta]]
+enunciado = "¿Qué móvil de Nokia se hizo famoso a finales de los 90?"
+opciones = ["Nokia 3210", "iPhone", "BlackBerry", "StarTAC"]
+correcta = "Nokia 3210"
+dificultad = 2
+tiempo = 10
+explicacion = "El 3210 es de 1999; el 3310 llegó en 2000."
+
+[[pregunta]]
+enunciado = "¿Qué refresco de naranja español rivalizaba con Fanta?"
+opciones = ["Kas", "Sprite", "7Up", "Schweppes"]
+correcta = "Kas"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué presentaba Bertín Osborne en los 90, de encuentros familiares?"
+opciones = ["Lo que necesitas es amor", "¿Qué apostamos?", "Grand Prix", "Saber y ganar"]
+correcta = "Lo que necesitas es amor"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué sobres de cromos de fútbol se coleccionaban en el recreo?"
+opciones = ["Panini / Este", "Magic", "Pokémon TCG", "Yu-Gi-Oh!"]
+correcta = "Panini / Este"
+dificultad = 1
+tiempo = 8

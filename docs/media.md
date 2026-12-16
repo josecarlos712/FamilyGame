@@ -1,0 +1,14 @@
+# Preguntas de observación y sonido
+
+Los cuatro tipos funcionan en la red local. Sus formatos aparecen en el editor de preguntas.
+
+| Tipo | Campos propios | Dinámica |
+|---|---|---|
+| `memoria` | `recurso`, `detalle`, `observar` (por defecto, 6 s), opciones de tipo test | La tele muestra la escena durante la observación. Después la retira, muestra `detalle` y abre las opciones. |
+| `oculta` | `recurso`, `descubrir` (hasta 12 s por defecto), opciones de tipo test | La tele descubre la imagen de derecha a izquierda durante el tiempo de respuesta. |
+| `senala` | `recurso`, `x`, `y`, `radio` (por defecto, 0,08) | Se marca un punto de la imagen en el móvil y se confirma. La tele muestra la zona correcta y las marcas al finalizar. |
+| `audio` | `sonido` (`timbre`, `sirena`, `reloj`), opciones de tipo test | La tele sintetiza el sonido. Si el navegador requiere interacción, usa «Reproducir sonido» en la tele. |
+
+Guarda las imágenes en la carpeta `media` del tipo y usa su nombre de archivo en `recurso`. Coloca los objetivos de `senala` con coordenadas de 0 a 1, con origen arriba a la izquierda. Por ejemplo, `x = 0.5` e `y = 0.5` sitúan el punto en el centro. El radio se mide en ese mismo espacio de coordenadas.
+
+Las ilustraciones de las mesas, las formas y las banderas de la categoría **Ojo y oído** son dibujos propios. Los audios son imitaciones sintetizadas con Web Audio. El diseño de las banderas de Japón, Francia y Ucrania se contrastó con [la presentación de Naciones Unidas que describe las tres banderas](https://www.un.org/depts/los/convention_agreements/ICSP15/22/presen/ICSP15/2022%200517%20%20--%20Ecosystem%20Approach%20--%20UN%20Fish%20Stocks%20Agreement%2015th%20informal%20consultations_db.pdf#page=6).

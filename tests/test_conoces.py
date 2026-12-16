@@ -47,6 +47,7 @@ def library(registry: TypeRegistry) -> CategoryLibrary:
 
 def started(registry: TypeRegistry, clock: Clock, players: int = 3) -> tuple[Game, list[str]]:
     game = Game(library(registry), timing=TimingConfig(), rng=Random(1), icons={"gato"})
+    game.settings.family = False  # exercise the original timed flow
     ids = [game.join(f"Jugador {i}", PALETTE_COLORS[i], ICON, 0).id for i in range(players)]
     game.board = Board([START] + ["normal"] * 27)
     game.settings.mechanics = ["eleccion"]

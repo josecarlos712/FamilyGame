@@ -89,6 +89,9 @@ def test_join_start_and_answer_over_websockets(client: TestClient) -> None:
         assert "Espera" in recv_until(phone, "error")["msg"]  # still in the announcement
         for _ in range(100):  # the engine picks for Ana once the announcement and the wait are over
             state = recv_until(phone, "state")["state"]
+            if state["phase"] == "briefing":
+                assert state["question"]["rules"] and "prompt" not in state["question"]
+                phone.send_json({"t": "next"})
             if state["phase"] in ("reading", "answering"):
                 break
         assert state["phase"] in ("reading", "answering")

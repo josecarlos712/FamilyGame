@@ -1,0 +1,60 @@
+.q-main .q-canvas:has(.qt-social-grid) {
+  flex-direction: column;
+  align-items: stretch;
+  font-size: 40px;
+  line-height: 1.15;
+}
+.qt-social-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.qt-social-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 84px;
+  padding: 12px 20px;
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  font-size: 40px;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+.qt-author { display: block; font-size: 25px; color: var(--accent); }
+.qt-social-grid:has(.qt-author) .qt-social-option { font-size: 34px; min-height: 94px; }
+.qt-social-voters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: end;
+  flex-shrink: 0;
+  max-width: 136px;
+}
+.qt-social-instruction, .qt-social-summary {
+  margin: .25em 0 .45em;
+  text-align: center;
+  font-weight: 700;
+}
+.qt-social-grid ~ .qt-social-summary { font-size: 40px; }
+.qt-social-actions, .qt-social-form {
+  display: grid;
+  gap: 8px;
+}
+.qt-social-btn, .qt-social-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  color: var(--ink);
+  font: inherit;
+  overflow-wrap: anywhere;
+}
+.qt-social-btn:disabled { opacity: .6; }
+.qt-social-btn.is-picked { border-color: var(--accent); opacity: 1; }
+.qt-social-option.is-right, .qt-social-btn.is-right {
+  box-shadow: inset 0 0 0 3px var(--good);
+  opacity: 1;
+}

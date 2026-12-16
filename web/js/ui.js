@@ -81,7 +81,7 @@ export function syncClock(serverNow) {
   offset = serverNow - Date.now() / 1000;
 }
 export function serverNow() {
-  return Date.now() / 1000 + offset;
+  return frozenAt ?? (Date.now() / 1000 + offset);
 }
 let frozenAt = null; // while the match is paused, clocks stand still at this server time
 export function freezeClock(at) {

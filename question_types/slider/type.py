@@ -30,6 +30,7 @@ class SliderQuestion(QuestionType):
 
     type_id = "slider"
     aliases = ("deslizador", "numero")
+    rules = ('Averigua la cifra que pide la pregunta.', 'Mueve el selector hasta tu respuesta y confirma.')
     display_name = "Slider"
     default_time = 20
     tiebreak_priority = 10

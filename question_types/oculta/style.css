@@ -1,0 +1,10 @@
+@import url("../memoria/style.css");
+.qt-hidden-frame {
+  width: min(100%, 470px);
+  margin: 0 auto 18px;
+  background: var(--surface);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.q-main:has(.qt-hidden-frame) .qt-test-opt { min-height: 98px; }
+.q-canvas:has(.qt-hidden-frame) { flex-direction: column; justify-content: flex-start; }

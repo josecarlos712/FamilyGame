@@ -222,3 +222,43 @@ body.tv { overflow: hidden; background: radial-gradient(1200px 700px at 50% 40%,
 .choice-stage .choice-result { font-size: 56px; }
 .wait-next { margin: 22px 0 0; font-size: 30px; font-weight: 800; color: var(--accent); animation: rise 0.4s var(--ease) both; }
 .wait-next:empty { display: none; }
+
+.briefing, .score-sheet {
+  height: 100%; display: flex; flex-direction: column; padding: 66px 104px;
+  background: radial-gradient(ellipse at 98% 0%, color-mix(in srgb, var(--cc, var(--accent)) 12%, transparent), transparent 58%);
+}
+.brief-top, .briefing footer, .score-sheet footer {
+  display: flex; align-items: center; justify-content: space-between;
+  color: var(--muted); font-size: 34px; font-weight: 800;
+}
+.brief-top span:first-child { color: var(--cc, var(--accent)); }
+.briefing h1, .score-sheet h1 { margin: 0; font-size: 78px; font-weight: 900; line-height: 1.1; }
+.briefing h1 { margin-top: auto; font-size: 98px; }
+.brief-steps { display: grid; gap: 32px; margin: 64px 0 auto; }
+.brief-step { display: flex; align-items: center; gap: 36px; font-size: 50px; line-height: 1.24; text-wrap: balance; }
+.brief-step b {
+  display: grid; place-items: center; width: 90px; height: 90px; flex: none;
+  background: var(--cc); color: var(--bg); border-radius: 50%;
+}
+.briefing footer, .score-sheet footer { border-top: 2px solid var(--line); padding-top: 30px; }
+.briefing footer strong { color: var(--ink); }
+.score-sheet { padding: 44px 90px; }
+.score-sheet h1 { margin: 24px 0 32px; font-size: 66px; }
+.score-grid { display: grid; grid-template-columns: 190px 1fr 200px 180px 180px 190px; text-align: right; align-items: center; padding: 0 30px; }
+.score-grid > :nth-child(-n+2) { text-align: left; }
+.score-labels { font-size: 30px; color: var(--muted); margin-bottom: 12px; }
+.score-list { display: grid; gap: 8px; }
+.score-line { font-size: 39px; font-variant-numeric: tabular-nums; background: var(--surface); height: 102px; border-radius: 18px; }
+.score-line:first-child { background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+.score-line strong { font-size: 46px; }
+.score-line .up { color: var(--good); }
+.score-line .down { color: var(--bad); }
+.score-line .same { color: var(--muted); }
+.score-person { display: flex; gap: 24px; align-items: center; min-width: 0; }
+.score-person div { min-width: 0; }
+.score-person small, .score-person .name { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.score-person small { font-size: 24px; color: var(--muted); }
+.score-sheet footer { margin-top: auto; justify-content: center; gap: 10px; }
+.side-next { font-size: 29px; line-height: 1.3; color: var(--accent); margin: auto 0 0; }
+.qscreen.is-reveal .q-prompt { font-size: 48px; }
+.qscreen.is-reveal .q-main { gap: 18px; }

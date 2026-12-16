@@ -1,0 +1,106 @@
+# Fuentes y adaptaciones en docs/saber.md.
+[categoria]
+nombre = "Desafíos"
+icono = "🧩"
+color = "#bd9bfa"
+descripcion = "Pistas, fechas, parejas y tarjetas para clasificar"
+
+[[pregunta]]
+tipo = "pistas"
+enunciado = "¿Qué planeta tiene estas características?"
+pistas = ["Tiene dos lunas pequeñas.","Alberga el monte Olimpo.","Los óxidos de hierro dan a su superficie un tono rojizo."]
+opciones = ["Marte","Mercurio","Venus","Saturno"]
+correcta = "Marte"
+
+[[pregunta]]
+tipo = "pistas"
+enunciado = "¿Qué versión de Windows es?"
+pistas = ["Trajo una nueva forma de encontrar programas.","Introdujo la barra de tareas y el botón Inicio.","Microsoft la lanzó en agosto de 1995."]
+opciones = ["Windows 3.0","Windows 95","Windows 98","Windows XP"]
+correcta = "Windows 95"
+
+[[pregunta]]
+tipo = "pistas"
+enunciado = "¿Qué elemento de la tabla periódica buscamos?"
+pistas = ["Su número atómico es 79.","Es sólido a temperatura ambiente.","Su símbolo químico es Au."]
+opciones = ["Plata","Cobre","Oro","Hierro"]
+correcta = "Oro"
+
+[[pregunta]]
+tipo = "pistas"
+enunciado = "¿Qué ciudad albergó estos Juegos Olímpicos de verano?"
+pistas = ["La edición fue posterior a la de Seúl.","El bádminton debutó como deporte olímpico en esta edición.","Los Juegos se celebraron en España en 1992."]
+opciones = ["Barcelona","Atlanta","Atenas","Sídney"]
+correcta = "Barcelona"
+
+[[pregunta]]
+tipo = "cronologia"
+enunciado = "Ordena estas sedes de los Juegos Olímpicos de verano."
+eventos = [[1984,"Los Ángeles"],[1988,"Seúl"],[1992,"Barcelona"],[1996,"Atlanta"]]
+
+[[pregunta]]
+tipo = "cronologia"
+enunciado = "Ordena el lanzamiento de estos productos informáticos."
+eventos = [[1977,"Apple II"],[1981,"IBM PC"],[1984,"Macintosh original"],[1990,"Windows 3.0"]]
+
+[[pregunta]]
+tipo = "cronologia"
+enunciado = "Ordena estos hitos del programa Apolo."
+eventos = [[1968,"Apolo 8 orbita la Luna"],[1969,"Apolo 11 llega a la superficie lunar"],[1970,"Apolo 13 regresa tras una avería"],[1972,"Apolo 17 aluniza"]]
+
+[[pregunta]]
+tipo = "cronologia"
+enunciado = "Ordena estas llegadas a la superficie de Marte."
+eventos = [[1976,"Viking 1"],[1997,"Mars Pathfinder"],[2012,"Curiosity"],[2021,"Perseverance"]]
+
+[[pregunta]]
+tipo = "parejas"
+enunciado = "Empareja cada elemento con su símbolo químico."
+parejas = [["Oro","Au"],["Plata","Ag"],["Hierro","Fe"],["Mercurio","Hg"]]
+
+[[pregunta]]
+tipo = "parejas"
+enunciado = "Empareja cada planeta con una de sus lunas."
+parejas = [["Marte","Fobos"],["Júpiter","Ganímedes"],["Saturno","Titán"],["Neptuno","Tritón"]]
+
+[[pregunta]]
+tipo = "parejas"
+enunciado = "Empareja cada sede olímpica de verano con su país."
+parejas = [["Seúl","Corea del Sur"],["Atenas","Grecia"],["Sídney","Australia"],["Pekín","China"]]
+
+[[pregunta]]
+tipo = "parejas"
+enunciado = "Empareja cada planeta con su posición desde el Sol."
+parejas = [["Mercurio","Primero"],["Tierra","Tercero"],["Júpiter","Quinto"],["Urano","Séptimo"]]
+
+[[pregunta]]
+tipo = "clasifica"
+enunciado = "¿Son planetas rocosos o gigantes?"
+izquierda = "Rocosos"
+derecha = "Gigantes"
+grupo_izquierda = ["Mercurio","Venus","Marte"]
+grupo_derecha = ["Júpiter","Saturno","Urano"]
+
+[[pregunta]]
+tipo = "clasifica"
+enunciado = "¿Estas sedes albergaron unos Juegos de verano o de invierno en el año indicado?"
+izquierda = "Verano"
+derecha = "Invierno"
+grupo_izquierda = ["Barcelona 1992","Sídney 2000","Londres 2012"]
+grupo_derecha = ["Albertville 1992","Nagano 1998","Turín 2006"]
+
+[[pregunta]]
+tipo = "clasifica"
+enunciado = "¿Cada símbolo químico tiene una letra o dos?"
+izquierda = "Una letra"
+derecha = "Dos letras"
+grupo_izquierda = ["Carbono","Oxígeno","Azufre"]
+grupo_derecha = ["Sodio","Cloro","Calcio"]
+
+[[pregunta]]
+tipo = "clasifica"
+enunciado = "¿Qué compañía lanzó cada producto?"
+izquierda = "Apple"
+derecha = "Microsoft"
+grupo_izquierda = ["Apple II","Macintosh original","iMac"]
+grupo_derecha = ["Windows 3.0","Windows 95","MS-DOS"]

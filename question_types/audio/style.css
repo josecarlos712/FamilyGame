@@ -1,0 +1,15 @@
+@import url("../test/style.css");
+.qt-audio-play {
+  display: block;
+  margin: 0 0 20px;
+  min-height: 68px;
+  padding: 8px 24px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 40px;
+  font-weight: 800;
+}
+.qt-audio-play:disabled { opacity: .58; }
+.q-canvas:has(.qt-audio-play) { flex-direction: column; }

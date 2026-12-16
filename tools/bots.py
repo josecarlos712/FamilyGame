@@ -6,9 +6,10 @@ Uso:
 
 El primer bot que entra es el anfitrión: activa solo las mecánicas indicadas y empieza la partida
 cuando hay `--jugadores` jugadores (bots + los que entren desde el navegador). Los bots giran la
-ruleta, lanzan la moneda o eligen la primera categoría ofrecida, y responden con la opción 0.
-Tras cada pregunta, el bot al que le toca elegir pulsa «Continuar» a los `--continuar` segundos
-(si le toca a una persona, el bot anfitrión lo hace al doble de tiempo).
+ruleta, lanzan la moneda o eligen la primera categoría ofrecida. Envían una respuesta
+válida para cada etapa usando la información que recibe el móvil.
+El bot anfitrión continúa las instrucciones y el desempate. En resultados y tablero
+continúa el siguiente bot que elige, o el anfitrión si el siguiente es una persona.
 """
 
 from __future__ import annotations
@@ -16,7 +17,6 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
-import time
 
 import websockets
 
@@ -38,7 +38,8 @@ async def bot(n: int, args: argparse.Namespace) -> None:
         seen_match = False
         last_choice: dict | None = None
         done_rounds = 0
-        answered: set[str] = set()
+        answered: set[tuple] = set()
+        continued: set[tuple] = set()
         async for raw in ws:
             msg = json.loads(raw)
             if msg["t"] == "joined":
@@ -49,7 +50,7 @@ async def bot(n: int, args: argparse.Namespace) -> None:
                 continue
             s, now = msg["state"], msg["now"]
             phase = s.get("phase")
-            if phase == "lobby" and seen_match:
+            if phase == "finished" or (phase == "lobby" and seen_match):
                 return
             if phase != "lobby":
                 seen_match = True
@@ -65,8 +66,6 @@ async def bot(n: int, args: argparse.Namespace) -> None:
                           f"outcome={c.get('outcome') or '-'} ofrecidas={len(c.get('offered') or [])}", flush=True)
                 last_choice = None
                 done_rounds += 1
-                if n == 0 and args.rondas and done_rounds >= args.rondas:
-                    await ws.send(json.dumps({"t": "lobby"}))
             host = s.get("hostId") == me
             if phase == "lobby" and host and not configured:
                 configured = True
@@ -79,40 +78,78 @@ async def bot(n: int, args: argparse.Namespace) -> None:
                 await asyncio.sleep(1)
                 await ws.send(json.dumps({"t": "start"}))
             key = f"{s.get('round')}-{choice.get('introUntil')}"
-            if phase == "choosing" and choice.get("actorId") == me and key not in acted:
+            if (phase == "choosing" and choice.get("actorId") == me
+                    and not choice.get("result") and not s.get("paused") and key not in acted):
                 acted.add(key)
-                wait = max(0.0, choice["introUntil"] - now) + 1.5
+                wait = max(0.0, choice["introUntil"] - now) + 0.1
                 task = asyncio.create_task(act(ws, choice, wait))
                 PENDING.add(task)
                 task.add_done_callback(PENDING.discard)
-            qkey = f"{s.get('round')}-{s.get('deadline')}"
-            if phase == "answering" and qkey not in answered:
+            question = s.get("question") or {}
+            qkey = (question.get("key"), question.get("number"), question.get("stage"))
+            if should_answer(s, me) and qkey not in answered:
                 answered.add(qkey)
-                await asyncio.sleep(1 + n)
-                await ws.send(json.dumps({"t": "answer", "value": answer_for(s.get("question") or {})}))
-            nkey = f"next-{s.get('round', {}).get('question')}"
-            if phase == "board" and s.get("waitingNext") and s.get("canContinue") and nkey not in answered:
-                answered.add(nkey)
-                mine = s.get("nextChooser") == me
-                bots = {p["id"] for p in s.get("players", []) if p.get("name", "").startswith("Bot ")}
-                if mine or s.get("nextChooser") not in bots:
-                    task = asyncio.create_task(press_continue(ws, args.continuar * (1 if mine else 2)))
-                    PENDING.add(task)
-                    task.add_done_callback(PENDING.discard)
+                if question["type"] == "memoria":
+                    ready_at = question["openAt"] + question["data"]["duration"]
+                    await asyncio.sleep(max(0, ready_at - now))
+                await ws.send(json.dumps({"t": "answer", "value": answer_for(question, n)}))
+            nkey = (phase, question.get("key"), s.get("round", {}).get("question"))
+            if host and args.rondas and phase == "reveal" and done_rounds >= args.rondas:
+                await ws.send(json.dumps({"t": "lobby"}))
+                return
+            if can_continue(s, me) and nkey not in continued:
+                continued.add(nkey)
+                await press_continue(ws, args.continuar)
 
 
-def answer_for(q: dict) -> object:
-    """Valor de respuesta válido según el tipo de pregunta."""
+def should_answer(state: dict, player: str) -> bool:
+    question = state.get("question") or {}
+    return (
+        state["phase"] == "answering" and not state.get("paused")
+        and state.get("participant") and not state.get("exempt") and not state.get("myAnswer")
+        and (question.get("stage") != "subject" or question.get("subject") == player)
+        and (question.get("stage") != "guess" or question.get("subject") != player)
+    )
+
+
+def can_continue(state: dict, player: str) -> bool:
+    phase = state["phase"]
+    question = state.get("question") or {}
+    if state.get("paused") or not state.get("canContinue"):
+        return False
+    if phase in ("briefing", "tiebreak"):
+        return state.get("hostId") == player
+    if not ((phase == "reveal" and question.get("family"))
+            or (phase == "board" and state.get("waitingNext"))):
+        return False
+    chooser = state.get("nextChooser")
+    bots = {p["id"] for p in state.get("players", []) if p.get("name", "").startswith("Bot ")}
+    return chooser == player or (chooser not in bots and state.get("hostId") == player)
+
+
+def answer_for(q: dict, n: int = 0) -> object:
+    """Valor de respuesta válido según el tipo y la etapa de la pregunta."""
     d = q.get("data") or {}
     kind = q.get("type")
     if kind == "slider":
         return d["min"] + (d["max"] - d["min"]) / 2
     if kind == "rango":
-        mid = d["min"] + (d["max"] - d["min"]) / 2
-        return [d["min"], mid]
+        return [d["min"], min(d["max"], d["min"] + d["step"])]
     if kind == "mapa":
         return {"lat": 40.4, "lng": -3.7}
-    return 0  # test, conoces: índice de opción mostrada
+    if kind == "senala":
+        return {"x": .5, "y": .5}
+    if kind == "cronologia":
+        return list(range(len(d["cards"])))
+    if kind == "parejas":
+        return list(range(len(d["right"])))
+    if kind == "clasifica":
+        return [i % 2 for i, _ in enumerate(d["cards"])]
+    if kind == "mentiroso" and q["stage"] == "inventar":
+        return f"Una respuesta inventada por el bot {n + 1}"
+    if d.get("confirm"):
+        return 0
+    return next(i for i, _ in enumerate(d["options"]) if i not in d.get("disabled", []))
 
 
 async def press_continue(ws: websockets.ClientConnection, wait: float) -> None:
@@ -148,5 +185,4 @@ async def main() -> None:
 
 
 if __name__ == "__main__":
-    t0 = time.time()
     asyncio.run(main())

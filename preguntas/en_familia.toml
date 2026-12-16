@@ -1,0 +1,74 @@
+[categoria]
+nombre = "En familia"
+icono = "🧩"
+color = "#AD65E8"
+descripcion = "Votad, improvisad, conectad y descubrid al infiltrado"
+
+[[pregunta]]
+tipo = "votacion"
+enunciado = "¿Quién es más probable que empiece a bailar al oír su canción favorita?"
+
+[[pregunta]]
+tipo = "votacion"
+enunciado = "¿Quién es más probable que aprenda un truco de magia para sorprender a todos?"
+
+[[pregunta]]
+tipo = "votacion"
+enunciado = "¿Quién es más probable que convierta una merienda en un pícnic improvisado?"
+
+[[pregunta]]
+tipo = "mentiroso"
+enunciado = "¿De qué color se ve el resplandor alrededor del Sol al atardecer en Marte?"
+verdad = "Azul"
+alternativa = "Verde"
+equivalentes = "Azul claro | Azulado | Celeste"
+explicacion = "El polvo fino de Marte favorece que se vea luz azul cerca del Sol al atardecer. El rover Curiosity lo fotografió en 2015."
+
+[[pregunta]]
+tipo = "mentiroso"
+enunciado = "¿Qué forma tienen normalmente los excrementos del wombat de nariz desnuda?"
+verdad = "Cubos"
+alternativa = "Espirales"
+equivalentes = "Cubo | Cuadrados | Cuadrada | Cúbica | Cúbicos | Dados | Forma de cubo"
+explicacion = "Las diferencias de elasticidad en la pared del intestino contribuyen a formar las caras del cubo."
+
+[[pregunta]]
+tipo = "mentiroso"
+enunciado = "¿Cuántos corazones tiene un pulpo?"
+verdad = "Tres"
+alternativa = "Cinco"
+equivalentes = "3 | 3 corazones | Tres corazones"
+explicacion = "Dos corazones impulsan la sangre hacia las branquias y el tercero la bombea al resto del cuerpo."
+
+[[pregunta]]
+tipo = "conexion"
+enunciado = "Elegid el mismo sabor de helado."
+opciones = ["Chocolate", "Vainilla", "Fresa", "Limón"]
+
+[[pregunta]]
+tipo = "conexion"
+enunciado = "Elegid el mismo sitio para una excursión de un día."
+opciones = ["Playa", "Montaña", "Pueblo", "Parque de atracciones"]
+
+[[pregunta]]
+tipo = "conexion"
+enunciado = "Elegid el mismo objeto para llevar a una isla desierta."
+opciones = ["Linterna", "Cuerda", "Manta", "Cantimplora"]
+
+[[pregunta]]
+tipo = "infiltrado"
+enunciado = "Una pista sobre algo que se come."
+palabra = "Tortilla"
+variante = "Revuelto"
+
+[[pregunta]]
+tipo = "infiltrado"
+enunciado = "Una pista sobre algo que te puedes encontrar en casa."
+palabra = "Espejo"
+variante = "Ventana"
+
+[[pregunta]]
+tipo = "infiltrado"
+enunciado = "Una pista sobre algo que podría haber en un parque."
+palabra = "Columpio"
+variante = "Tobogán"

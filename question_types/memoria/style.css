@@ -1,0 +1,17 @@
+@import url("../test/style.css");
+.qt-media-scene {
+  display: block;
+  width: min(100%, 760px);
+  max-height: 430px;
+  object-fit: contain;
+  margin-inline: auto;
+  border-radius: 16px;
+}
+.qt-media-detail {
+  font-weight: 800;
+  margin-block: 0 14px;
+}
+.q-main .qt-media-detail { font-size: 46px; }
+
+.q-canvas:has(.qt-media-detail) { flex-direction: column; }
+.q-canvas:has(.qt-media-scene) { justify-content: center; }

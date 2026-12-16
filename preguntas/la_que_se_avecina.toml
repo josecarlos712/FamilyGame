@@ -1,0 +1,1765 @@
+# Categoría propia del juego. Datos contrastados con la ficha de la serie
+# (reparto, temporadas y producción) y con las presentaciones de los personajes.
+# No procede del megastudio de cultura general.
+[categoria]
+nombre = "La que se avecina"
+icono = "🏘️"
+color = "#f0b429"
+descripcion = "Mirador de Montepinar, Contubernio 49 y el vecindario"
+
+# --- La serie --------------------------------------------------------------
+
+[[pregunta]]
+enunciado = "¿En qué año se estrenó «La que se avecina»?"
+opciones = ["2003", "2007", "2010", "2012"]
+correcta = "2007"
+dificultad = 1
+tiempo = 10
+explicacion = "El primer capítulo se emitió el 22 de abril de 2007."
+
+[[pregunta]]
+enunciado = "¿En qué cadena se estrenó «La que se avecina»?"
+opciones = ["Telecinco", "Antena 3", "La 1", "Cuatro"]
+correcta = "Telecinco"
+dificultad = 1
+tiempo = 5
+explicacion = "Llegó a Telecinco cuando el equipo de «Aquí no hay quien viva» dejó Antena 3."
+
+[[pregunta]]
+enunciado = "¿Qué día de la semana se emitió el primer capítulo?"
+opciones = ["Domingo", "Lunes", "Viernes", "Sábado"]
+correcta = "Domingo"
+dificultad = 2
+tiempo = 12
+explicacion = "Fue el domingo 22 de abril de 2007."
+
+[[pregunta]]
+enunciado = "¿Qué hermanos crearon la serie, junto con Daniel Deorador?"
+opciones = ["Alberto y Laura Caballero", "Javier y Emilio Aragón", "Los hermanos Rico", "Los hermanos Trueba"]
+correcta = "Alberto y Laura Caballero"
+dificultad = 2
+tiempo = 12
+explicacion = "Los Caballero y Deorador ya venían de «Aquí no hay quien viva»."
+
+[[pregunta]]
+enunciado = "¿De qué serie toma el relevo, con otro edificio y otros personajes?"
+opciones = ["Aquí no hay quien viva", "Aída", "Los Serrano", "7 vidas"]
+correcta = "Aquí no hay quien viva"
+dificultad = 1
+tiempo = 10
+explicacion = "Misma productora y parte del equipo, pero los actores cambian de papel."
+
+[[pregunta]]
+enunciado = "¿Qué productora de José Luis Moreno hizo las cuatro primeras temporadas?"
+opciones = ["Alba Adriática", "Globomedia", "Plano a Plano", "Bambú Producciones"]
+correcta = "Alba Adriática"
+dificultad = 3
+tiempo = 15
+explicacion = "Moreno fue productor ejecutivo solo en las dos primeras. Desde la séptima manda Contubernio Films."
+
+[[pregunta]]
+enunciado = "¿Desde qué temporada se preestrenan capítulos en Prime Video?"
+opciones = ["La 12", "La 8", "La 1", "La 15"]
+correcta = "La 12"
+dificultad = 2
+tiempo = 12
+explicacion = "El acuerdo con Prime Video arranca en la duodécima temporada. Antes solo salía en Telecinco."
+
+[[pregunta]]
+enunciado = "¿Quién compuso la sintonía de las seis primeras temporadas?"
+opciones = ["Big Bang Boka", "Estopa", "El Canto del Loco", "Los del Río"]
+correcta = "Big Bang Boka"
+dificultad = 3
+tiempo = 15
+explicacion = "A partir de la séptima temporada la música pasa a Pedro Barbadillo y Santiago Ibarretxe."
+
+[[pregunta]]
+enunciado = "¿Qué estructura tienen casi todos los títulos de los capítulos?"
+opciones = ["Tres elementos: «Un…, un… y un…»", "Una pregunta", "El nombre de un vecino", "Una fecha"]
+correcta = "Tres elementos: «Un…, un… y un…»"
+dificultad = 2
+tiempo = 12
+explicacion = "El de la segunda temporada que abre con un nuevo presidente se llama «Un soltero, un yogur con fibra y un nuevo presidente»."
+
+[[pregunta]]
+enunciado = "¿Qué objeto forma el logotipo de la cabecera de las dos primeras temporadas?"
+opciones = ["Una cerradura", "Una llave", "Un pez", "Un timbre"]
+correcta = "Una cerradura"
+dificultad = 3
+tiempo = 12
+explicacion = "El título sale en amarillo. Desde la tercera temporada se dejó de usar esa cabecera."
+
+[[pregunta]]
+enunciado = "¿En qué canal temático de Mediaset se repone a diario desde 2010?"
+opciones = ["Factoría de Ficción", "Energy", "Divinity", "Boing"]
+correcta = "Factoría de Ficción"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué otra serie de sus creadores transcurre en un pueblo?"
+opciones = ["El pueblo", "Aída", "Vis a vis", "Los Serrano"]
+correcta = "El pueblo"
+dificultad = 2
+tiempo = 12
+explicacion = "Los Caballero también firman «Machos alfa» y «Muertos S.L.»."
+
+# --- El edificio ------------------------------------------------------------
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el edificio del centro de Madrid al que se mudan en la temporada 13?"
+opciones = ["Contubernio 49", "Desengaño 21", "Atocha 20", "Mirador 13"]
+correcta = "Contubernio 49"
+dificultad = 2
+tiempo = 12
+explicacion = "Las doce primeras temporadas pasan en Mirador de Montepinar, a las afueras. El cambio se debió al plató."
+
+[[pregunta]]
+enunciado = "Según la promotora, ¿a cuántos minutos del centro estaba Mirador de Montepinar?"
+opciones = ["15", "5", "30", "45"]
+correcta = "15"
+dificultad = 2
+tiempo = 12
+explicacion = "El anuncio vendía una urbanización de alto standing «a quince minutos del centro»."
+
+[[pregunta]]
+enunciado = "¿En qué municipio estaban los platós de las doce primeras temporadas?"
+opciones = ["Moraleja de Enmedio", "Tres Cantos", "Alcobendas", "Getafe"]
+correcta = "Moraleja de Enmedio"
+dificultad = 3
+tiempo = 15
+explicacion = "Allí se rodó hasta 2020. A partir de la temporada 13 el plató está en Pozuelo de Alarcón."
+
+[[pregunta]]
+enunciado = "¿En qué municipio están los platós desde la temporada 13?"
+opciones = ["Pozuelo de Alarcón", "Majadahonda", "Boadilla del Monte", "Las Rozas"]
+correcta = "Pozuelo de Alarcón"
+dificultad = 3
+tiempo = 15
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas viviendas tenía el bloque original de Montepinar?"
+min = 2
+max = 24
+paso = 1
+respuesta = 10
+tolerancia = 0
+inicio = 16
+dificultad = 2
+tiempo = 20
+explicacion = "Seis pisos entre la primera y la segunda planta, dos bajos y dos áticos. Había además cuatro locales y la portería."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué temporada dejan Mirador de Montepinar?"
+min = 8
+max = 18
+paso = 1
+respuesta = 13
+tolerancia = 0
+inicio = 10
+dificultad = 2
+tiempo = 20
+explicacion = "La duodécima es la última en la urbanización. En la 13 ya viven en Contubernio 49."
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué temporadas transcurre la serie en Mirador de Montepinar?"
+min = 1
+max = 18
+paso = 1
+respuesta = [1, 12]
+criterio = "coincidir"
+margen = 0
+dificultad = 2
+tiempo = 25
+explicacion = "Doce temporadas en la urbanización de las afueras y, desde la 13, en el centro."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos minutos duraba, más o menos, un capítulo de las temporadas 1 a 15?"
+min = 30
+max = 120
+paso = 5
+unidad = "min"
+respuesta = 80
+tolerancia = 5
+inicio = 45
+dificultad = 2
+tiempo = 20
+explicacion = "Iban al doble de un capítulo habitual. Desde la temporada 16 bajan a unos 50 minutos."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se emitió el capítulo número 100?"
+min = 2008
+max = 2022
+paso = 1
+respuesta = 2014
+tolerancia = 1
+inicio = 2018
+dificultad = 3
+tiempo = 20
+explicacion = "Fue el 24 de noviembre de 2014."
+
+# --- Oficios, frases y arranque ---------------------------------------------
+
+[[pregunta]]
+enunciado = "¿A qué se dedica Antonio Recio?"
+opciones = ["Es mayorista de pescado", "Vende pisos", "Es el portero", "Es psicólogo"]
+correcta = "Es mayorista de pescado"
+dificultad = 1
+tiempo = 5
+explicacion = "Su empresa es Mariscos Recio. Lo interpreta Jordi Sánchez."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la empresa de pescado de Antonio Recio?"
+opciones = ["Mariscos Recio", "Pescados Montepinar", "El Mar de Antonio", "Recio y Cía."]
+correcta = "Mariscos Recio"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Cuál es el latiguillo de Antonio sobre su oficio?"
+opciones = ["«Mayorista, ¡no limpio pescado!»", "«Un poquito de por favor»", "«¿Quieres salami?»", "«¡Qué ataque más gratuito!»"]
+correcta = "«Mayorista, ¡no limpio pescado!»"
+dificultad = 1
+tiempo = 12
+explicacion = "«Un poquito de por favor» es de Emilio, el portero de «Aquí no hay quien viva»."
+
+[[pregunta]]
+enunciado = "¿Con qué frase ofrece Amador salami para colarse en casa ajena?"
+opciones = ["«¿Quieres salami?»", "«¿Quieres boquerones?»", "«¿Un cafelito?»", "«¿Te importa?»"]
+correcta = "«¿Quieres salami?»"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué le espeta Amador a Leo cuando se le acerca?"
+opciones = ["«¡No toques! ¿Por qué tocas?»", "«¡Cuqui!»", "«¡Puta escalera!»", "«Mayorista, no limpio pescado»"]
+correcta = "«¡No toques! ¿Por qué tocas?»"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿De qué se dice concejal Enrique Pastor al presentarse?"
+opciones = ["De Juventud y Tiempo Libre", "De Hacienda", "De Urbanismo", "De Pesca"]
+correcta = "De Juventud y Tiempo Libre"
+dificultad = 2
+tiempo = 12
+explicacion = "Se presenta como «Enrique Pastor, concejal de Juventud y Tiempo Libre»."
+
+[[pregunta]]
+enunciado = "¿Qué suelta Estela Reynolds cuando se siente atacada?"
+opciones = ["«¡Qué ataque más gratuito!»", "«¡No toques!»", "«¿Quieres salami?»", "«Mayorista, no limpio pescado»"]
+correcta = "«¡Qué ataque más gratuito!»"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Cuál es el nombre de pila de Coque?"
+opciones = ["Jorge", "Sergio", "Francisco", "Máximo"]
+correcta = "Jorge"
+dificultad = 2
+tiempo = 10
+explicacion = "Se llama Jorge Calatrava. Coque es el apodo. Lo interpreta Nacho Guerreros."
+
+[[pregunta]]
+enunciado = "¿De qué trabajaba Coque al empezar la serie?"
+opciones = ["De jardinero", "De portero", "De pescadero", "De peluquero"]
+correcta = "De jardinero"
+dificultad = 2
+tiempo = 12
+explicacion = "El portero del principio es Maxi. Coque era el jardinero."
+
+[[pregunta]]
+enunciado = "¿Quién era el portero al empezar la serie?"
+opciones = ["Maxi", "Coque", "Fermín", "Vicente"]
+correcta = "Maxi"
+dificultad = 2
+tiempo = 12
+explicacion = "Máximo Angulo, interpretado por Eduardo Gómez. Vivía con Coque en una caravana."
+
+[[pregunta]]
+enunciado = "¿Dónde vivían Coque y Maxi en la primera temporada?"
+opciones = ["En una caravana", "En el ático", "En la portería", "En el bajo B"]
+correcta = "En una caravana"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué negocio tiene Araceli Madariaga en la urbanización?"
+opciones = ["Una peluquería", "Un videoclub", "Una pescadería", "Un bar"]
+correcta = "Una peluquería"
+dificultad = 2
+tiempo = 12
+explicacion = "El local se llama Peluquería Araceli Madariaga y ella es la dueña."
+
+[[pregunta]]
+enunciado = "¿De qué trabaja Judith Bécker?"
+opciones = ["Es psicóloga", "Es abogada", "Es enfermera", "Es agente inmobiliaria"]
+correcta = "Es psicóloga"
+dificultad = 1
+tiempo = 10
+explicacion = "Pasa consulta a los vecinos. La interpreta Cristina Castaño y se incorpora en la tercera temporada."
+
+[[pregunta]]
+enunciado = "¿De qué trabaja Bruno Quiroga?"
+opciones = ["Es pianista", "Es portero", "Es pescadero", "Es concejal"]
+correcta = "Es pianista"
+dificultad = 3
+tiempo = 12
+explicacion = "Lo interpreta Luis Merlo, que en «Aquí no hay quien viva» era Mauri."
+
+[[pregunta]]
+enunciado = "¿Para quién trabaja Rosario Parrales?"
+opciones = ["Para Antonio, en Mariscos Recio", "Para Enrique, en el ayuntamiento", "Para Araceli, en la peluquería", "Para Judith, en la consulta"]
+correcta = "Para Antonio, en Mariscos Recio"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién sale elegido presidente por sorteo en la primera junta?"
+opciones = ["Javi", "Antonio", "Enrique", "Amador"]
+correcta = "Javi"
+dificultad = 3
+tiempo = 12
+explicacion = "Javi Maroto asume la presidencia nada más mudarse con Lola."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos euros le prestó Leo a Amador para que comprara un piso mejor?"
+min = 0
+max = 100000
+paso = 5000
+unidad = "€"
+respuesta = 50000
+tolerancia = 0
+inicio = 20000
+dificultad = 3
+tiempo = 25
+explicacion = "Se lo dejó en la tercera temporada, cuando los Cuquis se habían separado."
+
+# --- Parejas, familias y apodos --------------------------------------------
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la mujer de Antonio Recio?"
+opciones = ["Berta Escobar", "Maite Figueroa", "Araceli Madariaga", "Judith Bécker"]
+correcta = "Berta Escobar"
+dificultad = 1
+tiempo = 5
+explicacion = "La interpreta Nathalie Seseña."
+
+[[pregunta]]
+enunciado = "¿Cómo se apellida Antonio Recio?"
+opciones = ["Matamoros", "Pastor", "Trujillo", "Figueroa"]
+correcta = "Matamoros"
+dificultad = 2
+tiempo = 10
+explicacion = "El nombre completo es Antonio Recio Matamoros."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la hija de Antonio y Berta?"
+opciones = ["Alba", "Carlota", "Violeta", "Nines"]
+correcta = "Alba"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "Antes de llamarse Alba, el hijo de Antonio y Berta se llamaba…"
+opciones = ["Álvaro", "Fran", "Nano", "Toñín"]
+correcta = "Álvaro"
+dificultad = 2
+tiempo = 12
+explicacion = "Álvaro Recio pasa a ser Alba. El papel largo lo hace Víctor Palmero."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Violeta, la hermana de Antonio?"
+opciones = ["Silvia Abril", "Paz Padilla", "Loles León", "Antonia San Juan"]
+correcta = "Silvia Abril"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el hijo de Antonio y Nines?"
+opciones = ["Toñín", "Dylan", "Fran", "Nano"]
+correcta = "Toñín"
+dificultad = 2
+tiempo = 12
+explicacion = "Nació por gestación subrogada. Por eso se apellida Recio Chacón: Chacón es el apellido de Nines."
+
+[[pregunta]]
+enunciado = "¿De quién es prima Nines?"
+opciones = ["De Raquel", "De Lola", "De Maite", "De Berta"]
+correcta = "De Raquel"
+dificultad = 3
+tiempo = 12
+explicacion = "Nines Chacón llega en la segunda temporada. La interpreta Cristina Medina."
+
+[[pregunta]]
+enunciado = "¿Quiénes son «los Cuquis»?"
+opciones = ["Amador y Maite", "Enrique y Judith", "Javi y Lola", "Antonio y Berta"]
+correcta = "Amador y Maite"
+dificultad = 1
+tiempo = 10
+explicacion = "El mote es de la pareja Rivas, no de Enrique Pastor."
+
+[[pregunta]]
+enunciado = "¿Cómo se llaman los tres hijos mayores de Amador y Maite?"
+opciones = ["Carlota, Nano y Rodrigo", "Fran, Alba y Toñín", "Dylan, Carlota y Fran", "Nano, Toñín y Alba"]
+correcta = "Carlota, Nano y Rodrigo"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Cómo se llama de verdad Nano Rivas?"
+opciones = ["Fernando", "Francisco", "Rodrigo", "Amador"]
+correcta = "Fernando"
+dificultad = 3
+tiempo = 12
+explicacion = "Fernando «Nano» Rivas Figueroa. Lo interpreta Fernando Boza."
+
+[[pregunta]]
+enunciado = "¿Qué apodo tiene el hijo pequeño de Maite?"
+opciones = ["Ojos de Pollo", "El Cuqui", "Toñín", "Nano"]
+correcta = "Ojos de Pollo"
+dificultad = 3
+tiempo = 12
+explicacion = "Es Amador Junior. En la serie no es hijo biológico de Amador."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Teodoro, el padre de Amador?"
+opciones = ["Ernesto Sevilla", "José Luis Gil", "Eduardo Gómez", "Fernando Tejero"]
+correcta = "Ernesto Sevilla"
+dificultad = 2
+tiempo = 12
+explicacion = "Teodoro Rivas Latorre. La madre de Amador es Justi (Justiniana), interpretada por Amparo Valle."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la madre de Amador?"
+opciones = ["Justi", "Goya", "Charo", "Fina"]
+correcta = "Justi"
+dificultad = 3
+tiempo = 12
+explicacion = "Justiniana «Justi» Latorre. De ahí el segundo apellido de Amador."
+
+[[pregunta]]
+enunciado = "¿Quién es el padre de Lola?"
+opciones = ["Fermín Trujillo", "Vicente Maroto", "Enrique Pastor", "Antonio Recio"]
+correcta = "Fermín Trujillo"
+dificultad = 2
+tiempo = 12
+explicacion = "Lola no lo conoce hasta que Fernando Tejero se incorpora en la sexta temporada."
+
+[[pregunta]]
+enunciado = "¿Cuál es el verdadero nombre de Estela Reynolds?"
+opciones = ["Francisca «Paca» Pacheco", "Berta Escobar", "Araceli Madariaga", "Gregoria Gutiérrez"]
+correcta = "Francisca «Paca» Pacheco"
+dificultad = 2
+tiempo = 12
+explicacion = "Estela Reynolds es el nombre que se puso. La interpreta Antonia San Juan y es la madre de Lola."
+
+[[pregunta]]
+enunciado = "¿Qué parentesco tiene Estela Reynolds con Lola?"
+opciones = ["Es su madre", "Es su suegra", "Es su hermana", "Es su tía"]
+correcta = "Es su madre"
+dificultad = 2
+tiempo = 12
+explicacion = "El padre es Fermín. Lola se apellida Trujillo Pacheco: uno de cada uno."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama de verdad Lola?"
+opciones = ["María Dolores", "Dolores", "Laura", "Lourdes"]
+correcta = "María Dolores"
+dificultad = 2
+tiempo = 10
+explicacion = "María Dolores «Lola» Trujillo Pacheco. La interpreta Macarena Gómez."
+
+[[pregunta]]
+enunciado = "¿Cómo se llaman los padres de Javi Maroto?"
+opciones = ["Vicente y Goya", "Fermín y Estela", "Enrique y Araceli", "Teodoro y Justi"]
+correcta = "Vicente y Goya"
+dificultad = 1
+tiempo = 12
+explicacion = "Son prejubilados. Goya no traga a su nuera Lola. Vicente lo interpreta Ricardo Arroyo."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama de verdad Goya?"
+opciones = ["Gregoria", "Georgina", "Gracia", "Genoveva"]
+correcta = "Gregoria"
+dificultad = 3
+tiempo = 12
+explicacion = "Gregoria «Goya» Gutiérrez, la madre de Javi. La interpreta Beatriz Carvajal."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el hijo de Enrique y Araceli?"
+opciones = ["Fran", "Toñín", "Dylan", "Nano"]
+correcta = "Fran"
+dificultad = 2
+tiempo = 10
+explicacion = "Francisco Javier «Fran» Pastor Madariaga. Lo interpreta Eduardo García."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Charo, la madre de Araceli?"
+opciones = ["Emma Penella", "Gemma Cuervo", "Mariví Bilbao", "Loles León"]
+correcta = "Emma Penella"
+dificultad = 3
+tiempo = 12
+explicacion = "Rosario «Charo» de la Vega. En «Aquí no hay quien viva» era Concha."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el hijo de Enrique y Judith?"
+opciones = ["Dylan", "Fran", "Toñín", "Álvaro"]
+correcta = "Dylan"
+dificultad = 3
+tiempo = 12
+explicacion = "Dylan Bécker Pastor. Nace cuando Enrique y Judith ya se han separado."
+
+[[pregunta]]
+enunciado = "¿Qué dos vecinas okupan el piso piloto en la primera temporada?"
+opciones = ["Izaskun y Mari Tere", "Estela y Judith", "Yoli y Menchu", "Nines y Raquel"]
+correcta = "Izaskun y Mari Tere"
+dificultad = 2
+tiempo = 12
+explicacion = "Izaskun Sagastume (Mariví Bilbao) y Mari Tere Valverde (Gemma Cuervo)."
+
+[[pregunta]]
+enunciado = "¿Quién es la exnovia de Coque a la que interpreta Paz Padilla?"
+opciones = ["La Chusa", "Yoli", "Rebeca", "Fina"]
+correcta = "La Chusa"
+dificultad = 2
+tiempo = 12
+explicacion = "Se llama María Jesús «la Chusa»."
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Paz Padilla interpreta a la Chusa y también aparece como ella misma."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 3
+tiempo = 12
+explicacion = "Coque ve un cartel de Paz Padilla y dice que se parece a la Chusa. Luego la actriz interpreta los dos papeles."
+
+# --- Reparto ----------------------------------------------------------------
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Amador Rivas?"
+opciones = ["Pablo Chiapella", "Nacho Guerreros", "Antonio Pagudo", "Ricardo Arroyo"]
+correcta = "Pablo Chiapella"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Maite Figueroa?"
+opciones = ["Eva Isanta", "Nathalie Seseña", "Macarena Gómez", "Vanesa Romero"]
+correcta = "Eva Isanta"
+dificultad = 1
+tiempo = 10
+explicacion = "Maite Figueroa Espinosa, la otra mitad de los Cuquis."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Berta Escobar?"
+opciones = ["Nathalie Seseña", "Eva Isanta", "Cristina Castaño", "Isabel Ordaz"]
+correcta = "Nathalie Seseña"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Coque Calatrava?"
+opciones = ["Nacho Guerreros", "Pablo Chiapella", "Fernando Tejero", "Luis Merlo"]
+correcta = "Nacho Guerreros"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Enrique Pastor?"
+opciones = ["José Luis Gil", "Jordi Sánchez", "Luis Merlo", "Antonio Pagudo"]
+correcta = "José Luis Gil"
+dificultad = 1
+tiempo = 10
+explicacion = "Estuvo en el papel desde el estreno, en 2007, hasta 2021."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Lola Trujillo?"
+opciones = ["Macarena Gómez", "Nathalie Seseña", "Miren Ibarguren", "Cristina Castaño"]
+correcta = "Macarena Gómez"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Javi Maroto?"
+opciones = ["Antonio Pagudo", "Ricardo Arroyo", "Pablo Chiapella", "Adrià Collado"]
+correcta = "Antonio Pagudo"
+dificultad = 2
+tiempo = 12
+explicacion = "Javier «Javi» Maroto Gutiérrez, el marido de Lola."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Judith Bécker?"
+opciones = ["Cristina Castaño", "Vanesa Romero", "Antonia San Juan", "Eva Isanta"]
+correcta = "Cristina Castaño"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Estela Reynolds?"
+opciones = ["Antonia San Juan", "Loles León", "Paz Padilla", "Silvia Abril"]
+correcta = "Antonia San Juan"
+dificultad = 2
+tiempo = 12
+explicacion = "Dejó la serie hacia 2011, tras no llegar a un acuerdo económico con la productora."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Fermín Trujillo?"
+opciones = ["Fernando Tejero", "Nacho Guerreros", "Eduardo Gómez", "José Luis Gil"]
+correcta = "Fernando Tejero"
+dificultad = 2
+tiempo = 12
+explicacion = "Se incorpora en la sexta temporada, como el padre de Lola."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Araceli Madariaga?"
+opciones = ["Isabel Ordaz", "Nathalie Seseña", "Beatriz Carvajal", "Emma Penella"]
+correcta = "Isabel Ordaz"
+dificultad = 2
+tiempo = 12
+explicacion = "En la primera temporada es la pareja de Enrique y la madre de Fran."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Raquel Villanueva?"
+opciones = ["Vanesa Romero", "Cristina Medina", "Eva Isanta", "Macarena Gómez"]
+correcta = "Vanesa Romero"
+dificultad = 2
+tiempo = 12
+explicacion = "Al principio es la jefa de Joaquín Arias en la constructora."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Vicente Maroto?"
+opciones = ["Ricardo Arroyo", "Antonio Pagudo", "Eduardo Gómez", "Ernesto Sevilla"]
+correcta = "Ricardo Arroyo"
+dificultad = 2
+tiempo = 12
+explicacion = "Es el padre de Javi y el marido de Goya."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Leo Romaní?"
+opciones = ["Luis Miguel Seguí", "Pablo Chiapella", "Adrià Collado", "Nacho Guerreros"]
+correcta = "Luis Miguel Seguí"
+dificultad = 3
+tiempo = 12
+explicacion = "Leonardo «Leo» Romaní, el vecino al que Amador no quiere tener encima."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Maxi Angulo?"
+opciones = ["Eduardo Gómez", "Fernando Tejero", "Nacho Guerreros", "Ricardo Arroyo"]
+correcta = "Eduardo Gómez"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Nines Chacón?"
+opciones = ["Cristina Medina", "Vanesa Romero", "Miren Ibarguren", "Cristina Castaño"]
+correcta = "Cristina Medina"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Yoli Morcillo?"
+opciones = ["Miren Ibarguren", "Macarena Gómez", "Loles León", "Paz Padilla"]
+correcta = "Miren Ibarguren"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Menchu Carrascosa?"
+opciones = ["Loles León", "Paz Padilla", "Antonia San Juan", "Mariví Bilbao"]
+correcta = "Loles León"
+dificultad = 2
+tiempo = 12
+explicacion = "María del Carmen «Menchu» Carrascosa. En «Aquí no hay quien viva» era Paloma Hurtado."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a doña Fina?"
+opciones = ["Petra Martínez", "Gemma Cuervo", "Mariví Bilbao", "Beatriz Carvajal"]
+correcta = "Petra Martínez"
+dificultad = 3
+tiempo = 12
+explicacion = "Josefina «Fina» Palomares Pizarro, la vecina mayor."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a la abogada Rebeca Ortiz?"
+opciones = ["María Adánez", "Cristina Castaño", "Malena Alterio", "Silvia Abril"]
+correcta = "María Adánez"
+dificultad = 3
+tiempo = 12
+explicacion = "Es amiga de Judith y su abogada."
+
+[[pregunta]]
+enunciado = "¿Quién interpreta a Izaskun Sagastume?"
+opciones = ["Mariví Bilbao", "Gemma Cuervo", "Emma Penella", "Loles León"]
+correcta = "Mariví Bilbao"
+dificultad = 3
+tiempo = 12
+
+# --- Cruces con «Aquí no hay quien viva» ------------------------------------
+
+[[pregunta]]
+enunciado = "Antes de ser Enrique Pastor, ¿a qué presidente de comunidad daba vida José Luis Gil?"
+opciones = ["Juan Cuesta", "Emilio", "Mauri", "Paco"]
+correcta = "Juan Cuesta"
+dificultad = 1
+tiempo = 12
+explicacion = "Juan Cuesta en Antena 3 (2003-2006) y Enrique Pastor en Telecinco desde 2007."
+
+[[pregunta]]
+enunciado = "¿A qué portero de «Aquí no hay quien viva» interpretaba Fernando Tejero antes de ser Fermín?"
+opciones = ["Emilio", "Juan Cuesta", "Mauri", "Josemi"]
+correcta = "Emilio"
+dificultad = 1
+tiempo = 10
+explicacion = "Emilio es el del «un poquito de por favor». Fermín, el padre de Lola, llega en la sexta temporada."
+
+[[pregunta]]
+enunciado = "¿A qué personaje de «Toy Story» puso voz en España José Luis Gil?"
+opciones = ["Buzz Lightyear", "Woody", "Rex", "Slinky"]
+correcta = "Buzz Lightyear"
+dificultad = 2
+tiempo = 12
+explicacion = "Dobla a Buzz, la voz de Tim Allen. También puso voz a Marlin en «Buscando a Dory»."
+
+[[pregunta]]
+enunciado = "Isabel Ordaz es Araceli. ¿A qué vecina daba vida en «Aquí no hay quien viva»?"
+opciones = ["Isabel", "Belén", "Lucía", "Paloma"]
+correcta = "Isabel"
+dificultad = 2
+tiempo = 12
+explicacion = "La de las hierbas. Araceli, cuando vuelve, se le parece bastante."
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué años interpretó José Luis Gil a Enrique Pastor?"
+min = 2000
+max = 2026
+paso = 1
+respuesta = [2007, 2021]
+criterio = "coincidir"
+margen = 1
+dificultad = 2
+tiempo = 25
+explicacion = "Desde el estreno hasta 2021. Son unos 170 capítulos."
+
+# --- Tramas que todo el vecindario recuerda ---------------------------------
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? En la sexta temporada, Antonio descubre que fue adoptado."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Con qué vecino descubre Antonio, al final de la cuarta temporada, que Berta le es infiel?"
+opciones = ["Coque", "Enrique", "Amador", "Leo"]
+correcta = "Coque"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué vecina muere al final de la cuarta temporada?"
+opciones = ["Goya", "Charo", "Izaskun", "Fina"]
+correcta = "Goya"
+dificultad = 3
+tiempo = 12
+explicacion = "Es la madre de Javi. Charo, la madre de Araceli, ya había salido de la serie en la primera temporada."
+
+[[pregunta]]
+enunciado = "¿A qué organización dice Lola que se une al marcharse, al final de la temporada 7?"
+opciones = ["Las FARC", "Una ONG", "Un circo", "Una secta"]
+correcta = "Las FARC"
+dificultad = 3
+tiempo = 15
+explicacion = "Deja a Javi y a la niña y dice que se va a Colombia con las FARC. Es el cierre de esa temporada."
+
+[[pregunta]]
+enunciado = "¿En qué ciudad acaba Alba después de la temporada 12?"
+opciones = ["París", "Londres", "Buenos Aires", "Nueva York"]
+correcta = "París"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué dos hermanos se apellidan Arias y viven en el ático al empezar la serie?"
+opciones = ["Sergio y Joaquín", "Javi y Vicente", "Amador y Teodoro", "Enrique y Fran"]
+correcta = "Sergio y Joaquín"
+dificultad = 3
+tiempo = 12
+explicacion = "Sergio es el actor del culebrón; Joaquín trabaja en la constructora. Raquel es la jefa de Joaquín."
+
+[[pregunta]]
+enunciado = "Al principio, ¿de quién es jefa Raquel en la constructora?"
+opciones = ["De Joaquín", "De Enrique", "De Antonio", "De Coque"]
+correcta = "De Joaquín"
+dificultad = 3
+tiempo = 12
+explicacion = "Joaquín Arias trabaja en la constructora y Raquel Villanueva es su jefa."
+
+# --- Ampliación: tramas y detalles rebuscados (solo contenido) --------------
+
+[[pregunta]]
+enunciado = "¿Quién es el segundo presidente de la comunidad, tras Javi?"
+opciones = ["Amador", "Antonio", "Enrique", "Leo"]
+correcta = "Amador"
+dificultad = 2
+tiempo = 12
+explicacion = "Javi dimite y Amador coge el cargo. Maite se pone muy contenta de ser «primera dama»."
+
+[[pregunta]]
+enunciado = "¿Quién es el primer vicepresidente y administrador de la comunidad?"
+opciones = ["Leo", "Enrique", "Vicente", "Maxi"]
+correcta = "Leo"
+dificultad = 3
+tiempo = 12
+explicacion = "Leonardo Romaní ayuda a Javi desde el primer día."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el grupo de amigos del bar (Amador, Javi, Leo, Vicente…)?"
+opciones = ["Los Leones", "Los Cuquis", "Los Recio", "El Comité del Pescado"]
+correcta = "Los Leones"
+dificultad = 2
+tiempo = 12
+explicacion = "Se reúnen en el Max & Henry y se autodenominan «Comité de leones»."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el bar que abren Enrique y Maxi en el local de la antigua peluquería?"
+opciones = ["Max & Henry", "Mariscos Recio", "La Cueva de Coque", "El Templo Kundalini"]
+correcta = "Max & Henry"
+dificultad = 2
+tiempo = 12
+explicacion = "El local había sido la peluquería de Araceli. Luego cambia de dueño y de nombre varias veces."
+
+[[pregunta]]
+enunciado = "¿Qué local comercial había antes en el sitio del Max & Henry?"
+opciones = ["La peluquería de Araceli", "La inmobiliaria", "Mariscos Recio", "Un videoclub"]
+correcta = "La peluquería de Araceli"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué local había antes en el sitio de la pescadería de Mariscos Recio?"
+opciones = ["La inmobiliaria de la constructora", "La peluquería", "El bar", "La portería"]
+correcta = "La inmobiliaria de la constructora"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "Cuando Parrales y Berta le montan a Antonio una pescadería en la urbanización, ¿qué dice él?"
+opciones = ["Que la cierren: él es mayorista y no limpia pescado", "Que la amplíen", "Que la regalen a Coque", "Que la pongan a nombre de Toñín"]
+correcta = "Que la cierren: él es mayorista y no limpia pescado"
+dificultad = 2
+tiempo = 15
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el bar cuando Coque se lo compra a Enrique?"
+opciones = ["La Cueva de Coque", "Max & Henry", "La Cafebrería", "El Zegurola"]
+correcta = "La Cueva de Coque"
+dificultad = 2
+tiempo = 12
+explicacion = "Coque hereda dinero de su padre y cumple el sueño de tener su propio bar."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el local de yoga y bienestar que abre Maite?"
+opciones = ["El Templo Kundalini", "La Cueva de Coque", "La Retoucherie", "La Madriguera"]
+correcta = "El Templo Kundalini"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el local que Bruno abre en Contubernio 49, mezcla de café y libros?"
+opciones = ["Cafebrería", "Max & Henry", "La Retoucherie", "Mariscos Recio"]
+correcta = "Cafebrería"
+dificultad = 2
+tiempo = 12
+explicacion = "Fermín acaba de gerente. Bruno quiere convertirla en centro cultural del barrio."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el misterioso vecino del 2º C al que nadie ve al empezar la serie?"
+opciones = ["Germán Palomares", "Agustín Gordillo", "Bruno Quiroga", "Diego Palomares"]
+correcta = "Germán Palomares"
+dificultad = 2
+tiempo = 12
+explicacion = "Lo llaman «el Moroso». Más adelante se revela que es hermano de doña Fina."
+
+[[pregunta]]
+enunciado = "¿Qué parentesco tiene Germán Palomares, el Moroso, con doña Fina?"
+opciones = ["Es su hermano", "Es su hijo", "Es su marido", "Es su yerno"]
+correcta = "Es su hermano"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Por cuánto compran Izaskun y Mari Tere el piso piloto a la constructora?"
+opciones = ["1 euro", "1.000 euros", "Gratis", "50.000 euros"]
+correcta = "1 euro"
+dificultad = 2
+tiempo = 12
+explicacion = "Okupan el Bajo A y acaban comprándolo por un euro simbólico."
+
+[[pregunta]]
+enunciado = "¿De dónde se escapan Izaskun y Mari Tere antes de okupar el piso piloto?"
+opciones = ["De una residencia de ancianos", "De la cárcel", "De un convento", "De un hospital"]
+correcta = "De una residencia de ancianos"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Con quién intercambian piso los Cuquis en la tercera temporada?"
+opciones = ["Con Izaskun y Mari Tere", "Con Leo", "Con Enrique", "Con los Recio"]
+correcta = "Con Izaskun y Mari Tere"
+dificultad = 3
+tiempo = 12
+explicacion = "Los Cuquis bajan al Bajo A y las okupas suben al 2º A."
+
+[[pregunta]]
+enunciado = "¿De qué trabaja Amador al empezar la serie?"
+opciones = ["En un banco", "De pescadero", "De jardinero", "De concejal"]
+correcta = "En un banco"
+dificultad = 2
+tiempo = 10
+explicacion = "Es empleado de banca (o asesor fiscal, según el momento). Luego le despiden."
+
+[[pregunta]]
+enunciado = "¿De qué trabaja Leo Romaní?"
+opciones = ["Vende aspiradoras", "Limpia pescado", "Es psicólogo", "Es portero"]
+correcta = "Vende aspiradoras"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿De qué trabaja Javi Maroto?"
+opciones = ["De informático", "De pescadero", "De actor", "De jardinero"]
+correcta = "De informático"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿De qué trabaja Reyes, la pareja de Araceli?"
+opciones = ["De dentista", "De abogada", "De psicóloga", "De peluquera"]
+correcta = "De dentista"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién es el padre biológico de «Ojos de Pollo»?"
+opciones = ["Sergio Arias", "Amador Rivas", "Antonio Recio", "Leo Romaní"]
+correcta = "Sergio Arias"
+dificultad = 2
+tiempo = 12
+explicacion = "Maite tuvo una aventura con Sergio. El niño se llama Amador Junior Arias Figueroa."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el personaje de culebrón que interpreta Sergio Arias?"
+opciones = ["Doctor Ventura", "Doctor House", "Capitán Salami", "Don Fermín"]
+correcta = "Doctor Ventura"
+dificultad = 2
+tiempo = 12
+explicacion = "Sale en la telenovela ficticia «La Pecaminosa». Por eso a veces le llaman así."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la telenovela ficticia en la que trabaja Sergio?"
+opciones = ["La Pecaminosa", "Los amantes de Adelita", "Internado Sangriento", "Doctor Ventura"]
+correcta = "La Pecaminosa"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la serie que graba Lola en Miami?"
+opciones = ["Los amantes de Adelita", "La Pecaminosa", "Internado Sangriento", "Delichocos"]
+correcta = "Los amantes de Adelita"
+dificultad = 3
+tiempo = 12
+explicacion = "Tiene muchos desnudos y pone a Javi celosísimo."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la serie española de terror en la que triunfa Lola?"
+opciones = ["Internado Sangriento", "Los amantes de Adelita", "La Pecaminosa", "El Internado"]
+correcta = "Internado Sangriento"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la hija de Javi y Lola?"
+opciones = ["Úrsula", "Carlota", "Alba", "Violeta"]
+correcta = "Úrsula"
+dificultad = 2
+tiempo = 10
+explicacion = "Úrsula Maroto Trujillo. Lola tarda en ponerle nombre porque «no le pegaba ninguno»."
+
+[[pregunta]]
+enunciado = "¿Dónde quiere Lola que nazca Úrsula?"
+opciones = ["En casa, en Montepinar", "En Miami", "En un hospital de Málaga", "En Contubernio"]
+correcta = "En casa, en Montepinar"
+dificultad = 3
+tiempo = 12
+explicacion = "Es el primer bebé que nace en la urbanización."
+
+[[pregunta]]
+enunciado = "¿Qué anuncio de cereales le quita Lola a su madre Estela?"
+opciones = ["Delichocos", "Corn Flakes", "Choco Krispies", "Nesquik"]
+correcta = "Delichocos"
+dificultad = 3
+tiempo = 12
+explicacion = "Con ese anuncio arranca la carrera de actriz de Lola."
+
+[[pregunta]]
+enunciado = "Cuando Estela miente otra vez sobre el padre de Lola, ¿a quién dice que es?"
+opciones = ["Bin Laden", "El Papa", "Antonio Recio", "Vicente"]
+correcta = "Bin Laden"
+dificultad = 3
+tiempo = 12
+explicacion = "Lola, harta, la echa de casa."
+
+[[pregunta]]
+enunciado = "¿En qué ciudad busca Javi a Fermín para presentárselo a Lola?"
+opciones = ["Málaga", "Valencia", "Sevilla", "Alicante"]
+correcta = "Málaga"
+dificultad = 3
+tiempo = 12
+explicacion = "Fermín llevaba años en la Costa del Sol sin conocer a su hija."
+
+[[pregunta]]
+enunciado = "¿Qué le hacía creer Fermín a Estela, durante años, sobre Lola?"
+opciones = ["Que tenía retraso mental", "Que estaba muerta", "Que vivía en París", "Que era monja"]
+correcta = "Que tenía retraso mental"
+dificultad = 3
+tiempo = 15
+explicacion = "Estela se lo ocultó y Fermín se limitaba a pagar una pensión."
+
+[[pregunta]]
+enunciado = "¿Haciendo qué muere Goya?"
+opciones = ["Freír croquetas", "Bajar la basura", "Ir a misa", "Ver el fútbol"]
+correcta = "Freír croquetas"
+dificultad = 2
+tiempo = 12
+explicacion = "Se resbala y se da un golpe. Vicente la encuentra muerta en casa."
+
+[[pregunta]]
+enunciado = "¿De dónde es Justi, la madre de Amador?"
+opciones = ["Albacete", "Málaga", "Galicia", "Bilbao"]
+correcta = "Albacete"
+dificultad = 3
+tiempo = 12
+explicacion = "Llega cuando Carlota la llama porque Amador ha dejado solos a los niños."
+
+[[pregunta]]
+enunciado = "¿Qué le pasa a Teodoro, según la versión que cuenta a su madre?"
+opciones = ["Que Amador le empujó a un pozo y quedó en silla de ruedas", "Que se cayó de un tejado", "Que le atropelló Recio", "Que se partió esquiando"]
+correcta = "Que Amador le empujó a un pozo y quedó en silla de ruedas"
+dificultad = 3
+tiempo = 15
+explicacion = "En realidad puede andar: finge la lesión para cobrar una pensión y quedar bien con Justi."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el éxito musical de Amador y Teodoro?"
+opciones = ["Mandanga Style", "Salami Style", "Cuqui Style", "Recio Style"]
+correcta = "Mandanga Style"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿En qué género literario triunfa Maite como escritora?"
+opciones = ["Novela erótica", "Policiaca", "Infantil", "Ciencia ficción"]
+correcta = "Novela erótica"
+dificultad = 2
+tiempo = 10
+explicacion = "En la octava temporada se convierte en best-seller erótica."
+
+[[pregunta]]
+enunciado = "¿Por qué entra Maite en la cárcel?"
+opciones = ["Por robar en el trabajo", "Por agredir a Recio", "Por okupar un piso", "Por no pagar la comunidad"]
+correcta = "Por robar en el trabajo"
+dificultad = 3
+tiempo = 12
+explicacion = "Al final de la séptima temporada le cae una condena. Amador pelea por sacarla."
+
+[[pregunta]]
+enunciado = "¿Quién es el vientre de alquiler de Toñín?"
+opciones = ["Nines", "Raquel", "Maite", "Judith"]
+correcta = "Nines"
+dificultad = 2
+tiempo = 12
+explicacion = "Antonio quería regalarle el niño a Berta por su cumpleaños. Berta se niega y Nines se queda con él."
+
+[[pregunta]]
+enunciado = "¿Para quién quería Antonio el bebé Toñín en un principio?"
+opciones = ["Para Berta, de regalo de cumpleaños", "Para Alba", "Para Maite", "Para sí mismo"]
+correcta = "Para Berta, de regalo de cumpleaños"
+dificultad = 3
+tiempo = 15
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el perro de Silvio?"
+opciones = ["Camilo", "Messi", "Chavela", "Paquito"]
+correcta = "Camilo"
+dificultad = 3
+tiempo = 12
+explicacion = "Llega con Silvio al 1º A, el piso de alquiler de los Recio."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la muñeca hinchable de Maxi?"
+opciones = ["Ana Rosa", "Estela", "Marilyn", "Chusa"]
+correcta = "Ana Rosa"
+dificultad = 3
+tiempo = 12
+explicacion = "Vive con ella en el Bajo B y se va de «luna de miel» cuando deja Montepinar."
+
+[[pregunta]]
+enunciado = "¿Quiénes viven de alquiler en el 1º A de los Recio al empezar?"
+opciones = ["Cris y Silvio", "Raquel y Nines", "Leo y Amador", "Fabio y Sandra"]
+correcta = "Cris y Silvio"
+dificultad = 2
+tiempo = 12
+explicacion = "Cristina Aguilera y Silvio Ramírez. El piso lo compraron los Recio para cuando creciera su hijo."
+
+[[pregunta]]
+enunciado = "¿De qué trabaja Cris Aguilera?"
+opciones = ["En una agencia de viajes", "De peluquera", "De enfermera", "De concejala"]
+correcta = "En una agencia de viajes"
+dificultad = 3
+tiempo = 12
+explicacion = "Es comercial. Su novio la deja días antes de la boda."
+
+[[pregunta]]
+enunciado = "¿Quiénes trabajan con Araceli en la peluquería al empezar?"
+opciones = ["Fabio y Sandra", "Maxi y Coque", "Eric y Joaquín", "Leo y Silvio"]
+correcta = "Fabio y Sandra"
+dificultad = 3
+tiempo = 12
+explicacion = "Fabio Sabatini es argentino y Sandra Espinosa, la becaria insegura."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el padre de Enrique?"
+opciones = ["Julián", "Vicente", "Teodoro", "Fermín"]
+correcta = "Julián"
+dificultad = 3
+tiempo = 12
+explicacion = "Julián Pastor. Enrique acaba metiéndolo en una residencia."
+
+[[pregunta]]
+enunciado = "¿A qué país se muda Fran con su novia?"
+opciones = ["Brasil", "México", "Colombia", "Argentina"]
+correcta = "Brasil"
+dificultad = 3
+tiempo = 12
+explicacion = "Dice que monta un puesto de cocos en una playa."
+
+[[pregunta]]
+enunciado = "¿A dónde se fugan Berta y Coque durante su aventura?"
+opciones = ["Galicia", "Málaga", "París", "Londres"]
+correcta = "Galicia"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién oculta a Antonio, durante un tiempo, la aventura de Berta y Coque?"
+opciones = ["Enrique", "Amador", "Leo", "Maxi"]
+correcta = "Enrique"
+dificultad = 3
+tiempo = 12
+explicacion = "Enrique lo sabe desde el principio y protege a los dos."
+
+[[pregunta]]
+enunciado = "¿Con quién se casa Enrique al final de la quinta temporada?"
+opciones = ["Judith", "Araceli", "Nines", "Raquel"]
+correcta = "Judith"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién llega a ser presidenta de la comunidad y aguanta los ataques de Antonio?"
+opciones = ["Judith", "Maite", "Berta", "Raquel"]
+correcta = "Judith"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿De qué profesión es Rebeca Ortiz?"
+opciones = ["Abogada", "Psicóloga", "Dentista", "Actriz"]
+correcta = "Abogada"
+dificultad = 2
+tiempo = 10
+explicacion = "Es abogada de divorcios y amiga de Judith desde el instituto."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el hijo de doña Fina que sale con Raquel?"
+opciones = ["Diego", "Germán", "Óscar", "Martín"]
+correcta = "Diego"
+dificultad = 3
+tiempo = 12
+explicacion = "Diego Tejada Palomares. Fina hace lo posible por torpedear la relación."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el negocio de costura de Yoli?"
+opciones = ["La Retoucherie", "El Templo Kundalini", "Cafebrería", "Delichocos"]
+correcta = "La Retoucherie"
+dificultad = 3
+tiempo = 12
+explicacion = "Yoli es costurera y sueña con ser diseñadora de moda."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el hermano de Yoli?"
+opciones = ["Josito", "Teodoro", "Nano", "Toñín"]
+correcta = "Josito"
+dificultad = 3
+tiempo = 12
+explicacion = "José «Josito» Morcillo Carrascosa."
+
+[[pregunta]]
+enunciado = "¿Quién es Menchu respecto a Yoli?"
+opciones = ["Su madre", "Su tía", "Su suegra", "Su hermana"]
+correcta = "Su madre"
+dificultad = 1
+tiempo = 5
+explicacion = "María del Carmen «Menchu» Carrascosa Guerrero."
+
+[[pregunta]]
+enunciado = "¿Qué trastorno atribuyen a Agustín Gordillo?"
+opciones = ["Trastorno de identidad disociativo", "Amnesia total", "Ceguera", "Mudez"]
+correcta = "Trastorno de identidad disociativo"
+dificultad = 3
+tiempo = 15
+explicacion = "También se vuelve hipocondríaco y obsesionado con la asepsia tras la pandemia."
+
+[[pregunta]]
+enunciado = "En Contubernio 49, ¿con quién vive Amador al llegar?"
+opciones = ["Con Agustín", "Con Antonio", "Con Bruno", "Con Fermín"]
+correcta = "Con Agustín"
+dificultad = 3
+tiempo = 12
+explicacion = "Amador se ha arruinado y Agustín le deja quedarse si paga su parte."
+
+[[pregunta]]
+enunciado = "¿A dónde se va Enrique cuando deja Contubernio, al cuidar de su hijo?"
+opciones = ["A Estados Unidos", "A Brasil", "A París", "A Málaga"]
+correcta = "A Estados Unidos"
+dificultad = 3
+tiempo = 12
+explicacion = "Va a cuidar de Dylan. Bruno se queda muy solo sin él."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la marquesa arruinada de Contubernio 49?"
+opciones = ["Victoria Rafaela", "Logi", "Greta", "Fina"]
+correcta = "Victoria Rafaela"
+dificultad = 3
+tiempo = 15
+explicacion = "Victoria Rafaela Balmaseda de Unzeta y Téllez-Girón, marquesa de Francavilla y Sacromonte."
+
+[[pregunta]]
+enunciado = "¿Quién es Logi respecto a la marquesa Victoria Rafaela?"
+opciones = ["Su criada y única amiga", "Su hermana", "Su abogada", "Su hija"]
+correcta = "Su criada y única amiga"
+dificultad = 3
+tiempo = 12
+explicacion = "Eulogia «Logi» Sarrión Alstosano."
+
+[[pregunta]]
+enunciado = "¿Quién es la presidenta estricta de Contubernio 49 al mudarse los vecinos?"
+opciones = ["Greta Garmendia", "Judith Bécker", "Menchu", "Berta"]
+correcta = "Greta Garmendia"
+dificultad = 3
+tiempo = 12
+explicacion = "Greta Garmendia Pérez-Yuste. Su marido Esteban es inspector de Hacienda."
+
+[[pregunta]]
+enunciado = "¿De qué trabaja Esteban, el marido de Greta?"
+opciones = ["Inspector de Hacienda", "Pescadero", "Pianista", "Portero"]
+correcta = "Inspector de Hacienda"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la hija de Greta y Esteban?"
+opciones = ["Julia", "Úrsula", "Carlota", "Alba"]
+correcta = "Julia"
+dificultad = 3
+tiempo = 12
+explicacion = "Julia Guijarro Garmendia."
+
+[[pregunta]]
+enunciado = "¿De qué trabaja Óscar Serra en Contubernio?"
+opciones = ["Fotógrafo de moda", "Cocinero", "Dentista", "Concejal"]
+correcta = "Fotógrafo de moda"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿De qué pueblo ficticio llegan Cristina y Martín a Contubernio 49?"
+opciones = ["Peñafría", "Montepinar", "San Genaro", "Desengaño"]
+correcta = "Peñafría"
+dificultad = 3
+tiempo = 12
+explicacion = "Es el pueblo de la serie «El pueblo». Ella es dentista y él, cocinero."
+
+[[pregunta]]
+enunciado = "¿De qué trabaja Martín Segurola?"
+opciones = ["Cocinero", "Dentista", "Fotógrafo", "Inspector"]
+correcta = "Cocinero"
+dificultad = 3
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿De qué trabaja Cristina San Román?"
+opciones = ["Dentista", "Cocinera", "Abogada", "Psicóloga"]
+correcta = "Dentista"
+dificultad = 3
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el restaurante que abre Martín en Contubernio?"
+opciones = ["El Zegurola", "Cafebrería", "Mariscos Recio", "La Cueva"]
+correcta = "El Zegurola"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Cómo muere Leo Romaní?"
+opciones = ["En un accidente de paracaidismo", "Atropellado", "De un infarto friendo croquetas", "En la cárcel"]
+correcta = "En un accidente de paracaidismo"
+dificultad = 3
+tiempo = 15
+explicacion = "Ocurre cuando celebra su boda con Alba."
+
+[[pregunta]]
+enunciado = "¿Con quién se casa Leo poco antes de morir?"
+opciones = ["Alba", "Nines", "Cris", "Estela"]
+correcta = "Alba"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién llega a ser alcalde del ayuntamiento, tras años de concejal?"
+opciones = ["Enrique Pastor", "Antonio Recio", "Amador Rivas", "Javi Maroto"]
+correcta = "Enrique Pastor"
+dificultad = 3
+tiempo = 12
+explicacion = "En la novena temporada asciende de concejal de Juventud a alcalde."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el sacerdote al que acude Berta?"
+opciones = ["Padre Alejandro", "Padre Vicente", "Padre Fermín", "Padre Bruno"]
+correcta = "Padre Alejandro"
+dificultad = 3
+tiempo = 12
+explicacion = "Padre Alejandro Ledesma."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la amiga beata de Berta?"
+opciones = ["Doña Tránsito", "Doña Fina", "Doña Charo", "Doña Justi"]
+correcta = "Doña Tránsito"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Coque entra en la urbanización como preso en reinserción."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 2
+tiempo = 10
+explicacion = "Lo contratan de jardinero con la condicional. Luego Maxi le endosa parte del trabajo de portero."
+
+[[pregunta]]
+enunciado = "¿Quién despide a Maxi de la portería y nombra a Coque?"
+opciones = ["Antonio, siendo presidente", "Javi", "Amador", "Judith"]
+correcta = "Antonio, siendo presidente"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué apodo tiene Raquel entre los vecinos?"
+opciones = ["La Barbie", "La Cuqui", "La Chihuahua", "El Bicho"]
+correcta = "La Barbie"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué apodo tiene Nines?"
+opciones = ["El Bicho", "La Barbie", "La Cuqui", "La Tanqueta"]
+correcta = "El Bicho"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué apodo tiene Lola?"
+opciones = ["La Chihuahua", "La Barbie", "El Bicho", "La Tanqueta"]
+correcta = "La Chihuahua"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué apodo tiene Javi?"
+opciones = ["El Pelocho", "El Cuqui", "Mente fría", "El Friki"]
+correcta = "El Pelocho"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué apodo tiene Leo?"
+opciones = ["El Friki", "El Pelocho", "Mente fría", "El Bicho"]
+correcta = "El Friki"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué apodo tiene Maxi?"
+opciones = ["Mente fría", "El Friki", "El Pelocho", "El Cuqui"]
+correcta = "Mente fría"
+dificultad = 3
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué apodo tiene Menchu?"
+opciones = ["La Tanqueta", "La Chihuahua", "La Barbie", "El Bicho"]
+correcta = "La Tanqueta"
+dificultad = 3
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué apodo tiene Fermín, por su pasado en la playa?"
+opciones = ["Espetero", "Pelocho", "Cuqui", "Friki"]
+correcta = "Espetero"
+dificultad = 3
+tiempo = 12
+explicacion = "También le llaman «espetero playero» o «pícaro de playa»."
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Amador llega a trabajar de gigoló y de detective «león»."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 3
+tiempo = 12
+explicacion = "Entre sus mil oficios están gigoló, barrendero, Capitán Salami, enterrador y detective."
+
+[[pregunta]]
+enunciado = "¿Quiénes forman «los chiques» en Contubernio 49?"
+opciones = ["Andy, Karma y Giorgi", "Carlota, Nano y Rodrigo", "Julia, Logi y Greta", "Cris, Martín y Toñín"]
+correcta = "Andy, Karma y Giorgi"
+dificultad = 3
+tiempo = 15
+explicacion = "Viven de alquiler frente a los Recio, con otra forma de ver la vida."
+
+[[pregunta]]
+enunciado = "¿Qué dos escaleras tiene Contubernio 49?"
+opciones = ["Exterior e interior", "Norte y sur", "A y B", "Roja y azul"]
+correcta = "Exterior e interior"
+dificultad = 3
+tiempo = 12
+explicacion = "La exterior es la de los más pudientes; la interior, la de los menos."
+
+[[pregunta]]
+enunciado = "¿Quién gestiona el apartamento turístico de Lola en Contubernio?"
+opciones = ["Fermín", "Bruno", "Amador", "Coque"]
+correcta = "Fermín"
+dificultad = 3
+tiempo = 12
+explicacion = "Además de la cafebrería de Bruno, Fermín se ocupa del Airbnb de su hija."
+
+[[pregunta]]
+enunciado = "¿Qué le pasa a Antonio justo antes de mudarse a Contubernio 49?"
+opciones = ["Sale de la cárcel", "Se hace monje", "Se va a Brasil", "Se casa con Nines"]
+correcta = "Sale de la cárcel"
+dificultad = 2
+tiempo = 12
+explicacion = "Cumple su deuda con la sociedad y se encuentra el edificio nuevo y a los vecinos cambiados."
+
+[[pregunta]]
+enunciado = "Tras la expropiación de Montepinar, ¿en qué dice Amador que se gasta el dinero?"
+opciones = ["En la educación de sus hijos", "En Mariscos Recio", "En un yate", "En el Mandanga Style"]
+correcta = "En la educación de sus hijos"
+dificultad = 3
+tiempo = 15
+explicacion = "La decisión le deja en la miseria y acaba pluriempleado."
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Berta es muy católica y poco dada a olvidar agravios."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Con qué vecina tiene Berta una breve relación cuando se separa de Antonio?"
+opciones = ["Araceli", "Judith", "Raquel", "Maite"]
+correcta = "Araceli"
+dificultad = 3
+tiempo = 12
+explicacion = "En la séptima temporada Berta sale del armario bisexual. Luego se reconcilia con Antonio."
+
+[[pregunta]]
+enunciado = "¿A qué ciudad se va Raquel a vivir una temporada con Diego?"
+opciones = ["China", "México", "Miami", "París"]
+correcta = "China"
+dificultad = 3
+tiempo = 12
+explicacion = "Vuelve insatisfecha y no quiere repetir la experiencia."
+
+[[pregunta]]
+enunciado = "¿A qué país se marcha Raquel con Sergio y vuelve pronto, engañada?"
+opciones = ["México", "Brasil", "Colombia", "China"]
+correcta = "México"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el grupo de amigas de Judith, Raquel, Lola y Nines?"
+opciones = ["La chupipandi", "Los Leones", "Las Cuquis", "Las Recio"]
+correcta = "La chupipandi"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién es Edurne respecto a Izaskun?"
+opciones = ["Su hija", "Su hermana", "Su nieta", "Su nuera"]
+correcta = "Su hija"
+dificultad = 3
+tiempo = 12
+explicacion = "Edurne Gerrika-Etxebarria Sagastume. Hereda líos de deudas de su madre."
+
+[[pregunta]]
+enunciado = "¿Dónde muere Izaskun, según cuentan?"
+opciones = ["En un casino de Estepona", "Freír croquetas", "En la residencia", "En Contubernio"]
+correcta = "En un casino de Estepona"
+dificultad = 3
+tiempo = 15
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Antonio Recio es mayorista de pescado congelado, no de fresco."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 2
+tiempo = 10
+explicacion = "De ahí lo de «mayorista, no limpio pescado»."
+
+[[pregunta]]
+enunciado = "¿Quién llega a ser cuidada por Amador cuando su hijo la interna?"
+opciones = ["Doña Fina", "Justi", "Charo", "Mari Tere"]
+correcta = "Doña Fina"
+dificultad = 3
+tiempo = 12
+explicacion = "Diego la mete en un centro; ella se fuga y Amador acaba de cuidador."
+
+[[pregunta]]
+enunciado = "¿Con quién empieza Vicente una relación tras su etapa de cuidadora?"
+opciones = ["Raluka", "Fina", "Menchu", "Judith"]
+correcta = "Raluka"
+dificultad = 3
+tiempo = 12
+explicacion = "Raluka Petrescu, la rumana del pasado de Fermín en Torremolinos."
+
+[[pregunta]]
+enunciado = "¿Dónde conocieron Fermín y Raluka?"
+opciones = ["Torremolinos", "Montepinar", "Peñafría", "Miami"]
+correcta = "Torremolinos"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Lola y Javi se divorcian en la temporada 12."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 3
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Quién es Blanca Neruda respecto a Raquel?"
+opciones = ["Su amiga de pilates", "Su prima", "Su jefa", "Su abogada"]
+correcta = "Su amiga de pilates"
+dificultad = 3
+tiempo = 12
+explicacion = "Se muda con ella al 1º A en la segunda temporada, junto a Nines."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el empleado chino de «La Grulla Shaolin»?"
+opciones = ["Xiang Li", "Ongombo", "Parrales", "Josito"]
+correcta = "Xiang Li"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién es Ongombo en Montepinar?"
+opciones = ["Un vecino que vive en los trasteros con Fina de casera", "El portero", "El hijo de Recio", "El cocinero de Contubernio"]
+correcta = "Un vecino que vive en los trasteros con Fina de casera"
+dificultad = 3
+tiempo = 15
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Amador y Maite llegan a casarse dos veces."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 2
+tiempo = 10
+explicacion = "Se divorcian, se reconcilian y vuelven a casarse."
+
+[[pregunta]]
+enunciado = "¿Qué le regala Carlota a su abuela Justi con una llamada, al principio?"
+opciones = ["La noticia de que Amador ha dejado solos a los niños", "Una croqueta", "Un salami", "Una aspiradora"]
+correcta = "La noticia de que Amador ha dejado solos a los niños"
+dificultad = 3
+tiempo = 15
+
+[[pregunta]]
+enunciado = "¿De qué trabaja Vicente antes de prejubilarse?"
+opciones = ["Vendedor de seguros", "Pescadero", "Informático", "Concejal"]
+correcta = "Vendedor de seguros"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? El primer presidente de Montepinar sale elegido por sorteo, no por votos."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 2
+tiempo = 10
+explicacion = "En la primera junta toca a Javi."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos euros aportaría cada vivienda, según el plan de Enrique, para comprar entre todos el piso del moroso?"
+min = 0
+max = 50000
+paso = 1000
+unidad = "€"
+respuesta = 10000
+tolerancia = 0
+inicio = 5000
+dificultad = 3
+tiempo = 25
+explicacion = "En un capítulo de la sexta temporada propone 10.000 € por vivienda. Luego aparece una compradora con 120.000 €."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos hijos tienen entre Amador y Maite, contando a Ojos de Pollo?"
+min = 1
+max = 8
+paso = 1
+respuesta = 4
+tolerancia = 0
+inicio = 3
+dificultad = 1
+tiempo = 15
+explicacion = "Carlota, Nano, Rodrigo y Amador Junior."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué temporada se incorpora Estela Reynolds?"
+min = 1
+max = 12
+paso = 1
+respuesta = 3
+tolerancia = 0
+inicio = 6
+dificultad = 2
+tiempo = 20
+explicacion = "Llega con Judith en la tercera temporada y cambia el tono de la comedia."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué temporada se incorpora Fermín Trujillo de forma fija?"
+min = 1
+max = 12
+paso = 1
+respuesta = 6
+tolerancia = 0
+inicio = 3
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué temporada se incorpora doña Fina?"
+min = 1
+max = 14
+paso = 1
+respuesta = 8
+tolerancia = 0
+inicio = 5
+dificultad = 3
+tiempo = 20
+explicacion = "Josefina Palomares llega en la octava temporada a dar guerra."
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué temporadas vive la comunidad sobre todo en Contubernio 49?"
+min = 1
+max = 18
+paso = 1
+respuesta = [13, 18]
+criterio = "solapar"
+solape_min = 70
+dificultad = 2
+tiempo = 25
+explicacion = "Desde la 13 en adelante. Montepinar cubre la 1 a la 12."
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Parrales llega a ser propietario del 2º C porque Berta se lo ofrece."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 3
+tiempo = 12
+explicacion = "Al final de la cuarta temporada Berta le ofrece la vivienda."
+
+[[pregunta]]
+enunciado = "¿Quién convence a Enrique de convertir la peluquería en bar?"
+opciones = ["Maxi", "Antonio", "Coque", "Amador"]
+correcta = "Maxi"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? El Max & Henry llega a ser bar de ambiente y bar de alterne para intentar cuadrar las cuentas."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 3
+tiempo = 12
+explicacion = "También prueban fútbol pirateado, tablao para japoneses y restaurante."
+
+[[pregunta]]
+enunciado = "¿Quién es Clara «Clarita» respecto a Menchu?"
+opciones = ["Su sobrina", "Su hija", "Su hermana", "Su nuera"]
+correcta = "Su sobrina"
+dificultad = 3
+tiempo = 12
+explicacion = "Prima de Yoli. Hace de conserja y de cuidadora de Vicente un tiempo."
+
+[[pregunta]]
+enunciado = "¿Qué le dice Estela a Lola que le hizo Fernando Esteso?"
+opciones = ["Que le chupó un pezón", "Que le dio un Óscar", "Que le vendió un piso", "Que le frió unas croquetas"]
+correcta = "Que le chupó un pezón"
+dificultad = 3
+tiempo = 12
+explicacion = "Es uno de sus latiguillos más famosos, junto a «¡Puta escalera!»."
+
+[[pregunta]]
+enunciado = "¿Cuál de estos latiguillos es de Estela Reynolds?"
+opciones = ["«¡Has abierto el cajón de mierda!»", "«¿Quieres salami?»", "«Mayorista, no limpio pescado»", "«¡No toques!»"]
+correcta = "«¡Has abierto el cajón de mierda!»"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Coque hereda una fortuna de su padre antes de comprar el bar."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 3
+tiempo = 10
+explicacion = "Con ese dinero le compra el local a Enrique y abre La Cueva de Coque."

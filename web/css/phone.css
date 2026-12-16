@@ -182,3 +182,7 @@ body.phone { min-height: 100dvh; font-size: 17px; }
   flex: 0 0 46px; border: 0; background: none; color: var(--muted); font-size: 1.35rem; cursor: pointer; border-radius: 10px;
 }
 .music-fav.is-fav { color: var(--accent); }
+#toast { z-index: 70; }
+.panel-head { position: sticky; top: -24px; z-index: 3; background: var(--bg); padding: 12px 0; }
+.crow:has(input:focus-visible) { outline: 2px solid var(--accent); }
+.screen.question .sent { font-size: 1.35rem; padding: 24px 0; }

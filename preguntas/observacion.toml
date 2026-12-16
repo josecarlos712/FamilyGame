@@ -1,0 +1,113 @@
+[categoria]
+nombre = "Ojo y oído"
+icono = "👁️"
+color = "#2f8074"
+descripcion = "Memoriza escenas, reconoce imágenes y escucha con atención."
+
+[[pregunta]]
+tipo = "memoria"
+id = "taza-verde"
+enunciado = "Observa los objetos de la mesa."
+detalle = "¿De qué color era la taza?"
+recurso = "mesa-1.png"
+observar = 6
+opciones = ["Verde", "Roja", "Azul"]
+correcta = "Verde"
+
+[[pregunta]]
+tipo = "memoria"
+id = "tres-manzanas"
+enunciado = "Observa las manzanas de la mesa."
+detalle = "¿Cuántas manzanas había?"
+recurso = "mesa-2.png"
+observar = 5
+opciones = ["Dos", "Tres", "Cuatro"]
+correcta = "Tres"
+
+[[pregunta]]
+tipo = "memoria"
+id = "libro-rojo"
+enunciado = "Observa los objetos de la mesa."
+detalle = "¿De qué color era el libro de arriba?"
+recurso = "mesa-3.png"
+observar = 6
+opciones = ["Morado", "Rojo", "Azul"]
+correcta = "Rojo"
+
+[[pregunta]]
+tipo = "oculta"
+id = "bandera-japon"
+enunciado = "¿De qué país es esta bandera?"
+recurso = "bandera-1.png"
+opciones = ["Japón", "Bangladés", "Corea del Sur"]
+correcta = "Japón"
+explicacion = "La bandera japonesa tiene un disco rojo centrado sobre fondo blanco."
+
+[[pregunta]]
+tipo = "oculta"
+id = "bandera-francia"
+enunciado = "¿De qué país es esta bandera?"
+recurso = "bandera-2.png"
+opciones = ["Francia", "Italia", "Países Bajos"]
+correcta = "Francia"
+explicacion = "La bandera francesa tiene tres franjas verticales, azul, blanca y roja."
+
+[[pregunta]]
+tipo = "oculta"
+id = "bandera-ucrania"
+enunciado = "¿De qué país es esta bandera?"
+recurso = "bandera-3.png"
+opciones = ["Ucrania", "Suecia", "Polonia"]
+correcta = "Ucrania"
+explicacion = "La franja azul está arriba y la amarilla abajo."
+
+[[pregunta]]
+tipo = "senala"
+id = "circulo-rojo"
+enunciado = "Señala el centro del círculo rojo."
+recurso = "formas-1.png"
+x = 0.25
+y = 0.36
+radio = 0.09
+
+[[pregunta]]
+tipo = "senala"
+id = "cuadrado-azul"
+enunciado = "Señala el centro del cuadrado azul."
+recurso = "formas-2.png"
+x = 0.7194
+y = 0.3292
+radio = 0.09
+
+[[pregunta]]
+tipo = "senala"
+id = "triangulo-amarillo"
+enunciado = "Señala el triángulo amarillo."
+recurso = "formas-3.png"
+x = 0.5
+y = 0.713
+radio = 0.08
+
+[[pregunta]]
+tipo = "audio"
+id = "suena-timbre"
+enunciado = "¿Qué sonido está imitando la tele?"
+sonido = "timbre"
+opciones = ["Un timbre", "Una sirena", "Un reloj"]
+correcta = "Un timbre"
+
+[[pregunta]]
+tipo = "audio"
+id = "suena-sirena"
+enunciado = "¿Qué sonido está imitando la tele?"
+sonido = "sirena"
+opciones = ["Un reloj", "Un timbre", "Una sirena"]
+correcta = "Una sirena"
+
+[[pregunta]]
+tipo = "audio"
+id = "suena-reloj"
+enunciado = "¿Qué sonido está imitando la tele?"
+sonido = "reloj"
+opciones = ["Una sirena", "Un reloj", "Un timbre"]
+correcta = "Un reloj"

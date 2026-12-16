@@ -57,6 +57,7 @@ def clock() -> Clock:
 
 def new_game(registry: TypeRegistry, players: int = 2, **kw) -> tuple[Game, list[str]]:
     game = Game(make_library(registry, **kw), timing=TimingConfig(), rng=Random(1), icons={"gato"})
+    game.settings.family = False  # exercise the original timed flow
     ids = [game.join(f"Jugador {i}", C[i], ICON, 0).id for i in range(players)]
     game.settings.mechanics = ["eleccion"]  # deterministic: the flow tests pick from the offered list
     return game, ids
@@ -778,8 +779,8 @@ def test_toggle_mechanic(registry: TypeRegistry, clock: Clock) -> None:
     with pytest.raises(GameError):
         game.set_settings(a, {"toggleMechanic": "nada"})
     game.start(a, clock())
-    with pytest.raises(GameError, match="antes de empezar"):
-        game.set_settings(a, {"toggleMechanic": "ruleta"})
+    game.set_settings(a, {"toggleMechanic": "ruleta"}, clock())
+    assert "ruleta" in game.settings.mechanics
 
 
 def test_old_save_with_categories_per_turn_loads(registry: TypeRegistry, clock: Clock) -> None:

@@ -1,0 +1,1871 @@
+# Categoría propia: tecnología e informática para jugar en familia.
+# Mayoría accesible; un ~10 % más técnico para sorprender.
+[categoria]
+nombre = "Tecnología"
+icono = "💻"
+color = "#22b8cf"
+descripcion = "Móviles, internet, ordenadores y trucos del día a día"
+
+[[pregunta]]
+enunciado = "¿Qué significa la «W» de Wi-Fi en el uso cotidiano?"
+opciones = ["Que es inalámbrico", "Que es de Windows", "Que es de WhatsApp", "Que es de agua"]
+correcta = "Que es inalámbrico"
+dificultad = 1
+tiempo = 8
+explicacion = "Wi-Fi conecta sin cables. El nombre no es realmente un acrónimo oficial."
+
+[[pregunta]]
+enunciado = "¿Qué app de mensajería es la más usada en España?"
+opciones = ["WhatsApp", "Telegram", "Signal", "iMessage"]
+correcta = "WhatsApp"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué icono suele indicar que el móvil tiene internet por datos?"
+opciones = ["4G, 5G o las barritas de cobertura con flechas", "Solo el reloj", "Solo el modo avión", "La linterna"]
+correcta = "4G, 5G o las barritas de cobertura con flechas"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué modo del móvil corta redes y llamadas?"
+opciones = ["Modo avión", "No molestar", "Ahorro de batería", "Modo oscuro"]
+correcta = "Modo avión"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Para qué sirve un router en casa?"
+opciones = ["Para repartir internet a los dispositivos", "Para freír patatas", "Para cargar el móvil", "Para grabar la tele"]
+correcta = "Para repartir internet a los dispositivos"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué cable se usa hoy casi para todo (cargas, discos, teclados)?"
+opciones = ["USB", "VGA", "SCART", "Paralelo"]
+correcta = "USB"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué conector pequeño usa el iPhone desde hace años (hasta el USB-C)?"
+opciones = ["Lightning", "Micro-USB", "HDMI", "RJ45"]
+correcta = "Lightning"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué sistema operativo usan la mayoría de móviles Android?"
+opciones = ["Android", "iOS", "Windows Phone", "Symbian"]
+correcta = "Android"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué sistema operativo usan los iPhone?"
+opciones = ["iOS", "Android", "Linux", "ChromeOS"]
+correcta = "iOS"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Quién fabrica los iPhone?"
+opciones = ["Apple", "Samsung", "Xiaomi", "Google"]
+correcta = "Apple"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué empresa es dueña de Android?"
+opciones = ["Google", "Apple", "Microsoft", "Amazon"]
+correcta = "Google"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué buscador domina internet en España?"
+opciones = ["Google", "Bing", "Yahoo", "DuckDuckGo"]
+correcta = "Google"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué es un «spam»?"
+opciones = ["Correo o mensaje no deseado", "Un antivirus", "Un tipo de Wi-Fi", "Una contraseña segura"]
+correcta = "Correo o mensaje no deseado"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué debes hacer si te llega un SMS diciendo que has ganado un iPhone?"
+opciones = ["Desconfiar y no pinchar enlaces", "Enviar el DNI", "Pagar gastos de envío", "Reenviarlo a toda la familia"]
+correcta = "Desconfiar y no pinchar enlaces"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es una contraseña robusta, en la práctica?"
+opciones = ["Larga, única y difícil de adivinar", "Tu fecha de nacimiento", "123456", "El nombre del perro"]
+correcta = "Larga, única y difícil de adivinar"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Para qué sirve la autenticación en dos pasos?"
+opciones = ["Añadir una segunda prueba además de la contraseña", "Duplicar el Wi-Fi", "Acelerar el móvil", "Borrar el historial"]
+correcta = "Añadir una segunda prueba además de la contraseña"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es la «nube» (cloud) en informática?"
+opciones = ["Guardar datos en servidores de internet", "Una carpeta del escritorio", "Un tipo de virus", "Solo el tiempo meteorológico"]
+correcta = "Guardar datos en servidores de internet"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué servicio de Apple guarda fotos en la nube?"
+opciones = ["iCloud", "OneDrive", "Dropbox", "Google Drive"]
+correcta = "iCloud"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué servicio de Google guarda archivos en la nube?"
+opciones = ["Google Drive", "iCloud", "Outlook", "Skype"]
+correcta = "Google Drive"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es un PDF?"
+opciones = ["Un formato de documento que se ve igual en casi todos los aparatos", "Un virus", "Un tipo de Wi-Fi", "Una app de citas"]
+correcta = "Un formato de documento que se ve igual en casi todos los aparatos"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué tecla suele usarse con C para copiar en Windows?"
+opciones = ["Ctrl", "Alt", "Shift", "Esc"]
+correcta = "Ctrl"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué combinación pega lo copiado en Windows?"
+opciones = ["Ctrl + V", "Ctrl + C", "Ctrl + X", "Ctrl + Z"]
+correcta = "Ctrl + V"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué hace Ctrl + Z en la mayoría de programas?"
+opciones = ["Deshacer", "Rehacer", "Guardar", "Imprimir"]
+correcta = "Deshacer"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué es un «emoji»?"
+opciones = ["Un dibujito en el texto", "Un antivirus", "Un cable", "Un tipo de memoria"]
+correcta = "Un dibujito en el texto"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué es un código QR?"
+opciones = ["Un cuadrado de puntos que se escanea con el móvil", "Una contraseña", "Un tipo de USB", "Un virus"]
+correcta = "Un cuadrado de puntos que se escanea con el móvil"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Para qué sirve el Bluetooth?"
+opciones = ["Conectar aparatos cercanos sin cables", "Navegar por internet satelital", "Freír", "Imprimir en papel"]
+correcta = "Conectar aparatos cercanos sin cables"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué auriculares famosos de Apple se conectan sin cable?"
+opciones = ["AirPods", "Walkman", "Discman", "Game Boy"]
+correcta = "AirPods"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es un «screenshot» o captura de pantalla?"
+opciones = ["Una foto de lo que se ve en la pantalla", "Borrar el disco", "Actualizar el sistema", "Un virus"]
+correcta = "Una foto de lo que se ve en la pantalla"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué hace el botón de «compartir» en el móvil?"
+opciones = ["Enviar algo a otra app o persona", "Apagar el móvil", "Formatear", "Activar el modo avión"]
+correcta = "Enviar algo a otra app o persona"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es actualizar una app?"
+opciones = ["Instalar una versión nueva con mejoras o correcciones", "Borrarla", "Ponerla en la nube", "Cambiarle el icono"]
+correcta = "Instalar una versión nueva con mejoras o correcciones"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué tienda de apps usa un iPhone?"
+opciones = ["App Store", "Play Store", "Amazon", "Steam"]
+correcta = "App Store"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué tienda de apps usa un Android típico?"
+opciones = ["Google Play", "App Store", "Xbox Store", "iTunes"]
+correcta = "Google Play"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es el «modo oscuro»?"
+opciones = ["Una interfaz con fondos oscuros", "Apagar el Wi-Fi", "Un virus", "Modo avión"]
+correcta = "Una interfaz con fondos oscuros"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué dispositivo suele usarse para ver películas en el salón conectado a internet?"
+opciones = ["Smart TV o un firestick/chromecast", "Solo un fax", "Una impresora", "Un módem de los 90 sin más"]
+correcta = "Smart TV o un firestick/chromecast"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué servicio de música en streaming es el más conocido?"
+opciones = ["Spotify", "Excel", "Photoshop", "Zoom"]
+correcta = "Spotify"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Para qué se usa Zoom o Meet en muchas familias?"
+opciones = ["Videollamadas", "Freír", "Imprimir", "Cargar el coche"]
+correcta = "Videollamadas"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué red social se basaba en «me gusta» y muros de amigos?"
+opciones = ["Facebook", "LinkedIn", "GitHub", "Steam"]
+correcta = "Facebook"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Cómo se llama ahora la empresa madre de Facebook e Instagram?"
+opciones = ["Meta", "Alphabet", "Apple", "ByteDance"]
+correcta = "Meta"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué red social es de vídeos cortos verticales muy popular?"
+opciones = ["TikTok", "LinkedIn", "Wikipedia", "Outlook"]
+correcta = "TikTok"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Quién es dueña de YouTube?"
+opciones = ["Google", "Apple", "Meta", "Netflix"]
+correcta = "Google"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es un «influencer»?"
+opciones = ["Alguien con muchos seguidores que recomienda productos", "Un antivirus", "Un tipo de cable", "Un error de Windows"]
+correcta = "Alguien con muchos seguidores que recomienda productos"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué símbolo empieza casi todas las direcciones web?"
+opciones = ["https:// o www", "@", "#", "Ctrl"]
+correcta = "https:// o www"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué indica el candado junto a la dirección web?"
+opciones = ["Que la conexión va cifrada (HTTPS)", "Que la web es gratis", "Que no hay Wi-Fi", "Que es un virus seguro"]
+correcta = "Que la conexión va cifrada (HTTPS)"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un «navegador»?"
+opciones = ["El programa para ver páginas web", "El router", "El antivirus", "La impresora"]
+correcta = "El programa para ver páginas web"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué navegador hace Google?"
+opciones = ["Chrome", "Safari", "Internet Explorer", "Firefox"]
+correcta = "Chrome"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué navegador trae de serie el iPhone?"
+opciones = ["Safari", "Chrome", "Edge", "Opera"]
+correcta = "Safari"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué navegador es el actual de Microsoft?"
+opciones = ["Edge", "Internet Explorer", "Safari", "Opera"]
+correcta = "Edge"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué navegador antiguo de Microsoft ya no se recomienda?"
+opciones = ["Internet Explorer", "Chrome", "Safari", "Firefox"]
+correcta = "Internet Explorer"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es «descargar» un archivo?"
+opciones = ["Copiarlo de internet a tu aparato", "Borrarlo", "Imprimirlo", "Enviarlo por fax"]
+correcta = "Copiarlo de internet a tu aparato"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es «subir» una foto a la nube?"
+opciones = ["Enviarla a un servidor de internet", "Imprimirla", "Borrarla del móvil", "Hacer zoom"]
+correcta = "Enviarla a un servidor de internet"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué unidad mide más o menos el tamaño de un archivo de foto?"
+opciones = ["Megabytes (MB)", "Kilómetros", "Litros", "Vatios"]
+correcta = "Megabytes (MB)"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es más grande: 1 GB o 1 MB?"
+opciones = ["1 GB", "1 MB", "Son iguales", "Depende del color"]
+correcta = "1 GB"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Cuántos megabytes hay, aprox., en un gigabyte?"
+opciones = ["1024", "100", "10", "1 millón"]
+correcta = "1024"
+dificultad = 2
+tiempo = 12
+explicacion = "En informática suele ser 1024; en marketing a veces 1000."
+
+[[pregunta]]
+enunciado = "¿Qué es la «batería» del móvil?"
+opciones = ["La pila recargable que lo alimenta", "El Wi-Fi", "La cámara", "El altavoz"]
+correcta = "La pila recargable que lo alimenta"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué suele gastar más batería?"
+opciones = ["Pantalla muy brillante y GPS/datos", "Tener el móvil en silencio", "Poner el reloj en 24 h", "Quitar el wallpaper"]
+correcta = "Pantalla muy brillante y GPS/datos"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Para qué sirve el GPS del móvil?"
+opciones = ["Saber dónde estás y navegar", "Hacer fotos", "Cargar más rápido", "Limpiar virus"]
+correcta = "Saber dónde estás y navegar"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué app de mapas es de Google?"
+opciones = ["Google Maps", "WhatsApp", "Excel", "Spotify"]
+correcta = "Google Maps"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué es un «pendrive» o memoria USB?"
+opciones = ["Un lápiz de memoria que se enchufa al ordenador", "Un ratón", "Un monitor", "Un router"]
+correcta = "Un lápiz de memoria que se enchufa al ordenador"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es formatear un disco, en lenguaje llano?"
+opciones = ["Borrar todo y dejarlo listo para empezar de cero", "Hacer una foto", "Actualizar WhatsApp", "Cambiar el fondo de pantalla"]
+correcta = "Borrar todo y dejarlo listo para empezar de cero"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un «backup» o copia de seguridad?"
+opciones = ["Una copia de tus datos por si pasa algo", "Un virus", "Un cable HDMI", "Un filtro de Instagram"]
+correcta = "Una copia de tus datos por si pasa algo"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué extensión suele tener un documento de Word?"
+opciones = [".docx o .doc", ".mp3", ".jpg", ".exe"]
+correcta = ".docx o .doc"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué extensión suele tener una foto?"
+opciones = [".jpg o .png", ".exe", ".docx", ".mp3"]
+correcta = ".jpg o .png"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué extensión suele tener una canción comprimida?"
+opciones = [".mp3", ".exe", ".docx", ".html"]
+correcta = ".mp3"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué programa de Microsoft sirve para hojas de cálculo?"
+opciones = ["Excel", "Word", "PowerPoint", "Outlook"]
+correcta = "Excel"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué programa de Microsoft sirve para escribir textos?"
+opciones = ["Word", "Excel", "Teams", "Paint"]
+correcta = "Word"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué programa sirve para presentaciones con diapositivas?"
+opciones = ["PowerPoint", "Excel", "Notepad", "Calc"]
+correcta = "PowerPoint"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es el «escritorio» del ordenador?"
+opciones = ["La pantalla principal con iconos", "La silla", "El teclado", "La impresora"]
+correcta = "La pantalla principal con iconos"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es un «archivo adjunto» en un correo?"
+opciones = ["Un fichero que va con el mensaje", "La firma digital", "El asunto", "El spam"]
+correcta = "Un fichero que va con el mensaje"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué símbolo introduce una dirección de correo?"
+opciones = ["@", "#", "$", "&"]
+correcta = "@"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué es «CC» en un correo?"
+opciones = ["Copia a otros destinatarios", "Correo cifrado", "Cancelar correo", "Código secreto"]
+correcta = "Copia a otros destinatarios"
+dificultad = 2
+tiempo = 12
+explicacion = "Carbon Copy: los demás ven quién recibe copia."
+
+[[pregunta]]
+enunciado = "¿Qué es «instalar» un programa?"
+opciones = ["Ponerlo en el aparato para poder usarlo", "Borrarlo", "Imprimirlo", "Enviarlo por correo"]
+correcta = "Ponerlo en el aparato para poder usarlo"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es la «papelera» de Windows?"
+opciones = ["Donde van los archivos borrados, por si acaso", "El antivirus", "El menú Inicio", "La nube"]
+correcta = "Donde van los archivos borrados, por si acaso"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué tecla abre el menú Inicio en muchos teclados Windows?"
+opciones = ["La tecla con el logo de Windows", "Esc", "F1", "Tab"]
+correcta = "La tecla con el logo de Windows"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es un «touchpad» o panel táctil?"
+opciones = ["La superficie del portátil para mover el cursor", "Un USB", "Un altavoz", "Una webcam"]
+correcta = "La superficie del portátil para mover el cursor"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es una webcam?"
+opciones = ["Una cámara para videollamadas", "Un micrófono", "Un router", "Un disco duro"]
+correcta = "Una cámara para videollamadas"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué puerto usa muchos monitores y TVs para imagen y sonido?"
+opciones = ["HDMI", "USB-A", "RJ11", "PS/2"]
+correcta = "HDMI"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es un «pixel»?"
+opciones = ["El puntito mínimo de una imagen digital", "Un virus", "Un cable", "Una app"]
+correcta = "El puntito mínimo de una imagen digital"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué significa que una foto sea de «alta resolución»?"
+opciones = ["Que tiene muchos píxeles y se ve más nítida", "Que pesa menos siempre", "Que es en blanco y negro", "Que no se puede imprimir"]
+correcta = "Que tiene muchos píxeles y se ve más nítida"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es el «brillo» de la pantalla?"
+opciones = ["Lo clara u oscura que se ve", "El volumen", "El Wi-Fi", "La batería"]
+correcta = "Lo clara u oscura que se ve"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué es un «hashtag»?"
+opciones = ["Una etiqueta con # para agrupar temas", "Una contraseña", "Un virus", "Un cable"]
+correcta = "Una etiqueta con # para agrupar temas"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es un «meme»?"
+opciones = ["Una imagen o chiste que se comparte mucho", "Un antivirus", "Un tipo de memoria RAM", "Un puerto USB"]
+correcta = "Una imagen o chiste que se comparte mucho"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué empresa fundaron Bill Gates y Paul Allen?"
+opciones = ["Microsoft", "Apple", "Google", "Amazon"]
+correcta = "Microsoft"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Quiénes fundaron Apple?"
+opciones = ["Steve Jobs y Steve Wozniak", "Bill Gates y Paul Allen", "Mark Zuckerberg", "Larry Page y Sergey Brin"]
+correcta = "Steve Jobs y Steve Wozniak"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quiénes fundaron Google?"
+opciones = ["Larry Page y Sergey Brin", "Jobs y Wozniak", "Gates y Allen", "Jeff Bezos"]
+correcta = "Larry Page y Sergey Brin"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién fundó Amazon?"
+opciones = ["Jeff Bezos", "Elon Musk", "Mark Zuckerberg", "Tim Cook"]
+correcta = "Jeff Bezos"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Quién fundó Facebook?"
+opciones = ["Mark Zuckerberg", "Elon Musk", "Jack Dorsey", "Bill Gates"]
+correcta = "Mark Zuckerberg"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Quién compra Twitter y lo renombra a X?"
+opciones = ["Elon Musk", "Mark Zuckerberg", "Tim Cook", "Sundar Pichai"]
+correcta = "Elon Musk"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué empresa de Elon Musk fabrica coches eléctricos?"
+opciones = ["Tesla", "Ford", "Seat", "Ferrari"]
+correcta = "Tesla"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es la «IA» de la que tanto se habla?"
+opciones = ["Inteligencia artificial", "Internet antiguo", "Impresora automática", "Instalación anual"]
+correcta = "Inteligencia artificial"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué chatbot popularizó OpenAI?"
+opciones = ["ChatGPT", "Excel", "Notepad", "Paint"]
+correcta = "ChatGPT"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Conviene usar la misma contraseña en todos los sitios."
+opciones = ["Verdadero", "Falso"]
+correcta = "Falso"
+barajar = false
+dificultad = 1
+tiempo = 5
+explicacion = "Si te roban una, te roban todas."
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? El Wi-Fi de casa puede tener contraseña."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Borrar un WhatsApp en tu móvil lo borra siempre del móvil del otro."
+opciones = ["Verdadero", "Falso"]
+correcta = "Falso"
+barajar = false
+dificultad = 2
+tiempo = 10
+explicacion = "«Eliminar para mí» no lo quita del otro; «para todos» tiene límites de tiempo."
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Un correo del banco pidiendo tu clave por enlace suele ser una estafa."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es el «disco duro» o SSD del ordenador?"
+opciones = ["Donde se guardan programas y archivos", "La pantalla", "El ratón", "El altavoz"]
+correcta = "Donde se guardan programas y archivos"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué ventaja principal tiene un SSD frente a un disco duro antiguo?"
+opciones = ["Es más rápido y resistente a golpes", "Hace más ruido", "Pesa mucho más", "Solo sirve para juegos"]
+correcta = "Es más rápido y resistente a golpes"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es la RAM?"
+opciones = ["Memoria de trabajo temporal mientras usas programas", "La batería", "La pantalla", "El Wi-Fi"]
+correcta = "Memoria de trabajo temporal mientras usas programas"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es el procesador o CPU?"
+opciones = ["El «cerebro» que ejecuta las instrucciones", "La caja", "El teclado", "El ratón"]
+correcta = "El «cerebro» que ejecuta las instrucciones"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué marcas de procesadores para PC son las más conocidas?"
+opciones = ["Intel y AMD", "Nike y Adidas", "Nestlé y Danone", "Ikea y Leroy"]
+correcta = "Intel y AMD"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es la GPU o tarjeta gráfica?"
+opciones = ["El chip que dibuja juegos e imágenes", "El micrófono", "El router", "La impresora"]
+correcta = "El chip que dibuja juegos e imágenes"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué empresa es famosa por tarjetas gráficas GeForce?"
+opciones = ["NVIDIA", "AMD", "Apple", "Nokia"]
+correcta = "NVIDIA"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un «bit»?"
+opciones = ["La unidad mínima de información (0 o 1)", "Un virus", "Un cable", "Una app"]
+correcta = "La unidad mínima de información (0 o 1)"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "Si un megabit son 1000 kilobits en marketing, ¿cuántos bits hay en un kilobit?"
+opciones = ["1000", "8", "1024", "256"]
+correcta = "1000"
+dificultad = 3
+tiempo = 12
+explicacion = "Kilo = mil en el sistema decimal de redes; en memoria a veces se usa 1024."
+
+[[pregunta]]
+enunciado = "¿Qué sistema de numeración usan los ordenadores por dentro?"
+opciones = ["Binario (0 y 1)", "Decimal", "Romano", "Hexagesimal de reloj"]
+correcta = "Binario (0 y 1)"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es un «sistema operativo»?"
+opciones = ["El software base que gestiona el aparato", "El cable de carga", "La funda del móvil", "El cargador"]
+correcta = "El software base que gestiona el aparato"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué sistema operativo domina los PC de casa y oficina?"
+opciones = ["Windows", "iOS", "Android Wear", "FreeBSD"]
+correcta = "Windows"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué sistema operativo de código abierto es famoso en servidores?"
+opciones = ["Linux", "Windows Phone", "iOS", "watchOS"]
+correcta = "Linux"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué sistema usan muchos Mac?"
+opciones = ["macOS", "Windows Phone", "Symbian", "BlackBerry OS"]
+correcta = "macOS"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es un «driver» o controlador?"
+opciones = ["Software que hace hablar al sistema con un aparato", "Un conductor de Uber", "Un virus", "Una carpeta"]
+correcta = "Software que hace hablar al sistema con un aparato"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es la «placa base» o motherboard?"
+opciones = ["La placa donde se conectan CPU, RAM y tarjetas", "El monitor", "El ratón", "La torre vacía"]
+correcta = "La placa donde se conectan CPU, RAM y tarjetas"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué ventilador evita que el PC se caliente demasiado?"
+opciones = ["El ventilador del PC", "El del router", "El del microondas", "El del coche"]
+correcta = "El ventilador del PC"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es un «servidor»?"
+opciones = ["Un ordenador que ofrece datos o servicios a otros", "Solo un camarero", "Un ratón", "Un emoji"]
+correcta = "Un ordenador que ofrece datos o servicios a otros"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un «cliente» en una red?"
+opciones = ["El aparato o programa que pide algo al servidor", "Solo un comprador de tienda", "El cable", "El antivirus"]
+correcta = "El aparato o programa que pide algo al servidor"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué dispositivo convierte la señal de fibra/ADSL para tu red?"
+opciones = ["El router o el ONT + router", "La impresora", "El ratón", "La webcam"]
+correcta = "El router o el ONT + router"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es la fibra óptica en casa?"
+opciones = ["Internet por un cable de vidrio/plástico que lleva luz", "Una bombilla", "Un Wi-Fi satelital", "Una radio"]
+correcta = "Internet por un cable de vidrio/plástico que lleva luz"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es más rápido en condiciones normales: fibra o ADSL antiguo?"
+opciones = ["Fibra", "ADSL", "Son iguales", "El fax"]
+correcta = "Fibra"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué unidad mide la velocidad de internet en casa?"
+opciones = ["Mbps (megabits por segundo)", "Kilómetros", "Litros", "Decibelios"]
+correcta = "Mbps (megabits por segundo)"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Por qué un archivo de 100 MB no baja en un segundo a «100 megas»?"
+opciones = ["Porque los megas del contrato suelen ser megabits, no megabytes", "Porque el Wi-Fi odia los martes", "Porque PDF pesa menos", "Porque Chrome no deja"]
+correcta = "Porque los megas del contrato suelen ser megabits, no megabytes"
+dificultad = 3
+tiempo = 15
+explicacion = "Hay 8 bits en un byte: 100 Mbps ≈ 12,5 MB/s teóricos."
+
+[[pregunta]]
+enunciado = "¿Qué es un «firewall» o cortafuegos?"
+opciones = ["Un filtro que controla qué entra y sale de la red", "Un ventilador", "Un antivirus de papel", "Un cable HDMI"]
+correcta = "Un filtro que controla qué entra y sale de la red"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un antivirus?"
+opciones = ["Un programa que busca y bloquea malware", "Un ventilador", "Un tipo de USB", "Una red social"]
+correcta = "Un programa que busca y bloquea malware"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es un «phishing»?"
+opciones = ["Engañarte para robarte claves o datos", "Pescar con caña", "Un juego", "Un tipo de Wi-Fi"]
+correcta = "Engañarte para robarte claves o datos"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es un «ransomware»?"
+opciones = ["Un malware que cifra tus archivos y pide un rescate", "Un antivirus gratis", "Un tipo de RAM", "Una app de mapas"]
+correcta = "Un malware que cifra tus archivos y pide un rescate"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué conviene hacer antes de tirar un PC viejo?"
+opciones = ["Borrar/disco seguro o destruir datos", "Dejar la contraseña en un post-it", "Venderlo con todo abierto", "Nada"]
+correcta = "Borrar/disco seguro o destruir datos"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué red militar/universitaria se considera el origen de internet?"
+opciones = ["ARPANET", "Facebook", "MySpace", "Napster"]
+correcta = "ARPANET"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Quién se considera inventor de la World Wide Web?"
+opciones = ["Tim Berners-Lee", "Bill Gates", "Steve Jobs", "Mark Zuckerberg"]
+correcta = "Tim Berners-Lee"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿En qué laboratorio nació la Web?"
+opciones = ["CERN", "NASA", "Microsoft", "Apple"]
+correcta = "CERN"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué significa www en las direcciones?"
+opciones = ["World Wide Web", "Windows Web World", "Wireless Wide Wi-Fi", "Wonderful Web Window"]
+correcta = "World Wide Web"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es un «dominio» .es o .com?"
+opciones = ["El nombre de una web en internet", "Un virus", "Un cable", "Una carpeta local"]
+correcta = "El nombre de una web en internet"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué sistema traduce nombres como google.com a números IP?"
+opciones = ["DNS", "GPS", "PDF", "USB"]
+correcta = "DNS"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es una dirección IP, en lenguaje sencillo?"
+opciones = ["El «número de calle» de un aparato en la red", "La contraseña del Wi-Fi", "El nombre del usuario", "El IMEI"]
+correcta = "El «número de calle» de un aparato en la red"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué protocolo seguro usan casi todas las webs de bancos?"
+opciones = ["HTTPS", "FTP", "Telnet", "Gopher"]
+correcta = "HTTPS"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es un «cookie» en el navegador?"
+opciones = ["Un pequeño dato que guarda la web en tu aparato", "Una galleta", "Un virus obligatorio", "Un cable"]
+correcta = "Un pequeño dato que guarda la web en tu aparato"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué ley europea regula muchos avisos de cookies?"
+opciones = ["RGPD", "La ley del silencio", "Solo el código de circulación", "La ley de prensa de 1966"]
+correcta = "RGPD"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es Wikipedia?"
+opciones = ["Una enciclopedia colaborativa online", "Una tienda", "Un antivirus", "Una consola"]
+correcta = "Una enciclopedia colaborativa online"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es un «blog»?"
+opciones = ["Una web de artículos ordenados por fecha", "Un router", "Un virus", "Un tipo de RAM"]
+correcta = "Una web de artículos ordenados por fecha"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué servicio de correo de Google es el más conocido?"
+opciones = ["Gmail", "Outlook", "Yahoo Mail", "Proton Mail"]
+correcta = "Gmail"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué correo usa mucha gente con @outlook o @hotmail?"
+opciones = ["Microsoft", "Apple", "Amazon", "Nintendo"]
+correcta = "Microsoft"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es «streaming»?"
+opciones = ["Ver o oír contenido sin descargarlo entero antes", "Imprimir", "Formatear", "Escanear"]
+correcta = "Ver o oír contenido sin descargarlo entero antes"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué empresa de búsqueda es de Microsoft?"
+opciones = ["Bing", "Google", "DuckDuckGo", "Baidu"]
+correcta = "Bing"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué asistente de voz tiene Amazon en el Echo?"
+opciones = ["Alexa", "Siri", "Google Assistant", "Cortana"]
+correcta = "Alexa"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el asistente de voz de Apple?"
+opciones = ["Siri", "Alexa", "Cortana", "Bixby"]
+correcta = "Siri"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué asistente de voz es de Google?"
+opciones = ["Google Assistant", "Siri", "Alexa", "Clippy"]
+correcta = "Google Assistant"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué era Clippy?"
+opciones = ["El clipsito ayudante de Office antiguo", "Un antivirus", "Un iPhone", "Un router"]
+correcta = "El clipsito ayudante de Office antiguo"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué red social de mensajes cortos se llamaba Twitter?"
+opciones = ["X (antes Twitter)", "Instagram", "LinkedIn", "Pinterest"]
+correcta = "X (antes Twitter)"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué red usan muchos profesionales para el currículum?"
+opciones = ["LinkedIn", "TikTok", "Twitch", "Reddit"]
+correcta = "LinkedIn"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué plataforma es famosa por streams de videojuegos?"
+opciones = ["Twitch", "Excel", "Outlook", "Word"]
+correcta = "Twitch"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es un «podcast»?"
+opciones = ["Un programa de audio que se descarga o se oye online", "Un virus", "Un cable", "Una impresora"]
+correcta = "Un programa de audio que se descarga o se oye online"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué móvil «inteligente» de Apple de 2007 cambió el mercado?"
+opciones = ["El primer iPhone", "El Nokia 3310", "El BlackBerry 9900", "El Motorola StarTAC"]
+correcta = "El primer iPhone"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿En qué década se popularizaron los smartphones con pantalla táctil?"
+opciones = ["Los 2000", "Los 70", "Los 50", "Los 1800"]
+correcta = "Los 2000"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué empresa finlandesa dominó los móviles antes del iPhone?"
+opciones = ["Nokia", "Apple", "Xiaomi", "Huawei"]
+correcta = "Nokia"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué teclado físico tenían muchos BlackBerry?"
+opciones = ["QWERTY completo en miniatura", "Solo táctil", "Solo números", "Braille"]
+correcta = "QWERTY completo en miniatura"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es el «jailbreak» en el mundo Apple, en pocas palabras?"
+opciones = ["Modificar el iPhone para saltarse restricciones", "Actualizar iOS", "Comprar AirPods", "Hacer backup"]
+correcta = "Modificar el iPhone para saltarse restricciones"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es «rootear» un Android, en pocas palabras?"
+opciones = ["Obtener permisos de administrador", "Borrar WhatsApp", "Cambiar de chip", "Poner modo avión"]
+correcta = "Obtener permisos de administrador"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un «algoritmo», en lenguaje llano?"
+opciones = ["Una serie de pasos para resolver un problema", "Un virus", "Un cable", "Una foto"]
+correcta = "Una serie de pasos para resolver un problema"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué lenguaje se usa para maquetar páginas web básicas?"
+opciones = ["HTML", "Excel", "Photoshop", "WhatsApp"]
+correcta = "HTML"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué lenguaje da estilo (colores, fuentes) a las webs?"
+opciones = ["CSS", "HTML", "PDF", "MP3"]
+correcta = "CSS"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué lenguaje hace muchas webs interactivas en el navegador?"
+opciones = ["JavaScript", "Excel", "Python", "SQL en la pantalla"]
+correcta = "JavaScript"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué lenguaje es muy popular para datos, IA y scripts?"
+opciones = ["Python", "COBOL", "Fortran", "Whitespace"]
+correcta = "Python"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es GitHub?"
+opciones = ["Una web para guardar y compartir código", "Una red de citas", "Un antivirus", "Una consola"]
+correcta = "Una web para guardar y compartir código"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué empresa compró GitHub?"
+opciones = ["Microsoft", "Apple", "Meta", "Nintendo"]
+correcta = "Microsoft"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un «open source» o código abierto?"
+opciones = ["Software cuyo código se puede ver y mejorar", "Software secreto militar", "Solo hardware", "Solo virus"]
+correcta = "Software cuyo código se puede ver y mejorar"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué sistema de edición de fotos es el clásico profesional de Adobe?"
+opciones = ["Photoshop", "Excel", "Notepad", "Solitario"]
+correcta = "Photoshop"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué programa gratis de GIMP rivaliza un poco con Photoshop?"
+opciones = ["GIMP", "Word", "Teams", "Skype"]
+correcta = "GIMP"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un «pixel art»?"
+opciones = ["Dibujos hechos a propósito con pocos píxeles visibles", "Una foto RAW", "Un virus", "Un router"]
+correcta = "Dibujos hechos a propósito con pocos píxeles visibles"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué juego venía con Windows y era de cartas?"
+opciones = ["El solitario", "Fortnite", "Minecraft", "GTA"]
+correcta = "El solitario"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué juego de minas venía con Windows?"
+opciones = ["Buscaminas", "Ajedrez online", "Pokémon", "Among Us"]
+correcta = "Buscaminas"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué atajo guarda el documento en muchos programas?"
+opciones = ["Ctrl + S", "Ctrl + V", "Alt + F4", "Ctrl + Z"]
+correcta = "Ctrl + S"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué atajo cierra la ventana en Windows?"
+opciones = ["Alt + F4", "Ctrl + S", "Ctrl + C", "Windows + L"]
+correcta = "Alt + F4"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué atajo bloquea el PC en Windows?"
+opciones = ["Windows + L", "Ctrl + V", "Alt + Tab", "F1"]
+correcta = "Windows + L"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué hace Alt + Tab en Windows?"
+opciones = ["Cambia entre ventanas abiertas", "Apaga el PC", "Abre Excel", "Formatea"]
+correcta = "Cambia entre ventanas abiertas"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es la «bandeja del sistema» junto al reloj?"
+opciones = ["Iconos de volumen, red, antivirus…", "La papelera", "El menú Inicio", "La BIOS"]
+correcta = "Iconos de volumen, red, antivirus…"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es la BIOS/UEFI, en pocas palabras?"
+opciones = ["El software mínimo que arranca el PC antes del Windows", "El antivirus", "El Wi-Fi", "La impresora"]
+correcta = "El software mínimo que arranca el PC antes del Windows"
+dificultad = 3
+tiempo = 15
+
+[[pregunta]]
+enunciado = "¿Qué código HTTP significa que la página no existe?"
+opciones = ["404", "200", "301", "500"]
+correcta = "404"
+dificultad = 3
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué código HTTP significa «OK»?"
+opciones = ["200", "404", "403", "302"]
+correcta = "200"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué puerto usa por defecto el HTTP clásico?"
+opciones = ["80", "21", "25", "3389"]
+correcta = "80"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué puerto usa por defecto el HTTPS?"
+opciones = ["443", "80", "22", "53"]
+correcta = "443"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué comando de Windows muestra la configuración IP?"
+opciones = ["ipconfig", "format", "dir", "cls"]
+correcta = "ipconfig"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué comando comprueba si un servidor responde (eco)?"
+opciones = ["ping", "copy", "move", "ren"]
+correcta = "ping"
+dificultad = 3
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué dirección IP de bucle local es la clásica?"
+opciones = ["127.0.0.1", "192.168.0.0", "8.8.8.8", "255.255.255.255"]
+correcta = "127.0.0.1"
+dificultad = 3
+tiempo = 12
+explicacion = "Es «localhost»: tu propio aparato."
+
+[[pregunta]]
+enunciado = "¿Qué DNS públicos famosos son 8.8.8.8?"
+opciones = ["Los de Google", "Los de Apple", "Los de Netflix", "Los de Amazon"]
+correcta = "Los de Google"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Cuántos bytes tiene un kilobyte «de verdad» en muchos contextos informáticos?"
+opciones = ["1024", "1000", "8", "256"]
+correcta = "1024"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué significa CPU?"
+opciones = ["Central Processing Unit", "Computer Personal USB", "Cable Power Unit", "Cyber Private User"]
+correcta = "Central Processing Unit"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué significa RAM?"
+opciones = ["Random Access Memory", "Read Always Mail", "Remote Apple Module", "Rapid Android Mode"]
+correcta = "Random Access Memory"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué significa URL?"
+opciones = ["Uniform Resource Locator", "Ultra Rapid Link", "User Remote Login", "United Router Line"]
+correcta = "Uniform Resource Locator"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué significa PDF?"
+opciones = ["Portable Document Format", "Personal Data File", "Print Disk Folder", "Public Download Form"]
+correcta = "Portable Document Format"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué base numérica es la hexadecimal?"
+opciones = ["16", "10", "2", "8"]
+correcta = "16"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué color en web se escribe a menudo como #FF0000?"
+opciones = ["Rojo", "Verde", "Azul", "Negro"]
+correcta = "Rojo"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un «array» o lista en programación?"
+opciones = ["Una colección ordenada de elementos", "Un cable", "Un virus", "Una foto"]
+correcta = "Una colección ordenada de elementos"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un bucle «for»?"
+opciones = ["Repetir instrucciones un número de veces", "Apagar el PC", "Enviar un email", "Formatear"]
+correcta = "Repetir instrucciones un número de veces"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es la «latencia» en redes?"
+opciones = ["El retraso de la señal", "La velocidad de descarga", "El tamaño del disco", "El brillo"]
+correcta = "El retraso de la señal"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué tecnología móvil vino después del 4G de forma masiva?"
+opciones = ["5G", "2G", "GPRS", "RTB"]
+correcta = "5G"
+dificultad = 2
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es un «SSID»?"
+opciones = ["El nombre de una red Wi-Fi", "Una contraseña de banco", "Un tipo de CPU", "Un emoji"]
+correcta = "El nombre de una red Wi-Fi"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué gafas de realidad virtual vende Meta?"
+opciones = ["Meta Quest", "Game Boy", "AirPods", "Kindle"]
+correcta = "Meta Quest"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué lector de libros electrónicos popularizó Amazon?"
+opciones = ["Kindle", "iPad", "Switch", "Surface"]
+correcta = "Kindle"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué consola híbrida de Nintendo se usa en casa y fuera?"
+opciones = ["Nintendo Switch", "PlayStation 5", "Xbox Series X", "Dreamcast"]
+correcta = "Nintendo Switch"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué reloj inteligente hace Apple?"
+opciones = ["Apple Watch", "Game Watch", "Walkman", "Discman"]
+correcta = "Apple Watch"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es un «wearable»?"
+opciones = ["Tecnología que se lleva puesta", "Un virus", "Un cable", "Una web"]
+correcta = "Tecnología que se lleva puesta"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué aspirador robot es una marca muy conocida?"
+opciones = ["Roomba", "iPhone", "Kindle", "AirPods"]
+correcta = "Roomba"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué enchufe «inteligente» permite encender luces con el móvil?"
+opciones = ["Un enchufe inteligente", "Un fax", "Un módem 56k", "Un CD-ROM"]
+correcta = "Un enchufe inteligente"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué protocolo casero usan muchas bombillas inteligentes (además de Wi-Fi)?"
+opciones = ["Zigbee o Bluetooth", "SMTP", "FTP", "Gopher"]
+correcta = "Zigbee o Bluetooth"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es el «Internet de las cosas» (IoT)?"
+opciones = ["Aparatos cotidianos conectados a internet", "Solo ordenadores de mesa", "Solo móviles", "Solo consolas"]
+correcta = "Aparatos cotidianos conectados a internet"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué sistema de pago móvil usa mucho Android?"
+opciones = ["Google Pay", "iTunes", "Clippy Pay", "MSN Pay"]
+correcta = "Google Pay"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es un «datáfono» o TPV?"
+opciones = ["La máquina para pagar con tarjeta", "Un router", "Un disco duro", "Un emoji"]
+correcta = "La máquina para pagar con tarjeta"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué chip de la tarjeta permite pagar sin contactar?"
+opciones = ["NFC", "VGA", "SCSI", "PS/2"]
+correcta = "NFC"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un «captcha»?"
+opciones = ["La prueba para demostrar que no eres un robot", "Un antivirus", "Un cable", "Una red social"]
+correcta = "La prueba para demostrar que no eres un robot"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es el «modo incógnito» del navegador?"
+opciones = ["No guarda historial local de esa sesión", "Te hace invisible en internet del todo", "Borra tu DNI del banco", "Acelera el Wi-Fi al doble"]
+correcta = "No guarda historial local de esa sesión"
+dificultad = 2
+tiempo = 12
+explicacion = "Tu operador y las webs pueden seguir sabiendo que estás ahí."
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? El modo incógnito te hace anónimo para tu proveedor de internet."
+opciones = ["Verdadero", "Falso"]
+correcta = "Falso"
+barajar = false
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es un «VPN»?"
+opciones = ["Una red privada virtual que cifra tu conexión", "Un virus", "Un tipo de pantalla", "Una impresora"]
+correcta = "Una red privada virtual que cifra tu conexión"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué empresa española de telecomunicaciones es histórica?"
+opciones = ["Telefónica", "Netflix", "Nintendo", "Tesla"]
+correcta = "Telefónica"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué operador nació como Amena y luego fue Orange?"
+opciones = ["Orange", "Vodafone", "Yoigo", "Pepephone"]
+correcta = "Orange"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es la «banda ancha»?"
+opciones = ["Internet de alta velocidad", "Una orquesta", "Un tipo de teclado", "Un emoji"]
+correcta = "Internet de alta velocidad"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año presentó Apple el primer iPhone?"
+min = 1995
+max = 2015
+paso = 1
+respuesta = 2007
+tolerancia = 0
+inicio = 2005
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año nació el buscador de Page y Brin en Stanford?"
+min = 1985
+max = 2010
+paso = 1
+respuesta = 1998
+tolerancia = 0
+inicio = 2000
+dificultad = 2
+tiempo = 20
+explicacion = "Google se fundó en 1998."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se fundó Facebook?"
+min = 1995
+max = 2015
+paso = 1
+respuesta = 2004
+tolerancia = 0
+inicio = 2008
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año salió WhatsApp (aprox.)?"
+min = 2000
+max = 2018
+paso = 1
+respuesta = 2009
+tolerancia = 1
+inicio = 2012
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos bits tiene, de forma típica, una dirección IPv6?"
+min = 32
+max = 256
+paso = 8
+respuesta = 128
+tolerancia = 0
+inicio = 64
+dificultad = 3
+tiempo = 20
+explicacion = "IPv4 usa 32 bits; IPv6, 128."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos megabytes caben, aprox., en 1 GB (potencia de 2)?"
+min = 100
+max = 2000
+paso = 8
+respuesta = 1024
+tolerancia = 24
+inicio = 500
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Qué puerto numérico usa HTTPS por defecto?"
+min = 1
+max = 1000
+paso = 1
+respuesta = 443
+tolerancia = 0
+dificultad = 3
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Qué código de error web es el de «no encontrado»?"
+min = 100
+max = 600
+paso = 1
+respuesta = 404
+tolerancia = 0
+dificultad = 2
+tiempo = 15
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año nació la World Wide Web en el CERN (propuesta inicial ~1989; ¿año del primer sitio)?"
+min = 1980
+max = 2000
+paso = 1
+respuesta = 1991
+tolerancia = 1
+inicio = 1988
+dificultad = 3
+tiempo = 25
+explicacion = "Berners-Lee propuso el proyecto en 1989; el primer sitio web entró en servicio en 1991."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos bits tiene, típicamente, una dirección IPv4?"
+min = 8
+max = 128
+paso = 8
+respuesta = 32
+tolerancia = 0
+dificultad = 3
+tiempo = 20
+explicacion = "IPv6 usa 128 bits."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año Microsoft lanzó Windows 10?"
+min = 2005
+max = 2022
+paso = 1
+respuesta = 2015
+tolerancia = 0
+inicio = 2012
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se popularizó ChatGPT de forma masiva?"
+min = 2015
+max = 2026
+paso = 1
+respuesta = 2022
+tolerancia = 0
+inicio = 2020
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué años, más o menos, Nokia dominó el mercado mundial de móviles?"
+min = 1990
+max = 2015
+respuesta = [1998, 2007]
+criterio = "coincidir"
+margen = 2
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué años se popularizó el ADSL en muchos hogares españoles?"
+min = 1990
+max = 2020
+respuesta = [1999, 2012]
+criterio = "solapar"
+solape_min = 50
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+enunciado = "¿Qué tecla borra el carácter a la izquierda del cursor?"
+opciones = ["Retroceso", "Intro", "Shift", "Ctrl"]
+correcta = "Retroceso"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué tecla salta de línea o acepta en muchos formularios?"
+opciones = ["Intro", "Esc", "Tab", "Alt"]
+correcta = "Intro"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué tecla suele cancelar un cuadro de diálogo?"
+opciones = ["Esc", "Intro", "Espacio", "F5"]
+correcta = "Esc"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es un «portátil»?"
+opciones = ["Un ordenador que se puede llevar", "Solo un servidor", "Solo un router", "Una impresora"]
+correcta = "Un ordenador que se puede llevar"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué es una «tablet»?"
+opciones = ["Una pantalla táctil sin teclado físico obligatorio", "Un ratón", "Un disco duro externo", "Un módem"]
+correcta = "Una pantalla táctil sin teclado físico obligatorio"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué tablet popularizó Apple?"
+opciones = ["iPad", "Kindle", "Game Boy", "Walkman"]
+correcta = "iPad"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué es el «Bluetooth» respecto al Wi-Fi?"
+opciones = ["Suele ser para distancias cortas entre aparatos", "Siempre más rápido que la fibra", "Solo para internet satelital", "Solo para TVs CRT"]
+correcta = "Suele ser para distancias cortas entre aparatos"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué símbolo de carpeta suele abrir el explorador de archivos?"
+opciones = ["Un icono de carpeta amarilla", "Un cohete", "Un pez", "Un candado rojo"]
+correcta = "Un icono de carpeta amarilla"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es «arrastrar y soltar»?"
+opciones = ["Mover algo con el ratón manteniendo pulsado", "Gritar al PC", "Formatear", "Actualizar Windows"]
+correcta = "Mover algo con el ratón manteniendo pulsado"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es un doble clic?"
+opciones = ["Pulsar dos veces rápido el botón del ratón", "Apagar y encender", "Dos cables USB", "Dos Wi-Fi"]
+correcta = "Pulsar dos veces rápido el botón del ratón"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué botón del ratón suele abrir el menú contextual?"
+opciones = ["El derecho", "El izquierdo", "La rueda", "Ninguno"]
+correcta = "El derecho"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es la «rueda» del ratón?"
+opciones = ["Para hacer scroll o zoom", "Para apagar", "Para el Wi-Fi", "Para el volumen del router"]
+correcta = "Para hacer scroll o zoom"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es un «monitor»?"
+opciones = ["La pantalla del ordenador", "El teclado", "El ratón", "La torre"]
+correcta = "La pantalla del ordenador"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué medida en pulgadas se usa para pantallas?"
+opciones = ["La diagonal", "Solo el peso", "Solo el color", "Solo el volumen"]
+correcta = "La diagonal"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es Full HD, en resolución aproximada?"
+opciones = ["1920 × 1080", "640 × 480", "100 × 100", "8K"]
+correcta = "1920 × 1080"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es «4K» en televisiones?"
+opciones = ["Una resolución mucho mayor que Full HD", "Cuatro mandos", "Cuatro altavoces", "Un tipo de USB"]
+correcta = "Una resolución mucho mayor que Full HD"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué cable antiguo de monitor era azul y de muchos pines?"
+opciones = ["VGA", "HDMI", "USB-C", "Lightning"]
+correcta = "VGA"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un «hub» USB?"
+opciones = ["Un repartidor para enchufar más dispositivos", "Un virus", "Un emoji", "Un router 5G obligatorio"]
+correcta = "Un repartidor para enchufar más dispositivos"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es la «bandeja de entrada» del correo?"
+opciones = ["Donde llegan los mensajes nuevos", "La papelera", "Los spam enviados", "La nube de fotos"]
+correcta = "Donde llegan los mensajes nuevos"
+dificultad = 1
+tiempo = 5
+
+[[pregunta]]
+enunciado = "¿Qué es «responder a todos»?"
+opciones = ["Contestar incluyendo a todos los destinatarios", "Borrar el hilo", "Archivar", "Marcar spam"]
+correcta = "Contestar incluyendo a todos los destinatarios"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué conviene revisar antes de reenviar un correo familiar?"
+opciones = ["Si hay datos privados de terceros", "Nada", "Solo el color", "Si tiene Comic Sans"]
+correcta = "Si hay datos privados de terceros"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un «filtro antispam»?"
+opciones = ["Algo que intenta apartar correo basura", "Un filtro de café", "Un filtro de Instagram", "Un cable"]
+correcta = "Algo que intenta apartar correo basura"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué empresa fabricó el PC IBM original de 1981 que popularizó el clon?"
+opciones = ["IBM", "Apple", "Commodore", "Atari"]
+correcta = "IBM"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué empresa rivalizó con Microsoft en ofimática con LibreOffice/OpenOffice?"
+opciones = ["LibreOffice", "Nike", "Nestlé", "IKEA"]
+correcta = "LibreOffice"
+dificultad = 3
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué navegador de código abierto hace la Fundación Mozilla?"
+opciones = ["Firefox", "Chrome", "Safari", "Edge"]
+correcta = "Firefox"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es «descargar una actualización de seguridad»?"
+opciones = ["Parchear fallos que podrían explotarse", "Poner un fondo bonito", "Borrar Excel", "Cambiar el idioma"]
+correcta = "Parchear fallos que podrían explotarse"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Conviene actualizar el sistema cuando hay parches de seguridad."
+opciones = ["Verdadero", "Falso"]
+correcta = "Verdadero"
+barajar = false
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Verdadero o falso? Es buena idea publicar en redes la foto de tu boarding pass con código de barras."
+opciones = ["Verdadero", "Falso"]
+correcta = "Falso"
+barajar = false
+dificultad = 2
+tiempo = 10
+explicacion = "Puede contener datos personales explotables."
+
+[[pregunta]]
+enunciado = "¿Qué es «cifrado de extremo a extremo»?"
+opciones = ["Que solo emisor y receptor pueden leer el contenido", "Que WhatsApp lee todo siempre", "Que no hay emojis", "Que el mensaje no llega"]
+correcta = "Que solo emisor y receptor pueden leer el contenido"
+dificultad = 2
+tiempo = 12

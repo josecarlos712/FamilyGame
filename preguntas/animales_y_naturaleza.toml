@@ -1,0 +1,3769 @@
+# Categoría propia: animales, plantas, ecosistemas y naturaleza.
+# Pensada para jugar en familia (datos reales; mecánicas mixtas).
+[categoria]
+nombre = "Animales y naturaleza"
+icono = "🌿"
+color = "#2f9e44"
+descripcion = "Fauna, flora, ecosistemas, clima y conservación"
+
+[[pregunta]]
+enunciado = "¿Cuál es el felino salvaje más grande que vive en libertad en la península ibérica?"
+opciones = ["Lince ibérico", "Lobo", "Gato montés", "Oso pardo"]
+correcta = "Lince ibérico"
+dificultad = 1
+tiempo = 12
+explicacion = "El lince ibérico es el felino más amenazado de Europa; su población se ha recuperado gracias a programas de cría."
+
+[[pregunta]]
+enunciado = "¿Qué mamífero marino es el más grande del planeta?"
+opciones = ["Orca", "Cachalote", "Ballena azul", "Elefante marino"]
+correcta = "Ballena azul"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los murciélagos son…?"
+opciones = ["Aves", "Mamíferos", "Reptiles", "Insectos"]
+correcta = "Mamíferos"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué animal australiano lleva a sus crías en una bolsa abdominal?"
+opciones = ["Koala", "Canguro", "Wombat", "Todos los anteriores"]
+correcta = "Todos los anteriores"
+dificultad = 2
+tiempo = 14
+explicacion = "Los marsupiales llevan a las crías en el marsupio; koalas, canguros y wombats lo son."
+
+[[pregunta]]
+enunciado = "¿Cuántas jorobas tiene un dromedario?"
+opciones = ["Una", "Dos", "Tres", "Ninguna"]
+correcta = "Una"
+dificultad = 1
+tiempo = 8
+explicacion = "El camello bactriano tiene dos; el dromedario, una."
+
+[[pregunta]]
+enunciado = "¿Qué sentido usan principalmente los delfines para orientarse bajo el agua?"
+opciones = ["Ecolocalización", "Olfato", "Visión térmica", "Magnetismo"]
+correcta = "Ecolocalización"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El panda gigante se alimenta casi exclusivamente de…?"
+opciones = ["Bambú", "Pescado", "Frutos secos", "Carne"]
+correcta = "Bambú"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué primate es el más cercano genéticamente al ser humano?"
+opciones = ["Gorila", "Orangután", "Chimpancé", "Gibón"]
+correcta = "Chimpancé"
+dificultad = 2
+tiempo = 12
+explicacion = "Compartimos cerca del 98–99 % del ADN con los chimpancés."
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la cría del caballo?"
+opciones = ["Potro", "Ternero", "Cordero", "Lechón"]
+correcta = "Potro"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué mamífero terrestre africano es el más pesado?"
+opciones = ["Hipopótamo", "Rinoceronte blanco", "Elefante africano", "Jirafa"]
+correcta = "Elefante africano"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los osos polares viven de forma natural en…?"
+opciones = ["Antártida", "Ártico", "Ambos polos", "Solo Groenlandia"]
+correcta = "Ártico"
+dificultad = 1
+tiempo = 10
+explicacion = "En la Antártida no hay osos polares; sí hay pingüinos."
+
+[[pregunta]]
+enunciado = "¿Qué animal es un mustélido típico de ríos españoles?"
+opciones = ["Nutria", "Lince", "Tejón", "Garduña"]
+correcta = "Nutria"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El lobo ibérico pertenece a la misma especie que el lobo gris?"
+opciones = ["Sí", "No"]
+correcta = "Sí"
+dificultad = 2
+tiempo = 10
+explicacion = "Es una subespecie (Canis lupus signatus) del lobo gris."
+
+[[pregunta]]
+enunciado = "¿Qué mamífero vuela de verdad (no planea)?"
+opciones = ["Ardilla voladora", "Murciélago", "Lémur volador", "Petauro"]
+correcta = "Murciélago"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el macho adulto de la cabra montés?"
+opciones = ["Macho cabrío", "Carnero", "Astado", "Verraco"]
+correcta = "Macho cabrío"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué animal tiene el corazón más grande del reino animal?"
+opciones = ["Elefante africano", "Ballena azul", "Jirafa", "Cachalote"]
+correcta = "Ballena azul"
+dificultad = 2
+tiempo = 12
+explicacion = "Puede pesar unos 180 kg y bombear cientos de litros de sangre."
+
+[[pregunta]]
+enunciado = "¿Los koalas son osos?"
+opciones = ["Sí", "No"]
+correcta = "No"
+dificultad = 1
+tiempo = 8
+explicacion = "Son marsupiales; el nombre «oso» es solo popular."
+
+[[pregunta]]
+enunciado = "¿Qué cetáceo es famoso por sus cantos complejos?"
+opciones = ["Delfín mular", "Ballena jorobada", "Orca", "Beluga"]
+correcta = "Ballena jorobada"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El jabalí es pariente cercano del…?"
+opciones = ["Ciervo", "Cerdo doméstico", "Lobo", "Tejón"]
+correcta = "Cerdo doméstico"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué animal ibérico se extinguió en estado salvaje y luego se reintrodujo en los Pirineos?"
+opciones = ["Lince ibérico", "Oso pardo", "Bucardo", "Lobo"]
+correcta = "Bucardo"
+dificultad = 3
+tiempo = 18
+explicacion = "El último bucardo murió en 2000; se intentó clonar sin éxito duradero. Hay reintroducciones de cabra montés emparentada."
+
+[[pregunta]]
+enunciado = "¿Cuál es el ave voladora más grande del mundo por envergadura?"
+opciones = ["Cóndor andino", "Águila real", "Albatros viajero", "Buitre leonado"]
+correcta = "Albatros viajero"
+dificultad = 2
+tiempo = 15
+explicacion = "Puede superar los 3 metros de envergadura."
+
+[[pregunta]]
+enunciado = "¿Los pingüinos viven de forma natural en el Ártico?"
+opciones = ["Sí", "No"]
+correcta = "No"
+dificultad = 1
+tiempo = 8
+explicacion = "Los pingüinos viven en el hemisferio sur (y zonas cercanas); en el Ártico hay frailecillos y osos."
+
+[[pregunta]]
+enunciado = "¿Qué ave no puede volar y es nativa de Nueva Zelanda?"
+opciones = ["Avestruz", "Kiwi", "Emú", "Casuario"]
+correcta = "Kiwi"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Cómo se llama el canto típico del gallo al amanecer, en onomatopeya española?"
+opciones = ["Quiquiriquí", "Cucú", "Pío pío", "Croac"]
+correcta = "Quiquiriquí"
+dificultad = 1
+tiempo = 6
+
+[[pregunta]]
+enunciado = "¿Qué ave marina suele anidar en acantilados del Cantábrico?"
+opciones = ["Flamenco", "Gaviota patiamarilla", "Avestruz", "Pavo real"]
+correcta = "Gaviota patiamarilla"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El flamenco rosa debe su color principalmente a…?"
+opciones = ["Pigmentos de su dieta", "El sol", "Genes solo", "El agua salada"]
+correcta = "Pigmentos de su dieta"
+dificultad = 2
+tiempo = 14
+explicacion = "Come crustáceos y algas ricos en carotenoides."
+
+[[pregunta]]
+enunciado = "¿Qué rapaz diurna es símbolo frecuente de la monarquía y aparece en escudos?"
+opciones = ["Búho real", "Águila", "Cernícalo", "Milano"]
+correcta = "Águila"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los búhos y lechuzas cazan sobre todo…?"
+opciones = ["De día", "De noche", "Bajo el agua", "En madrigueras"]
+correcta = "De noche"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué ave migratoria llega a España en primavera y se asocia a las cigüeñas?"
+opciones = ["Cigüeña blanca", "Pingüino", "Pingüino de Magallanes", "Kiwi"]
+correcta = "Cigüeña blanca"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Cuál es el ave nacional de España según tradición popular (aunque no oficial única)?"
+opciones = ["Águila imperial ibérica", "Gorrión", "Paloma", "Gallina"]
+correcta = "Águila imperial ibérica"
+dificultad = 2
+tiempo = 14
+explicacion = "El águila imperial ibérica es un emblema de la fauna española."
+
+[[pregunta]]
+enunciado = "¿Qué pájaro es famoso por imitar sonidos y voces?"
+opciones = ["Loro", "Paloma", "Gorrión", "Ánade"]
+correcta = "Loro"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿El avestruz pone el huevo más grande entre las aves actuales?"
+opciones = ["Sí", "No"]
+correcta = "Sí"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué ave carroñera es frecuente en Monfragüe?"
+opciones = ["Buitre leonado", "Pingüino", "Colibrí", "Pavo real"]
+correcta = "Buitre leonado"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Los colibríes pueden…?"
+opciones = ["Mantenerse en el aire quietos", "Nadar bajo el agua", "Hibernar meses", "Cazar leones"]
+correcta = "Mantenerse en el aire quietos"
+dificultad = 1
+tiempo = 12
+explicacion = "Pueden hacer vuelo estacionario batiendo las alas a gran velocidad."
+
+[[pregunta]]
+enunciado = "¿Qué ave marina española casi se extinguió y se recupera en islas del Mediterráneo?"
+opciones = ["Gaviota de Audouin", "Avestruz", "Kiwi", "Cóndor"]
+correcta = "Gaviota de Audouin"
+dificultad = 3
+tiempo = 18
+
+[[pregunta]]
+enunciado = "¿Los cocodrilos son…?"
+opciones = ["Mamíferos", "Reptiles", "Anfibios", "Peces"]
+correcta = "Reptiles"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué reptil cambia de color según el entorno (aunque no como en los dibujos)?"
+opciones = ["Camaleón", "Cocodrilo", "Tortuga", "Iguana marina"]
+correcta = "Camaleón"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Las serpientes son animales de sangre…?"
+opciones = ["Caliente", "Fría (ectotermos)", "Siempre a 37 °C", "Variable solo de noche"]
+correcta = "Fría (ectotermos)"
+dificultad = 2
+tiempo = 12
+explicacion = "Regulan la temperatura con el entorno."
+
+[[pregunta]]
+enunciado = "¿Qué anfibio español está muy amenazado por un hongo?"
+opciones = ["Sapo partero", "Tiburón", "Águila", "Lince"]
+correcta = "Sapo partero"
+dificultad = 3
+tiempo = 16
+explicacion = "La quitridiomicosis ha diezmado poblaciones de anfibios en todo el mundo."
+
+[[pregunta]]
+enunciado = "¿Las tortugas marinas regresan a poner huevos…?"
+opciones = ["A la playa donde nacieron", "Siempre al mismo nido artificial", "En ríos de agua dulce", "En árboles"]
+correcta = "A la playa donde nacieron"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El dragón de Komodo es…?"
+opciones = ["Un lagarto gigante", "Un dinosaurio vivo", "Un mamífero", "Una serpiente"]
+correcta = "Un lagarto gigante"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué tiene veneno entre estos reptiles ibéricos?"
+opciones = ["Culebra de agua", "Víbora", "Lagarto ocelado", "Salamanquesa"]
+correcta = "Víbora"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Los anfibios suelen necesitar agua para…?"
+opciones = ["Reproducirse", "Volar", "Fabricar miel", "Hacer fotosíntesis"]
+correcta = "Reproducirse"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿La salamanquesa común se alimenta sobre todo de…?"
+opciones = ["Insectos", "Hierba", "Peces", "Fruta"]
+correcta = "Insectos"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Cuántas patas tiene un lagarto típico adulto?"
+opciones = ["2", "4", "6", "8"]
+correcta = "4"
+dificultad = 1
+tiempo = 6
+
+[[pregunta]]
+enunciado = "¿Los tiburones son…?"
+opciones = ["Mamíferos", "Peces cartilaginosos", "Reptiles", "Anfibios"]
+correcta = "Peces cartilaginosos"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué pez migratorio remonta ríos para desovar?"
+opciones = ["Salmón", "Atún rojo solo en desiertos", "Caballa de montaña", "Bacalao del Sahara"]
+correcta = "Salmón"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El pez payaso vive en simbiosis con…?"
+opciones = ["Anémonas", "Tiburones blancos", "Ballenas", "Algas solo"]
+correcta = "Anémonas"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué animal marino tiene tres corazones?"
+opciones = ["Pulpo", "Delfín", "Tiburón", "Medusa"]
+correcta = "Pulpo"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Las medusas pertenecen al grupo de…?"
+opciones = ["Cnidarios", "Moluscos", "Crustáceos", "Equinodermos"]
+correcta = "Cnidarios"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué pez óseo es uno de los más rápidos del océano?"
+opciones = ["Pez vela", "Caballito de mar", "Rape", "Pez globo"]
+correcta = "Pez vela"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El coral es…?"
+opciones = ["Una roca inerte", "Colonias de animales", "Una planta marina", "Un hongo"]
+correcta = "Colonias de animales"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué mamífero marino usa bigotes muy sensibles para cazar?"
+opciones = ["Foca", "Tiburón", "Atún", "Medusa"]
+correcta = "Foca"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿La anguila europea nace en…?"
+opciones = ["El mar de los Sargazos", "Los lagos alpinos", "El Mediterráneo solo", "Ríos de Asia"]
+correcta = "El mar de los Sargazos"
+dificultad = 3
+tiempo = 18
+explicacion = "Migra miles de kilómetros desde Europa hasta el Atlántico."
+
+[[pregunta]]
+enunciado = "¿Qué crustáceo camina de lado?"
+opciones = ["Cangrejo", "Langosta", "Gamba", "Percebe"]
+correcta = "Cangrejo"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Cuántas patas tiene un insecto adulto típico?"
+opciones = ["4", "6", "8", "10"]
+correcta = "6"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Las arañas son insectos?"
+opciones = ["Sí", "No"]
+correcta = "No"
+dificultad = 1
+tiempo = 8
+explicacion = "Son arácnidos: tienen 8 patas y no antenas como los insectos."
+
+[[pregunta]]
+enunciado = "¿Qué insecto transforma el néctar en miel?"
+opciones = ["Avispa", "Abeja melífera", "Mosca", "Mariposa"]
+correcta = "Abeja melífera"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Cómo se llama la metamorfosis completa de una mariposa (huevo-larva-pupa-adulto)?"
+opciones = ["Holometabolismo", "Hibernación", "Fotosíntesis", "Mudanza"]
+correcta = "Holometabolismo"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué produce el gusano de seda?"
+opciones = ["Seda", "Algodón", "Lana", "Nailon"]
+correcta = "Seda"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Las luciérnagas brillan gracias a…?"
+opciones = ["Bioluminiscencia", "Electricidad estática", "Reflectores solares", "Fuego"]
+correcta = "Bioluminiscencia"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué insecto es esencial para polinizar muchos cultivos?"
+opciones = ["Abeja", "Cucaracha", "Pulga", "Termita"]
+correcta = "Abeja"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿El escarabajo pelotero se alimenta de…?"
+opciones = ["Estiércol", "Néctar solo", "Sangre", "Madera viva"]
+correcta = "Estiércol"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Cuántas alas tiene una mosca doméstica?"
+opciones = ["2", "4", "6", "Ninguna"]
+correcta = "2"
+dificultad = 2
+tiempo = 10
+explicacion = "Los dípteros tienen un par de alas; el otro se transformó en balancines."
+
+[[pregunta]]
+enunciado = "¿Qué artrópodo tiene un aguijón venenoso en la cola?"
+opciones = ["Escorpión", "Ciempiés herbívoro", "Cochinilla", "Cangrejo ermitaño"]
+correcta = "Escorpión"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué gas liberan las plantas durante la fotosíntesis?"
+opciones = ["Oxígeno", "Nitrógeno", "Metano", "Helio"]
+correcta = "Oxígeno"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿El olivo es un árbol típico de…?"
+opciones = ["Clima mediterráneo", "Tundra", "Selva amazónica", "Desierto polar"]
+correcta = "Clima mediterráneo"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué parte de la planta absorbe agua y nutrientes del suelo?"
+opciones = ["Raíz", "Flor", "Hoja", "Fruto"]
+correcta = "Raíz"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Los cactus almacenan agua principalmente en…?"
+opciones = ["Tallos o tejidos suculentos", "Flores", "Semillas", "Espinas huecas"]
+correcta = "Tallos o tejidos suculentos"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué árbol es el más alto del mundo en especies vivas?"
+opciones = ["Secuoya", "Roble", "Olivo", "Baobab"]
+correcta = "Secuoya"
+dificultad = 2
+tiempo = 12
+explicacion = "La secuoya costera (Sequoia sempervirens) supera los 100 m."
+
+[[pregunta]]
+enunciado = "¿Qué pigmento hace verdes a la mayoría de las hojas?"
+opciones = ["Clorofila", "Hemoglobina", "Melanina", "Queratina"]
+correcta = "Clorofila"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿El roble produce…?"
+opciones = ["Bellotas", "Piñones", "Aceitunas", "Castañas de Indias"]
+correcta = "Bellotas"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué planta trepadora se usa mucho en jardinería y puede asfixiar muros?"
+opciones = ["Hiedra", "Girasol", "Trigo", "Musgo"]
+correcta = "Hiedra"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los hongos son plantas?"
+opciones = ["Sí", "No"]
+correcta = "No"
+dificultad = 1
+tiempo = 8
+explicacion = "Forman su propio reino; no hacen fotosíntesis como las plantas verdes."
+
+[[pregunta]]
+enunciado = "¿Qué cereal es base del pan en gran parte de Europa?"
+opciones = ["Trigo", "Arroz", "Maíz dulce solo", "Quinoa"]
+correcta = "Trigo"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿La encina es un árbol típico de…?"
+opciones = ["La dehesa ibérica", "La taiga siberiana", "Los manglares", "La Antártida"]
+correcta = "La dehesa ibérica"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué flor sigue el movimiento del sol durante el día?"
+opciones = ["Girasol (en fase joven)", "Rosa", "Orquídea", "Clavel"]
+correcta = "Girasol (en fase joven)"
+dificultad = 2
+tiempo = 14
+explicacion = "Los girasoles jóvenes hacen heliotropismo; los adultos suelen quedar orientados al este."
+
+[[pregunta]]
+enunciado = "¿Qué árbol da el corcho de las tapas de vino?"
+opciones = ["Alcornoque", "Pino", "Haya", "Álamo"]
+correcta = "Alcornoque"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Las plantas carnívoras capturan insectos para obtener…?"
+opciones = ["Nitrógeno y nutrientes", "Oxígeno", "Luz", "Calor"]
+correcta = "Nitrógeno y nutrientes"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué fruto da el castaño?"
+opciones = ["Castañas", "Nueces", "Avellanas", "Almendras"]
+correcta = "Castañas"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué bioma se caracteriza por lluvias escasas y vegetación xerófila?"
+opciones = ["Desierto", "Selva tropical", "Bosque caducifolio", "Tundra húmeda"]
+correcta = "Desierto"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿La tundra se encuentra sobre todo cerca de…?"
+opciones = ["Los polos", "El ecuador", "Los trópicos húmedos", "Desiertos cálidos"]
+correcta = "Los polos"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué ecosistema forestal pierde las hojas en otoño?"
+opciones = ["Bosque caducifolio", "Selva siempreverde", "Pinar de coníferas", "Manglar"]
+correcta = "Bosque caducifolio"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿El efecto invernadero es, en su base natural…?"
+opciones = ["Necesario para la vida en la Tierra", "Siempre artificial", "Solo de la contaminación", "Un mito"]
+correcta = "Necesario para la vida en la Tierra"
+dificultad = 2
+tiempo = 14
+explicacion = "Sin él el planeta sería mucho más frío; el problema es el exceso de gases."
+
+[[pregunta]]
+enunciado = "¿Qué capa de la atmósfera filtra gran parte de la radiación ultravioleta?"
+opciones = ["Capa de ozono", "Troposfera baja", "Exosfera", "Ionosfera solo"]
+correcta = "Capa de ozono"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Un huracán en el Atlántico se llama tifón en…?"
+opciones = ["El Pacífico noroccidental", "El Mediterráneo", "El Ártico", "El Sáhara"]
+correcta = "El Pacífico noroccidental"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué corriente oceánica cálida influye en el clima de Europa occidental?"
+opciones = ["Corriente del Golfo", "Corriente de Humboldt", "Corriente de Benguela", "Corriente Circumpolar"]
+correcta = "Corriente del Golfo"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿La biodiversidad mide…?"
+opciones = ["La variedad de formas de vida", "Solo el número de humanos", "La temperatura media", "La altura de los árboles"]
+correcta = "La variedad de formas de vida"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es un depredador apex (cima de la cadena)?"
+opciones = ["Un animal sin depredadores naturales habituales", "Una planta", "Un hongo", "Una bacteria"]
+correcta = "Un animal sin depredadores naturales habituales"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El mar Mediterráneo es un…?"
+opciones = ["Mar semi cerrado", "Océano", "Lago", "Río"]
+correcta = "Mar semi cerrado"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué fenómeno hace subir el nivel del mar a escala global?"
+opciones = ["Deshielo y expansión térmica del agua", "Solo las mareas diarias", "Los volcanes submarinos", "El viento"]
+correcta = "Deshielo y expansión térmica del agua"
+dificultad = 2
+tiempo = 15
+
+[[pregunta]]
+enunciado = "¿Un ecosistema de transición entre río y mar se llama…?"
+opciones = ["Estuario", "Glaciar", "Duna fija", "Taiga"]
+correcta = "Estuario"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Las mareas se deben principalmente a…?"
+opciones = ["La gravedad de la Luna (y el Sol)", "El viento solo", "Los peces", "Los volcanes"]
+correcta = "La gravedad de la Luna (y el Sol)"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es la savana (sabana)?"
+opciones = ["Pradera tropical con árboles dispersos", "Bosque boreal", "Desierto de hielo", "Arrecife"]
+correcta = "Pradera tropical con árboles dispersos"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El permafrost es…?"
+opciones = ["Suelo permanentemente congelado", "Una nube", "Un tipo de pez", "Un desierto de arena"]
+correcta = "Suelo permanentemente congelado"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Cuál es el animal más rápido en tierra firme en sprint?"
+opciones = ["Guepardo", "León", "Caballo", "Liebre"]
+correcta = "Guepardo"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué animal tiene la mordida más potente entre los vivientes (aprox.)?"
+opciones = ["Cocodrilo de agua salada", "León", "Tiburón blanco", "Hiena"]
+correcta = "Cocodrilo de agua salada"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿El animal con más longevidad conocida entre vertebrados suele ser una…?"
+opciones = ["Tortuga o pez longevo", "Mosca", "Ratón", "Colibrí"]
+correcta = "Tortuga o pez longevo"
+dificultad = 2
+tiempo = 14
+explicacion = "Algunas tortugas y el tiburón de Groenlandia viven más de un siglo."
+
+[[pregunta]]
+enunciado = "¿Qué insecto puede levantar muchas veces su propio peso?"
+opciones = ["Hormiga", "Mariposa", "Mosquito", "Libélula"]
+correcta = "Hormiga"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El pez más pequeño del mundo mide milímetros y es un…?"
+opciones = ["Gobi Paedocypris", "Tiburón", "Atún", "Pez espada"]
+correcta = "Gobi Paedocypris"
+dificultad = 3
+tiempo = 18
+
+[[pregunta]]
+enunciado = "¿Qué mamífero pone huevos además del ornitorrinco?"
+opciones = ["Equidna", "Canguro", "Delfín", "Murciélago"]
+correcta = "Equidna"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿La jirafa duerme…?"
+opciones = ["Poco tiempo en total, a menudo de pie", "20 horas seguidas", "Bajo el agua", "Solo en invierno"]
+correcta = "Poco tiempo en total, a menudo de pie"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué animal tiene la lengua más larga en proporción a su cuerpo?"
+opciones = ["Camaleón (entre vertebrados comunes)", "Elefante", "Jirafa", "Perro"]
+correcta = "Camaleón (entre vertebrados comunes)"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿El elefante africano tiene…?"
+opciones = ["Orejas grandes en forma de continente africano (aprox.)", "Orejas pequeñas", "Sin orejas", "Orejas como el asiático"]
+correcta = "Orejas grandes en forma de continente africano (aprox.)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué ave puede volar hacia atrás?"
+opciones = ["Colibrí", "Águila", "Pingüino", "Avestruz"]
+correcta = "Colibrí"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿En qué parque nacional andaluz destacan las marismas y el lince?"
+opciones = ["Doñana", "Teide", "Timanfaya", "Aigüestortes"]
+correcta = "Doñana"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿El oso pardo cantábrico vive sobre todo en…?"
+opciones = ["Cordillera Cantábrica", "Sierra Nevada", "Doñana", "Cabo de Gata"]
+correcta = "Cordillera Cantábrica"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué ungulado salvaje es típico de la dehesa y la sierra?"
+opciones = ["Ciervo / venado", "Reno", "Alce", "Ñu"]
+correcta = "Ciervo / venado"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El quebrantahuesos es un…?"
+opciones = ["Buitre que come huesos", "Mamífero", "Pez", "Insecto"]
+correcta = "Buitre que come huesos"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué mamífero marino aparece a veces frente a las costas españolas y es un delfín grande?"
+opciones = ["Calderón / orca ocasional", "Pingüino emperador", "Foca monje solo en ríos", "Manatí ibérico"]
+correcta = "Calderón / orca ocasional"
+dificultad = 3
+tiempo = 18
+
+[[pregunta]]
+enunciado = "¿La foca monje del Mediterráneo está…?"
+opciones = ["En peligro crítico", "Extinta desde 1900", "Sobreabundante", "Solo en el Ártico"]
+correcta = "En peligro crítico"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué parque nacional catalán protege lagos de alta montaña?"
+opciones = ["Aigüestortes i Estany de Sant Maurici", "Doñana", "Timanfaya", "Cabañeros solo"]
+correcta = "Aigüestortes i Estany de Sant Maurici"
+dificultad = 2
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿El lince ibérico se alimenta sobre todo de…?"
+opciones = ["Conejo", "Pescado", "Bambú", "Frutos tropicales"]
+correcta = "Conejo"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué árbol endémico de La Gomera da nombre a un parque nacional?"
+opciones = ["Laurisilva (bosque de laurel)", "Baobab", "Secuoya", "Manglar"]
+correcta = "Laurisilva (bosque de laurel)"
+dificultad = 2
+tiempo = 16
+explicacion = "Garajonay protege la laurisilva canaria."
+
+[[pregunta]]
+enunciado = "¿Cabañeros es famoso por su paisaje de…?"
+opciones = ["Bosque mediterráneo y rañas", "Glaciares", "Volcanes activos", "Manglares"]
+correcta = "Bosque mediterráneo y rañas"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué pez fluvial amenazado remonta el Guadalquivir históricamente?"
+opciones = ["Esturión / anguila (migradores)", "Pez payaso", "Pez globo", "Caballito de mar"]
+correcta = "Esturión / anguila (migradores)"
+dificultad = 3
+tiempo = 18
+
+[[pregunta]]
+enunciado = "¿El muflón es un…?"
+opciones = ["Ovino salvaje introducido/ampliado en España", "Felino", "Ave", "Anfibio"]
+correcta = "Ovino salvaje introducido/ampliado en España"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué isla española alberga el Teide?"
+opciones = ["Tenerife", "Mallorca", "Ibiza", "Menorca"]
+correcta = "Tenerife"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Ordesa y Monte Perdido están en…?"
+opciones = ["Pirineos (Huesca)", "Sierra Nevada", "Picos de Europa solo", "Sistema Central"]
+correcta = "Pirineos (Huesca)"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué ave esteparia grande corre más que vuela a menudo en la Meseta?"
+opciones = ["Avutarda", "Pingüino", "Colibrí", "Albatros"]
+correcta = "Avutarda"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué significa que una especie esté «en peligro de extinción»?"
+opciones = ["Que corre un riesgo alto de desaparecer", "Que ya no existe", "Que sobra en su hábitat", "Que es invasora"]
+correcta = "Que corre un riesgo alto de desaparecer"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿La Lista Roja de especies amenazadas la publica…?"
+opciones = ["UICN", "FIFA", "NASA", "OMS solo"]
+correcta = "UICN"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué práctica ayuda a recuperar el lince ibérico?"
+opciones = ["Cría en cautividad y reintroducción", "Cazar conejos sin control", "Secar marismas", "Introducir tigres"]
+correcta = "Cría en cautividad y reintroducción"
+dificultad = 1
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Una especie invasora en España es…?"
+opciones = ["El mejillón cebra / visón americano (ejemplos)", "El lince ibérico", "El águila imperial", "El oso pardo"]
+correcta = "El mejillón cebra / visón americano (ejemplos)"
+dificultad = 2
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué gas de efecto invernadero es el más citado en el cambio climático?"
+opciones = ["Dióxido de carbono (CO₂)", "Oxígeno", "Nitrógeno", "Argón"]
+correcta = "Dióxido de carbono (CO₂)"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Reciclar papel contribuye a…?"
+opciones = ["Reducir la tala y el uso de recursos", "Aumentar la deforestación", "Crear más CO₂ siempre", "Eliminar los océanos"]
+correcta = "Reducir la tala y el uso de recursos"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Los microplásticos afectan sobre todo a…?"
+opciones = ["Océanos y cadena alimentaria", "Solo a las montañas", "Solo al espacio", "A las estrellas"]
+correcta = "Océanos y cadena alimentaria"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un corredor ecológico?"
+opciones = ["Una franja que conecta hábitats para la fauna", "Una autopista de peaje", "Un túnel de metro", "Una línea de AVE"]
+correcta = "Una franja que conecta hábitats para la fauna"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿La pesca sostenible busca…?"
+opciones = ["No agotar las poblaciones de peces", "Pescar todo lo posible", "Eliminar los océanos", "Prohibir el consumo de pescado"]
+correcta = "No agotar las poblaciones de peces"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal símbolo de WWF aparece en su logo?"
+opciones = ["Panda gigante", "Tiburón", "Águila", "Lobo"]
+correcta = "Panda gigante"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿El comercio ilegal de marfil amenaza a…?"
+opciones = ["Elefantes (y rinocerontes por cuerno)", "Pingüinos", "Abejas", "Salmones"]
+correcta = "Elefantes (y rinocerontes por cuerno)"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué día se celebra el Día de la Tierra (aprox. fecha conocida)?"
+opciones = ["22 de abril", "1 de enero", "25 de diciembre", "15 de agosto"]
+correcta = "22 de abril"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Una reserva de la biosfera es…?"
+opciones = ["Un área protegida de la UNESCO con usos sostenibles", "Un laboratorio espacial", "Un zoológico privado", "Un desierto sin vida"]
+correcta = "Un área protegida de la UNESCO con usos sostenibles"
+dificultad = 2
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué amenaza principal sufren los arrecifes de coral?"
+opciones = ["Blanqueamiento por calentamiento y contaminación", "Exceso de pingüinos", "Lluvia ácida solo en montañas", "El ozono"]
+correcta = "Blanqueamiento por calentamiento y contaminación"
+dificultad = 2
+tiempo = 15
+
+[[pregunta]]
+enunciado = "¿Adoptar un perro de protectora es un ejemplo de…?"
+opciones = ["Bienestar animal / adopción responsable", "Especie invasora", "Caza furtiva", "Deforestación"]
+correcta = "Bienestar animal / adopción responsable"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué clase de animal es un delfín?"
+opciones = ["Mamífero", "Pez", "Reptil", "Anfibio"]
+correcta = "Mamífero"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Los anfibios adultos suelen respirar por…?"
+opciones = ["Pulmones y a menudo piel", "Solo branquias eternas", "Solo escamas", "Solo tráqueas de insecto"]
+correcta = "Pulmones y a menudo piel"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué árbol pierde la hoja en otoño?"
+opciones = ["Haya", "Pino carrasco", "Abeto", "Ciprés siempre"]
+correcta = "Haya"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿El kiwi (fruta) recibe el nombre de un…?"
+opciones = ["Ave de Nueva Zelanda", "Mamífero africano", "Pez", "Insecto"]
+correcta = "Ave de Nueva Zelanda"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué animal usa ecolocalización además del murciélago?"
+opciones = ["Delfín", "Águila", "Caballo", "Rana"]
+correcta = "Delfín"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Las ballenas azules se alimentan sobre todo de…?"
+opciones = ["Krill", "Leones marinos grandes", "Algas terrestres", "Bambú"]
+correcta = "Krill"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un herbívoro?"
+opciones = ["Animal que come plantas", "Animal que solo come carne", "Animal que come de todo", "Un hongo"]
+correcta = "Animal que come plantas"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es un carnívoro?"
+opciones = ["Animal que se alimenta de carne", "Animal que solo come hierba", "Una planta", "Un mineral"]
+correcta = "Animal que se alimenta de carne"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Un omnívoro come…?"
+opciones = ["Tanto origen vegetal como animal", "Solo plantas", "Solo carne", "Solo insectos"]
+correcta = "Tanto origen vegetal como animal"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿La cadena trófica describe…?"
+opciones = ["Quién come a quién en un ecosistema", "La altura de montañas", "Las corrientes marinas", "El clima urbano"]
+correcta = "Quién come a quién en un ecosistema"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal doméstico desciende del lobo?"
+opciones = ["Perro", "Gato", "Conejo", "Caballo"]
+correcta = "Perro"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿El gato doméstico desciende sobre todo del…?"
+opciones = ["Gato salvaje africano", "Tigre", "León", "Lince"]
+correcta = "Gato salvaje africano"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué insecto transmite la malaria?"
+opciones = ["Mosquito Anopheles", "Abeja", "Hormiga", "Mariposa"]
+correcta = "Mosquito Anopheles"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Las termitas comen sobre todo…?"
+opciones = ["Celulosa / madera", "Sangre", "Néctar solo", "Pescado"]
+correcta = "Celulosa / madera"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué mamífero africano tiene cuerno (queratina) en el hocico?"
+opciones = ["Rinoceronte", "Elefante", "Jirafa", "Hipopótamo"]
+correcta = "Rinoceronte"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El hipopótamo pasa mucho tiempo…?"
+opciones = ["En el agua", "En árboles", "En el desierto seco", "En el aire"]
+correcta = "En el agua"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué pez infla su cuerpo como defensa?"
+opciones = ["Pez globo", "Salmón", "Trucha", "Sardina"]
+correcta = "Pez globo"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los erizos de mar son…?"
+opciones = ["Equinodermos", "Moluscos", "Peces", "Crustáceos"]
+correcta = "Equinodermos"
+dificultad = 3
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué ave no vuela y vive en la Antártida?"
+opciones = ["Pingüino emperador", "Águila real", "Gaviota argéntea", "Cigüeña"]
+correcta = "Pingüino emperador"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿La migraña de las aves (migración) se orienta a menudo con…?"
+opciones = ["Campo magnético, sol y estrellas", "Solo el olfato de flores", "GPS humano", "El sonido del AVE"]
+correcta = "Campo magnético, sol y estrellas"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué planta aromática mediterránea se usa en cocina y monte bajo?"
+opciones = ["Romero", "Bambú", "Secuoya", "Alga kelp"]
+correcta = "Romero"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El pino produce…?"
+opciones = ["Piñas / piñones", "Bellotas", "Aceitunas", "Castañas"]
+correcta = "Piñas / piñones"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué es la clorofila esencial para…?"
+opciones = ["Captar luz en la fotosíntesis", "La digestión animal", "El vuelo de aves", "La ecolocalización"]
+correcta = "Captar luz en la fotosíntesis"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Un glaciar es…?"
+opciones = ["Una masa de hielo que fluye lentamente", "Un volcán", "Un desierto de arena", "Un río de lava"]
+correcta = "Una masa de hielo que fluye lentamente"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal es símbolo de Australia junto al canguro?"
+opciones = ["Emú (en el escudo)", "Pingüino emperador", "Oso polar", "Lince"]
+correcta = "Emú (en el escudo)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Las orcas son…?"
+opciones = ["Delfines (odontocetos)", "Tiburones", "Peces óseos", "Focas"]
+correcta = "Delfines (odontocetos)"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué sentido está muy desarrollado en los tiburones (ampollas de Lorenzini)?"
+opciones = ["Detección de campos eléctricos", "Visión de colores ultra", "Olfato de flores", "Oído musical"]
+correcta = "Detección de campos eléctricos"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿El baobab es típico de…?"
+opciones = ["África (y Madagascar)", "La Antártida", "Los Alpes", "Groenlandia"]
+correcta = "África (y Madagascar)"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal construye diques en ríos de América del Norte?"
+opciones = ["Castor", "Nutria europea solo", "Lince", "Águila"]
+correcta = "Castor"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los hongos micorrícicos ayudan a los árboles a…?"
+opciones = ["Absorber nutrientes", "Volar", "Cazar", "Producir leche"]
+correcta = "Absorber nutrientes"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué fenómeno atmosférico es un tornado?"
+opciones = ["Columna de aire en rotación violenta", "Una aurora", "Un eclipse", "Una marea"]
+correcta = "Columna de aire en rotación violenta"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿La selva amazónica destaca por su…?"
+opciones = ["Alta biodiversidad", "Falta total de árboles", "Hielo permanente", "Desierto de sal"]
+correcta = "Alta biodiversidad"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué mamífero vuela de noche y come insectos en España?"
+opciones = ["Murciélago insectívoro", "Águila", "Lince", "Jabalí"]
+correcta = "Murciélago insectívoro"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El trigo, el maíz y el arroz son…?"
+opciones = ["Cereales", "Legumbres", "Frutos secos", "Algas"]
+correcta = "Cereales"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué legumbre fija nitrógeno en el suelo con bacterias?"
+opciones = ["Judía / garbanzo (leguminosas)", "Trigo", "Pino", "Rosa"]
+correcta = "Judía / garbanzo (leguminosas)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Un fósil es…?"
+opciones = ["Restos o huellas de seres vivos antiguos", "Una piedra lunar", "Un metal puro", "Una nube"]
+correcta = "Restos o huellas de seres vivos antiguos"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los dinosaurios no avianos se extinguieron hace unos…?"
+opciones = ["66 millones de años", "1000 años", "10.000 años", "1 millón de años exactos"]
+correcta = "66 millones de años"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué ave rapaz nocturna traga enteras a sus presas y regurgita egagrópilas?"
+opciones = ["Lechuza / búho", "Águila diurna solo", "Gaviota", "Pato"]
+correcta = "Lechuza / búho"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El coral se reproduce y forma arrecifes sobre todo en aguas…?"
+opciones = ["Cálidas y claras", "Polos helados", "Ríos de montaña", "Lagos alpinos"]
+correcta = "Cálidas y claras"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal tiene tentáculos urticantes?"
+opciones = ["Medusa", "Delfín", "Tortuga", "Pingüino"]
+correcta = "Medusa"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿La trufa se asocia a…?"
+opciones = ["Hongos subterráneos", "Algas", "Peces", "Aves"]
+correcta = "Hongos subterráneos"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué parque nacional canario es volcánico con «Montañas del Fuego»?"
+opciones = ["Timanfaya", "Doñana", "Ordesa", "Cabañeros"]
+correcta = "Timanfaya"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Los Picos de Europa destacan por…?"
+opciones = ["Macizo calizo y fauna de montaña", "Desierto de arena", "Arrecifes de coral", "Selva tropical"]
+correcta = "Macizo calizo y fauna de montaña"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué animal pone los huevos más grandes en proporción entre aves no voladoras?"
+opciones = ["Avestruz", "Colibrí", "Gorrión", "Paloma"]
+correcta = "Avestruz"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El krill es alimento clave de…?"
+opciones = ["Ballenas y pingüinos", "Leones", "Elefantes", "Koalas"]
+correcta = "Ballenas y pingüinos"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué sentido usan muchas serpientes con la lengua bífida?"
+opciones = ["Olfato / quimiorrecepción", "Oído fino", "Ecolocalización", "Visión térmica solo"]
+correcta = "Olfato / quimiorrecepción"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Un animal ectotermo…?"
+opciones = ["Depende del ambiente para su temperatura", "Mantiene siempre 37 °C", "No necesita comer", "Es solo un mito"]
+correcta = "Depende del ambiente para su temperatura"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué planta acuática flota y puede cubrir lagunas?"
+opciones = ["Lenteja de agua", "Roble", "Pino", "Cactus"]
+correcta = "Lenteja de agua"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿El lobo aúlla principalmente para…?"
+opciones = ["Comunicarse con la manada", "Hacer fotosíntesis", "Cazar plantas", "Nadar"]
+correcta = "Comunicarse con la manada"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué cetáceo tiene un diente espiral (en realidad un colmillo)?"
+opciones = ["Narval", "Delfín mular", "Orca", "Cachalote"]
+correcta = "Narval"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿La dehesa combina…?"
+opciones = ["Árboles dispersos y pastos para ganado", "Solo selva densa", "Solo hielo", "Solo coral"]
+correcta = "Árboles dispersos y pastos para ganado"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué gas exhalamos los animales y usan las plantas?"
+opciones = ["Dióxido de carbono", "Oxígeno puro", "Helio", "Ozono"]
+correcta = "Dióxido de carbono"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Un parque nacional en España implica…?"
+opciones = ["Máxima protección legal del territorio", "Solo un zoo urbano", "Una carretera de peaje", "Un centro comercial"]
+correcta = "Máxima protección legal del territorio"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal marino tiene ocho brazos?"
+opciones = ["Pulpo", "Estrella de mar", "Cangrejo", "Foca"]
+correcta = "Pulpo"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Las estrellas de mar suelen regenerar…?"
+opciones = ["Brazos perdidos", "Alas", "Plumas", "Cuernos"]
+correcta = "Brazos perdidos"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué ave migratoria famosa forma una V en el cielo?"
+opciones = ["Ánsar / ganso", "Pingüino", "Kiwi", "Avestruz"]
+correcta = "Ánsar / ganso"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El clima mediterráneo se caracteriza por…?"
+opciones = ["Veranos secos e inviernos suaves", "Lluvia todo el año ecuatorial", "Hielo permanente", "Monzón solo"]
+correcta = "Veranos secos e inviernos suaves"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué mamífero hiberna en España en invierno?"
+opciones = ["Oso pardo (y otros menores)", "Lince todo el año activo igual", "Águila", "Delfín"]
+correcta = "Oso pardo (y otros menores)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿La abeja reina se diferencia de las obreras por…?"
+opciones = ["Reproducirse / poner huevos", "No tener alas", "Ser un mamífero", "Vivir en el mar"]
+correcta = "Reproducirse / poner huevos"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué árbol canario da nombre a un paisaje de «bosque de niebla»?"
+opciones = ["Laurel / laurisilva", "Baobab", "Abedul polar", "Manglar rojo"]
+correcta = "Laurel / laurisilva"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Un animal endémico es…?"
+opciones = ["Propio de un lugar y no de otros", "Invasor mundial", "Extinto siempre", "Doméstico solo"]
+correcta = "Propio de un lugar y no de otros"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué pez óseo es típico de ríos limpios de montaña en España?"
+opciones = ["Trucha", "Pez payaso", "Tiburón blanco", "Pez vela"]
+correcta = "Trucha"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los flamingos (flamencos) suelen vivir en…?"
+opciones = ["Lagunas salinas / humedales", "Cumbres nevadas eternas", "Desiertos de hielo", "Bosques de taiga"]
+correcta = "Lagunas salinas / humedales"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es compostar?"
+opciones = ["Convertir restos orgánicos en abono", "Quemar plásticos", "Cazar furtivamente", "Pescar con dinamita"]
+correcta = "Convertir restos orgánicos en abono"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿El águila imperial ibérica está…?"
+opciones = ["Amenazada / protegida", "Extinta", "Invasora", "Solo en Asia"]
+correcta = "Amenazada / protegida"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal tiene quillas en las aletas y es pez cartilaginoso?"
+opciones = ["Tiburón", "Salmón", "Bacalao", "Trucha"]
+correcta = "Tiburón"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Las hojas caídas en otoño se descomponen gracias a…?"
+opciones = ["Hongos, bacterias e invertebrados", "Solo el viento", "Solo la luna", "Los volcanes"]
+correcta = "Hongos, bacterias e invertebrados"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué mamífero africano tiene cuello muy largo para alcanzar hojas altas?"
+opciones = ["Jirafa", "Elefante", "Rinoceronte", "Ñu"]
+correcta = "Jirafa"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Un humedal como Doñana es importante porque…?"
+opciones = ["Alberga aves migratorias y biodiversidad", "No tiene vida", "Es un desierto seco", "Es un glaciar"]
+correcta = "Alberga aves migratorias y biodiversidad"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué insecto social vive en un hormiguero?"
+opciones = ["Hormiga", "Mariposa solitaria", "Mosca doméstica", "Libélula"]
+correcta = "Hormiga"
+dificultad = 1
+tiempo = 6
+
+[[pregunta]]
+enunciado = "¿La libélula es un depredador de…?"
+opciones = ["Otros insectos (y mosquitos)", "Elefantes", "Ballenas", "Robles"]
+correcta = "Otros insectos (y mosquitos)"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué parte de la flor atrae a polinizadores con color y néctar?"
+opciones = ["Pétalos / corola", "Raíz", "Xilema solo", "Corteza"]
+correcta = "Pétalos / corola"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El cambio climático puede alterar…?"
+opciones = ["Migraciones y hábitats de especies", "Solo el color de la luna", "La órbita del Sol", "La gravedad"]
+correcta = "Migraciones y hábitats de especies"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal usa tinta como defensa?"
+opciones = ["Calamar / sepia / pulpo", "Delfín", "Tiburón", "Foca"]
+correcta = "Calamar / sepia / pulpo"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los líquenes son…?"
+opciones = ["Simbiosis de hongo y alga (o cianobacteria)", "Una planta con flores", "Un mamífero", "Un pez"]
+correcta = "Simbiosis de hongo y alga (o cianobacteria)"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué ave carroñera tiene cabeza desplumada para higiene al comer?"
+opciones = ["Buitre", "Colibrí", "Pavo real", "Loro"]
+correcta = "Buitre"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El siluro es un pez…?"
+opciones = ["De agua dulce, a menudo invasor en ríos españoles", "Solo marino polar", "Volador", "De desierto"]
+correcta = "De agua dulce, a menudo invasor en ríos españoles"
+dificultad = 2
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué árbol mediterráneo da aceitunas?"
+opciones = ["Olivo", "Roble", "Haya", "Abedul"]
+correcta = "Olivo"
+dificultad = 1
+tiempo = 6
+
+[[pregunta]]
+enunciado = "¿Una especie clave (keystone) es…?"
+opciones = ["Una que tiene un impacto desproporcionado en el ecosistema", "La más numerosa siempre", "Una invasora", "Un fósil"]
+correcta = "Una que tiene un impacto desproporcionado en el ecosistema"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué mamífero marino canta y tiene aletas pectorales muy largas?"
+opciones = ["Ballena jorobada", "Foca monje", "Manatí", "Nutria"]
+correcta = "Ballena jorobada"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Los erizos terrestres europeos se enrollan en…?"
+opciones = ["Bola de púas", "Caparazón óseo", "Concha de caracol", "Capullo de seda"]
+correcta = "Bola de púas"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué práctica agrícola reduce pesticidas usando depredadores naturales?"
+opciones = ["Control biológico", "Tala rasa", "Sobrepesca", "Quema de rastrojos sin control"]
+correcta = "Control biológico"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El lince boreal (eurasiático) se diferencia del ibérico por…?"
+opciones = ["Mayor tamaño y distribución más norteña", "Ser un pez", "No tener orejas", "Vivir solo en Doñana"]
+correcta = "Mayor tamaño y distribución más norteña"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué gas es esencial para la respiración animal?"
+opciones = ["Oxígeno", "Nitrógeno puro", "Metano", "CO₂ solo"]
+correcta = "Oxígeno"
+dificultad = 1
+tiempo = 6
+
+[[pregunta]]
+enunciado = "¿Las dunas costeras protegen el interior de…?"
+opciones = ["Tormentas y erosión", "Volcanes", "Glaciares", "Terremotos"]
+correcta = "Tormentas y erosión"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal africano migra en manadas enormes en el Serengeti?"
+opciones = ["Ñu (con cebras)", "Pingüino", "Koala", "Oso polar"]
+correcta = "Ñu (con cebras)"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Un anillo de crecimiento en un tronco indica…?"
+opciones = ["Aprox. un año de crecimiento", "Un día", "Una hora", "Una marea"]
+correcta = "Aprox. un año de crecimiento"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué ave marina bucea persiguiendo peces?"
+opciones = ["Cormorán", "Avestruz", "Gallina", "Pavo"]
+correcta = "Cormorán"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿La capa de ozono se dañó históricamente por…?"
+opciones = ["CFC (clorofluorocarbonos)", "Oxígeno excesivo", "Helio", "Argón"]
+correcta = "CFC (clorofluorocarbonos)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué planta trepadora mediterránea da uvas?"
+opciones = ["Vid", "Hiedra venenosa", "Musgo", "Helecho"]
+correcta = "Vid"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Los primates incluyen a…?"
+opciones = ["Monos, simios y humanos", "Solo peces", "Solo aves", "Solo insectos"]
+correcta = "Monos, simios y humanos"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es la desertificación?"
+opciones = ["Degradación de tierras hacia condiciones de desierto", "Crear un oasis", "Plantar un bosque", "Deshielo polar"]
+correcta = "Degradación de tierras hacia condiciones de desierto"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El cernícalo es un…?"
+opciones = ["Ave rapaz pequeña", "Mamífero", "Pez", "Reptil"]
+correcta = "Ave rapaz pequeña"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal produce seda natural además del gusano de seda?"
+opciones = ["Algunas arañas", "Elefante", "Delfín", "Rana"]
+correcta = "Algunas arañas"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Un río de agua dulce desemboca en el mar formando a menudo un…?"
+opciones = ["Delta o estuario", "Glaciar", "Volcán", "Desierto"]
+correcta = "Delta o estuario"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué felino africano vive en manadas (coaliciones/manadas)?"
+opciones = ["León", "Tigre", "Guepardo solitario siempre", "Lince ibérico"]
+correcta = "León"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿La biodiversidad marina incluye…?"
+opciones = ["Peces, coral, mamíferos marinos y más", "Solo ballenas", "Solo algas", "Solo barcos"]
+correcta = "Peces, coral, mamíferos marinos y más"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué árbol típico de ribera necesita humedad cerca del agua?"
+opciones = ["Sauce / álamo", "Cactus", "Olivo de secano extremo", "Enebro de alta montaña solo"]
+correcta = "Sauce / álamo"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Un animal nocturno está activo…?"
+opciones = ["De noche", "Solo al mediodía", "Solo bajo el agua", "Solo en invierno"]
+correcta = "De noche"
+dificultad = 1
+tiempo = 6
+
+[[pregunta]]
+enunciado = "¿Qué amenaza a las tortugas marinas en playas?"
+opciones = ["Luces, basura y tráfico de nidos", "Exceso de bambú", "Nieve en el ecuador", "Falta de sal"]
+correcta = "Luces, basura y tráfico de nidos"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El visón europeo está…?"
+opciones = ["Muy amenazado en Europa", "Sobreabundante mundialmente", "Extinto desde 1800", "Solo en Australia"]
+correcta = "Muy amenazado en Europa"
+dificultad = 3
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué significan las siglas ZEPA en conservación española?"
+opciones = ["Zona de Especial Protección para las Aves", "Zona de Elefantes Protegidos en África", "Zona Espacial Polar Antártica", "Zona de Extracción Pesquera Abierta"]
+correcta = "Zona de Especial Protección para las Aves"
+dificultad = 3
+tiempo = 18
+
+[[pregunta]]
+enunciado = "¿Un depredador y su presa ilustran una relación de…?"
+opciones = ["Depredación", "Fotosíntesis", "Polinización mutua siempre", "Simbiosis obligada siempre"]
+correcta = "Depredación"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué mamífero usa ecolocalización en cuevas españolas?"
+opciones = ["Murciélago", "Ciervo", "Jabalí", "Cabra montés"]
+correcta = "Murciélago"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿La lluvia ácida se relaciona históricamente con…?"
+opciones = ["Emisiones de azufre y nitrógeno", "Demasiado oxígeno", "Helio", "Argón puro"]
+correcta = "Emisiones de azufre y nitrógeno"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué ave esteparia española está amenazada y «corre» por campos abiertos?"
+opciones = ["Sisón / avutarda (esteparias)", "Pingüino", "Albatros", "Kiwi"]
+correcta = "Sisón / avutarda (esteparias)"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿El ciclo del agua incluye…?"
+opciones = ["Evaporación, condensación y precipitación", "Solo fotosíntesis", "Solo volcanes", "Solo mareas lunares"]
+correcta = "Evaporación, condensación y precipitación"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal es un anélido famoso en jardinería?"
+opciones = ["Lombriz de tierra", "Araña", "Hormiga", "Caracol"]
+correcta = "Lombriz de tierra"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los caracoles son…?"
+opciones = ["Moluscos", "Insectos", "Crustáceos", "Anfibios"]
+correcta = "Moluscos"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué parque nacional protege el volcán más alto de España?"
+opciones = ["Teide", "Doñana", "Monfragüe", "Tablas de Daimiel"]
+correcta = "Teide"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Una especie migratoria…?"
+opciones = ["Se desplaza estacionalmente entre regiones", "Nunca se mueve", "Vive solo en zoos", "Es siempre invasora"]
+correcta = "Se desplaza estacionalmente entre regiones"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué mamífero acuático de río usa bigotes y come peces?"
+opciones = ["Nutria", "Lince", "Ciervo", "Murciélago"]
+correcta = "Nutria"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El bambú es…?"
+opciones = ["Una hierba gigante (poácea)", "Un árbol de coníferas", "Un hongo", "Un alga"]
+correcta = "Una hierba gigante (poácea)"
+dificultad = 3
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué protege un LIC (Lugar de Importancia Comunitaria) en la Red Natura 2000?"
+opciones = ["Hábitats y especies de interés europeo", "Solo monumentos urbanos", "Solo carreteras", "Solo playas turísticas"]
+correcta = "Hábitats y especies de interés europeo"
+dificultad = 3
+tiempo = 18
+
+[[pregunta]]
+enunciado = "¿Los peces óseos tienen esqueleto de…?"
+opciones = ["Hueso", "Solo cartílago", "Quitina", "Sílíce"]
+correcta = "Hueso"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué animal africano tiene rayas blancas y negras?"
+opciones = ["Cebra", "Jirafa", "Elefante", "Hipopótamo"]
+correcta = "Cebra"
+dificultad = 1
+tiempo = 6
+
+[[pregunta]]
+enunciado = "¿Un incendio forestal puede…?"
+opciones = ["Destruir hábitats y emitir mucho CO₂", "Crear arrecifes", "Enfriar siempre el planeta", "Crear ozono bueno"]
+correcta = "Destruir hábitats y emitir mucho CO₂"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué ave rapaz cernícala se queda «parada» aleteando en el aire?"
+opciones = ["Cernícalo", "Pingüino", "Avestruz", "Pato"]
+correcta = "Cernícalo"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿La simbiosis mutualista beneficia a…?"
+opciones = ["Ambas especies", "Solo a una", "A ninguna", "Solo al depredador"]
+correcta = "Ambas especies"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué fruto seco da el almendro?"
+opciones = ["Almendra", "Bellota", "Piñón", "Castaña"]
+correcta = "Almendra"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿El manatí es un…?"
+opciones = ["Mamífero herbívoro acuático", "Pez cartilaginoso", "Reptil", "Ave"]
+correcta = "Mamífero herbívoro acuático"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué fenómeno lunar provoca mareas vivas más fuertes?"
+opciones = ["Luna nueva o llena (alineación)", "Cuarto creciente solo", "Eclipse solar siempre", "Aurora boreal"]
+correcta = "Luna nueva o llena (alineación)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Un animal en hibernación…?"
+opciones = ["Reduce metabolismo en invierno", "Migra al ecuador siempre", "Caza más", "Florece"]
+correcta = "Reduce metabolismo en invierno"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué parque nacional manchego protege tablas fluviales?"
+opciones = ["Tablas de Daimiel", "Teide", "Timanfaya", "Garajonay"]
+correcta = "Tablas de Daimiel"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Los tiburones blancos son…?"
+opciones = ["Depredadores marinos", "Herbívoros", "Mamíferos", "Aves"]
+correcta = "Depredadores marinos"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué planta se usa históricamente para hacer papel además de la madera?"
+opciones = ["Papiro / algodón / otras fibras", "Granito", "Hierro", "Petróleo"]
+correcta = "Papiro / algodón / otras fibras"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿La eutrofización de un lago suele deberse a…?"
+opciones = ["Exceso de nutrientes (fertilizantes)", "Falta total de agua", "Hielo eterno", "Demasiado ozono"]
+correcta = "Exceso de nutrientes (fertilizantes)"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué animal es un marsupial americano famoso por hacerse el muerto?"
+opciones = ["Zarigüeya", "Canguro", "Koala", "Wombat"]
+correcta = "Zarigüeya"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El águila real caza…?"
+opciones = ["Presas vivas (mamíferos, aves…)", "Solo carroña como el buitre", "Solo plancton", "Solo néctar"]
+correcta = "Presas vivas (mamíferos, aves…)"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un endemismo ibérico?"
+opciones = ["Especie propia de la península ibérica", "Especie de todo el planeta", "Especie solo marina polar", "Especie extinta siempre"]
+correcta = "Especie propia de la península ibérica"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Los helechos se reproducen con…?"
+opciones = ["Esporas", "Semillas con fruto", "Huevos", "Leche"]
+correcta = "Esporas"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué corriente fría baña la costa de Perú y Chile?"
+opciones = ["Humboldt", "Golfo", "Kuroshio", "Agulhas"]
+correcta = "Humboldt"
+dificultad = 3
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Un animal diurno está activo…?"
+opciones = ["De día", "De noche", "Solo bajo tierra siempre", "Solo en hibernación"]
+correcta = "De día"
+dificultad = 1
+tiempo = 6
+
+[[pregunta]]
+enunciado = "¿Qué mamífero pone huevos en Australia además del equidna?"
+opciones = ["Ornitorrinco", "Canguro", "Dingo", "Koala"]
+correcta = "Ornitorrinco"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿La sobrepesca puede provocar…?"
+opciones = ["Colapso de poblaciones de peces", "Más arrecifes sanos", "Más ozono", "Menos CO₂ siempre"]
+correcta = "Colapso de poblaciones de peces"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué árbol de ribera tiembla con el viento (hojas)?"
+opciones = ["Álamo temblón / chopo", "Cactus", "Olivo", "Enebro"]
+correcta = "Álamo temblón / chopo"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿El lobo es un…?"
+opciones = ["Cánido", "Felino", "Úrsido", "Mustélido"]
+correcta = "Cánido"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué ave no vuela y vive en África?"
+opciones = ["Avestruz", "Pingüino emperador", "Kiwi", "Albatros"]
+correcta = "Avestruz"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Un hábitat es…?"
+opciones = ["El lugar donde vive una especie", "Solo un zoo", "Una nube", "Un metal"]
+correcta = "El lugar donde vive una especie"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué insecto es famoso por su danza para indicar flores?"
+opciones = ["Abeja melífera", "Cucaracha", "Pulga", "Mosquito"]
+correcta = "Abeja melífera"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los glaciares al derretirse contribuyen a…?"
+opciones = ["Subida del nivel del mar", "Bajar el mar siempre", "Crear desiertos de sal", "Eliminar mareas"]
+correcta = "Subida del nivel del mar"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué reptil ibérico es inofensivo y come insectos en las paredes?"
+opciones = ["Salamanquesa", "Víbora áspid", "Cocodrilo", "Dragón de Komodo"]
+correcta = "Salamanquesa"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿La Red Natura 2000 es una red europea de…?"
+opciones = ["Espacios protegidos", "Autopistas", "Aeropuertos", "Estadios"]
+correcta = "Espacios protegidos"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal tiene el cerebro más grande en proporción entre cetáceos famosos por inteligencia?"
+opciones = ["Delfín / orca (odontocetos)", "Medusa", "Estrella de mar", "Coral"]
+correcta = "Delfín / orca (odontocetos)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Un volcán en erupción puede enfriar temporalmente el clima por…?"
+opciones = ["Cenizas y aerosoles en la atmósfera", "Emitir solo oxígeno", "Crear ozono bueno", "Absorber el sol en el suelo"]
+correcta = "Cenizas y aerosoles en la atmósfera"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué planta trepadora da kiwis (fruta)?"
+opciones = ["Actinidia", "Vid silvestre", "Hiedra", "Musgo"]
+correcta = "Actinidia"
+dificultad = 3
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El jabalí es…?"
+opciones = ["Omnívoro", "Solo herbívoro estricto", "Solo carnívoro", "Un ave"]
+correcta = "Omnívoro"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué significa «fauna»?"
+opciones = ["Conjunto de animales de una región", "Solo plantas", "Solo hongos", "Solo rocas"]
+correcta = "Conjunto de animales de una región"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué significa «flora»?"
+opciones = ["Conjunto de plantas de una región", "Solo animales", "Solo peces", "Solo nubes"]
+correcta = "Conjunto de plantas de una región"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Un animal en peligro crítico…?"
+opciones = ["Está a un paso de extinguirse en estado silvestre", "Está sobreprotegido siempre", "Es invasor", "Es doméstico"]
+correcta = "Está a un paso de extinguirse en estado silvestre"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué ave marina española anida en colonias en islas?"
+opciones = ["Gaviota / paiño (ejemplos)", "Avestruz", "Kiwi", "Casuario"]
+correcta = "Gaviota / paiño (ejemplos)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Los manglares crecen en…?"
+opciones = ["Costas tropicales salinas", "Cumbres alpinas", "Desiertos polares", "Glaciares"]
+correcta = "Costas tropicales salinas"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué mamífero africano «ríe» con sonidos y es carroñero/cazador?"
+opciones = ["Hiena", "Jirafa", "Elefante", "Ñu"]
+correcta = "Hiena"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿La polinización es…?"
+opciones = ["Traslado de polen que permite reproducirse a las plantas", "Una erupción", "Una marea", "Un eclipse"]
+correcta = "Traslado de polen que permite reproducirse a las plantas"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué pez plano camufla en el fondo marino?"
+opciones = ["Lenguado / rodaballo", "Atún", "Pez vela", "Salmón"]
+correcta = "Lenguado / rodaballo"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Un corredor migratorio de aves une…?"
+opciones = ["Áreas de cría e invernada", "Solo zoos", "Solo desiertos", "Solo ciudades"]
+correcta = "Áreas de cría e invernada"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué animal usa un caparazón óseo cubierto de placas?"
+opciones = ["Tortuga", "Serpiente", "Rana", "Salamandra"]
+correcta = "Tortuga"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿El cambio de uso del suelo (urbanización, agricultura) afecta a…?"
+opciones = ["La pérdida de hábitats", "Solo a la luna", "Solo a las estrellas", "Solo al núcleo terrestre"]
+correcta = "La pérdida de hábitats"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué insecto tiene élitros (alas duras) que cubren el segundo par?"
+opciones = ["Escarabajo", "Mosca", "Mariposa", "Abeja"]
+correcta = "Escarabajo"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿La Antártida es un continente cubierto de…?"
+opciones = ["Hielo", "Selva", "Desierto de arena roja", "Bosque tropical"]
+correcta = "Hielo"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué animal doméstico da lana?"
+opciones = ["Oveja", "Cerdo", "Gato", "Perro"]
+correcta = "Oveja"
+dificultad = 1
+tiempo = 6
+
+[[pregunta]]
+enunciado = "¿Un depredador tope en el mar Mediterráneo histórico incluye al…?"
+opciones = ["Tiburón / orca ocasional", "Krill", "Lenteja de agua", "Musgo"]
+correcta = "Tiburón / orca ocasional"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué árbol produce bellotas y acoge a muchas especies en la dehesa?"
+opciones = ["Encina", "Banano", "Coco", "Manglar"]
+correcta = "Encina"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los anfibios indican a menudo la salud de…?"
+opciones = ["Humedales y calidad ambiental", "El espacio exterior", "El núcleo de la Tierra", "La bolsa"]
+correcta = "Humedales y calidad ambiental"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué mamífero tiene trompa y es el más grande terrestre?"
+opciones = ["Elefante", "Rinoceronte", "Hipopótamo", "Jirafa"]
+correcta = "Elefante"
+dificultad = 1
+tiempo = 6
+
+[[pregunta]]
+enunciado = "¿Una especie invasora puede…?"
+opciones = ["Desplazar a especies nativas", "Siempre ayudar a la biodiversidad local", "Crear ozono", "Detener mareas"]
+correcta = "Desplazar a especies nativas"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué ave rapaz diurna caza al acecho desde posaderos?"
+opciones = ["Águila / ratonero (ejemplos)", "Lechuza solo", "Pingüino", "Avestruz"]
+correcta = "Águila / ratonero (ejemplos)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El ciclo del carbono conecta…?"
+opciones = ["Atmósfera, seres vivos y océanos", "Solo volcanes y luna", "Solo el núcleo", "Solo las mareas"]
+correcta = "Atmósfera, seres vivos y océanos"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué crustáceo se come en España y vive en el mar (no en ríos)?"
+opciones = ["Bogavante / langosta", "Cangrejo de río solo", "Lombriz", "Caracol de jardín"]
+correcta = "Bogavante / langosta"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Un animal en extinción local…?"
+opciones = ["Desaparece de una región aunque exista en otras", "Desaparece del universo", "Se vuelve domesticado", "Se vuelve planta"]
+correcta = "Desaparece de una región aunque exista en otras"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué planta acuática oxigena estanques y es refugio de alevines?"
+opciones = ["Elodea / plantas sumergidas", "Cactus", "Pino", "Olivo"]
+correcta = "Elodea / plantas sumergidas"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Los felinos retraen las uñas…?"
+opciones = ["La mayoría sí (excepto algunos como el guepardo parcialmente)", "Ninguno", "Solo el perro", "Solo las aves"]
+correcta = "La mayoría sí (excepto algunos como el guepardo parcialmente)"
+dificultad = 3
+tiempo = 18
+
+[[pregunta]]
+enunciado = "¿Qué parque nacional gallego-asturiano-leonés protege un macizo atlántico?"
+opciones = ["Picos de Europa", "Teide", "Timanfaya", "Doñana"]
+correcta = "Picos de Europa"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿La biomasa es…?"
+opciones = ["Materia orgánica de seres vivos", "Solo metal", "Solo piedra", "Solo plástico"]
+correcta = "Materia orgánica de seres vivos"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal usa un radar biológico llamado ecolocalización?"
+opciones = ["Murciélago / delfín", "Águila solo", "Caballo", "Vaca"]
+correcta = "Murciélago / delfín"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Un bosque primario es…?"
+opciones = ["Bosque poco alterado por el ser humano", "Un parque urbano", "Un desierto", "Un arrecife"]
+correcta = "Bosque poco alterado por el ser humano"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué pez migrador histórico del Guadalquivir está casi extinguido en España?"
+opciones = ["Esturión", "Pez payaso", "Pez globo", "Caballito"]
+correcta = "Esturión"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Las abejas obreras son…?"
+opciones = ["Hembras estériles que trabajan en la colonia", "Machos exclusivos", "Mamíferos", "Reptiles"]
+correcta = "Hembras estériles que trabajan en la colonia"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué fenómeno hace que el cielo se vea rojo al atardecer?"
+opciones = ["Dispersión de la luz en la atmósfera", "El sol se apaga", "Fuego lunar", "Aurora siempre"]
+correcta = "Dispersión de la luz en la atmósfera"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Un animal ovíparo…?"
+opciones = ["Pone huevos", "Pare crías vivas siempre", "Hace fotosíntesis", "Es un hongo"]
+correcta = "Pone huevos"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Un animal vivíparo…?"
+opciones = ["Pare crías vivas", "Pone siempre huevos", "Es una planta", "Es un mineral"]
+correcta = "Pare crías vivas"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué parque nacional extremeño es famoso por buitres y peñas?"
+opciones = ["Monfragüe", "Teide", "Timanfaya", "Garajonay"]
+correcta = "Monfragüe"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿La capa freática es…?"
+opciones = ["Agua subterránea", "Una nube alta", "Un glaciar aéreo", "Un arrecife"]
+correcta = "Agua subterránea"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal africano tiene cuernos anillados y salta en manada?"
+opciones = ["Gacela / antílope (ejemplos)", "Elefante", "Hipopótamo", "Rinoceronte"]
+correcta = "Gacela / antílope (ejemplos)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Los líquenes son bioindicadores de…?"
+opciones = ["Calidad del aire", "Temperatura del núcleo", "Mareas", "Precio del petróleo"]
+correcta = "Calidad del aire"
+dificultad = 3
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué significa que un animal sea carroñero?"
+opciones = ["Se alimenta de animales muertos", "Solo caza vivos", "Solo come néctar", "Solo come bambú"]
+correcta = "Se alimenta de animales muertos"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El puma / león de montaña vive en…?"
+opciones = ["América", "Solo África", "Solo Australia", "Solo Antártida"]
+correcta = "América"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué gas liberan las vacas en la digestión que es potente invernadero?"
+opciones = ["Metano", "Oxígeno", "Helio", "Neón"]
+correcta = "Metano"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Un jardín con plantas autóctonas ayuda a…?"
+opciones = ["Polinizadores locales", "Eliminar todas las aves", "Crear desiertos", "Prohibir insectos útiles"]
+correcta = "Polinizadores locales"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué ave no vuela y pone un único huevo grande en proporción (Nueva Zelanda)?"
+opciones = ["Kiwi", "Águila", "Gaviota", "Cigüeña"]
+correcta = "Kiwi"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿La salinidad del mar se mide en…?"
+opciones = ["Partes por mil / g/kg aprox.", "Grados Celsius solo", "Metros", "Decibelios"]
+correcta = "Partes por mil / g/kg aprox."
+dificultad = 3
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué mustélido europeo es alargado y caza conejos en madrigueras?"
+opciones = ["Hurón / turón (cercanos)", "Lince", "Ciervo", "Águila"]
+correcta = "Hurón / turón (cercanos)"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Un tsunami lo provoca a menudo un…?"
+opciones = ["Terremoto submarino", "Arcoíris", "Eclipse", "Tornado en el desierto"]
+correcta = "Terremoto submarino"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué planta mediterránea aromática se usa en pizzas y salsas?"
+opciones = ["Orégano / albahaca (ejemplos)", "Secuoya", "Baobab", "Alga kelp"]
+correcta = "Orégano / albahaca (ejemplos)"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los delfines respiran por…?"
+opciones = ["Pulmones (espiráculo)", "Branquias", "Piel solo", "Tráqueas de insecto"]
+correcta = "Pulmones (espiráculo)"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué es un parque natural frente a un parque nacional (en general en España)?"
+opciones = ["Protección alta, a menudo con más usos compatibles", "Sin ninguna protección", "Solo un zoo", "Solo un puerto"]
+correcta = "Protección alta, a menudo con más usos compatibles"
+dificultad = 3
+tiempo = 18
+
+[[pregunta]]
+enunciado = "¿El albatros pasa gran parte de su vida…?"
+opciones = ["Volando sobre el océano", "Bajo tierra", "En la tundra sin volar", "En ríos de montaña"]
+correcta = "Volando sobre el océano"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal tiene quetas y segmentación y es anélido?"
+opciones = ["Lombriz", "Araña", "Cangrejo", "Estrella de mar"]
+correcta = "Lombriz"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿La deforestación reduce…?"
+opciones = ["La capacidad de absorber CO₂ y hábitats", "Siempre la temperatura del núcleo", "Las mareas lunares", "La gravedad"]
+correcta = "La capacidad de absorber CO₂ y hábitats"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué felino es el más rápido en carrera?"
+opciones = ["Guepardo", "Tigre", "León", "Lince"]
+correcta = "Guepardo"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Un animal ectoparásito vive…?"
+opciones = ["Sobre el cuerpo del huésped", "Dentro de las células siempre", "Solo en plantas", "Solo en el agua dulce"]
+correcta = "Sobre el cuerpo del huésped"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿En qué isla canaria está el parque nacional de las Montañas del Fuego?"
+opciones = ["Lanzarote", "La Palma", "El Hierro", "La Gomera"]
+correcta = "Lanzarote"
+dificultad = 2
+tiempo = 14
+explicacion = "Timanfaya, en Lanzarote, protege un paisaje volcánico reciente."
+
+[[pregunta]]
+enunciado = "¿Los salmones del Pacífico mueren a menudo tras…?"
+opciones = ["Desovar", "Hibernar", "Mudarse a la luna", "Hacer fotosíntesis"]
+correcta = "Desovar"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué ave rapaz tiene visión excepcional diurna?"
+opciones = ["Águila", "Topo", "Murciélago", "Topo de agua"]
+correcta = "Águila"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿La compostera doméstica reduce…?"
+opciones = ["Residuos orgánicos en el cubo", "La lluvia", "Las mareas", "El ozono bueno"]
+correcta = "Residuos orgánicos en el cubo"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué mamífero marino del Ártico tiene colmillos largos?"
+opciones = ["Morsa", "Delfín mular", "Manatí", "Nutria"]
+correcta = "Morsa"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Un bioma es…?"
+opciones = ["Una gran comunidad ecológica (clima + seres vivos)", "Solo una ciudad", "Solo un animal", "Solo una roca"]
+correcta = "Una gran comunidad ecológica (clima + seres vivos)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué árbol da castañas en otoño en muchas sierras españolas?"
+opciones = ["Castaño", "Olivo", "Naranjo", "Limonero"]
+correcta = "Castaño"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Los corales blandos y duros son animales del filo…?"
+opciones = ["Cnidarios", "Cordados", "Artrópodos", "Moluscos"]
+correcta = "Cnidarios"
+dificultad = 3
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué práctica ayuda a las aves urbanas?"
+opciones = ["Cajas nido y menos pesticidas", "Cortar todos los árboles", "Envenenar insectos útiles", "Iluminar nidos de tortuga"]
+correcta = "Cajas nido y menos pesticidas"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿El reno / caribú es típico de…?"
+opciones = ["Regiones boreales / árticas", "Selva amazónica", "Desierto del Sáhara", "Arrecifes"]
+correcta = "Regiones boreales / árticas"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué pez eléctrico famoso vive en ríos de América del Sur?"
+opciones = ["Anguila eléctrica", "Salmón atlántico", "Bacalao", "Sardina"]
+correcta = "Anguila eléctrica"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Una especie paraguas al protegerla…?"
+opciones = ["Ayuda a conservar muchas otras del mismo hábitat", "Elimina el hábitat", "Solo sirve en zoos", "Crea invasoras"]
+correcta = "Ayuda a conservar muchas otras del mismo hábitat"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué sentido usa el topo principalmente bajo tierra?"
+opciones = ["Tacto / vibraciones", "Vista aguda de águila", "Ecolocalización de delfín", "Gusto de flores"]
+correcta = "Tacto / vibraciones"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿El clima atlántico en España se asocia a…?"
+opciones = ["Más lluvia y verdor en el norte", "Desierto extremo", "Hielo polar", "Selva ecuatorial"]
+correcta = "Más lluvia y verdor en el norte"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal construye termiteros en África y Australia?"
+opciones = ["Termita", "Abeja melífera europea solo", "Hormiga roja solo en España", "Mariposa"]
+correcta = "Termita"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los hongos descomponedores cierran el ciclo de…?"
+opciones = ["Nutrientes en el ecosistema", "Las mareas", "Los eclipses", "La órbita lunar"]
+correcta = "Nutrientes en el ecosistema"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué ave marina tiene pico con bolsa para pescar?"
+opciones = ["Pelícano", "Colibrí", "Kiwi", "Avestruz"]
+correcta = "Pelícano"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Un animal en celo…?"
+opciones = ["Está en periodo reproductivo", "Hiberna siempre", "Migra a la luna", "Hace fotosíntesis"]
+correcta = "Está en periodo reproductivo"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué parque nacional de Castilla-La Mancha protege bosque mediterráneo?"
+opciones = ["Cabañeros", "Teide", "Timanfaya", "Garajonay"]
+correcta = "Cabañeros"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿La ballena azul pertenece al grupo de…?"
+opciones = ["Misticetos (con barbas)", "Tiburones", "Peces óseos", "Reptiles"]
+correcta = "Misticetos (con barbas)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué ayuda a reducir la huella ecológica personal?"
+opciones = ["Consumir menos y mejor, reciclar, transporte eficiente", "Tirar basura al mar", "Quemar plásticos", "Cazar especies protegidas"]
+correcta = "Consumir menos y mejor, reciclar, transporte eficiente"
+dificultad = 1
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El guepardo no es un «gran felino» que ruge como el león; en su lugar…?"
+opciones = ["Maúlla / gorjea (no ruge igual)", "Ladra", "Canta como un ave", "Silba como una serpiente"]
+correcta = "Maúlla / gorjea (no ruge igual)"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué planta acuática grande flota y florece en estanques?"
+opciones = ["Nenúfar", "Roble", "Pino", "Cactus"]
+correcta = "Nenúfar"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Los osos polares dependen del hielo marino para…?"
+opciones = ["Cazar focas", "Hacer nidos de pájaros", "Pastar bambú", "Volar"]
+correcta = "Cazar focas"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es un afluente?"
+opciones = ["Un río que desemboca en otro río", "Un océano", "Un desierto", "Un volcán"]
+correcta = "Un río que desemboca en otro río"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El canguro se desplaza principalmente…?"
+opciones = ["Saltando", "Volando", "Nadando solo", "Reptando"]
+correcta = "Saltando"
+dificultad = 1
+tiempo = 6
+
+[[pregunta]]
+enunciado = "¿Una especie amenazada por caza furtiva del cuerno es el…?"
+opciones = ["Rinoceronte", "Pingüino", "Koala", "Gorrión"]
+correcta = "Rinoceronte"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué ave urbana anida en tejados y come migas?"
+opciones = ["Paloma / gorrión (ejemplos)", "Albatros", "Pingüino", "Kiwi"]
+correcta = "Paloma / gorrión (ejemplos)"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El suelo fértil contiene…?"
+opciones = ["Materia orgánica, minerales, agua y seres vivos", "Solo plástico", "Solo metal puro", "Solo hielo"]
+correcta = "Materia orgánica, minerales, agua y seres vivos"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué mamífero australiano come eucalipto?"
+opciones = ["Koala", "Canguro rojo solo", "Dingo", "Ornitorrinco"]
+correcta = "Koala"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Un eclipse solar ocurre cuando…?"
+opciones = ["La Luna se interpone entre Sol y Tierra", "Un volcán tapa el sol", "Llueve", "Hay marea viva"]
+correcta = "La Luna se interpone entre Sol y Tierra"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué pez es símbolo de acuarios marinos y vive entre anémonas?"
+opciones = ["Pez payaso", "Tiburón blanco", "Bacalao", "Esturión"]
+correcta = "Pez payaso"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿La agricultura ecológica busca…?"
+opciones = ["Reducir químicos sintéticos y cuidar el suelo", "Maximizar pesticidas", "Eliminar polinizadores", "Secar humedales"]
+correcta = "Reducir químicos sintéticos y cuidar el suelo"
+dificultad = 1
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué animal tiene quillas y es pez, pero no tiene huesos verdaderos?"
+opciones = ["Tiburón (cartílago)", "Salmón", "Trucha", "Bacalao"]
+correcta = "Tiburón (cartílago)"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Los humedales Ramsar son…?"
+opciones = ["Humedales de importancia internacional", "Desiertos", "Volcanes", "Glaciares urbanos"]
+correcta = "Humedales de importancia internacional"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué felino asiático tiene rayas?"
+opciones = ["Tigre", "León", "Guepardo (manchas)", "Lince ibérico"]
+correcta = "Tigre"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Un animal filtrador se alimenta…?"
+opciones = ["Filtrando partículas del agua", "Cazando leones", "Pastando bambú terrestre", "Comiendo solo miel"]
+correcta = "Filtrando partículas del agua"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué árbol da piñones comestibles en España?"
+opciones = ["Pino piñonero", "Olivo", "Naranjo", "Higuera"]
+correcta = "Pino piñonero"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿La capa de ozono está sobre todo en la…?"
+opciones = ["Estratosfera", "Núcleo terrestre", "Manto", "Corteza oceánica profunda"]
+correcta = "Estratosfera"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué animal usa ultrasonidos para cazar insectos de noche?"
+opciones = ["Murciélago", "Águila diurna", "Ciervo", "Vaca"]
+correcta = "Murciélago"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Un incendio prescrito controlado puede…?"
+opciones = ["Reducir combustible y prevenir grandes incendios", "Siempre destruir sin beneficio", "Crear arrecifes", "Enfriar el núcleo"]
+correcta = "Reducir combustible y prevenir grandes incendios"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué cetáceo tiene el diente más grande del reino animal (colmillo)?"
+opciones = ["Cachalote (dientes) / narval (colmillo)", "Delfín mular", "Foca", "Manatí"]
+correcta = "Cachalote (dientes) / narval (colmillo)"
+dificultad = 3
+tiempo = 18
+
+[[pregunta]]
+enunciado = "¿La fotosíntesis ocurre principalmente en…?"
+opciones = ["Cloroplastos de las hojas", "Mitocondrias animales solo", "El núcleo óseo", "Las branquias"]
+correcta = "Cloroplastos de las hojas"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué ave carpintera golpea troncos buscando insectos?"
+opciones = ["Pico picapinos / pájaro carpintero", "Pingüino", "Flamenco", "Avestruz"]
+correcta = "Pico picapinos / pájaro carpintero"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Un animal territorial…?"
+opciones = ["Defiende un área frente a rivales", "Nunca se mueve", "Es siempre herbívoro", "Vive solo en zoos"]
+correcta = "Defiende un área frente a rivales"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué gas usamos al respirar y producen las plantas?"
+opciones = ["Oxígeno", "Nitrógeno puro como único gas", "Metano", "CO₂ como único gas útil"]
+correcta = "Oxígeno"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿El lince ibérico casi se extinguió por…?"
+opciones = ["Pérdida de hábitat y escasez de conejos", "Exceso de bambú", "Demasiado frío polar", "Falta de océano"]
+correcta = "Pérdida de hábitat y escasez de conejos"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué molusco produce perlas en el mar?"
+opciones = ["Ostra", "Pulpo", "Calamar", "Caracol de jardín"]
+correcta = "Ostra"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Una tormenta eléctrica se asocia a…?"
+opciones = ["Rayos y truenos", "Solo nieve seca", "Solo niebla sin nubes", "Solo rocío"]
+correcta = "Rayos y truenos"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Qué primate vive en Asia y tiene brazos muy largos?"
+opciones = ["Orangután / gibón (ejemplos)", "Chimpancé africano solo", "Lémur solo", "Gorila de montaña solo"]
+correcta = "Orangután / gibón (ejemplos)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿El compost maduro sirve como…?"
+opciones = ["Abono para plantas", "Combustible de cohetes", "Veneno de abejas", "Sustituto del agua salada"]
+correcta = "Abono para plantas"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué animal marino tiene cinco brazos típicos?"
+opciones = ["Estrella de mar", "Pulpo", "Cangrejo", "Medusa"]
+correcta = "Estrella de mar"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Un microhábitat es…?"
+opciones = ["Un espacio pequeño con condiciones propias (bajo una piedra, etc.)", "Un continente", "Un océano entero", "Una galaxia"]
+correcta = "Un espacio pequeño con condiciones propias (bajo una piedra, etc.)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué ave migratoria famosa «trae» la primavera en chimeneas?"
+opciones = ["Cigüeña blanca", "Pingüino", "Kiwi", "Avestruz"]
+correcta = "Cigüeña blanca"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿La acidificación oceánica amenaza a…?"
+opciones = ["Corales y organismos con concha", "Osos polares en hielo", "Canguros", "Koalas"]
+correcta = "Corales y organismos con concha"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué insecto social cultiva hongos en algunos trópicos?"
+opciones = ["Hormiga cortadora de hojas", "Mosca doméstica", "Pulga", "Libélula"]
+correcta = "Hormiga cortadora de hojas"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Un animal endotermo…?"
+opciones = ["Genera calor interno (sangre caliente)", "Depende solo del sol siempre", "Es una planta", "Es un mineral"]
+correcta = "Genera calor interno (sangre caliente)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué árbol da higos?"
+opciones = ["Higuera", "Olivo", "Pino", "Roble"]
+correcta = "Higuera"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Los Picos de Europa albergan…?"
+opciones = ["Rebecos y osos (entre otros)", "Pingüinos emperador", "Koalas", "Tigres de Bengala"]
+correcta = "Rebecos y osos (entre otros)"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué es plancton?"
+opciones = ["Organismos que derivan en el agua", "Solo ballenas", "Solo tiburones", "Solo algas terrestres"]
+correcta = "Organismos que derivan en el agua"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Un animal críptico…?"
+opciones = ["Se camufla con el entorno", "Brilla siempre", "Canta sin parar", "Vuela al espacio"]
+correcta = "Se camufla con el entorno"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué parque nacional protege las Marismas del Guadalquivir?"
+opciones = ["Doñana", "Teide", "Ordesa", "Garajonay"]
+correcta = "Doñana"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿La lombriz mejora el suelo porque…?"
+opciones = ["Airea y mezcla materia orgánica", "Come solo piedras", "Produce metano puro útil", "Caza ratones"]
+correcta = "Airea y mezcla materia orgánica"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué felino americano moteado es excelente trepador?"
+opciones = ["Jaguar / ocelote (ejemplos)", "León africano solo", "Guepardo de sabana solo", "Lince ibérico"]
+correcta = "Jaguar / ocelote (ejemplos)"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué ungulado de montaña española tiene cuernos en forma de lyra en las hembras y machos?"
+opciones = ["Cabra montés", "Ciervo", "Jabalí", "Gamo"]
+correcta = "Cabra montés"
+dificultad = 2
+tiempo = 14
+explicacion = "En la cabra montés ambos sexos llevan cuernos; los del macho son más potentes."
+
+[[pregunta]]
+enunciado = "¿Qué gas de efecto invernadero emiten arrozales y ganadería?"
+opciones = ["Metano", "Oxígeno", "Argón", "Neón"]
+correcta = "Metano"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿El caballito de mar es un…?"
+opciones = ["Pez", "Crustáceo", "Molusco", "Mamífero"]
+correcta = "Pez"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Una especie reintroducida…?"
+opciones = ["Se vuelve a soltar donde desapareció", "Se inventa en laboratorio siempre", "Es siempre invasora", "Es un fósil"]
+correcta = "Se vuelve a soltar donde desapareció"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué ave acuática «remonta» con cuello en S y pesca?"
+opciones = ["Garza", "Águila real solo", "Buitre", "Cernícalo"]
+correcta = "Garza"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El suelo se erosiona más cuando…?"
+opciones = ["Falta vegetación que lo sujete", "Hay bosque denso", "Hay raíces profundas", "Hay mantillo"]
+correcta = "Falta vegetación que lo sujete"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué mamífero pone huevos y tiene pico de pato?"
+opciones = ["Ornitorrinco", "Pato", "Delfín", "Canguro"]
+correcta = "Ornitorrinco"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Los CFC dañaron el ozono; hoy están…?"
+opciones = ["Muy restringidos por acuerdos internacionales", "Obligatorios en sprays", "Aumentando sin control legal", "Usados en pan"]
+correcta = "Muy restringidos por acuerdos internacionales"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué árbol de hoja perenne es típico de jardines y setos?"
+opciones = ["Ciprés / laurel (ejemplos)", "Haya caduca solo", "Álamo temblón solo", "Castaño solo"]
+correcta = "Ciprés / laurel (ejemplos)"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Un animal filtrador bivalvo es…?"
+opciones = ["Mejillón / ostra", "Tiburón", "Delfín", "Águila"]
+correcta = "Mejillón / ostra"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿La migración vertical del plancton ocurre…?"
+opciones = ["Entre superficie y profundidad según el día", "Solo entre continentes", "Solo en invierno a la luna", "Nunca"]
+correcta = "Entre superficie y profundidad según el día"
+dificultad = 3
+tiempo = 16
+
+[[pregunta]]
+enunciado = "¿Qué ave rapaz nocturna tiene disco facial característico?"
+opciones = ["Lechuza", "Águila real", "Buitre leonado", "Cigüeña"]
+correcta = "Lechuza"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El bienestar animal en granjas busca…?"
+opciones = ["Condiciones dignas para los animales", "Maximizar sufrimiento", "Eliminar toda ganadería siempre", "Prohibir plantas"]
+correcta = "Condiciones dignas para los animales"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué continente tiene la mayor selva tropical continua?"
+opciones = ["América del Sur (Amazonía)", "Europa", "Antártida", "Australia entera"]
+correcta = "América del Sur (Amazonía)"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Un animal necrófago…?"
+opciones = ["Come carroña", "Solo come néctar", "Solo hace fotosíntesis", "Solo bebe lava"]
+correcta = "Come carroña"
+dificultad = 2
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿Qué pez óseo es típico de escabeche y bancos en el Atlántico?"
+opciones = ["Sardina / anchoa (ejemplos)", "Pez payaso", "Caballito", "Pez globo"]
+correcta = "Sardina / anchoa (ejemplos)"
+dificultad = 1
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿La huella hídrica mide…?"
+opciones = ["El agua usada para producir bienes y servicios", "La altura de olas", "La salinidad solo", "El ozono"]
+correcta = "El agua usada para producir bienes y servicios"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué mustélido americano es famoso por su spray defensivo?"
+opciones = ["Mofeta", "Nutria", "Tejón europeo", "Hurón"]
+correcta = "Mofeta"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿El rebeco es un ungulado típico de…?"
+opciones = ["Montañas (Pirineos, Picos…)", "Desiertos de arena", "Arrecifes", "Selva amazónica"]
+correcta = "Montañas (Pirineos, Picos…)"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué ave marina bucea «volando» bajo el agua con alas?"
+opciones = ["Pingüino", "Águila", "Avestruz", "Gallina"]
+correcta = "Pingüino"
+dificultad = 1
+tiempo = 10
+
+[[pregunta]]
+enunciado = "¿La certificación FSC en madera indica…?"
+opciones = ["Gestión forestal responsable", "Que es plástico", "Que es metal", "Que es ilegal"]
+correcta = "Gestión forestal responsable"
+dificultad = 3
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué animal tiene quitasol de orejas y trompa?"
+opciones = ["Elefante", "Rinoceronte", "Hipopótamo", "Jirafa"]
+correcta = "Elefante"
+dificultad = 1
+tiempo = 6
+
+[[pregunta]]
+enunciado = "¿Un depredador generalista…?"
+opciones = ["Come varias tipos de presa", "Come una sola especie siempre", "Es una planta", "Es un hongo"]
+correcta = "Come varias tipos de presa"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Qué planta trepadora da uvas para vino?"
+opciones = ["Vid", "Hiedra", "Musgo", "Helecho"]
+correcta = "Vid"
+dificultad = 1
+tiempo = 8
+
+[[pregunta]]
+enunciado = "¿Los humedales actúan como…?"
+opciones = ["Esponjas que regulan agua y filtran", "Volcanes", "Glaciares aéreos", "Desiertos de sal"]
+correcta = "Esponjas que regulan agua y filtran"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+enunciado = "¿Qué cetáceo es el más grande con dientes?"
+opciones = ["Cachalote", "Ballena azul", "Delfín mular", "Beluga"]
+correcta = "Cachalote"
+dificultad = 2
+tiempo = 12
+
+[[pregunta]]
+enunciado = "¿Una especie bandera se usa para…?"
+opciones = ["Atraer apoyo a la conservación", "Cazar sin límite", "Eliminar hábitats", "Crear plagas"]
+correcta = "Atraer apoyo a la conservación"
+dificultad = 2
+tiempo = 14
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Aproximadamente a cuántos km/h puede sprintar un guepardo adulto?"
+min = 50
+max = 150
+paso = 5
+unidad = "km/h"
+respuesta = 110
+tolerancia = 10
+inicio = 90
+dificultad = 2
+tiempo = 20
+explicacion = "Los récords rondan los 100–120 km/h en distancias cortas."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos metros mide de largo, aprox., una ballena azul adulta?"
+min = 10
+max = 40
+paso = 1
+unidad = "m"
+respuesta = 25
+tolerancia = 3
+inicio = 20
+dificultad = 2
+tiempo = 20
+explicacion = "Las hembras grandes pueden acercarse a 30 m."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos kg puede pesar un elefante africano macho adulto, aprox.?"
+min = 1000
+max = 8000
+paso = 100
+unidad = "kg"
+respuesta = 5000
+tolerancia = 800
+inicio = 4000
+dificultad = 2
+tiempo = 22
+explicacion = "Los machos grandes suelen estar entre 4 y 6 toneladas."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Aproximadamente cuántos °C puede alcanzar el desierto del Sáhara de día?"
+min = 20
+max = 60
+paso = 1
+unidad = "°C"
+respuesta = 47
+tolerancia = 5
+inicio = 40
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos días dura, aprox., la gestación de un elefante africano?"
+min = 100
+max = 800
+paso = 10
+unidad = "días"
+respuesta = 660
+tolerancia = 40
+inicio = 400
+dificultad = 3
+tiempo = 25
+explicacion = "Es una de las gestaciones más largas: unos 22 meses."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿A cuántos km/h puede nadar un pez vela en rachas máximas, aprox.?"
+min = 20
+max = 120
+paso = 5
+unidad = "km/h"
+respuesta = 100
+tolerancia = 15
+inicio = 60
+dificultad = 3
+tiempo = 22
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas vértebras cervicales tiene una jirafa (como casi todos los mamíferos)?"
+min = 3
+max = 20
+paso = 1
+respuesta = 7
+tolerancia = 0
+inicio = 10
+dificultad = 2
+tiempo = 18
+explicacion = "Tiene siete, como los humanos; cada una es mucho más larga."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Aproximadamente cuántos metros de envergadura puede tener un albatros viajero?"
+min = 1
+max = 5
+paso = 0.1
+unidad = "m"
+respuesta = 3.5
+tolerancia = 0.4
+inicio = 2.5
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos latidos por minuto puede tener un colibrí en reposo, aprox.?"
+min = 50
+max = 500
+paso = 10
+unidad = "lpm"
+respuesta = 250
+tolerancia = 50
+inicio = 200
+dificultad = 3
+tiempo = 22
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿A qué temperatura media aprox. está el agua en la superficie del Ártico en verano?"
+min = -5
+max = 15
+paso = 1
+unidad = "°C"
+respuesta = 0
+tolerancia = 3
+inicio = 5
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años puede vivir una tortuga gigante de Galápagos, aprox.?"
+min = 20
+max = 200
+paso = 5
+unidad = "años"
+respuesta = 100
+tolerancia = 20
+inicio = 80
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas especies de aves se estima que hay en el mundo, aprox. (orden de magnitud)?"
+min = 1000
+max = 20000
+paso = 500
+unidad = "especies"
+respuesta = 11000
+tolerancia = 2000
+inicio = 8000
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿A cuántos metros puede bucear un cachalote, aprox. en inmersiones profundas?"
+min = 100
+max = 3000
+paso = 50
+unidad = "m"
+respuesta = 2000
+tolerancia = 400
+inicio = 1000
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos kg de bambú puede comer un panda al día, aprox.?"
+min = 1
+max = 50
+paso = 1
+unidad = "kg"
+respuesta = 12
+tolerancia = 4
+inicio = 20
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Aproximadamente cuántos °C bajo cero puede soportar un pingüino emperador en colonia?"
+min = -60
+max = 0
+paso = 1
+unidad = "°C"
+respuesta = -40
+tolerancia = 10
+inicio = -20
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos metros mide el Teide, aprox. (altura oficial)?"
+min = 2000
+max = 4000
+paso = 10
+unidad = "m"
+respuesta = 3715
+tolerancia = 50
+inicio = 3000
+dificultad = 2
+tiempo = 20
+explicacion = "3715 m sobre el nivel del mar; más si se mide desde la base oceánica."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Aproximadamente cuántos litros de agua puede beber un camello de una vez?"
+min = 10
+max = 200
+paso = 5
+unidad = "L"
+respuesta = 100
+tolerancia = 20
+inicio = 80
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos km² tiene, aprox., el Parque Nacional de Doñana?"
+min = 100
+max = 1000
+paso = 10
+unidad = "km²"
+respuesta = 540
+tolerancia = 80
+inicio = 400
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿A qué velocidad aprox. puede volar un vencejo común en picado o vuelo rápido?"
+min = 20
+max = 250
+paso = 5
+unidad = "km/h"
+respuesta = 110
+tolerancia = 30
+inicio = 80
+dificultad = 3
+tiempo = 22
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Aproximadamente cuántos km puede recorrer un lobo en una noche buscando comida?"
+min = 1
+max = 80
+paso = 1
+respuesta = 30
+tolerancia = 15
+inicio = 20
+dificultad = 2
+tiempo = 20
+explicacion = "Pueden recorrer decenas de kilómetros; 20–40 km es un orden de magnitud habitual."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Aproximadamente cuántos millones de años tienen los fósiles de dinosaurios no avianos más recientes (extinción)?"
+min = 10
+max = 100
+paso = 1
+unidad = "Ma"
+respuesta = 66
+tolerancia = 3
+inicio = 50
+dificultad = 2
+tiempo = 18
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas horas al día puede dormir un koala, aprox.?"
+min = 4
+max = 22
+paso = 1
+unidad = "h"
+respuesta = 18
+tolerancia = 2
+inicio = 12
+dificultad = 2
+tiempo = 18
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿A cuántos km/h corre un avestruz a máxima velocidad, aprox.?"
+min = 20
+max = 100
+paso = 5
+unidad = "km/h"
+respuesta = 70
+tolerancia = 10
+inicio = 50
+dificultad = 2
+tiempo = 18
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos metros puede saltar en longitud un canguro rojo, aprox.?"
+min = 1
+max = 15
+paso = 0.5
+unidad = "m"
+respuesta = 9
+tolerancia = 2
+inicio = 5
+dificultad = 2
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Aproximadamente a cuántos °C puede llegar la temperatura corporal de un colibrí en vuelo?"
+min = 30
+max = 50
+paso = 0.5
+unidad = "°C"
+respuesta = 40
+tolerancia = 3
+inicio = 37
+dificultad = 3
+tiempo = 20
+explicacion = "Su metabolismo es altísimo; la temperatura corporal suele rondar los 40 °C."
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas especies de mamíferos hay en España peninsular e islas, orden de magnitud?"
+min = 20
+max = 200
+paso = 5
+unidad = "especies"
+respuesta = 90
+tolerancia = 20
+inicio = 100
+dificultad = 3
+tiempo = 22
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿A cuántos metros de profundidad está, aprox., el punto más profundo oceánico (Marianas)?"
+min = 5000
+max = 12000
+paso = 100
+unidad = "m"
+respuesta = 11000
+tolerancia = 500
+inicio = 8000
+dificultad = 2
+tiempo = 22
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué temperaturas (°C) suele estar cómoda la mayoría de plantas de interior?"
+min = 0
+max = 40
+unidad = "°C"
+respuesta = [15, 25]
+criterio = "solapar"
+solape_min = 40
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿En qué intervalo de años se sitúa la extinción de los dinosaurios no avianos?"
+min = 0
+max = 100
+unidad = "Ma"
+respuesta = [63, 69]
+criterio = "coincidir"
+margen = 3
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué meses migran muchas aves a España para invernar (hemisferio norte)?"
+min = 1
+max = 12
+respuesta = [9, 11]
+criterio = "solapar"
+solape_min = 40
+dificultad = 2
+tiempo = 25
+explicacion = "Muchas llegan en otoño (sept–nov) desde el norte de Europa."
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿En qué rango de pH se considera «neutra» el agua aprox.?"
+min = 0
+max = 14
+paso = 0.5
+respuesta = [6.5, 7.5]
+criterio = "coincidir"
+margen = 1
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué velocidades (km/h) se mueve normalmente un elefante al caminar?"
+min = 0
+max = 40
+unidad = "km/h"
+respuesta = [3, 8]
+criterio = "solapar"
+solape_min = 40
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿En qué intervalo de longitud (m) está un delfín mular adulto típico?"
+min = 0
+max = 10
+paso = 0.5
+unidad = "m"
+respuesta = [2, 4]
+criterio = "solapar"
+solape_min = 40
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué temperaturas (°C) hiberna cómodamente un oso en su osera (aprox. corporal baja)?"
+min = -10
+max = 40
+unidad = "°C"
+respuesta = [30, 35]
+criterio = "solapar"
+solape_min = 30
+dificultad = 3
+tiempo = 25
+explicacion = "No bajan tanto como se cree: el metabolismo baja, pero la temperatura corporal sigue alta."
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿En qué rango de años se recuperó notablemente el lince ibérico (aprox. población al alza)?"
+min = 1990
+max = 2025
+respuesta = [2002, 2020]
+criterio = "solapar"
+solape_min = 40
+dificultad = 2
+tiempo = 25
+explicacion = "Los programas intensivos de cría y reintroducción despegaron en los 2000."
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué profundidades (m) viven muchos corales de arrecife típicos?"
+min = 0
+max = 200
+unidad = "m"
+respuesta = [1, 30]
+criterio = "solapar"
+solape_min = 40
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿En qué intervalo de peso (kg) está un lobo ibérico adulto típico?"
+min = 5
+max = 80
+unidad = "kg"
+respuesta = [20, 40]
+criterio = "solapar"
+solape_min = 40
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué horas de luz diarias florecen muchas plantas de día largo (primavera)?"
+min = 0
+max = 24
+unidad = "h"
+respuesta = [12, 16]
+criterio = "solapar"
+solape_min = 40
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿En qué rango de temperatura (°C) está el cuerpo de un reptil al sol en un día cálido (aprox.)?"
+min = 0
+max = 50
+unidad = "°C"
+respuesta = [25, 35]
+criterio = "solapar"
+solape_min = 40
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "rango"
+enunciado = "¿Entre qué meses suele ser la temporada de cría de muchas aves en España?"
+min = 1
+max = 12
+respuesta = [3, 7]
+criterio = "solapar"
+solape_min = 40
+dificultad = 1
+tiempo = 20
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala la región del Ártico donde viven osos polares (norte de Groenlandia)"
+respuesta = { lat = 77.5, lng = -42.0 }
+radio = 800000
+vista = { lat = 70, lng = -40, zoom = 3 }
+dificultad = 2
+tiempo = 45
+explicacion = "Los osos polares viven en el Ártico, no en la Antártida."
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala el corazón de la selva amazónica en Brasil"
+respuesta = { lat = -3.5, lng = -62.0 }
+radio = 600000
+vista = { lat = -5, lng = -60, zoom = 4 }
+dificultad = 1
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala las islas Galápagos, famosas por su fauna única"
+respuesta = { lat = -0.7, lng = -90.3 }
+radio = 200000
+vista = { lat = 0, lng = -85, zoom = 4 }
+dificultad = 2
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala el Serengeti, escenario de grandes migraciones de ñus"
+respuesta = { lat = -2.3, lng = 34.8 }
+radio = 150000
+vista = { lat = 0, lng = 35, zoom = 5 }
+dificultad = 2
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala Madagascar, isla de lémures y baobabs"
+respuesta = { lat = -18.8, lng = 46.8 }
+radio = 300000
+vista = { lat = -15, lng = 45, zoom = 4 }
+dificultad = 2
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala la Gran Barrera de Coral (costa de Queensland)"
+respuesta = { lat = -18.3, lng = 147.7 }
+radio = 400000
+vista = { lat = -20, lng = 145, zoom = 4 }
+dificultad = 2
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala la Patagonia argentina, tierra de glaciares y guanacos"
+respuesta = { lat = -50.0, lng = -72.0 }
+radio = 400000
+vista = { lat = -45, lng = -70, zoom = 4 }
+dificultad = 2
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala el desierto del Sáhara (interior del Magreb)"
+respuesta = { lat = 24.0, lng = 10.0 }
+radio = 800000
+vista = { lat = 20, lng = 10, zoom = 3 }
+dificultad = 1
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala el delta del Okavango en Botsuana"
+respuesta = { lat = -19.3, lng = 22.8 }
+radio = 200000
+vista = { lat = -20, lng = 25, zoom = 5 }
+dificultad = 3
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala Borneo, isla de orangutanes"
+respuesta = { lat = 1.0, lng = 114.0 }
+radio = 400000
+vista = { lat = 5, lng = 115, zoom = 4 }
+dificultad = 2
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala la península del Yucatán, cuna de cenotes y selva"
+respuesta = { lat = 20.5, lng = -89.0 }
+radio = 250000
+vista = { lat = 22, lng = -90, zoom = 5 }
+dificultad = 2
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala Nueva Zelanda, hogar del kiwi"
+respuesta = { lat = -41.0, lng = 174.0 }
+radio = 400000
+vista = { lat = -40, lng = 170, zoom = 4 }
+dificultad = 1
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala el lago Baikal, el más profundo de agua dulce"
+respuesta = { lat = 53.5, lng = 108.0 }
+radio = 200000
+vista = { lat = 55, lng = 105, zoom = 4 }
+dificultad = 3
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala Costa Rica, país con enorme biodiversidad relativa"
+respuesta = { lat = 9.9, lng = -84.1 }
+radio = 150000
+vista = { lat = 10, lng = -84, zoom = 5 }
+dificultad = 2
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Toca dentro de la isla de Tenerife (Teide y fauna canaria)"
+zona = [[28.6, -16.95], [28.6, -16.1], [28.0, -16.1], [27.95, -16.9]]
+vista = { lat = 28.3, lng = -16.5, zoom = 7 }
+dificultad = 2
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala el Parque Nacional de Yellowstone (Wyoming)"
+respuesta = { lat = 44.6, lng = -110.5 }
+radio = 120000
+vista = { lat = 45, lng = -110, zoom = 5 }
+dificultad = 2
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala las islas Svalbard, cerca del Ártico europeo"
+respuesta = { lat = 78.2, lng = 15.6 }
+radio = 250000
+vista = { lat = 75, lng = 20, zoom = 3 }
+dificultad = 3
+tiempo = 45
+
+[[pregunta]]
+tipo = "mapa"
+enunciado = "Señala el Pantanal, uno de los mayores humedales del mundo"
+respuesta = { lat = -17.0, lng = -57.0 }
+radio = 300000
+vista = { lat = -15, lng = -55, zoom = 4 }
+dificultad = 3
+tiempo = 45
+
+[[pregunta]]
+tipo = "conoces"
+enunciado = "¿Qué paisaje natural disfrutaría más?"
+opciones = ["Playa", "Montaña", "Bosque", "Desierto"]
+
+[[pregunta]]
+tipo = "conoces"
+enunciado = "¿Qué actividad al aire libre elegiría?"
+opciones = ["Senderismo", "Observar aves", "Buceo", "Picnic"]
+
+[[pregunta]]
+tipo = "conoces"
+enunciado = "¿Qué documental de naturaleza vería?"
+opciones = ["Sobre océanos", "Sobre selvas", "Sobre polos", "Sobre insectos"]
+
+[[pregunta]]
+tipo = "conoces"
+enunciado = "¿Qué mascota le gustaría más si pudiera?"
+opciones = ["Perro", "Gato", "Pájaro", "Ninguna"]
+
+[[pregunta]]
+tipo = "conoces"
+enunciado = "¿Qué estación del año prefiere para salir al campo?"
+opciones = ["Primavera", "Verano", "Otoño", "Invierno"]
+
+[[pregunta]]
+tipo = "conoces"
+enunciado = "¿Qué le da más respeto en la naturaleza?"
+opciones = ["Tormentas", "Serpientes", "Altura en riscos", "Profundidad del mar"]
+
+[[pregunta]]
+tipo = "conoces"
+enunciado = "¿Dónde preferiría dormir en un viaje de naturaleza?"
+opciones = ["Tienda de campaña", "Casa rural", "Refugio de montaña", "Hotel con spa"]
+
+[[pregunta]]
+tipo = "conoces"
+enunciado = "¿Qué árbol le parece más bonito?"
+opciones = ["Olivo", "Roble", "Pino", "Palmera"]
+
+[[pregunta]]
+tipo = "conoces"
+enunciado = "¿Qué haría si viera un animal herido en la carretera?"
+opciones = ["Llamar a emergencias / SEPRONA", "Intentar ayudarlo", "Seguir de largo", "Avisar en redes"]
+
+[[pregunta]]
+tipo = "conoces"
+enunciado = "¿Qué prefiere en un zoo o reserva?"
+opciones = ["Grandes mamíferos", "Aves", "Acuario", "Mejor un santuario sin jaulas"]
+
+[[pregunta]]
+tipo = "conoces"
+enunciado = "¿Qué clima le sienta mejor?"
+opciones = ["Suave mediterráneo", "Atlántico lluvioso", "Seco y cálido", "Frío de montaña"]
+
+[[pregunta]]
+tipo = "conoces"
+enunciado = "¿Qué aroma de campo le gusta más?"
+opciones = ["Romero y tomillo", "Pino tras la lluvia", "Hierba recién cortada", "Salitre del mar"]
+
+[[pregunta]]
+tipo = "conoces"
+enunciado = "¿Qué haría un domingo perfecto al aire libre?"
+opciones = ["Ruta por un parque natural", "Playa", "Huerta o jardín", "Quedarse en casa"]
+
+[[pregunta]]
+tipo = "conoces"
+enunciado = "¿Qué animal salvaje le haría más ilusión ver en libertad?"
+opciones = ["Lince ibérico", "Oso pardo", "Águila imperial", "Delfín"]

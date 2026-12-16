@@ -68,6 +68,7 @@ class MapQuestion(QuestionType):
 
     type_id = "mapa"
     aliases = ("map", "google maps")
+    rules = ('Localiza el lugar que aparece en la pregunta.', 'Amplía el mapa, toca un punto y confirma.')
     display_name = "Mapa"
     default_time = 45
     requires_internet = True

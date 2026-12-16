@@ -167,6 +167,21 @@ class QuestionType(ABC):
     tiebreak_priority: ClassVar[int] = 0
     """Higher = preferred for sudden-death tie-breaks (closest-wins types)."""
     about_chooser: ClassVar[bool] = False
+    rules = ("Lee la pregunta en la tele.", "Responde desde tu móvil.")
+    min_players = 1
+    collective = False
+    quiet_music = False
+    answer_delay = 0.0
+
+    def tv_data(self, state):
+        return {}
+
+    def private_data(self, state, pid):
+        return {}
+
+    def advance(self, state, answers, rng):
+        """Collective plugins return True to start another submission stage."""
+        return False
     """True: the question is about whoever chose the category (the «subject»).
 
     The subject answers first with their own preference; then the others try to

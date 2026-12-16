@@ -29,6 +29,7 @@ class KnowMeQuestion(QuestionType):
 
     type_id = "conoces"
     aliases = ("lo conoces", "¿lo conoces?", "conocido", "preferencia")
+    rules = ('Una persona elige en secreto lo que prefiere.', 'Los demás intentáis adivinar qué ha elegido.')
     display_name = "¿Lo conoces?"
     default_time = 20
     about_chooser = True

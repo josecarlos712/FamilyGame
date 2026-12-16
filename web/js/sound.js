@@ -306,6 +306,7 @@ export const sound = {
     refresh();
     return localMute;
   },
+  muted() { return localMute || settings.volume === 0; },
   onEnded(cb) { endedListener = cb; },
   onLock(cb) { lockListeners.add(cb); cb(locked() || !ctx); },
   unlock,

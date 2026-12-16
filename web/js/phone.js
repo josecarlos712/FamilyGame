@@ -20,6 +20,7 @@ let myId = null;
 let editing = false;
 let notice = "";
 let gate = null; // screens shown before the profile: claim a seat, kicked, opened in another tab
+let showFilters = false;
 let showPlayers = false; // the players panel is open
 let screen = null;
 let screenKey = "";
@@ -100,7 +101,7 @@ function keyFor() {
   if (gate && (!state.me || ["replaced", "kicked"].includes(gate.kind))) return "gate:" + gate.kind;
   if (!state.me || editing) return "profile";
   const s = state;
-  if (["reading", "answering", "reveal"].includes(s.phase) && s.question) return `q:${s.question.key}:${s.question.number}:${s.question.tiebreak}`;
+  if (["reading", "answering", "reveal"].includes(s.phase) && s.question) return `q:${s.question.key}:${s.question.number}:${s.question.tiebreak}:${s.question.stage}`;
   return s.phase;
 }
 
@@ -113,7 +114,7 @@ function render(force = false) {
     const make = key.startsWith("q:") ? questionScreen : key.startsWith("gate:") ? gateScreen : {
       loading: () => ({ el: h("div.center-msg", "Conectando…"), update() {} }),
       profile: profileScreen, lobby: lobbyScreen, choosing: choosingScreen,
-      board: boardScreen, tiebreak: tiebreakScreen, finished: finishedScreen,
+      briefing: briefingScreen, board: boardScreen, tiebreak: tiebreakScreen, finished: finishedScreen,
     }[key];
     screen = make();
     fill(app, screen.el);
@@ -122,7 +123,7 @@ function render(force = false) {
   screen.update?.(state);
   freezeClock(state?.paused ? state.pausedAt : null);
   if (state?.me) updateOverlay(state);
-  else { showPlayers = false; overlay.hidden = true; }
+  else { showFilters = false; showPlayers = false; overlay.hidden = true; }
 }
 
 // ----- gates: claim a seat, kicked, opened in another tab ------------------------------------------
@@ -177,7 +178,65 @@ const panelTop = h("div.panel-part");
 const panelBottom = h("div.panel-part");
 const panelEl = h("div.panel", panelTop, panelBottom);
 
+function filterButton() {
+  return h("button.btn.ghost.block", { type: "button", onclick: () => {
+    showFilters = true;
+    updateOverlay(state);
+    overlay.scrollTop = 0;
+  } }, "Ritmo, categorías y mecánicas");
+}
+
+function filters(s, full = true) {
+  const send = changes => net.send({ t: "settings", changes });
+  const st = s.settings;
+  const row = (label, checked, changes, hint = "", disabled = false) =>
+    h("label.crow", { class: disabled ? "is-bad" : "" },
+      h("input", { type: "checkbox", checked, disabled, onchange: e => {
+        e.target.checked = checked;
+        send(changes);
+      } }), h("span.cname", label, hint && h("small", hint)));
+  const count = s.players.filter(p => p.connected).length;
+  return [
+    h("div.card", h("p.card-title", "Ritmo de la partida"),
+      row("Modo familiar", st.family, { family: !st.family },
+        "Reglas en la tele, más tiempo y pausas para comentar cada resultado."),
+      h("p.hint", full ? "El ritmo se aplica a la siguiente pregunta." : "Desmárcalo para jugar con los tiempos originales.")),
+    full && h("div.card", h("p.card-title", "Categorías"),
+      s.categories.map(c => row(c.icon + " " + c.name, c.enabled, { toggleCategory: c.id },
+        c.playable ? "" : "Sin preguntas disponibles", !c.playable))),
+    h("div.card", h("p.card-title", "Tipos de pregunta"),
+      (s.questionTypes || []).map(t => row(t.name, !st.disabledTypes.includes(t.id),
+        { toggleType: t.id }, t.minimum > count ? "Se necesitan " + t.minimum + " jugadores" : ""))),
+    full && h("div.card", h("p.card-title", "Cómo se elige la categoría"),
+      Object.entries(MECHANICS).map(([id, m]) => row(m.icon + " " + m.name,
+        st.mechanics.includes(id), { toggleMechanic: id }))),
+  ];
+}
+
 function updateOverlay(s) {
+  if (!s.me.host) showFilters = false;
+  if (showFilters) {
+    overlay.hidden = false;
+    const cancellable = ["briefing", "reading", "answering"].includes(s.phase);
+    const scroll = overlay.scrollTop;
+    fill(overlay, h("div.panel",
+      h("div.panel-head", h("h1.title", "Ajustes"),
+        h("button.btn.primary", { type: "button", onclick: () => {
+          showFilters = showPlayers = false;
+          updateOverlay(state);
+        } }, "Volver")),
+      cancellable && h("div.card", h("p.card-title", s.question.title),
+        h("p.hint", "Los cambios respetan la pregunta en curso. Si falla, puedes repetir el turno sin puntuar."),
+        h("button.btn.danger.block", { type: "button", onclick: () => {
+          if (confirm("¿Anular esta pregunta sin dar puntos?")) {
+            showFilters = showPlayers = false;
+            net.send({ t: "cancelQuestion" });
+          }
+        } }, "Anular pregunta")),
+      filters(s)));
+    overlay.scrollTop = scroll;
+    return;
+  }
   const panel = showPlayers && s.me;
   const paused = !!(s.paused && s.me);
   overlay.hidden = !(panel || paused);
@@ -201,6 +260,7 @@ function updateOverlay(s) {
     h("p.hint.center", s.pausedReason === "afk"
       ? `${afk.length ? afk.join(", ") : "Alguien"} no responde (móvil bloqueado, pestaña oculta o sin conexión).`
       : `${by ? by.name : "Alguien"} ha pausado la partida.`),
+    s.me.host && filterButton(),
     canResume(s)
       ? h("button.btn.primary.block", { type: "button", onclick: () => net.send({ t: "unpause" }) }, "▶ Reanudar")
       : h("p.waiting", s.pausedReason === "afk" ? "Esperando al anfitrión…" : "Esperando a quien la pausó o al anfitrión…"),
@@ -251,6 +311,7 @@ function playersPanel(s) {
   const top = [
     h("div.panel-head", h("h1.title", "Jugadores"),
       h("button.btn.ghost.mini", { type: "button", onclick: () => { showPlayers = false; updateOverlay(state); } }, "✕ Cerrar")),
+    me.host && filterButton(),
     h("div.card", h("div.plist", rows)),
   ];
   const bottom = [away, late,
@@ -388,7 +449,7 @@ function soundButton(s) {
 // «Continuar»: the host, or whoever chooses next, moves the match on (it never moves on by itself)
 function hostBar(s, label = "Continuar ▸") {
   if (!s.canContinue) return null;
-  const cls = s.waitingNext ? "button.btn.primary.block" : "button.btn.ghost.block";
+  const cls = s.waitingNext || s.question?.family ? "button.btn.primary.block" : "button.btn.ghost.block";
   return h("div.host-bar", h(cls, { type: "button", onclick: () => net.send({ t: "next" }) }, label));
 }
 
@@ -554,7 +615,7 @@ function lobbyScreen() {
           h("p.hint", st.mode === "categories"
             ? "Una categoría se cierra con esos aciertos o acertando desde una casilla ★."
             : "Cerrar una categoría (aciertos o casilla ★) da +100 puntos."),
-          h("p.card-title", "Mecánicas"),
+          h("p.card-title", "Cómo se elige la categoría"),
           h("div.mech-row", Object.entries(MECHANICS).map(([id, m]) => h("button.mech-chip", {
             type: "button", class: (st.mechanics || []).includes(id) ? "is-on" : "", onclick: () => send({ toggleMechanic: id }),
           }, h("span", m.icon), h("span", m.name)))));
@@ -592,7 +653,7 @@ function lobbyScreen() {
         : h("p.waiting", `Esperando a que ${host ? host.name : "el anfitrión"} empiece… · ${modeText(st)}`);
       fill(el,
         header(s, h("button.btn.ghost.mini", { type: "button", onclick: () => { editing = true; render(true); } }, "Editar")),
-        savedCard, actions, players, settings || null, soundCard, cats,
+        savedCard, actions, players, settings || null, me.host && filters(s, false), soundCard, cats,
         h("button.btn.danger.block", { type: "button", onclick: () => { if (confirm("¿Salir de la partida?")) net.send({ t: "leave" }); } }, "Salir de la partida"));
     },
   };
@@ -611,6 +672,15 @@ function choosingScreen() {
       const acting = c.actorId === me;
       const next = `${c.mechanic}:${c.introUntil}:${c.chooserId}:${c.actorId}`;
       setTimer(() => [s.deadline - (s.chooserId ? s.chooseTime : 1.5), s.deadline]);
+      if (s.settings.family && !acting) {
+        stage?.destroy();
+        stage = null;
+        sig = "";
+        const actor = playerById(c.actorId);
+        fill(el, header(s), h("div.center-msg", h("p.big", "Mira la tele"),
+          actor && h("p", nameTag(actor), " elige la categoría")), hostEnd(s));
+        return;
+      }
       if (next !== sig) {
         sig = next;
         stage?.destroy();
@@ -655,13 +725,23 @@ function choosingScreen() {
 }
 
 // ----- question ---------------------------------------------------------------------------------
+function briefingScreen() {
+  const el = h("div.screen");
+  return { el, update(s) {
+    fill(el, header(s), h("div.center-msg", h("p.q-cat", s.question.category.name),
+      h("p.big", s.question.title), h("p", "Mirad las reglas en la tele."),
+      !s.me.host && h("p.hint", "El anfitrión dará paso a la pregunta.")),
+      hostBar(s, "Empezar"), s.me.host && filterButton(), hostEnd(s));
+  } };
+}
+
 function questionScreen() {
   const s0 = state;
   const q = s0.question;
   const canvas = h("div.q-canvas");
   const status = h("div.q-status");
   const result = h("div.q-result");
-  const prompt = h("h1.q-prompt", q.prompt);
+  const prompt = h("h1.q-prompt", q.family ? "Mira la tele" : q.prompt);
   const flash = q.flash ? h("p.q-flash", "⚡ ¡Pregunta relámpago!") : null;
   const hint = h("p.q-about"); // questions about a player: whose answer counts
   const timebar = h("div.timebar", { dataset: { timebar: "" } }, h("i"));
@@ -671,7 +751,8 @@ function questionScreen() {
   const el = h("div.screen.question", { style: { "--cc": q.category.color } },
     head,
     h("p.q-cat", q.category.icon, " ", q.category.name, q.tiebreak ? " · Desempate" : ""),
-    flash, prompt, hint, q.image ? h("img.q-image", { src: q.image, alt: "" }) : null, timebar, result, canvas, status, endSlot);
+    flash, prompt, hint, !q.family && q.image ? h("img.q-image", { src: q.image, alt: "" }) : null, timebar, result, canvas, status, endSlot);
+  let disposed = false;
   let mod = null;
   let loading = false;
   let locked = false;
@@ -682,7 +763,8 @@ function questionScreen() {
     loading = true;
     try {
       const m = await loadType(q.type, "phone", info.types);
-      mod = m.renderPhone(canvas, state.question, {
+      if (disposed) return;
+      mod = m.renderPhone(canvas, q, {
         h, fmt, snap, avatar, OPTION_COLORS, OPTION_LETTERS, me: state.me, mapsKey: info.mapsKey,
         submit: (value) => net.send({ t: "answer", value }),
         unavailable: (reason) => net.send({ t: "unavailable", reason }),
@@ -720,11 +802,28 @@ function questionScreen() {
     if (r.detail) lines.push(h("p.res-detail", r.detail));
     return h("div", r.correct
       ? h("p.res.res-good", q.tiebreak ? "✓ ¡Correcto!" : `✓ ¡Correcto! +${r.points}`, r.fastest && !q.tiebreak ? h("small", " ⚡ el más rápido") : null)
+      : r.points ? h("p.res.res-good", "+" + r.points + " puntos")
       : h("p.res.res-bad", r.answered ? "✗ Fallaste" : "⏱ Se acabó el tiempo"), lines);
   }
 
   function update(s) {
-    if (!s.question) return;
+    if (disposed || !s.question) return;
+    Object.assign(q, s.question);
+    if (q.family) {
+      prompt.hidden = s.phase !== "reading";
+      if (s.phase === "reveal") {
+        timebar.hidden = true;
+        setTimer(null);
+        qnum.textContent = "";
+        canvas.hidden = status.hidden = hint.hidden = true;
+        fill(result, h("div.center-msg", h("p.big", "Mira la tele"),
+          h("p", "Ahí tenéis la solución y los puntos de cada uno.")),
+          hostBar(s, q.tiebreak ? "Ver resultado" : "Ver tablero"), s.me.host && filterButton());
+        mod?.destroy?.();
+        mod = null;
+        return;
+      }
+    }
     const newHead = header(s, qnum);
     head.replaceWith(newHead);
     head = newHead;
@@ -735,7 +834,7 @@ function questionScreen() {
     if (s.phase === "reading") {
       setTimer(() => [s.question.openAt - s.question.read, s.question.openAt]);
       if (subject) fill(hint, isSubject ? "🎯 Pregunta sobre ti" : h("span", "🎯 Pregunta sobre ", nameTag(subject)));
-      fill(status, h("p.hint.center", s.question.flash ? `⚡ Prepárate: solo ${s.question.time} s para responder` : "¡Atento! Ya casi…"));
+      fill(status, h("p.hint.center", q.family ? "Ahora leemos. Los controles aparecerán aquí." : s.question.flash ? `⚡ Prepárate: solo ${s.question.time} s para responder` : "¡Atento! Ya casi…"));
       return;
     }
     if (s.phase === "answering") setTimer(() => [s.question.openAt, s.question.deadline]);
@@ -759,6 +858,10 @@ function questionScreen() {
       if (s.myAnswer && s.phase === "answering") {
         sent = h("p.sent", isSubject ? "🔒 Elegido. Ahora adivinan los demás" : "✓ Respuesta enviada");
       }
+      if (q.family && sent) {
+        canvas.hidden = true;
+        sent.append(h("p.hint", "Sigue la partida en la tele."));
+      }
       fill(status, sent);
     }
     if (subject && s.phase !== "reveal") {
@@ -771,7 +874,7 @@ function questionScreen() {
       fill(result, resultBanner(s), s.reveal.explanation ? h("p.explain", "💡 ", s.reveal.explanation) : null, hostBar(s));
     }
   }
-  return { el, update, destroy() { mod?.destroy?.(); } };
+  return { el, update, destroy() { disposed = true; mod?.destroy?.(); } };
 }
 
 // ----- board ----------------------------------------------------------------------------------
@@ -780,6 +883,13 @@ function boardScreen() {
   return {
     el,
     update(s) {
+      if (s.question?.family) {
+        fill(el, header(s), h("div.center-msg",
+          h("p.big", s.waitingNext ? "La clasificación está en la tele" : "Mira el tablero"),
+          s.waitingNext ? waitingLine(s) : h("p", "Las fichas están en movimiento.")),
+          s.waitingNext && hostBar(s), s.me.host && filterButton(), hostEnd(s));
+        return;
+      }
       const texts = s.myMoves.flatMap((m) => m.texts);
       const steps = s.myMoves[0]?.path.length || 0;
       const spaceName = { star: "una estrella ★", event: "un evento 🎲", duel: "un duelo ⚔️", start: "la salida", normal: "una casilla normal" }[s.mySpace] || "";

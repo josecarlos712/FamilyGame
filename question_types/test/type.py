@@ -26,6 +26,7 @@ class TestQuestion(QuestionType):
     __test__ = False  # stop pytest from collecting this class
     type_id = "test"
     aliases = ("opciones", "multiple", "tipo test")
+    rules = ('Lee la pregunta y las opciones en la tele.', 'Toca una respuesta. Se envía al instante.')
     display_name = "Tipo test"
     default_time = 20
 

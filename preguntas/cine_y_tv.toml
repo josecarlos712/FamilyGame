@@ -600,10 +600,11 @@ explicacion = "La serie se emitió en Antena 3 entre 2003 y 2006."
 
 [[pregunta]]
 enunciado = "¿Qué actor interpreta a Juan Cuesta en «Aquí no hay quien viva»?"
-opciones = ["Pepe Viyuela", "Jordi Sánchez", "Josema Yuste", "Santiago Segura"]
-correcta = "Pepe Viyuela"
-dificultad = 3
+opciones = ["José Luis Gil", "Jordi Sánchez", "Josema Yuste", "Santiago Segura"]
+correcta = "José Luis Gil"
+dificultad = 2
 tiempo = 12
+explicacion = "Después interpretó a Enrique Pastor en «La que se avecina»."
 
 [[pregunta]]
 enunciado = "¿Cómo se llama la urbanización de «La que se avecina»?"
