@@ -1,11 +1,12 @@
-// Shared TV screen: lobby, board, questions, tie-break and podium.
+// Shared TV screen: lobby, questions, interlude (scores), category choice, tie-break and podium.
 import { connect } from "./net.js";
 import {
   h, fill, fmt, avatar, nameTag, secondsLeft, serverNow, freezeClock, loadType, snap, modeText,
   OPTION_COLORS, OPTION_LETTERS,
 } from "./ui.js";
-import { BoardView, CENTER, STAGE_W, STAGE_H } from "./board.js";
 import { sound } from "./sound.js";
+import { voice } from "./voice.js";
+import { createBubble } from "./bubble.js";
 import { choiceStage, choiceOf } from "./choice.js";
 
 const stage = document.getElementById("stage");
@@ -16,17 +17,22 @@ let state = null;
 let screen = null;
 let screenKey = "";
 let lastLogId = null;
+const STAGE_W = 1920;
+const STAGE_H = 1080;
 
 // ----- scaling: the stage is always 1920x1080, scaled to the TV ------------------------
 function fit() {
   const s = Math.min(innerWidth / STAGE_W, innerHeight / STAGE_H);
-  stage.style.transform = `translate(${(innerWidth - STAGE_W * s) / 2}px, ${(innerHeight - STAGE_H * s) / 2}px) scale(${s})`;
+  const t = `translate(${(innerWidth - STAGE_W * s) / 2}px, ${(innerHeight - STAGE_H * s) / 2}px) scale(${s})`;
+  stage.style.transform = t;
+  for (const layer of document.querySelectorAll(".stage-layer")) layer.style.transform = t;
 }
 addEventListener("resize", fit);
+const bubble = createBubble();
 fit();
 
 const net = connect("/ws/tv", {
-  onStatus: (ok) => document.getElementById("offline").hidden = ok,
+  onStatus: (ok) => { document.getElementById("offline").hidden = ok; if (ok) fresh = true; },
   onMessage(msg) {
     if (msg.t === "welcome") info = msg;
     if (msg.t === "state") render(msg.state);
@@ -41,12 +47,12 @@ function catById(id) { return state?.categories.find((c) => c.id === id); }
 
 function keyFor(s) {
   if (s.phase === "briefing") return "briefing";
-  if (s.phase === "board" && s.waitingNext && s.question?.family) return "scores";
+  if (s.phase === "interlude") return "interlude";
   if (s.phase === "lobby") return "lobby";
   if (s.phase === "finished") return "finished";
   if (s.phase === "tiebreak") return "tiebreak:" + s.tiebreakPlayers.join(",");
   if (["reading", "answering", "reveal"].includes(s.phase)) return "q:" + s.question.key + ":" + s.question.number + ":" + s.question.tiebreak + ":" + s.question.stage;
-  return "board";
+  return "choosing";
 }
 
 function render(s) {
@@ -54,11 +60,12 @@ function render(s) {
   state = s;
   sound.apply(s.question?.quietMusic && s.phase === "answering" ? { ...s.settings, musicVolume: 0, sfx: false } : s.settings);
   soundCues(prev, s);
+  presenterCues(prev, s);
   const key = keyFor(s);
   if (key !== screenKey) {
     screen?.destroy?.();
     screenKey = key;
-    const make = { briefing: briefingScreen, scores: scoreScreen, lobby: lobbyScreen, finished: finishedScreen, board: boardScreen }[key.split(":")[0]]
+    const make = { briefing: briefingScreen, interlude: interludeScreen, lobby: lobbyScreen, finished: finishedScreen, choosing: choosingScreen }[key.split(":")[0]]
       || (key.startsWith("q:") ? questionScreen : tiebreakScreen);
     screen = make();
     fill(stage, screen.el);
@@ -90,7 +97,7 @@ function showPause(s) {
 // ----- sound ------------------------------------------------------------------------------
 // Effects are decided here by comparing the previous and the new state; the music is on from
 // the lobby to the podium and is only quieter while a question is open.
-const LOG_SOUNDS = { close: "estrella", duel: "duelo", warn: "fallo" };
+const LOG_SOUNDS = { close: "estrella", warn: "fallo" };
 
 function soundCues(prev, s) {
   sound.duck(["reading", "answering"].includes(s.phase));
@@ -104,13 +111,54 @@ function soundCues(prev, s) {
       setTimeout(() => sound.play(results.some((r) => r.correct) ? "acierto" : "fallo"), 450);
     } else if (s.phase === "tiebreak") sound.play("desempate");
     else if (s.phase === "finished") sound.play("fanfarria");
-    else if (s.phase === "board") [0, 250, 500].forEach((d) => setTimeout(() => sound.play("paso"), d));
+    else if (s.phase === "interlude") [0, 250, 500].forEach((d) => setTimeout(() => sound.play("paso"), d));
   } else if (s.phase === "lobby" && s.players.length > prev.players.length) {
     sound.play("jugador");
   } else if (s.phase === "answering") {
     const count = (st) => st.players.filter((p) => p.answered).length;
     if (count(s) > count(prev)) sound.play("respuesta");
   }
+}
+
+// ----- presenter (Tía Puri): voice + speech bubble ----------------------------------------------
+// Like soundCues, driven by comparing the previous and the new state. Nothing is spoken on the
+// first state after (re)connecting: we only remember where we are.
+let fresh = true; // set again on every reconnect
+let hostSeq = null;
+let readKey = null; // question whose prompt was already queued for reading
+let promptPending = false;
+voice.onstart = () => sound.duckVoice(true);
+voice.onend = () => sound.duckVoice(false);
+
+function presenterCues(prev, s) {
+  const st = s.settings;
+  const on = !!st.presenter;
+  const voiceOn = on && !!st.presenterVoice;
+  const q = s.question;
+  const qid = q ? `${q.key}:${q.number}:${q.tiebreak}` : null;
+  voice.setEnabled(voiceOn);
+  voice.setVolume((st.volume ?? 70) / 100);
+  bubble.setEnabled(on && s.phase !== "lobby");
+  bubble.setMode(["reading", "answering", "reveal"].includes(s.phase) ? "compact" : s.phase === "briefing" ? "brief" : "big");
+  const first = fresh || !prev;
+  fresh = false;
+  if (first) {
+    hostSeq = s.host?.seq ?? null;
+    readKey = ["reading", "answering", "reveal"].includes(s.phase) ? qid : null;
+    promptPending = false;
+    return;
+  }
+  if (["reveal", "interlude", "choosing"].includes(s.phase) && promptPending) { voice.stop(); promptPending = false; }
+  if (s.host && s.host.seq !== hostSeq) {
+    hostSeq = s.host.seq;
+    if (on && s.host.lines.length) bubble.show(s.host.lines.map((l) => l.text));
+    if (voiceOn) { voice.say(s.host.lines); promptPending = false; }
+  }
+  if (s.phase === "reading" && qid !== readKey) {
+    readKey = qid;
+    if (voiceOn && q.prompt) { voice.queue(q.prompt); promptPending = true; }
+  }
+  if (s.phase === "answering" && q?.quietMusic) { voice.stop(); promptPending = false; }
 }
 
 // last seconds of a question: one tick per second
@@ -122,9 +170,9 @@ setInterval(() => {
   if (left > 0 && whole <= 3 && whole !== lastTick) { lastTick = whole; sound.play(whole === 1 ? "ticfinal" : "tic"); }
 }, 200);
 
-// event messages from the log (stars, duels...) also make a sound
+// event messages from the log (close calls, warnings...) also make a sound
 function logSound(entry) {
-  const name = entry.kind === "event" ? "evento" : LOG_SOUNDS[entry.kind];
+  const name = LOG_SOUNDS[entry.kind];
   if (name) sound.play(name);
 }
 
@@ -135,6 +183,7 @@ sound.onLock((blocked) => { soundBadge.hidden = !blocked; });
 addEventListener("keydown", (e) => {
   if (e.key.toLowerCase() !== "m" || e.ctrlKey || e.altKey || e.metaKey) return;
   const muted = sound.toggleLocalMute();
+  voice.setMuted(muted);
   soundBadge.textContent = muted ? "🔇 Sonido silenciado en esta tele (M para activarlo)" : "🔊 Sonido activado";
   soundBadge.hidden = false;
   clearTimeout(soundBadge._t);
@@ -148,7 +197,7 @@ function showToasts(log) {
     if (entry.id <= lastLogId) continue;
     lastLogId = entry.id;
     logSound(entry);
-    if (["choose", "event"].includes(entry.kind)) continue; // already shown on screen
+    if (entry.kind === "choose") continue; // already shown on screen
     const p = entry.player && playerById(entry.player);
     const t = h(`div.toast.k-${entry.kind}`, p ? avatar(p, 40) : null, h("span", entry.text));
     toasts.append(t);
@@ -228,13 +277,11 @@ function lobbyScreen() {
   };
 }
 
-// ----- ranking (used on the board and on the podium) ---------------------------------------
+// ----- ranking (used while choosing the category) ----------------------------------------------
 function rankRows(s, { compact = false } = {}) {
   const order = s.ranking.map(playerById).filter(Boolean);
   return order.map((p, i) => {
     const badges = [];
-    if (p.onStar) badges.push(h("span.badge.b-star", { title: "En una estrella" }, "★"));
-    if (p.double) badges.push(h("span.badge.b-double", "x2"));
     if (!p.connected) badges.push(h("span.badge.b-off", "off"));
     const closed = s.settings.mode === "categories" || p.closed.length
       ? h("span.closed", p.closed.map((cid) => { const c = catById(cid); return h("span.closed-dot", { style: { "--cc": c?.color || "#888" }, title: c?.name }, c?.icon || "•"); }))
@@ -246,20 +293,14 @@ function rankRows(s, { compact = false } = {}) {
   });
 }
 
-// ----- board ----------------------------------------------------------------------------
-function boardScreen() {
-  let board = null;
-  let boardSig = "";
-  let animatedFor = null;
+// ----- choosing a category ----------------------------------------------------------------
+function choosingScreen() {
   let stage = null; // choice stage (wheel/coin/...) kept across state updates so animations survive
   let stageSig = "";
   const rank = h("div.rank");
   const panel = h("div.panel");
-  const waitNext = h("p.wait-next");
   const round = h("p.round-info");
-  const center = h("div.center", { style: { left: CENTER.left + "px", top: CENTER.top + "px", width: CENTER.width + "px", height: CENTER.height + "px" } },
-    h("div.center-left", round, rank), panel);
-  const el = h("div.boardview");
+  const el = h("div.choosing", h("div.center-left", round, rank), panel);
 
   function roundText(s) {
     const r = s.round;
@@ -269,65 +310,38 @@ function boardScreen() {
   return {
     el,
     update(s) {
-      const sig = s.board.join(",");
-      if (sig !== boardSig) {
-        boardSig = sig;
-        board = new BoardView(s.board);
-        fill(el, board.el, center);
-      }
       round.textContent = roundText(s);
       fill(rank, rankRows(s, { compact: s.players.length > 5 }));
-      if (s.phase === "choosing") {
-        if (!board.animating) board.layout(s.players);
-        const chooser = playerById(s.chooserId);
-        const num = h("span.big-timer");
-        const bar = h("div.timebar", h("i"));
-        const c = choiceOf(s);
-        const actor = playerById(c.actorId);
-        if (!stage || stageSig !== `${c.mechanic}:${c.introUntil}`) {
-          stage?.destroy();
-          stageSig = `${c.mechanic}:${c.introUntil}`;
-          stage = choiceStage({
-            size: "big", catById, playerById, play: (n) => sound.play(n),
-            body: (ch) => h("div.offer", ch.mechanic === "rival"
-              ? [h("p.rival-line", "😈 ", actor ? nameTag(actor) : "Alguien", " está eligiendo por ", chooser ? nameTag(chooser) : "ti", "…")]
-              : [],
-            ch.offered.map((id) => {
-              const cat = catById(id);
-              return cat && h("span.cat-chip.big", { dataset: { cat: id }, style: { "--cc": cat.color } }, cat.icon, " ", cat.name);
-            })),
-          });
-        }
-        stage.update(c);
-        fill(panel,
-          chooser
-            ? h("div.choose-head", avatar(chooser, 96), h("div", h("p.kicker", "Elige categoría"), h("p.choose-name", nameTag(chooser))), num)
-            : h("div.choose-head", h("p.choose-name", "Categoría al azar…"), num),
-          bar, stage.el);
-        timers.clear();
-        timer(bar, num, () => [s.deadline - (chooser ? s.chooseTime : 1.5), s.deadline]);
-      } else if (s.phase === "board") {
-        const qn = s.round.question;
-        if (animatedFor !== qn) {
-          animatedFor = qn;
-          timers.clear();
-          const list = h("div.moves");
-          fill(panel, h("p.kicker", "¡A mover fichas!"), list, waitNext);
-          if (!s.moves.length) list.append(h("p.move-none", "Nadie avanza esta vez"));
-          board.play(s.moves, () => state.players, (m) => {
-            const p = playerById(m.player);
-            if (!p || (!m.texts.length && m.jump)) return;
-            const text = m.texts.length ? m.texts.join(" · ") : `Avanza ${m.path.length} ${m.path.length === 1 ? "casilla" : "casillas"}`;
-            list.append(h("div.move", { style: { "--c": p.color } }, avatar(p, 48), h("span", nameTag(p), " ", text)));
-          });
-        }
-        const next = playerById(s.nextChooser);
-        fill(waitNext, s.waitingNext
-          ? [next ? h("span", "Le toca a ", nameTag(next), ": ") : null, "pulsa ", h("b", "Continuar"), " en el móvil cuando estéis listos"]
-          : null);
+      if (s.phase !== "choosing") return;
+      const chooser = playerById(s.chooserId);
+      const num = h("span.big-timer");
+      const bar = h("div.timebar", h("i"));
+      const c = choiceOf(s);
+      const actor = playerById(c.actorId);
+      if (!stage || stageSig !== `${c.mechanic}:${c.introUntil}`) {
+        stage?.destroy();
+        stageSig = `${c.mechanic}:${c.introUntil}`;
+        stage = choiceStage({
+          size: "big", catById, playerById, play: (n) => sound.play(n),
+          body: (ch) => h("div.offer", ch.mechanic === "rival"
+            ? [h("p.rival-line", "😈 ", actor ? nameTag(actor) : "Alguien", " está eligiendo por ", chooser ? nameTag(chooser) : "ti", "…")]
+            : [],
+          ch.offered.map((id) => {
+            const cat = catById(id);
+            return cat && h("span.cat-chip.big", { dataset: { cat: id }, style: { "--cc": cat.color } }, cat.icon, " ", cat.name);
+          })),
+        });
       }
+      stage.update(c);
+      fill(panel,
+        chooser
+          ? h("div.choose-head", avatar(chooser, 96), h("div", h("p.kicker", "Elige categoría"), h("p.choose-name", nameTag(chooser))), num)
+          : h("div.choose-head", h("p.choose-name", "Categoría al azar…"), num),
+        bar, stage.el);
+      timers.clear();
+      timer(bar, num, () => [s.deadline - (chooser ? s.chooseTime : 1.5), s.deadline]);
     },
-    destroy() { timers.clear(); },
+    destroy() { timers.clear(); stage?.destroy(); },
   };
 }
 
@@ -350,37 +364,88 @@ function briefingScreen() {
   } };
 }
 
-function scoreScreen() {
-  const rows = h("div.score-list");
+// ----- interlude: scoreboard after each question, with awards at the end of a round ---------------
+const AWARDS = {
+  puntos: ["🏆", "Más puntos de la ronda", (v) => `${fmt(v)} pts`],
+  aciertos: ["🎯", "Más aciertos", (v) => `${v} ${v === 1 ? "acierto" : "aciertos"}`],
+  rapido: ["⚡", "Velocidad punta", (v) => `${v} ${v === 1 ? "vez" : "veces"} el más rápido`],
+  gafe: ["🙈", "Gafe oficial", (v) => `${v} ${v === 1 ? "fallo" : "fallos"}`],
+};
+
+function interludeScreen() {
+  let disposed = false;
+  let sig = "";
+  let animated = false;
+  const title = h("h1");
+  const list = h("div.il-list");
+  const awardsEl = h("div.il-awards");
   const foot = h("footer");
-  const signed = n => (n > 0 ? "+" : "") + fmt(n);
-  const el = h("main.score-sheet",
-    h("div.brief-top", h("span", "Pregunta " + state.round.question), h("span", "Ronda " + state.round.round)),
-    h("h1", "Así queda la clasificación"),
-    h("div.score-grid.score-labels", ["Puesto", "Jugador", "Pregunta", "Tablero", "Cambio", "Total"].map(label => h("span", label))),
-    rows, foot);
-  return { el, update(s) {
-    fill(rows, s.ranking.map((id, i) => {
-      const p = playerById(id);
-      const old = s.before[id];
-      const rank = old ? old[0] - i - 1 : 0;
-      const r = s.reveal.results[id];
-      const earned = r ? r.points + r.bonus : 0;
-      const delta = old ? p.points - old[1] : 0;
-      const detail = s.moves.filter(m => m.player === id).flatMap(m => m.texts);
-      const note = [r?.closed && "★ " + r.closed, r?.doubled && "Puntos dobles", ...detail].filter(Boolean).join(" · ");
-      return h("div.score-grid.score-line",
-        h("span", i + 1, "º ", h(rank > 0 ? "b.up" : rank < 0 ? "b.down" : "b.same",
-          rank ? (rank > 0 ? "↑" : "↓") + Math.abs(rank) : "–")),
-        h("div.score-person", avatar(p, 60), h("div", nameTag(p), note && h("small", note))),
-        h("span", r && !r.exempt ? signed(earned) : "–"),
-        h("span", signed(delta - earned)),
-        h(delta > 0 ? "b.up" : delta < 0 ? "b.down" : "b.same", signed(delta)),
-        h("strong", fmt(p.points)));
-    }));
-    const next = playerById(s.nextChooser) || playerById(s.hostId);
-    fill(foot, next && nameTag(next), " o el anfitrión pueden pulsar «Continuar»");
-  } };
+  const el = h("main.interlude", title, list, awardsEl, foot);
+
+  // FLIP: rows are laid out in the new order, drawn first at the old one, then slid into place
+  function flip(changes) {
+    const rows = [...list.children];
+    if (rows.length < 2) return;
+    const pitch = rows[1].offsetTop - rows[0].offsetTop;
+    rows.forEach((row) => {
+      const ch = changes[row.dataset.pid];
+      const d = ch ? ch.from - ch.to : 0;
+      row.style.transition = "none";
+      row.style.transform = `translateY(${d * pitch}px)`;
+      row.style.zIndex = d > 0 ? 1 : 0;
+    });
+    void list.offsetWidth;
+    setTimeout(() => {
+      if (disposed) return;
+      rows.forEach((row) => {
+        row.style.transition = "transform 700ms var(--ease)";
+        row.style.transform = "";
+      });
+    }, 600);
+  }
+
+  return {
+    el,
+    update(s) {
+      const il = s.interlude || { round: s.round.round, roundEnd: false, changes: {}, awards: [] };
+      const changes = il.changes || {};
+      title.textContent = il.roundEnd ? `Fin de la ronda ${il.round}` : "Marcador";
+      el.classList.toggle("is-compact", s.players.length > 5);
+      const size = s.players.length > 5 ? 50 : 64;
+      const newSig = s.ranking.map((id) => { const p = playerById(id); return `${id}:${p?.points}:${p?.streak}`; }).join(",") + il.round;
+      if (newSig !== sig) {
+        sig = newSig;
+        fill(list, s.ranking.map(playerById).filter(Boolean).map((p, i) => {
+          const ch = changes[p.id];
+          const moved = ch ? ch.from - ch.to : 0;
+          const streak = p.streak || 0;
+          return h("div.il-row", { dataset: { pid: p.id }, style: { "--c": p.color }, class: s.chooserId === p.id ? "is-chooser" : "" },
+            h("span.il-pos", ch ? ch.to : i + 1), avatar(p, size),  // ties share the place
+            h("span.il-name", nameTag(p),
+              streak >= 3 ? h("span.il-streak.is-hot", "🔥", streak) : null,
+              streak <= -3 ? h("span.il-streak.is-cold", "❄", -streak) : null),
+            ch && ch.gained ? h("span.il-gain", (ch.gained > 0 ? "+" : "−") + fmt(Math.abs(ch.gained))) : h("span"),
+            h(moved > 0 ? "span.il-move.up" : moved < 0 ? "span.il-move.down" : "span.il-move", moved > 0 ? "▲" + moved : moved < 0 ? "▼" + -moved : ""),
+            h("span.il-pts", fmt(p.points)));
+        }));
+        if (!animated) { animated = true; flip(changes); }
+      }
+      const awards = il.roundEnd ? (il.awards || []).filter((a) => AWARDS[a.kind] && playerById(a.player)) : [];
+      fill(awardsEl, awards.map((a) => {
+        const [icon, label, text] = AWARDS[a.kind];
+        const p = playerById(a.player);
+        return h("div.il-award", { class: "k-" + a.kind },
+          h("span.il-award-icon", icon),
+          h("div.il-award-body", h("small", label), h("div.il-award-who", avatar(p, 52), nameTag(p)), h("b", text(a.value))));
+      }));
+      awardsEl.hidden = !awards.length;
+      const nextP = playerById(s.nextChooser) || playerById(s.hostId);
+      fill(foot,
+        nextP ? h("span", "Le toca elegir a ", h("b", nameTag(nextP))) : h("span"),
+        s.waitingNext && nextP ? h("span.il-wait", "Esperando a que ", nameTag(nextP), " o el anfitrión pulse «Continuar»") : h("span"));
+    },
+    destroy() { disposed = true; },
+  };
 }
 
 function questionScreen() {
@@ -448,9 +513,6 @@ function questionScreen() {
       else status = h("span.st.st-wait", h("i"), h("i"), h("i"));
       const marks = [];
       if (isSubject) marks.push(h("span.badge.b-subject", "🎯"));
-      if (s.question.starPlayers.includes(p.id)) marks.push(h("span.badge.b-star", "★"));
-      if (s.question.duels.some((d) => d.includes(p.id))) marks.push(h("span.badge.b-duel", "⚔"));
-      if (p.double && !s.question.tiebreak) marks.push(h("span.badge.b-double", "x2"));
       return h("div.side-row", { style: { "--c": p.color }, class: r?.correct ? "is-good" : r ? "is-bad" : p.answered ? "is-done" : "" },
         avatar(p, 58), h("span.side-name", nameTag(p), marks), status);
     });
@@ -475,7 +537,6 @@ function questionScreen() {
     if (q.family) {
       fill(meta, q.tiebreak ? "Desempate" : "Pregunta " + q.number,
         "   ·   ", { reading: "Leemos juntos", answering: "Responde en el móvil", reveal: "Solución" }[s.phase]);
-      if (s.phase === "reveal") side.append(h("p.side-next", "Cuando estéis listos, pulsad «Ver tablero» en el móvil."));
       if (s.phase === "reading") side.append(h("p.side-next", "Espera a que aparezcan los controles en tu móvil."));
     }
     fill(about, aboutLine(s));

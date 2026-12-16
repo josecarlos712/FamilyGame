@@ -11,7 +11,6 @@ import pytest
 from familygame.categories import Category, CategoryLibrary
 from familygame.config import TimingConfig
 from familygame.game import engine as E
-from familygame.game.board import START, STAR, Board
 from familygame.game.engine import Game, GameError
 from familygame.game.players import PALETTE_COLORS, TV_BACKGROUND, contrast_ratio
 from familygame.questions.registry import TypeRegistry
@@ -75,10 +74,6 @@ def act(game: Game, clock: Clock, cat: str | None = None) -> None:
     game.tick(clock(ch["revealUntil"] - clock() + 0.01))
 
 
-def plain(game: Game) -> None:
-    game.board = Board([START] + ["normal"] * 27)
-
-
 def play(game: Game, clock: Clock, answers: dict[str, int | None], at: float = 1.0, cat: str | None = None) -> None:
     """Play one full question from CHOOSING until the next CHOOSING/FINISHED/TIEBREAK."""
     assert game.phase == E.CHOOSING, game.phase
@@ -90,9 +85,9 @@ def play(game: Game, clock: Clock, answers: dict[str, int | None], at: float = 1
     game.tick(clock(at + (0 if all(v is not None for v in answers.values()) else 12)))
     assert game.phase == E.REVEAL
     game.tick(clock(game.timing.reveal))
-    assert game.phase == E.BOARD
+    assert game.phase == E.INTERLUDE
     game.tick(clock(30))
-    if game.phase == E.BOARD:  # the match waits for «Continuar»
+    if game.phase == E.INTERLUDE:  # the match waits for «Continuar»
         assert game.waiting_next
         game.skip_wait(game.host_id, clock())
 
@@ -137,16 +132,14 @@ def test_host_is_first_connected_and_reconnect(registry: TypeRegistry, clock: Cl
 
 # ----- flow -------------------------------------------------------------------
 
-def test_points_and_steps(registry: TypeRegistry, clock: Clock) -> None:
+def test_points_and_speed_bonus(registry: TypeRegistry, clock: Clock) -> None:
     game, (a, b) = new_game(registry)
     game.start(a, clock())
-    plain(game)
     assert game.chooser_id == a
     play(game, clock, {a: 0, b: 1})
     pa, pb = game.players[a], game.players[b]
     assert pa.points == 100 + round(50 * 0.9)  # base + speed bonus (answered at 1 s of 10)
     assert pb.points == 0
-    assert pa.position == 3 and pb.position == 0  # 2 steps + 1 for fastest
     assert game.chooser_id == b  # rotation
 
 
@@ -193,7 +186,6 @@ def test_rounds_mode_ends_and_ties_go_to_tiebreak(registry: TypeRegistry, clock:
     game, (a, b) = new_game(registry)
     game.set_settings(a, {"mode": "rounds", "rounds": 1})
     game.start(a, clock())
-    plain(game)
     play(game, clock, {a: 0, b: 0}, at=2)  # both correct at the same time
     assert game.phase == E.CHOOSING and game.round_no == 1
     play(game, clock, {a: 0, b: 0}, at=2)
@@ -246,9 +238,7 @@ def test_points_target_wins(registry: TypeRegistry, clock: Clock) -> None:
 def test_categories_mode_by_hits(registry: TypeRegistry, clock: Clock) -> None:
     game, (a, b) = new_game(registry)
     game.set_settings(a, {"mode": "categories", "categoriesToClose": 1, "hitsToClose": 2})
-    game.board = Board([START] + ["normal"] * 27)  # no stars or events
     game.start(a, clock())
-    game.board = Board([START] + ["normal"] * 27)
     play(game, clock, {a: 0, b: 1}, cat="c0")
     assert game.players[a].closed == []
     play(game, clock, {a: 0, b: 1}, cat="c0")
@@ -263,23 +253,10 @@ def test_categories_mode_rejects_impossible_target(registry: TypeRegistry, clock
         game.start(a, clock())
 
 
-def test_star_space_closes_category(registry: TypeRegistry, clock: Clock) -> None:
-    game, (a, b) = new_game(registry)
-    game.start(a, clock())
-    game.board = Board([START, STAR] + ["normal"] * 26)
-    game.players[a].position = 1
-    play(game, clock, {a: 0, b: 0}, cat="c1")
-    assert game.players[a].closed == ["c1"] and game.players[b].closed == []
 
 
-def test_duel_steals_points(registry: TypeRegistry, clock: Clock) -> None:
-    game, (a, b) = new_game(registry)
-    game.start(a, clock())
-    game.board = Board([START] + ["normal"] * 27)
-    game.players[b].points = 500
-    game.pending_duels = [(a, b)]
-    play(game, clock, {a: 0, b: 1})
-    assert game.players[b].points == 500 - E.DUEL_STEAL
+
+
 
 
 def test_chooser_disconnect_picks_random(registry: TypeRegistry, clock: Clock) -> None:
@@ -326,22 +303,10 @@ def test_kick_mid_game_and_late_join(registry: TypeRegistry, clock: Clock) -> No
         game.update_profile(late.id, "Otro", C[7], ICON)
 
 
-# ----- board ------------------------------------------------------------------
-
-@pytest.mark.parametrize("seed", range(20))
-def test_board_generation(seed: int) -> None:
-    board = Board.generate(Random(seed))
-    assert len(board) == 28 and board.spaces[0] == START
-    stars = [i for i, s in enumerate(board.spaces) if s == STAR]
-    assert len(stars) == 4 and 1 not in stars and 27 not in stars
-    assert all(b - a > 1 for a, b in zip(stars, stars[1:]))
 
 
-def test_board_path_wraps() -> None:
-    board = Board([START] + ["normal"] * 9)
-    assert board.path(8, 3) == [9, 0, 1]
-    assert board.passes_start(8, 3) and not board.passes_start(2, 3)
-    assert board.path(1, -2) == [0, 9]
+
+
 
 
 def test_sound_settings_change_during_the_game(registry: TypeRegistry, clock: Clock) -> None:
@@ -381,10 +346,9 @@ def test_save_and_resume_keeps_the_match(registry: TypeRegistry, clock: Clock) -
     game, (a, b) = new_game(registry)
     game.settings.rounds = 5
     game.start(a, clock())
-    plain(game)
     play(game, clock, {a: 0, b: 1})  # a correct, b wrong
-    points, position = game.players[a].points, game.players[a].position
-    assert points > 0 and position > 0
+    points = game.players[a].points
+    assert points > 0
     act(game, clock)  # a question is open when saving
     game.tick(clock())
     assert game.phase == E.ANSWERING
@@ -398,8 +362,8 @@ def test_save_and_resume_keeps_the_match(registry: TypeRegistry, clock: Clock) -
     game.resume(a, clock())
     assert game.phase == E.CHOOSING and game.saved is None
     assert game.chooser_id == chooser  # the dropped question is picked again by the same player
-    assert (game.players[a].points, game.players[a].position) == (points, position)
-    assert game.settings.rounds == 5 and game.board.spaces == snapshot["board"]
+    assert game.players[a].points == points
+    assert game.settings.rounds == 5
     json.dumps(snapshot)  # must be storable
 
 
@@ -435,20 +399,19 @@ def test_cannot_save_without_a_match(registry: TypeRegistry, clock: Clock) -> No
 
 def started(registry: TypeRegistry, clock: Clock, players: int = 3):
     game, ids = new_game(registry, players=players)
-    plain(game)
     game.start(ids[0], clock())
     return game, ids
 
 
 def test_leaving_keeps_the_state_out_of_the_ranking(registry: TypeRegistry, clock: Clock) -> None:
     game, (a, b, c) = started(registry, clock)
-    game.players[b].points, game.players[b].position = 300, 5
+    game.players[b].points = 300
     game.remove(b, b, clock())
     assert b not in game.players and b not in game.ranking_ids()
     assert game.away[b].reason == "left"
     assert [x["id"] for x in game.tv_view()["away"]] == [b]
     back = game.reclaim(b)
-    assert (back.points, back.position) == (300, 5) and b in game.ranking_ids()
+    assert back.points == 300 and b in game.ranking_ids()
     assert not game.away
 
 
@@ -587,7 +550,6 @@ def begin(registry: TypeRegistry, clock: Clock, mechanic: str, players: int = 2,
     game, ids = new_game(registry, players=players, **kw)
     game.settings.mechanics = [mechanic]
     game.start(ids[0], clock())
-    plain(game)
     assert game.choice["mechanic"] == mechanic
     return game, ids
 
@@ -649,7 +611,6 @@ def test_moneda_without_data_gives_two_distinct_categories(registry: TypeRegistr
 def test_stats_count_asked_and_right_per_category(registry: TypeRegistry, clock: Clock) -> None:
     game, (a, b) = new_game(registry)
     game.start(a, clock())
-    plain(game)
     play(game, clock, {a: 0, b: 1}, cat="c1")
     pa, pb = game.players[a], game.players[b]
     assert pa.asked == {"c1": 1} and pb.asked == {"c1": 1}
@@ -813,7 +774,7 @@ def test_every_phone_gets_the_categories_while_choosing(registry: TypeRegistry, 
 # ----- pace: the match waits for «Continuar» -------------------------------------
 
 def finish_question(game: Game, clock: Clock, answers: dict[str, int]) -> None:
-    """Play a question up to the end of the board movement, without continuing."""
+    """Play a question up to the interlude, without continuing."""
     act(game, clock)
     for pid, value in answers.items():
         game.submit_answer(pid, value, clock() + 1)
@@ -825,11 +786,10 @@ def finish_question(game: Game, clock: Clock, answers: dict[str, int]) -> None:
 def test_after_a_question_the_match_waits_for_continue(registry: TypeRegistry, clock: Clock) -> None:
     game, (a, b) = new_game(registry)
     game.start(a, clock())
-    plain(game)
     finish_question(game, clock, {a: 0, b: 1})
-    assert game.phase == E.BOARD and game.waiting_next and game.deadline is None
+    assert game.phase == E.INTERLUDE and game.waiting_next and game.deadline is None
     game.tick(clock(600))  # no matter how long
-    assert game.phase == E.BOARD
+    assert game.phase == E.INTERLUDE
     view = game.phone_view(b)
     assert view["waitingNext"] and view["nextChooser"] == b and view["canContinue"]
 
@@ -837,12 +797,11 @@ def test_after_a_question_the_match_waits_for_continue(registry: TypeRegistry, c
 def test_only_host_or_next_chooser_can_continue(registry: TypeRegistry, clock: Clock) -> None:
     game, (a, b, c) = new_game(registry, players=3)
     game.start(a, clock())
-    plain(game)
     finish_question(game, clock, {a: 0, b: 1, c: 1})
     assert game.phone_view(b)["canContinue"] and not game.phone_view(c)["canContinue"]
     with pytest.raises(E.GameError):
         game.skip_wait(c, clock())
-    assert game.phase == E.BOARD
+    assert game.phase == E.INTERLUDE
     game.skip_wait(b, clock())  # b chooses next
     assert game.phase == E.CHOOSING and game.chooser_id == b and not game.waiting_next
 
@@ -851,6 +810,71 @@ def test_winning_answer_ends_without_waiting(registry: TypeRegistry, clock: Cloc
     game, (a, b) = new_game(registry)
     game.set_settings(a, {"mode": "points", "targetPoints": 100})
     game.start(a, clock())
-    plain(game)
     finish_question(game, clock, {a: 0, b: 1})
     assert game.phase == E.FINISHED and game.winners == [a]
+
+
+# ----- interlude, streaks, old saves, config ---------------------------------------
+
+def test_interlude_has_changes_for_everyone_and_waits(registry: TypeRegistry, clock: Clock) -> None:
+    game, (a, b) = new_game(registry)
+    game.start(a, clock())
+    finish_question(game, clock, {a: 0, b: 1})
+    assert game.phase == E.INTERLUDE and game.waiting_next
+    inter = game.tv_view()["interlude"]
+    assert set(inter["changes"]) == {a, b} and not inter["roundEnd"] and inter["awards"] == []
+    assert inter["changes"][a]["gained"] > 0 and inter["changes"][b]["gained"] == 0
+    assert inter["changes"][a]["to"] == 1
+    game.tick(clock(600))
+    assert game.phase == E.INTERLUDE
+    game.skip_wait(a, clock())
+    assert game.phase == E.CHOOSING and game.interlude is None
+
+
+def test_round_end_gives_awards(registry: TypeRegistry, clock: Clock) -> None:
+    game, (a, b) = new_game(registry)
+    game.start(a, clock())
+    play(game, clock, {a: 0, b: 1})
+    finish_question(game, clock, {a: 0, b: 1})
+    inter = game.interlude
+    assert inter["roundEnd"] and inter["round"] == 1
+    points = next(x for x in inter["awards"] if x["kind"] == "puntos")
+    assert points["player"] == a and points["value"] > 0
+
+
+def test_streak_counts_hits_and_misses(registry: TypeRegistry, clock: Clock) -> None:
+    game, (a, b) = new_game(registry)
+    game.start(a, clock())
+    play(game, clock, {a: 0, b: 1})
+    assert (game.players[a].streak, game.players[b].streak) == (1, -1)
+    play(game, clock, {a: 0, b: 0})
+    assert (game.players[a].streak, game.players[b].streak) == (2, 1)
+    play(game, clock, {a: 1, b: 0})
+    assert (game.players[a].streak, game.players[b].streak) == (-1, 2)
+
+
+def test_resume_accepts_a_save_from_the_board_era(registry: TypeRegistry, clock: Clock) -> None:
+    game, (a, b) = new_game(registry)
+    game.start(a, clock())
+    play(game, clock, {a: 0, b: 1})
+    points = game.players[a].points
+    snap = json.loads(json.dumps(game.snapshot(clock(), game.chooser_id)))
+    snap["board"] = ["start"] + ["normal"] * 27
+    snap["pendingDuels"] = [[a, b]]
+    for p in snap["players"]:
+        p.pop("streak", None)
+        p["position"], p["doubleNext"] = 4, True
+    other, (x, y) = new_game(registry)
+    other.load_saved(snap)
+    other.resume(x, clock())
+    assert other.phase == E.CHOOSING and other.players[a].points == points
+    assert other.players[a].streak == 0
+
+
+def test_config_reads_interlude_time(tmp_path: Path) -> None:
+    from familygame.config import load_config
+    path = tmp_path / "config.toml"
+    path.write_text("[tiempos]\ntablero = 6\n", encoding="utf-8")
+    assert load_config(path).timing.interlude == 6
+    path.write_text("[tiempos]\nintermedio = 3\n", encoding="utf-8")
+    assert load_config(path).timing.interlude == 3

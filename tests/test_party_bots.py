@@ -94,8 +94,8 @@ def test_three_bots_complete_new_question(root, tmp_path, monkeypatch, kind):
                 break
         else:
             pytest.fail("No hubo un bot autorizado a continuar la revelación")
-        board = next_state(host, lambda state: state["phase"] == "board")
-        clock.now = (board["deadline"] or clock.now) + .01
+        interlude = next_state(host, lambda state: state["phase"] == "interlude")
+        clock.now = (interlude["deadline"] or clock.now) + .01
         waiting = next_state(host, lambda state: state["waitingNext"])
         assert waiting["deadline"] is None
 

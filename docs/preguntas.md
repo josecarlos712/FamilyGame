@@ -128,7 +128,7 @@ barajar = true          # opcional (por defecto true)
 ```
 
 Puntos: cada amigo que acierta gana 100; el conocido gana 100 por cada amigo que acierta y pierde 50
-por cada uno que falla; si el saldo de la pregunta es negativo, resta y retrocede una casilla. Si no elige a tiempo, la pregunta se anula y pierde 50. Solo
+por cada uno que falla; si el saldo de la pregunta es negativo, resta. Si no elige a tiempo, la pregunta se anula y pierde 50. Solo
 salen con dos o más jugadores y nunca en los desempates.
 
 ## Qué pasa si me equivoco

@@ -28,6 +28,7 @@ from familygame.categories import load_library
 from familygame.config import AppConfig
 from familygame.game.engine import Game, GameError
 from familygame.game.picker import QuestionHistory
+from familygame.host.presenter import Presenter
 from familygame.music import AUDIO_TYPES, MusicLibrary
 from familygame.questions.base import Environment
 from familygame.questions.registry import load_question_types
@@ -58,10 +59,12 @@ class Paths:
     web: Path
     data: Path
     music: Path
+    presenter: Path
 
     @classmethod
     def from_root(cls, root: Path) -> Paths:
-        return cls(root, root / "preguntas", root / "question_types", root / "web", root / "data", root / "musica")
+        return cls(root, root / "preguntas", root / "question_types", root / "web", root / "data", root / "musica",
+                   root / "presentadora")
 
 
 def lan_ip() -> str:
@@ -138,6 +141,7 @@ class GameServer:
             history=history,
             icons=self.icons,
             max_players=config.max_players,
+            presenter=Presenter.load(paths.presenter),
         )
         self.lock = asyncio.Lock()
         self.tvs: set[WebSocket] = set()
@@ -250,6 +254,7 @@ class GameServer:
         )
         self.env = env
         self.game.set_library(load_library(self.paths.questions, self.registry, env))
+        self.game.presenter = Presenter.load(self.paths.presenter)  # her lines can be edited too
 
     # ----------------------------------------------------------------- sending
 
@@ -522,6 +527,10 @@ def create_app(config: AppConfig, paths: Paths, check_internet: bool | None = No
     async def tv_page(request: Request) -> Response:
         return FileResponse(paths.web / "tv.html", headers={"Cache-Control": "no-cache"})
 
+    async def mirror_page(request: Request) -> Response:
+        """The TV and several phones side by side on one PC (development aid)."""
+        return FileResponse(paths.web / "espejo.html", headers={"Cache-Control": "no-cache"})
+
     async def qtype_asset(request: Request) -> Response:
         cls = server.registry.types.get(request.path_params["qtype"])
         rel = request.path_params["file"]
@@ -540,6 +549,13 @@ def create_app(config: AppConfig, paths: Paths, check_internet: bool | None = No
         if target is None:
             return Response(status_code=404)
         return FileResponse(target, media_type=MEDIA_TYPES[suffix])
+
+    async def voice(request: Request) -> Response:
+        """A recorded presenter line (only files listed at start-up, by line id)."""
+        target = server.game.presenter.audio.get(request.path_params["line"])
+        if target is None or not target.is_file():
+            return Response(status_code=404)
+        return FileResponse(target, media_type=AUDIO_TYPES.get(target.suffix.lower(), "audio/mpeg"))
 
     async def music(request: Request) -> Response:
         target = server.music.file_for(request.path_params["file"])
@@ -578,12 +594,14 @@ def create_app(config: AppConfig, paths: Paths, check_internet: bool | None = No
             Route("/", phone_page),
             Route("/movil", phone_page),
             Route("/tv", tv_page),
+            Route("/espejo", mirror_page),
             Route("/qr.svg", qr),
             Route("/api/info", info),
             Route("/avatar/{pid}", avatar),
             Route("/qtypes/{qtype}/{file:path}", qtype_asset),
             Route("/media/{file:path}", media),
             Route("/music/{file:path}", music),
+            Route("/voz/{line}", voice),
             WebSocketRoute("/ws/phone", server.phone_socket),
             WebSocketRoute("/ws/tv", server.tv_socket),
             Mount("/static", StaticFiles(directory=paths.web), name="static"),

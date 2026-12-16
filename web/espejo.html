@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FamilyGame · Espejo</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0d0e14; color: #e8e9f2; font: 15px system-ui, sans-serif; }
+  header { display: flex; gap: 14px; align-items: center; padding: 10px 16px; border-bottom: 1px solid #262838; }
+  header h1 { font-size: 17px; margin: 0 auto 0 0; }
+  header label { display: flex; gap: 6px; align-items: center; }
+  header select, header button { background: #1d1f2b; color: inherit; border: 1px solid #343750; border-radius: 8px; padding: 5px 10px; font: inherit; }
+  main { display: flex; gap: 18px; padding: 16px; align-items: flex-start; overflow-x: auto; }
+  .tv { flex: 0 0 auto; }
+  .tv iframe { width: 1920px; height: 1080px; transform: scale(var(--tv-scale, .45)); transform-origin: 0 0; border: 0; }
+  .tv .box { width: calc(1920px * var(--tv-scale, .45)); height: calc(1080px * var(--tv-scale, .45)); overflow: hidden; border-radius: 10px; border: 2px solid #343750; }
+  .phones { display: flex; gap: 14px; flex-wrap: wrap; }
+  figure { margin: 0; }
+  figcaption { font-size: 13px; opacity: .7; margin-bottom: 4px; }
+  .phone iframe { width: 390px; height: 844px; border: 0; border-radius: 26px; background: #000; outline: 8px solid #262838; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Espejo: la tele y los móviles en una pantalla</h1>
+  <label>Móviles <select id="n"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+  <label><input type="checkbox" id="tv" checked> Tele</label>
+  <button id="reset" title="Olvida los jugadores de estos marcos (vuelven a la pantalla de perfil)">Jugadores nuevos</button>
+</header>
+<main>
+  <figure class="tv" id="tvbox"><figcaption>Tele (/tv)</figcaption><div class="box"><iframe src="/tv" title="Tele"></iframe></div></figure>
+  <div class="phones" id="phones"></div>
+</main>
+<script>
+  // Development aid: each frame is /?movil=N, so every phone keeps its own player in localStorage.
+  const phones = document.getElementById("phones");
+  const n = document.getElementById("n");
+  const saved = Number(localStorage.getItem("fg.espejo.n")) || 2;
+  n.value = String(saved);
+  function draw() {
+    localStorage.setItem("fg.espejo.n", n.value);
+    phones.replaceChildren();
+    for (let i = 1; i <= Number(n.value); i++) {
+      const fig = document.createElement("figure");
+      fig.className = "phone";
+      const cap = document.createElement("figcaption");
+      cap.textContent = `Móvil ${i}`;
+      const frame = document.createElement("iframe");
+      frame.src = `/?movil=${i}`;
+      frame.title = `Móvil ${i}`;
+      fig.append(cap, frame);
+      phones.append(fig);
+    }
+  }
+  n.addEventListener("change", draw);
+  document.getElementById("tv").addEventListener("change", (e) => {
+    document.getElementById("tvbox").hidden = !e.target.checked;
+  });
+  document.getElementById("reset").addEventListener("click", () => {
+    for (let i = 1; i <= 6; i++) localStorage.removeItem(`fg.${i}.token`);
+    draw();
+  });
+  draw();
+</script>
+</body>
+</html>

@@ -1,9 +1,72 @@
-# FamilyGame
+# FamilyGame — handoff
 
-Trivial familiar en red local para hasta seis jugadores. Arrancar con `iniciar.bat` (tele en `/tv`, móviles en `/`, puerto 8765). Editor local con `editor.bat` (127.0.0.1:8766). Pruebas con `.venv\Scripts\python -m pytest`.
+Trivial familiar en red local para hasta seis jugadores. Arrancar con `iniciar.bat` (tele en `/tv`,
+móviles en `/`, puerto 8765). Editor local con `editor.bat` (127.0.0.1:8766). Pruebas con
+`.venv\Scripts\python -m pytest`. Bots: `tools/bots.py` (se conectan a `/ws/phone` y responden).
 
-- Motor y puntuación en `src/familygame/game/engine.py`, pantallas en `web/`. Consultar `docs/arquitectura.md`.
-- Cada tipo vive en `question_types/<tipo>/` con Python, tele, móvil y formato de editor. Ver `docs/tipos-de-pregunta.md`. Reiniciar tras añadir un tipo. Recargar en el lobby solo relee las categorías.
-- Categorías en `preguntas/`. Se ignoran nombres que empiezan por `_`. Para añadir contenido, seguir `docs/editor.md` y validar con `EditorService.review()`.
+- Motor y puntuación en `src/familygame/game/engine.py`, pantallas en `web/`. Ver `docs/arquitectura.md`.
+- Cada tipo vive en `question_types/<tipo>/` (Python, tele, móvil, formato de editor). Ver
+  `docs/tipos-de-pregunta.md`. Reiniciar tras añadir un tipo; «Recargar» en el lobby relee categorías
+  y frases de la presentadora.
+- Categorías en `preguntas/`. Para añadir contenido, `docs/editor.md` y `EditorService.review()`.
 
-Estado actual: test, slider, rango, mapa y conoces. Se han propuesto mecánicas en el chat, sin implementación ni decisión pendiente de ejecutar. Para prototipar, la cronología permite reutilizar fechas de Años 80 y 90 con una sola respuesta por móvil. Revisar empates entre fechas. Las votaciones colectivas requerirían evaluar las respuestas en conjunto.
+## Trabajo en curso (rama `codex/ritmo-familiar`, diciembre 2026)
+
+Peticiones del usuario en `proximos pasos.txt`:
+1. Ver cómo se ve el móvil del jugador → capturas a tamaño móvil con bots (pendiente al final).
+2. **Quitar el tablero** (fichas, casillas, estrellas, duelos, eventos, salida, puntos dobles) →
+   HECHO en el motor. La fase `board` es ahora `interlude` (marcador entre preguntas): misma espera a
+   «Continuar» (anfitrión o quien elige después), `interlude` en la vista con `changes` (puesto
+   antes/después y puntos ganados) y `awards` al acabar la ronda (puntos, aciertos, rapido, gafe).
+   `Player.streak` (+aciertos/−fallos seguidos). Cerrar categoría solo por `hits_to_close`.
+   Archivos retirados en `olvidados/` (regla del usuario: no borrar, mover): `game/olvidados/board.py`,
+   `web/js/olvidados/board.js`, `docs/img/olvidados/tv-board.png`. Config: `[tiempos] intermedio`
+   (lee `tablero` como alias antiguo). Autoguardados viejos con `board`/`pendingDuels`/`position` se
+   reanudan ignorando esas claves.
+3. **Presentadora** «tía Puri» (tía cotilla de Navidad, picante familiar):
+   - Personalidad, señales, formato y plan de audio: `docs/presentadora.md` (léelo antes de tocar frases).
+   - Frases: `presentadora/frases.toml` (sección = señal, clave = id estable para audios futuros).
+   - Selección: `src/familygame/host/presenter.py` (sin repetir, rng propio para no cambiar los
+     sorteos de la partida) y `host/director.py` (qué comentar según el resultado y el marcador).
+   - Motor: `_host()` publica `host = {seq, lines:[{id,cue,text,audio}]}` en la vista; ganchos en
+     inicio, turno (mecánica), entradilla de pregunta (suma su duración al tiempo de lectura salvo en
+     ritmo familiar), revelación, intermedio, anulación, desempate y final.
+   - Ajustes `presenter` y `presenterVoice` (anfitrión, en cualquier fase).
+   - Servidor: carga `presentadora/` al arrancar y en «Recargar»; ruta `/voz/{id}` sirve
+     `presentadora/audio/<id>.mp3` si existe (para cuando se graben con IndexTTS).
+   - Tele: voz del navegador (`web/js/voice.js`), bocadillo, lee el enunciado literal tras la
+     entradilla. Decisiones del usuario: voz del navegador silenciable; entradilla + enunciado literal
+     (la reescritura por IA en vivo queda para el futuro); sin cuerpo ni animación por ahora.
+
+   - Tele: `web/js/voice.js` (cola de voz, voz es-ES, frase a frase, audio grabado si `audio`),
+     `web/js/bubble.js` (bocadillo con máquina de escribir; `body[data-bubble]` = big/compact/brief
+     para dejarle hueco), `presenterCues` en `tv.js` (mismo patrón que `soundCues`: no habla en el
+     primer estado tras conectar; lee `question.prompt` al empezar `reading`). La tecla M también la calla.
+   - Móvil: botón 🗣/💬/🤐 del anfitrión en la cabecera (voz → solo texto → apagada), en cualquier fase;
+     casillas en la tarjeta de sonido del lobby.
+4. **Espejo** para ver los móviles desde el PC: `http://localhost:8765/espejo` (tele + 1-6 móviles en
+   marcos; cada marco es `/?movil=N` y guarda su jugador en `localStorage` con prefijo `fg.N.`).
+
+Estado: todo hecho y probado con bots en el navegador (tele 1920x1080 y móvil 375x812): entradilla,
+revelación comentada, marcador con puestos compartidos en empate, fin de ronda con premios. 186 tests
+en verde. Puestos: `Game._ranks()` (los empates comparten puesto); premios de ronda solo con ganador
+claro; la presentadora solo habla del líder o del último si lo son sin empate.
+
+## Pendiente / ideas
+
+- Que el usuario escuche la voz del navegador en su tele y ajuste `rate`/`pitch` en `voice.js` si no le
+  gusta; revisar el tono de las 348 frases (`presentadora/frases.toml`, escritas por un agente y
+  repasadas).
+- Grabar con IndexTTS las frases sin huecos como `presentadora/audio/<id>.mp3` (ver doc).
+- Más pantallas intermedias propuestas al usuario (sin hacer): predicción/apuesta de quién acierta,
+  minijuego relámpago entre rondas, «dedicatoria» de quien elige categoría, resumen de la ronda con
+  la mejor y la peor respuesta.
+- Reescritura de enunciados con IA en vivo (oobabooga) queda para el futuro (decisión del usuario).
+- En las pruebas con bots se han marcado algunas preguntas como usadas en `data/historial.json`.
+
+## Trampas
+
+- No meter lógica de un tipo de pregunta en el motor ni en las pantallas.
+- Chrome no deja hablar a `speechSynthesis` sin un clic previo en la tele (se desbloquea con el mismo
+  gesto que el audio de `sound.js`).
+- Nombres de jugadores: no sabemos el género; las frases no deben concordar con `{nombre}`.

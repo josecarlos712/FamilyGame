@@ -4,7 +4,7 @@ Usage::
 
     .venv\\Scripts\\python tools\\demo.py <escena> [puerto]
 
-Scenes: lobby, choosing, question, reveal, board, finished, mapa, mapa-reveal
+Scenes: lobby, choosing, question, reveal, interlude, finished, mapa, mapa-reveal
 (the two map scenes need the Google Maps key in config.local.toml).
 The server clock is frozen, so the scene never advances. Phones can join the
 scene as a player by putting its token in localStorage (key ``fg.token``); the
@@ -27,7 +27,6 @@ import uvicorn  # noqa: E402
 
 import familygame.server as server_module  # noqa: E402
 from familygame.config import load_config  # noqa: E402
-from familygame.game.board import Board  # noqa: E402
 from familygame.server import Paths, create_app  # noqa: E402
 
 T0 = time.time()
@@ -58,14 +57,11 @@ def main() -> None:
 
     if scene != "lobby":
         game.start(ana, T0)
-        game.board = Board.generate(Random(3))
         game.round_no = 2
-        for pid, pos, pts in zip(ids, (6, 3, 10, 1), (640, 455, 820, 300)):
-            game.players[pid].position = pos
+        for pid, pts in zip(ids, (640, 455, 820, 300)):
             game.players[pid].points = pts
         game.players[marta].closed = ["ciencia"]
         game.players[marta].progress = {"ciencia": 3}
-        game.players[luis].double_next = True
         game.chosen_this_round = set()
         game.deadline = T0 + 20
 
@@ -87,7 +83,7 @@ def main() -> None:
         if scene == "mapa-reveal":
             game._reveal(T0)
 
-    if scene in ("question", "reveal", "board"):
+    if scene in ("question", "reveal", "interlude"):
         cat = game.library.categories["geografia"]
         question = next(q for q in cat.questions if "río más largo" in q.prompt)
         game.chooser_id = ana
@@ -101,8 +97,8 @@ def main() -> None:
             game.submit_answer(pid, options.index(text), T0 - 5 + k * 1.3)
         if scene != "question":
             game._reveal(T0)
-        if scene == "board":
-            game._apply_board(T0)
+        if scene == "interlude":
+            game._begin_interlude(T0)
 
     if scene == "finished":
         for pid, pts, ok in zip(ids, (1620, 1380, 990, 720), (9, 8, 6, 5)):

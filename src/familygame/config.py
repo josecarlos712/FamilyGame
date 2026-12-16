@@ -17,8 +17,7 @@ class TimingConfig:
 
     choose: float = 20.0
     reveal: float = 7.0
-    board: float = 4.0
-    board_per_event: float = 1.8
+    interlude: float = 4.0  # scoreboard between questions before «Continuar» shows up
     tiebreak_intro: float = 4.0
 
 
@@ -93,5 +92,5 @@ def load_config(path: Path) -> AppConfig:
     t = cfg.timing
     t.choose = pick(timing, "elegir_categoria", t.choose, float)
     t.reveal = pick(timing, "revelar", t.reveal, float)
-    t.board = pick(timing, "tablero", t.board, float)
+    t.interlude = pick(timing, "intermedio", pick(timing, "tablero", t.interlude, float), float)
     return cfg

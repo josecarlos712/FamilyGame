@@ -126,9 +126,6 @@ export function loadScript(src, timeoutMs = 8000) {
 export const OPTION_COLORS = ["#ff6b6b", "#4dabf7", "#ffd43b", "#51cf66", "#e599f7", "#ffa94d", "#3bc9db", "#ced4da"];
 export const OPTION_LETTERS = "ABCDEFGH";
 
-export const SPACE_LABEL = { start: "Salida", normal: "", event: "Evento", duel: "Duelo", star: "Estrella" };
-export const SPACE_GLYPH = { start: "⚑", normal: "", event: "🎲", duel: "⚔️", star: "★" };
-
 export function modeText(settings) {
   if (settings.mode === "rounds") return `${settings.rounds} ${settings.rounds === 1 ? "ronda" : "rondas"}`;
   if (settings.mode === "categories") return `Cerrar ${settings.categoriesToClose} categorías`;

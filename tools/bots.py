@@ -120,7 +120,7 @@ def can_continue(state: dict, player: str) -> bool:
     if phase in ("briefing", "tiebreak"):
         return state.get("hostId") == player
     if not ((phase == "reveal" and question.get("family"))
-            or (phase == "board" and state.get("waitingNext"))):
+            or (phase == "interlude" and state.get("waitingNext"))):
         return False
     chooser = state.get("nextChooser")
     bots = {p["id"] for p in state.get("players", []) if p.get("name", "").startswith("Bot ")}

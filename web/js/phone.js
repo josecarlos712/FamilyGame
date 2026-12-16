@@ -8,10 +8,13 @@ import { choiceStage, choiceOf, MECHANICS } from "./choice.js";
 
 const app = document.getElementById("app");
 const toastBox = document.getElementById("toast");
+// ?movil=N (used by /espejo) gives each phone frame on the same PC its own identity
+const slot = (new URLSearchParams(location.search).get("movil") || "").replace(/[^0-9a-z]/gi, "").slice(0, 8);
+const PREFIX = slot ? `fg.${slot}.` : "fg.";
 const store = {
-  get(k, d = null) { try { const v = localStorage.getItem("fg." + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
-  set(k, v) { try { localStorage.setItem("fg." + k, JSON.stringify(v)); } catch { /* storage full or blocked */ } },
-  del(k) { try { localStorage.removeItem("fg." + k); } catch { /* ignore */ } },
+  get(k, d = null) { try { const v = localStorage.getItem(PREFIX + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(PREFIX + k, JSON.stringify(v)); } catch { /* storage full or blocked */ } },
+  del(k) { try { localStorage.removeItem(PREFIX + k); } catch { /* ignore */ } },
 };
 
 let info = { icons: [], types: {} };
@@ -114,7 +117,7 @@ function render(force = false) {
     const make = key.startsWith("q:") ? questionScreen : key.startsWith("gate:") ? gateScreen : {
       loading: () => ({ el: h("div.center-msg", "Conectando…"), update() {} }),
       profile: profileScreen, lobby: lobbyScreen, choosing: choosingScreen,
-      briefing: briefingScreen, board: boardScreen, tiebreak: tiebreakScreen, finished: finishedScreen,
+      briefing: briefingScreen, interlude: interludeScreen, tiebreak: tiebreakScreen, finished: finishedScreen,
     }[key];
     screen = make();
     fill(app, screen.el);
@@ -428,7 +431,21 @@ function header(s, extra) {
     extra || null,
     pauseButton(s),
     h("button.btn.ghost.mini", { type: "button", "aria-label": "Jugadores", onclick: () => { showPlayers = true; musicCard.reset(); updateOverlay(state); } }, "👥"),
+    presenterButton(s),
     soundButton(s));
+}
+
+// The host cycles the presenter from any screen: voice -> text only -> off -> voice.
+function presenterButton(s) {
+  if (!s.me.host || s.phase === "lobby") return null;
+  const { presenter, presenterVoice } = s.settings;
+  const mode = !presenter ? "off" : presenterVoice ? "voice" : "text";
+  const next = { voice: { presenter: true, presenterVoice: false },
+    text: { presenter: false }, off: { presenter: true, presenterVoice: true } }[mode];
+  const label = { voice: "Presentadora con voz (pulsa para solo texto)",
+    text: "Presentadora solo con texto (pulsa para apagarla)", off: "Presentadora apagada (pulsa para encenderla con voz)" }[mode];
+  return h("button.btn.ghost.mini", { type: "button", "aria-label": label, title: label,
+    onclick: () => net.send({ t: "settings", changes: next }) }, { voice: "🗣", text: "💬", off: "🤐" }[mode]);
 }
 
 function pauseButton(s) {
@@ -613,8 +630,8 @@ function lobbyScreen() {
           h("div.seg", modeBtn("points", "Puntos"), modeBtn("rounds", "Rondas"), modeBtn("categories", "Categorías")),
           modeRow,
           h("p.hint", st.mode === "categories"
-            ? "Una categoría se cierra con esos aciertos o acertando desde una casilla ★."
-            : "Cerrar una categoría (aciertos o casilla ★) da +100 puntos."),
+            ? "Una categoría se cierra con esos aciertos."
+            : "Cerrar una categoría con esos aciertos da +100 puntos."),
           h("p.card-title", "Cómo se elige la categoría"),
           h("div.mech-row", Object.entries(MECHANICS).map(([id, m]) => h("button.mech-chip", {
             type: "button", class: (st.mechanics || []).includes(id) ? "is-on" : "", onclick: () => send({ toggleMechanic: id }),
@@ -635,6 +652,10 @@ function lobbyScreen() {
           h("span.cicon", "🎵"), h("span.cname", "Música de fondo")),
         h("label.crow", h("input", { type: "checkbox", checked: st.sfx, onchange: (e) => sendSound({ sfx: e.target.checked }) }),
           h("span.cicon", "🔔"), h("span.cname", "Efectos de sonido")),
+        h("label.crow", h("input", { type: "checkbox", checked: st.presenter, onchange: (e) => sendSound({ presenter: e.target.checked }) }),
+          h("span.cicon", "👵"), h("span.cname", "Presentadora")),
+        h("label.crow", h("input", { type: "checkbox", checked: st.presenterVoice, disabled: !st.presenter, onchange: (e) => sendSound({ presenterVoice: e.target.checked }) }),
+          h("span.cicon", "🗣️"), h("span.cname", "Voz de la presentadora")),
         stepper("Volumen", st.volume, 0, 100, 10, (v) => sendSound({ volume: v }), (v) => `${v}%`)) : null;
       const cats = h("div.card",
         h("p.card-title", `Categorías (${enabled.length} activas)`),
@@ -791,14 +812,10 @@ function questionScreen() {
       const total = r.points + r.bonus;
       return h("div", h(total >= 0 ? "p.res.res-good" : "p.res.res-bad", `${total >= 0 ? "+" : "−"}${Math.abs(total)} puntos`),
         r.detail ? h("p.res-detail", r.detail) : null,
-        r.closed ? h("p.res-extra.star", `★ ¡Cierras ${r.closed}! +100`) : null,
-        r.doubled ? h("p.res-extra", "x2 ¡Puntos dobles!") : null,
-        r.duel ? h("p.res-extra", r.duel) : null);
+        r.closed ? h("p.res-extra.star", `¡Cierras ${r.closed}! +100`) : null);
     }
     const lines = [];
-    if (r.closed) lines.push(h("p.res-extra.star", `★ ¡Cierras ${r.closed}! +100`));
-    if (r.doubled) lines.push(h("p.res-extra", "x2 ¡Puntos dobles!"));
-    if (r.duel) lines.push(h("p.res-extra", r.duel));
+    if (r.closed) lines.push(h("p.res-extra.star", `¡Cierras ${r.closed}! +100`));
     if (r.detail) lines.push(h("p.res-detail", r.detail));
     return h("div", r.correct
       ? h("p.res.res-good", q.tiebreak ? "✓ ¡Correcto!" : `✓ ¡Correcto! +${r.points}`, r.fastest && !q.tiebreak ? h("small", " ⚡ el más rápido") : null)
@@ -818,7 +835,7 @@ function questionScreen() {
         canvas.hidden = status.hidden = hint.hidden = true;
         fill(result, h("div.center-msg", h("p.big", "Mira la tele"),
           h("p", "Ahí tenéis la solución y los puntos de cada uno.")),
-          hostBar(s, q.tiebreak ? "Ver resultado" : "Ver tablero"), s.me.host && filterButton());
+          hostBar(s, q.tiebreak ? "Ver resultado" : "Ver marcador"), s.me.host && filterButton());
         mod?.destroy?.();
         mod = null;
         return;
@@ -877,27 +894,27 @@ function questionScreen() {
   return { el, update, destroy() { disposed = true; mod?.destroy?.(); } };
 }
 
-// ----- board ----------------------------------------------------------------------------------
-function boardScreen() {
-  const el = h("div.screen.board");
+// ----- interlude (standings between questions) ------------------------------------------------
+const AWARD_LABELS = { puntos: "Más puntos de la ronda", aciertos: "Más aciertos", rapido: "Velocidad punta", gafe: "Gafe oficial" };
+function interludeScreen() {
+  const el = h("div.screen.interlude");
   return {
     el,
     update(s) {
-      if (s.question?.family) {
-        fill(el, header(s), h("div.center-msg",
-          h("p.big", s.waitingNext ? "La clasificación está en la tele" : "Mira el tablero"),
-          s.waitingNext ? waitingLine(s) : h("p", "Las fichas están en movimiento.")),
-          s.waitingNext && hostBar(s), s.me.host && filterButton(), hostEnd(s));
-        return;
-      }
-      const texts = s.myMoves.flatMap((m) => m.texts);
-      const steps = s.myMoves[0]?.path.length || 0;
-      const spaceName = { star: "una estrella ★", event: "un evento 🎲", duel: "un duelo ⚔️", start: "la salida", normal: "una casilla normal" }[s.mySpace] || "";
-      fill(el, header(s), h("div.center-msg",
-        h("p.big", steps ? `${s.myMoves[0].back ? "Retrocedes" : "Avanzas"} ${steps} ${steps === 1 ? "casilla" : "casillas"}` : "Esta vez no avanzas"),
-        steps ? h("p", `Caes en ${spaceName}`) : null,
-        texts.map((t) => h("p.res-extra", t)),
-        h("p.hint", "Mira la tele 📺"), waitingLine(s)), hostBar(s), hostEnd(s));
+      const il = s.interlude || {};
+      const ch = il.changes?.[s.me.id];
+      const rank = ch ? ch.to : s.ranking.indexOf(s.me.id) + 1;  // ties share the place
+      const moved = ch ? ch.from - ch.to : 0;
+      const streak = s.me.streak || 0;
+      const awards = (il.awards || []).filter((a) => a.player === s.me.id);
+      fill(el, header(s), h("div.center-msg.il",
+        h("p.il-rank", rank ? `#${rank} de ${s.ranking.length}` : "—"),
+        h("p.il-points", `${fmt(s.me.points)} puntos`, ch && ch.gained ? h("small.il-gain", ` ${ch.gained > 0 ? "+" : "−"}${Math.abs(ch.gained)}`) : null),
+        moved ? h("p.il-move" + (moved > 0 ? ".up" : ".down"), `${moved > 0 ? "▲ Subes" : "▼ Bajas"} ${Math.abs(moved)} ${Math.abs(moved) === 1 ? "puesto" : "puestos"}`) : null,
+        streak >= 3 ? h("p.il-streak", `🔥 ${streak} seguidas`) : streak <= -3 ? h("p.il-streak", `🔥 ${-streak} fallos seguidos`) : null,
+        awards.map((a) => h("p.il-award", `🏅 ${AWARD_LABELS[a.kind] || a.kind}`)),
+        h("p.hint", "👀 Mira la tele"), waitingLine(s)),
+        hostBar(s), s.me.host && filterButton(), hostEnd(s));
     },
   };
 }

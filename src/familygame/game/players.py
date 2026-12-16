@@ -74,10 +74,9 @@ class Player:
     avatar: dict[str, Any]
     connected: bool = True
     points: int = 0
-    position: int = 0
+    streak: int = 0  # consecutive hits (> 0) or misses (< 0), this match
     closed: list[str] = field(default_factory=list)
     progress: dict[str, int] = field(default_factory=dict)
-    double_next: bool = False
     correct_count: int = 0
     asked_count: int = 0
     photo_version: int = 0
@@ -89,10 +88,9 @@ class Player:
         self.asked = {}
         self.right = {}
         self.points = 0
-        self.position = 0
+        self.streak = 0
         self.closed = []
         self.progress = {}
-        self.double_next = False
         self.correct_count = 0
         self.asked_count = 0
 
@@ -106,10 +104,9 @@ class Player:
             "avatar": self.avatar,
             "connected": self.connected,
             "points": self.points,
-            "position": self.position,
+            "streak": self.streak,
             "closed": list(self.closed),
             "progress": dict(self.progress),
-            "double": self.double_next,
             "correct": self.correct_count,
             "asked": self.asked_count,
         }

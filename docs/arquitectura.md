@@ -4,7 +4,7 @@
                  ┌──────────── PC (servidor) ────────────┐
  Tele  ─/tv──────┤ Starlette + Uvicorn                    │
    ws /ws/tv  ◄──┤   GameServer ── Game (motor puro)      │◄── preguntas/*.toml
-                 │      │            ├ Board              │◄── question_types/*/type.py
+                 │      │            ├ Presenter          │◄── question_types/*/type.py
  Móviles ─/──────┤      │            ├ Settings / Players │
    ws /ws/phone ◄┤   ticker (5/s) ──►└ QuestionHistory ───┼──► data/historial.json
                  └────────────────────────────────────────┘
@@ -18,7 +18,8 @@
 | `familygame/questions/registry.py` | Carga dinámica de `question_types/*/type.py`. |
 | `familygame/categories.py` | Lee los `.toml`, valida cada pregunta y recoge errores. |
 | `familygame/game/engine.py` | Máquina de estados de la partida. Sin E/S ni reloj: recibe `now`. |
-| `familygame/game/board.py` | Circuito de 28 casillas y movimiento. |
+| `familygame/host/presenter.py` | La presentadora: lee `presentadora/frases.toml`, elige frases sin repetir y detecta el audio grabado. |
+| `familygame/host/director.py` | Qué señal encaja en cada momento (revelación, marcador); funciones puras sobre datos simples. |
 | `familygame/game/players.py` | Jugadores, paleta con contraste y reglas de nombre. |
 | `familygame/game/picker.py` | Elección de pregunta sin repetir e historial entre partidas. |
 | `familygame/server.py` | HTTP, WebSockets, fotos, QR y recursos de los tipos. |
@@ -30,8 +31,8 @@ recorren partidas enteras en milisegundos (`tests/test_engine.py`).
 ## Fases
 
 ```
-lobby ─► choosing ─► reading ─► answering ─► reveal ─► board ─┬─► choosing …
-                                                               └─► finished
+lobby ─► choosing ─► reading ─► answering ─► reveal ─► interlude ─┬─► choosing …
+                                                                  └─► finished
                      empate al final ─► tiebreak ─► reading ─► answering ─► reveal ─┬─► finished
                                                                                     └─► tiebreak
 ```
@@ -42,7 +43,7 @@ lobby ─► choosing ─► reading ─► answering ─► reveal ─► board
 | `reading` | Pasan los segundos de `lectura` de la pregunta. |
 | `answering` | Todos los conectados respondieron (o están exentos), o se acaba `tiempo` + 0,6 s de margen de red. |
 | `reveal` | Pasan `revelar` s (el anfitrión o quien elige a continuación pueden saltarlo con «Continuar»). |
-| `board` | Se mueven las fichas (`tablero` s + 1,8 s por cada texto de casilla) y luego **se espera sin límite** a que el anfitrión o quien elige a continuación pulse «Continuar» (`waitingNext`). Si alguien ha ganado, se pasa al podio sin esperar. |
+| `interlude` | Marcador entre preguntas: `intermedio` s (de `config.toml`) y luego **se espera sin límite** a que el anfitrión o quien elige a continuación pulse «Continuar» (`waitingNext`). Al terminar una ronda se reparten los premios. Si alguien ha ganado, se pasa al podio sin esperar. |
 | `tiebreak` | 4 s de presentación y empieza la pregunta de desempate. |
 
 Si no queda ningún móvil conectado, todos los relojes se congelan.
@@ -53,12 +54,8 @@ Si no queda ningún móvil conectado, todos los relojes se congelan.
 |---|---|
 | Acierto | puntos base × (1 + 0,5 × tiempo restante / tiempo total) |
 | Puntos base | dificultad 1/2/3 → 100/150/200, o `puntos` |
-| Casilla «puntos dobles» | ×2 en la siguiente pregunta |
 | Cerrar categoría | +100 |
-| Pasar por la salida | +50 |
-| Duelo | el ganador roba 50 (gana quien acierta; si ambos, el más rápido; si ninguno, nadie) |
-| Avance | 2 casillas por acierto, +1 al más rápido (empates incluidos) |
-| «¿Lo conoces?» | amigo que acierta +100; conocido +100 por acierto ajeno y −50 por fallo (si sale negativo, retrocede 1 casilla); −50 si no elige |
+| «¿Lo conoces?» | amigo que acierta +100; conocido +100 por acierto ajeno y −50 por fallo; −50 si no elige |
 
 Constantes en la cabecera de `engine.py`.
 
@@ -78,17 +75,17 @@ Mensajes JSON con un campo `t`.
 | `hello` | `token` (o `null`) | todos, al conectar |
 | `join` | `name`, `color`, `avatar` (`{kind:"icon", value}` o `{kind:"photo", data:"data:image/jpeg;base64,..."}`) | sin jugador |
 | `profile` | igual que `join` | jugador, fuera de partida |
-| `settings` | `changes`: `mode`, `targetPoints`, `rounds`, `categoriesToClose`, `hitsToClose`, `toggleMechanic`, `toggleCategory`, `disabled` (mecánicas: `docs/mecanicas-categoria.md`) | anfitrión, en el lobby |
+| `settings` | `changes`: `presenter`, `presenterVoice` (también durante la partida), `mode`, `targetPoints`, `rounds`, `categoriesToClose`, `hitsToClose`, `toggleMechanic`, `toggleCategory`, `disabled` (mecánicas: `docs/mecanicas-categoria.md`) | anfitrión, en el lobby |
 | `start` | — | anfitrión |
 | `choose` | `category` (id) | quien actúa en `rival`/`eleccion` (ver `docs/mecanicas-categoria.md`) |
 | `spin` | — | quien actúa en `ruleta`/`moneda` |
 | `answer` | `value` (lo que valide el tipo) | participantes |
 | `unavailable` | `reason` | participantes |
-| `next` | — | anfitrión (salta revelación/tablero) |
+| `next` | — | anfitrión (salta revelación/marcador) |
 | `kick` | `player` | anfitrión |
 | `leave` | — | jugador |
 | `lobby` | — | anfitrión (termina y vuelve al lobby) |
-| `reload` | — | anfitrión (relee los `.toml`) |
+| `reload` | — | anfitrión (relee los `.toml` y `presentadora/frases.toml`) |
 
 ### Servidor → móvil
 
@@ -100,8 +97,9 @@ Mensajes JSON con un campo `t`.
 | `error` | `msg` para mostrar |
 | `kicked` / `left` / `replaced` | el móvil vuelve a la pantalla de perfil |
 
-La tele (`/ws/tv`) solo recibe `welcome` y `state` con la vista completa (tablero, categorías,
-movimientos, registro de eventos). Las respuestas de los demás jugadores nunca viajan a un móvil
+La tele (`/ws/tv`) solo recibe `welcome` y `state` con la vista completa (categorías, marcador
+entre preguntas en `interlude`, lo que dice la presentadora en `host` —`{seq, lines}`, `null` en el lobby—,
+registro de eventos). Las respuestas de los demás jugadores nunca viajan a un móvil
 antes de la revelación.
 
 Los relojes se sincronizan con `now`: cada pantalla calcula su desfase y cuenta hacia el `deadline`
@@ -116,6 +114,16 @@ del servidor.
 - Mensajes de más de 700 KB se rechazan.
 
 No hay contraseñas: cualquiera en la misma wifi puede entrar mientras haya sitio.
+
+## Presentadora
+
+Comenta la partida por la tele (bocadillo + voz del navegador, o audio grabado). Las señales, los
+huecos y el formato de `presentadora/frases.toml` están en `docs/presentadora.md`. El motor solo
+describe lo que ha pasado (`host/director.py` elige la señal) y deja la frase en la vista como
+`host`; la tele habla cuando cambia `seq`. Para las frases fijas con audio, la tele pide
+`/voz/{id}` (solo archivos de `presentadora/audio/`). Los ajustes `presenter` (frases) y
+`presenterVoice` (voz) los cambia el anfitrión en cualquier fase. «Recargar» también relee las frases.
+Con `frases.toml` ausente o vacío, la partida va igual y ella se calla.
 
 ## Sonido
 

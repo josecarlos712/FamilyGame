@@ -5,7 +5,7 @@ Pure logic: no sockets, no clock. Every method that depends on time receives
 
 Phases::
 
-    lobby -> choosing -> briefing -> reading -> answering -> reveal -> board -> choosing ...
+    lobby -> choosing -> briefing -> reading -> answering -> reveal -> interlude -> choosing ...
                                                      \\-> finished
     tie at the end -> tiebreak (intro) -> reading -> answering -> reveal -> ...
 """
@@ -19,15 +19,16 @@ from typing import Any, Callable, Iterable
 
 from familygame.categories import Category, CategoryLibrary
 from familygame.config import TimingConfig
-from familygame.game.board import DUEL, EVENT, STAR, Board
 from familygame.game.picker import QuestionHistory, pick_question
 from familygame.game.players import PALETTE, PALETTE_COLORS, Player, clean_name, name_key
+from familygame.host.director import Outcome, Standing, interlude_cues, reveal_cues
+from familygame.host.presenter import Presenter, speech_seconds
 from familygame.questions.base import AnswerError, Evaluation, QuestionType
 
 LOBBY, CHOOSING, READING, ANSWERING = "lobby", "choosing", "reading", "answering"
-REVEAL, BOARD, TIEBREAK, FINISHED = "reveal", "board", "tiebreak", "finished"
+REVEAL, INTERLUDE, TIEBREAK, FINISHED = "reveal", "interlude", "tiebreak", "finished"
 BRIEFING = "briefing"
-PLAYING_PHASES = (BRIEFING, CHOOSING, READING, ANSWERING, REVEAL, BOARD, TIEBREAK)
+PLAYING_PHASES = (BRIEFING, CHOOSING, READING, ANSWERING, REVEAL, INTERLUDE, TIEBREAK)
 
 MODES = ("points", "rounds", "categories")
 MECHANICS = ("ruleta", "moneda", "rival", "eleccion")  # how the category is picked, see docs/mecanicas-categoria.md
@@ -38,22 +39,17 @@ PICK_REVEAL = 1.5      # after a pick (rival / eleccion) the chosen category is 
 CHOICE_OFFER = 3       # categories offered by "eleccion"
 
 SPEED_BONUS = 0.5      # up to +50 % of base points for answering instantly
-STEPS_CORRECT = 2
-STEPS_FASTEST = 1
 CLOSE_BONUS = 100      # points for closing a category
-START_BONUS = 50       # points for passing the start
-DUEL_STEAL = 50
-EVENT_PLUS, EVENT_MINUS, EVENT_STEAL = 60, 40, 40
 # questions about a player (QuestionType.about_chooser): the subject answers, the rest guess
 GUESS_POINTS = 100     # a friend who guesses the subject's answer
 SUBJECT_HIT = 100      # the subject, for each friend who guessed right
 SUBJECT_MISS = 50      # the subject loses this for each friend who guessed wrong
 SUBJECT_TIMEOUT = 50   # the subject did not answer in time: the question is void
-SUBJECT_BACK = 1       # squares back when the subject ends the question in negative
 MAX_TIEBREAKS = 3
 ANSWER_GRACE = 0.6     # seconds of network latency accepted after the deadline
 AFK_GRACE = 4.0        # seconds a phone may be away before the match pauses by itself
 HEARTBEAT_TIMEOUT = 15.0  # a phone that sent pings and went silent this long is away
+INTRO_READ_MAX = 4.0   # extra reading seconds at most while the presenter says her intro
 
 
 class GameError(Exception):
@@ -77,6 +73,8 @@ class Settings:
     track: str = ""  # background music: a file in musica/ ("" = the built-in tune)
     track_play: int = 0  # goes up each time a song starts, so the TV restarts it even if it is the same
     sfx: bool = True
+    presenter: bool = True  # her lines on the TV
+    presenter_voice: bool = True  # and read aloud (False = text only)
     volume: int = 70
     music_volume: int = 100  # background music level, on top of the master volume
     late_join: str = "zero"  # points of someone joining a running match: zero | average | fixed
@@ -97,6 +95,8 @@ class Settings:
             "track": self.track,
             "trackPlay": self.track_play,
             "sfx": self.sfx,
+            "presenter": self.presenter,
+            "presenterVoice": self.presenter_voice,
             "volume": self.volume,
             "musicVolume": self.music_volume,
             "lateJoin": self.late_join,
@@ -136,12 +136,9 @@ class Result:
     correct: bool = False
     points: int = 0
     bonus: int = 0
-    steps: int = 0
     fastest: bool = False
-    doubled: bool = False
     closed: str = ""
     detail: str = ""
-    duel: str = ""
     elapsed: float | None = None
 
     def public(self) -> dict[str, Any]:
@@ -151,12 +148,9 @@ class Result:
             "correct": self.correct,
             "points": self.points,
             "bonus": self.bonus,
-            "steps": self.steps,
             "fastest": self.fastest,
-            "doubled": self.doubled,
             "closed": self.closed,
             "detail": self.detail,
-            "duel": self.duel,
             "elapsed": None if self.elapsed is None else round(self.elapsed, 2),
         }
 
@@ -180,8 +174,6 @@ class AskedQuestion:
     tiebreak: bool = False
     answers: dict[str, Answer] = field(default_factory=dict)
     exempt: set[str] = field(default_factory=set)
-    star_players: set[str] = field(default_factory=set)
-    duels: list[tuple[str, str]] = field(default_factory=list)
     results: dict[str, Result] = field(default_factory=dict)
     subject_id: str | None = None  # question about this player (about_chooser types)
     stage: str = ""  # about_chooser: "subject" (they pick) then "guess" (the others)
@@ -200,8 +192,11 @@ class Game:
         rng: Random | None = None,
         icons: Iterable[str] = (),
         max_players: int = 6,
+        presenter: Presenter | None = None,
     ) -> None:
         self.library = library
+        self.presenter = presenter or Presenter()
+        self.host_seq = 0
         self._index_types()
         self.timing = timing or TimingConfig()
         self.history = history or QuestionHistory()
@@ -226,7 +221,7 @@ class Game:
 
     def _reset_match(self) -> None:
         self.phase = LOBBY
-        self.board = Board.generate(self.rng)
+        self.host_line: dict[str, Any] | None = None  # what the presenter is saying now
         self.used: set[str] = set()
         self.round_no = 1
         self.question_no = 0
@@ -237,9 +232,9 @@ class Game:
         self.choice: dict[str, Any] | None = None
         self.deadline: float | None = None
         self.current: AskedQuestion | None = None
-        self.pending_duels: list[tuple[str, str]] = []
-        self.moves: list[dict[str, Any]] = []
-        self.waiting_next = False  # board done: waiting for the host or the next chooser
+        self.interlude: dict[str, Any] | None = None  # scoreboard between questions
+        self.round_stats: dict[str, dict[str, float]] = {}  # per player, this round (awards)
+        self.waiting_next = False  # interlude shown: waiting for the host or the next chooser
         self.tiebreak_players: list[str] = []
         self.tiebreak_attempt = 0
         self.winners: list[str] = []
@@ -256,6 +251,19 @@ class Game:
 
     def _touch(self) -> None:
         self.version += 1
+
+    def _line(self, cues: str | list[str], **values: Any) -> dict[str, Any] | None:
+        return self.presenter.pick(cues, **values)
+
+    def _host(self, *lines: dict[str, Any] | None, prepend: bool = False) -> None:
+        """Give the presenter something new to say (the TV speaks when ``seq`` changes)."""
+        said = [line for line in lines if line]
+        if not said:
+            return
+        if prepend and self.host_line:
+            said += self.host_line["lines"]
+        self.host_seq += 1
+        self.host_line = {"seq": self.host_seq, "lines": said}
 
     def _say(self, text: str, player: str | None = None, kind: str = "info") -> None:
         self._log_id += 1
@@ -445,7 +453,7 @@ class Game:
         del self.players[pid]
         self.order.remove(pid)
         self.chosen_this_round.discard(pid)
-        self.pending_duels = [d for d in self.pending_duels if pid not in d]
+        self.round_stats.pop(pid, None)
         self.tiebreak_players = [p for p in self.tiebreak_players if p != pid]
         if self.current:
             if pid in self.current.participants:
@@ -510,7 +518,7 @@ class Game:
         if away is None:
             raise GameError("Esa persona ya no está en la lista de ausentes")
         old = away.player
-        for attr in ("points", "position", "closed", "progress", "double_next", "correct_count", "asked_count"):
+        for attr in ("points", "closed", "progress", "streak", "correct_count", "asked_count"):
             setattr(new, attr, getattr(old, attr))
         new.asked, new.right = dict(old.asked), dict(old.right)
         del self.away[away_pid]
@@ -549,13 +557,19 @@ class Game:
         self._require_host(pid)
         s = self.settings
         live = self.phase in PLAYING_PHASES
-        if live and set(changes) - {"music", "track", "sfx", "volume", "musicVolume", "lateJoin",
+        if live and set(changes) - {"music", "track", "sfx", "presenter", "presenterVoice", "volume",
+                                    "musicVolume", "lateJoin",
                                     "latePoints", "toggleCategory", "toggleMechanic", "toggleType", "family"}:
             raise GameError("Las opciones se cambian antes de empezar")
         if "family" in changes:
             if not isinstance(changes["family"], bool):
                 raise GameError("Ritmo no válido")
             s.family = changes["family"]
+        for key in ("presenter", "presenterVoice"):
+            if key in changes:
+                if not isinstance(changes[key], bool):
+                    raise GameError(f"Valor no válido para {key}")
+                setattr(s, "presenter_voice" if key == "presenterVoice" else key, changes[key])
         for key in ("music", "sfx"):
             if key in changes:
                 if not isinstance(changes[key], bool):
@@ -676,6 +690,7 @@ class Game:
         self._reset_match()
         self._say("¡Empieza la partida!", None, "start")
         self._begin_choosing(self._next_chooser(), now)
+        self._host(self._line("partida.inicio", nombre=self._name_of(self.chooser_id)), prepend=True)
 
     def back_to_lobby(self, pid: str) -> None:
         """Host ends the match (or leaves the podium) and returns to the lobby."""
@@ -691,7 +706,7 @@ class Game:
 
         The match is saved at a question boundary: a question still being played is
         dropped (its chooser picks again when the match is resumed); a pending reveal
-        or board movement is finished first.
+        or interlude is finished first.
 
         Args:
             pid: Player asking (must be the host).
@@ -706,33 +721,30 @@ class Game:
         self._require_host(pid)
         if self.phase in (LOBBY, FINISHED):
             raise GameError("No hay ninguna partida en curso que guardar")
-        for _ in range(4):  # let the reveal and the board movement finish
-            if self.phase == BOARD and self.waiting_next:
-                self._after_board(now)
-            elif self.phase in (REVEAL, BOARD):
+        for _ in range(4):  # let the reveal and the interlude finish
+            if self.phase == INTERLUDE and self.waiting_next:
+                self._after_interlude(now)
+            elif self.phase in (REVEAL, INTERLUDE):
                 self.deadline = now
                 self.tick(now)
         cur = self.current
         if self.phase in (TIEBREAK,) or (cur and cur.tiebreak) or self.phase == FINISHED:
             raise GameError("No se puede guardar durante un desempate; termina antes la pregunta")
         chooser = self.chooser_id
-        duels = list(self.pending_duels)
         if self.phase in (BRIEFING, READING, ANSWERING) and cur:
             chooser = cur.chooser_id
             if chooser:
                 self.chosen_this_round.discard(chooser)
-            duels += cur.duels
-        snapshot = self.snapshot(now, chooser, duels)
+        snapshot = self.snapshot(now, chooser)
         self.saved = snapshot
         self._reset_match()
         self._say("Partida guardada. Se puede continuar desde el menú", None, "info")
         self.checkpoint = "clear"  # the manual save replaces the autosave
         return snapshot
 
-    def snapshot(self, now: float, chooser: str | None, duels: list[Any] | None = None) -> dict[str, Any]:
+    def snapshot(self, now: float, chooser: str | None) -> dict[str, Any]:
         """The match as plain data (what is written to disk), taken at a question boundary."""
         s = self.settings
-        duels = list(self.pending_duels) if duels is None else duels
         return {
             "version": 1,
             "savedAt": now,
@@ -743,20 +755,18 @@ class Game:
                 "family": s.family, "disabledTypes": sorted(s.disabled_types),
                 "lateJoin": s.late_join, "latePoints": s.late_points,
             },
-            "board": list(self.board.spaces),
             "used": sorted(self.used),
             "roundNo": self.round_no,
             "questionNo": self.question_no,
             "chosen": sorted(self.chosen_this_round),
             "lastChooser": self.last_chooser,
             "chooser": chooser,
-            "pendingDuels": [list(d) for d in duels],
             "order": list(self.order),
             "players": [
                 {
                     "id": p.id, "token": p.token, "name": p.name, "color": p.color, "avatar": p.avatar,
-                    "photoVersion": p.photo_version, "points": p.points, "position": p.position,
-                    "closed": list(p.closed), "progress": dict(p.progress), "doubleNext": p.double_next,
+                    "photoVersion": p.photo_version, "points": p.points, "streak": p.streak,
+                    "closed": list(p.closed), "progress": dict(p.progress),
                     "correct": p.correct_count, "asked": p.asked_count,
                     "catAsked": dict(p.asked), "catRight": dict(p.right),
                 }
@@ -766,9 +776,9 @@ class Game:
                 {
                     "id": a.player.id, "token": a.player.token, "name": a.player.name, "color": a.player.color,
                     "avatar": a.player.avatar, "photoVersion": a.player.photo_version,
-                    "points": a.player.points, "position": a.player.position,
+                    "points": a.player.points, "streak": a.player.streak,
                     "closed": list(a.player.closed), "progress": dict(a.player.progress),
-                    "doubleNext": a.player.double_next, "correct": a.player.correct_count,
+                    "correct": a.player.correct_count,
                     "asked": a.player.asked_count, "catAsked": dict(a.player.asked),
                     "catRight": dict(a.player.right), "away": a.reason, "slot": a.slot,
                 }
@@ -845,12 +855,10 @@ class Game:
         s.disabled = {c for c in cfg["disabled"] if c in self.library.categories}
         s.late_join, s.late_points = cfg.get("lateJoin", s.late_join), cfg.get("latePoints", s.late_points)
         self._reset_match()
-        self.board = Board(list(data["board"]))
         self.used = set(data["used"])
         self.round_no, self.question_no = data["roundNo"], data["questionNo"]
         self.chosen_this_round = set(data["chosen"])
         self.last_chooser = data["lastChooser"]
-        self.pending_duels = [(a, b) for a, b in data["pendingDuels"]]
         for saved in data["players"]:
             player = self.players.get(saved["id"])
             if saved.get("away"):  # they were out of the match when it was saved
@@ -860,9 +868,9 @@ class Game:
                         self.order.remove(saved["id"])
                 ghost = Player(saved["id"], saved["token"], saved["name"], saved["color"], saved["avatar"], connected=False)
                 ghost.photo_version = saved.get("photoVersion", 0)
-                for attr, key in (("points", "points"), ("position", "position"), ("correct_count", "correct"),
-                                  ("asked_count", "asked"), ("double_next", "doubleNext")):
+                for attr, key in (("points", "points"), ("correct_count", "correct"), ("asked_count", "asked")):
                     setattr(ghost, attr, saved[key])
+                ghost.streak = saved.get("streak", 0)
                 ghost.closed, ghost.progress = list(saved["closed"]), dict(saved["progress"])
                 ghost.asked, ghost.right = dict(saved.get("catAsked", {})), dict(saved.get("catRight", {}))
                 self.away[ghost.id] = Away(ghost, saved["away"], saved.get("slot", 0))
@@ -879,16 +887,14 @@ class Game:
                 player = Player(saved["id"], saved["token"], name, color, saved["avatar"], connected=False)
                 player.photo_version = saved.get("photoVersion", 0)
                 self.players[player.id] = player
-            player.points, player.position = saved["points"], saved["position"]
+            player.points, player.streak = saved["points"], saved.get("streak", 0)
             player.closed, player.progress = list(saved["closed"]), dict(saved["progress"])
-            player.double_next = saved["doubleNext"]
             player.correct_count, player.asked_count = saved["correct"], saved["asked"]
             player.asked, player.right = dict(saved.get("catAsked", {})), dict(saved.get("catRight", {}))
         self.order = [i for i in data["order"] if i in self.players] + [
             i for i in self.players if i not in data["order"]
         ]
         self.chosen_this_round &= set(self.players)
-        self.pending_duels = [(a, b) for a, b in self.pending_duels if a in self.players and b in self.players]
         saved_ids = {p["id"] for p in data["players"]}
         newcomers = [pid for pid in self.players if pid not in saved_ids]
         late = self._late_points(exclude=newcomers)  # people who joined since: the host's late-join rule
@@ -980,7 +986,7 @@ class Game:
         self.chooser_id = chooser
         self.offered = offered
         self.current = None
-        self.moves = []
+        self.interlude = None
         intro = now + CHOICE_INTRO
         self.choice = {
             "mechanic": mechanic, "chooserId": chooser, "actorId": actor, "offered": offered,
@@ -988,6 +994,8 @@ class Game:
             "outcome": None, "stats": stats,
         }
         self.deadline = intro + self._act_delay(actor)
+        self._host(self._line([f"turno.{mechanic}", "turno"], nombre=self.players[chooser].name if chooser in self.players else None,
+                              otro=self.players[actor].name if actor in self.players else None))
         self._touch()
 
     def _act_delay(self, actor: str | None) -> float:
@@ -1126,6 +1134,9 @@ class Game:
         self.question_no += 0 if tiebreak else 1
         family = self.settings.family
         read = max(question.read_time, 5 + len(question.prompt) / 18) if family else question.read_time
+        intro = self._intro_line(category, question, tiebreak)
+        if intro and self.settings.presenter and not family:
+            read += min(INTRO_READ_MAX, speech_seconds(intro["text"]))  # she says it before the prompt
         duration = max(20, round(question.time_limit * 1.5)) if family else question.time_limit
         open_at = now + read
         subject = None
@@ -1139,26 +1150,32 @@ class Game:
             chooser_id=None if tiebreak else self.chooser_id,
             open_at=open_at,
             deadline=open_at + duration, family=family, read=read, duration=duration,
-            before={pid: (i, self.players[pid].points) for i, pid in enumerate(self._ranking_ids(), 1)},
+            before={pid: (rank, self.players[pid].points) for pid, rank in self._ranks().items()},
             participants=participants,
             tiebreak=tiebreak,
             subject_id=subject,
             stage="subject" if subject else "",
         )
-        if not tiebreak:
-            asked.star_players = {
-                pid for pid in participants
-                if self.board.spaces[self.players[pid].position] == STAR
-            }
-            asked.duels = [d for d in self.pending_duels if d[0] in participants and d[1] in participants]
-            self.pending_duels = []
         if question.collective:
             question.begin(asked.state, {p: self.players[p].name for p in participants}, self.rng)
             asked.stage = asked.state["stage"]
         self.current = asked
+        self._host(intro)
         self.phase = BRIEFING if family else READING
         self.deadline = None if family else open_at
         self._touch()
+
+    def _intro_line(self, category: Category, question: QuestionType, tiebreak: bool) -> dict[str, Any] | None:
+        """Her words before the prompt: about the kind of question, the category or anything."""
+        if tiebreak:
+            cues = ["desempate.pregunta", "pregunta"]
+        else:
+            roll = self.presenter.rng.random()
+            cues = [f"pregunta.tipo.{question.type_id}"] if roll < 0.5 else []
+            cues += [f"pregunta.categoria.{category.id}"] if roll < 0.8 else []
+            cues.append("pregunta")
+        return self._line(cues, categoria=category.name, tipo=question.display_name,
+                          nombre=self._name_of(self.chooser_id) if self.chooser_id in self.players else None)
 
     # ------------------------------------------------------------------ answering
 
@@ -1228,6 +1245,7 @@ class Game:
         else:
             name = subject.name if subject else "el jugador"
             self._say(f"Pregunta anulada: {name} no puede responder", cur.subject_id, "warn")
+        self._host(self._line("revelar.anulada", nombre=subject.name if subject else None))
         self.phase = REVEAL
         self.deadline = None if cur.family else now + self.timing.reveal
         self._touch()
@@ -1313,39 +1331,61 @@ class Game:
             else:
                 res.points = custom.get(pid, 0)
                 misses += int(res.answered)
-            player.double_next = False
             player.points += res.points + res.bonus
+            self._track(player, res)
         if subject:
             self._score_subject(cur, hits, misses)
         if not cur.tiebreak:
-            self._resolve_duels(cur)
+            self._comment_reveal(cur)
         self.phase = REVEAL
         self.deadline = None if cur.family else now + self.timing.reveal
         self._touch()
 
+    def _comment_reveal(self, cur: AskedQuestion) -> None:
+        names = {pid: p.name for pid, p in self.players.items()}
+        if cur.subject_id in self.players:
+            res = cur.results.get(cur.subject_id or "")
+            good = bool(res and res.correct)
+            self._host(self._line([f"revelar.conoces.{'bien' if good else 'mal'}", "revelar.mixto"],
+                                  nombre=names[cur.subject_id or ""], categoria=cur.category.name))
+            return
+        outcomes = [
+            Outcome(pid, r.correct, r.answered, r.elapsed)
+            for pid, r in cur.results.items() if not r.exempt and pid in self.players
+        ]
+        before = {pid: rank for pid, (rank, _) in cur.before.items() if pid in self.players}
+        cues, values = reveal_cues(outcomes, names, before, cur.chooser_id, cur.category.name, self.presenter.rng)
+        self._host(self._line(cues, **values))
+
+    def _track(self, player: Player, res: Result) -> None:
+        """Streak and round figures the interlude and the presenter talk about."""
+        if res.correct:
+            player.streak = max(0, player.streak) + 1
+        else:
+            player.streak = min(0, player.streak) - 1
+        stats = self.round_stats.setdefault(player.id, {"hits": 0, "misses": 0, "points": 0, "fastest": 0})
+        stats["hits" if res.correct else "misses"] += 1
+        stats["points"] += res.points + res.bonus
+        stats["fastest"] += int(res.fastest)
+
     def _credit_hit(self, cur: AskedQuestion, player: Player, res: Result, fastest: bool) -> None:
-        """A good answer: double points, board steps and category progress (``res.points`` already set)."""
-        if player.double_next:
-            res.points *= 2
-            res.doubled = True
+        """A good answer: category progress and closing (``res.points`` already set)."""
         res.fastest = fastest
-        res.steps = STEPS_CORRECT + (STEPS_FASTEST if fastest else 0)
         player.correct_count += 1
         cat = cur.category.id
         player.right[cat] = player.right.get(cat, 0) + 1
         player.progress[cat] = player.progress.get(cat, 0) + 1
-        on_star = player.id in cur.star_players
-        if cat not in player.closed and (on_star or player.progress[cat] >= self.settings.hits_to_close):
+        if cat not in player.closed and player.progress[cat] >= self.settings.hits_to_close:
             player.closed.append(cat)
             res.closed = cur.category.name
             res.bonus += CLOSE_BONUS
-            how = "desde la estrella ★" if on_star else f"con {player.progress[cat]} aciertos"
-            self._say(f"{player.name} cierra {cur.category.icon} {cur.category.name} {how}", player.id, "close")
+            self._say(f"{player.name} cierra {cur.category.icon} {cur.category.name} "
+                      f"con {player.progress[cat]} aciertos", player.id, "close")
 
     def _score_subject(self, cur: AskedQuestion, hits: int, misses: int) -> None:
         """The subject wins for each friend who knew them and loses for each who did not.
 
-        It counts as a hit (board steps, category progress, x2) when at least half of
+        It counts as a hit (category progress) when at least half of
         those who answered guessed right. Points never drop below zero.
         """
         player = self.players.get(cur.subject_id or "")
@@ -1359,145 +1399,63 @@ class Game:
         res.detail = f"Te han acertado {hits} de {voters}" if voters else "Nadie ha respondido"
         points = hits * SUBJECT_HIT - misses * SUBJECT_MISS
         res.points = points  # may be negative, also the player's total
-        if points < 0:
-            res.steps = -SUBJECT_BACK
         res.correct = hits > 0 and 2 * hits >= voters
         if res.correct:
             self._credit_hit(cur, player, res, fastest=False)
-        player.double_next = False
         player.points += res.points + res.bonus
+        self._track(player, res)
 
-    def _duel_key(self, cur: AskedQuestion, pid: str) -> tuple[bool, float, float]:
+    def _tiebreak_key(self, cur: AskedQuestion, pid: str) -> tuple[bool, float, float]:
         answer = cur.answers.get(pid)
         if answer is None:
             return (False, -1.0, 0.0)
         return (answer.evaluation.correct, answer.evaluation.closeness, -answer.elapsed)
 
-    def _resolve_duels(self, cur: AskedQuestion) -> None:
-        for a, b in cur.duels:
-            pa, pb = self.players.get(a), self.players.get(b)
-            if pa is None or pb is None or a in cur.exempt or b in cur.exempt:
-                continue
-            ka, kb = self._duel_key(cur, a), self._duel_key(cur, b)
-            if ka == kb or not (ka[0] or kb[0]):
-                text = f"⚔ Duelo {pa.name} – {pb.name}: nadie gana"
-            else:
-                winner, loser = (pa, pb) if ka > kb else (pb, pa)
-                stolen = max(0, min(DUEL_STEAL, loser.points))  # totals can be negative
-                winner.points += stolen
-                loser.points -= stolen
-                cur.results[winner.id].bonus += stolen
-                cur.results[loser.id].bonus -= stolen
-                text = f"⚔ {winner.name} gana el duelo y roba {stolen} puntos a {loser.name}"
-            cur.results[a].duel = cur.results[b].duel = text
-            self._say(text, None, "duel")
+    # ------------------------------------------------------------------ interlude
 
-    # ------------------------------------------------------------------ board
-
-    def _move(self, player: Player, steps: int) -> tuple[list[int], bool]:
-        path = self.board.path(player.position, steps)
-        passed = self.board.passes_start(player.position, steps)
-        if path:
-            player.position = path[-1]
-        if passed:
-            player.points += START_BONUS
-        return path, passed
-
-    def _apply_board(self, now: float) -> None:
+    def _begin_interlude(self, now: float) -> None:
+        """Scoreboard between questions; at the end of a round it also gives out awards."""
         cur = self.current
         assert cur is not None
-        self.moves = []
-        movers = sorted(
-            (pid for pid, r in cur.results.items() if r.steps != 0 and pid in self.players),
-            key=lambda pid: (-cur.results[pid].steps, cur.results[pid].elapsed or 0),
-        )
-        for pid in movers:
-            player = self.players[pid]
-            start = player.position
-            steps = cur.results[pid].steps
-            path, passed = self._move(player, steps)
-            texts = [f"Pasa por la salida: +{START_BONUS}"] if passed else []
-            # moving back is a penalty: the square it lands on does nothing
-            extra = self._space_effect(player) if steps > 0 else {"text": f"Retrocede {-steps} por no ser conocido"}
-            move = {"player": pid, "from": start, "path": path, "space": self.board.spaces[player.position],
-                    "back": steps < 0}
-            self.moves.append(move)
-            texts.extend(t for t in [extra.get("text")] if t)
-            move["texts"] = texts
-            if extra.get("then"):
-                self.moves.extend(extra["then"])
-        events = sum(len(m.get("texts", [])) for m in self.moves)
-        self.phase = BOARD
-        base = self.timing.board if self.moves else 1.5
-        self.deadline = now + base + self.timing.board_per_event * events
+        ranks = self._ranks()
+        round_end = self._next_chooser() is None
+        self.interlude = {
+            "round": self.round_no,
+            "roundEnd": round_end,
+            "changes": {
+                pid: {"from": cur.before[pid][0], "to": ranks[pid],
+                      "gained": self.players[pid].points - cur.before[pid][1]}
+                for pid in ranks if pid in cur.before
+            },
+            "awards": self._round_awards() if round_end else [],
+        }
+        self.phase = INTERLUDE
+        self.deadline = now + self.timing.interlude
+        standings = [
+            Standing(pid, self.players[pid].name, self.players[pid].points, rank,
+                     cur.before.get(pid, (rank, 0))[0], self.players[pid].streak)
+            for pid, rank in ranks.items()
+        ]
+        closed = [(self.players[pid].name, cur.category.name) for pid, r in cur.results.items()
+                  if r.closed and pid in self.players]
+        cues, values = interlude_cues(standings, self.round_no, round_end, closed, self.presenter.rng)
+        self._host(self._line(cues, **values))
         self._touch()
 
-    def _space_effect(self, player: Player) -> dict[str, Any]:
-        """Apply the space the player landed on; returns text and follow-up moves."""
-        space = self.board.spaces[player.position]
-        if space == STAR:
-            return {"text": "★ Si aciertas la próxima pregunta, cierras su categoría"}
-        if space == DUEL:
-            rivals = [p for p in self._connected() if p.id != player.id]
-            if not rivals:
-                return {}
-            rival = min(rivals, key=lambda p: (abs(p.points - player.points), -p.points))
-            self.pending_duels.append((player.id, rival.id))
-            text = f"⚔ Reta a {rival.name}: en la próxima, quien lo haga mejor roba {DUEL_STEAL} puntos"
-            self._say(f"⚔ {player.name} reta a {rival.name} a un duelo", player.id, "duel")
-            return {"text": text}
-        if space != EVENT:
-            return {}
-        kind = self.rng.choice(("double", "plus", "minus", "forward", "back", "steal", "swap"))
-        result: dict[str, Any] = {}
-        if kind == "double":
-            player.double_next = True
-            result["text"] = "🎲 ¡Puntos dobles en la próxima pregunta!"
-        elif kind == "plus":
-            player.points += EVENT_PLUS
-            result["text"] = f"🎲 ¡Regalo! +{EVENT_PLUS} puntos"
-        elif kind == "minus":
-            lost = max(0, min(EVENT_MINUS, player.points))
-            player.points -= lost
-            result["text"] = f"🎲 Mala suerte: −{lost} puntos"
-        elif kind in ("forward", "back"):
-            steps = 3 if kind == "forward" else -2
-            start = player.position
-            path, passed = self._move(player, steps)
-            word = "Avanza 3 casillas" if steps > 0 else "Retrocede 2 casillas"
-            result["text"] = f"🎲 {word}" + (f" (+{START_BONUS} por la salida)" if passed else "")
-            result["then"] = [{"player": player.id, "from": start, "path": path,
-                               "space": self.board.spaces[player.position], "texts": []}]
-        elif kind == "steal":
-            others = [p for p in self.players.values() if p.id != player.id]
-            leader = max(others, key=lambda p: p.points, default=None)
-            if leader is None or leader.points <= player.points:
-                player.points += EVENT_STEAL
-                result["text"] = f"🎲 Vas en cabeza: +{EVENT_STEAL} puntos"
-            else:
-                stolen = max(0, min(EVENT_STEAL, leader.points))
-                leader.points -= stolen
-                player.points += stolen
-                result["text"] = f"🎲 Roba {stolen} puntos a {leader.name}, que va líder"
-        else:  # swap
-            others = [p for p in self._connected() if p.id != player.id]
-            if not others:
-                player.points += EVENT_PLUS
-                result["text"] = f"🎲 ¡Regalo! +{EVENT_PLUS} puntos"
-            else:
-                other = self.rng.choice(others)
-                a, b = player.position, other.position
-                player.position, other.position = b, a
-                result["text"] = f"🎲 Cambia el sitio con {other.name}"
-                result["then"] = [
-                    {"player": player.id, "from": a, "path": [b], "space": self.board.spaces[b], "texts": [], "jump": True},
-                    {"player": other.id, "from": b, "path": [a], "space": self.board.spaces[a], "texts": [], "jump": True},
-                ]
-        self._say(f"{player.name}: {result['text'].split(' ', 1)[1]}", player.id, "event")
-        return result
+    def _round_awards(self) -> list[dict[str, Any]]:
+        """Funny prizes for the round that ends; only given when someone clearly wins one."""
+        stats = {pid: s for pid, s in self.round_stats.items() if pid in self.players}
+        awards = []
+        for kind, key in (("puntos", "points"), ("aciertos", "hits"), ("rapido", "fastest"), ("gafe", "misses")):
+            top = max((s[key] for s in stats.values()), default=0)
+            winners = [pid for pid, s in stats.items() if s[key] == top]
+            if top > 0 and len(winners) == 1:
+                awards.append({"kind": kind, "player": winners[0], "value": int(top)})
+        return awards
 
-    def _after_board(self, now: float) -> None:
+    def _after_interlude(self, now: float) -> None:
         self.waiting_next = False
+        self.interlude = None
         if self._check_end(end_of_round=False, now=now):
             return
         chooser = self._next_chooser()
@@ -1507,6 +1465,7 @@ class Game:
                     return
             self.round_no += 1
             self.chosen_this_round.clear()
+            self.round_stats.clear()
             chooser = self._next_chooser()
             if self._connected():
                 self._say(f"Empieza la ronda {self.round_no}", None, "round")
@@ -1521,6 +1480,11 @@ class Game:
 
     def ranking_ids(self) -> list[str]:
         return self._ranking_ids()
+
+    def _ranks(self) -> dict[str, int]:
+        """Place of each player, in ranking order; ties share it (1, 1, 3...)."""
+        keys = {pid: self._rank_key(self.players[pid]) for pid in self.order}
+        return {pid: 1 + sum(k > keys[pid] for k in keys.values()) for pid in self._ranking_ids()}
 
     def _ranking_ids(self) -> list[str]:
         return sorted(self.order, key=lambda pid: self._rank_key(self.players[pid]), reverse=True)
@@ -1552,10 +1516,12 @@ class Game:
         self.tiebreak_attempt += 1
         self.phase = TIEBREAK
         self.current = None
-        self.moves = []
+        self.interlude = None
         self.deadline = now + self.timing.tiebreak_intro
         names = ", ".join(self.players[p].name for p in pids)
         self._say(f"¡Empate entre {names}! Pregunta de desempate", None, "tiebreak")
+        joined = " y ".join(self.players[p].name for p in pids)
+        self._host(self._line("desempate", nombres=joined))
 
     def _ask_tiebreak(self, now: float) -> None:
         pool = [(c, q) for c in self.enabled_categories() for q in c.questions
@@ -1573,7 +1539,7 @@ class Game:
         cur = self.current
         assert cur is not None
         players = [p for p in cur.participants if p in self.players]
-        keys = {pid: self._duel_key(cur, pid) for pid in players}
+        keys = {pid: self._tiebreak_key(cur, pid) for pid in players}
         best = max(keys.values(), default=(False, -1.0, 0.0))
         contenders = [pid for pid, k in keys.items() if k == best]
         if (best[0] or best[1] > 0) and len(contenders) == 1:
@@ -1589,6 +1555,11 @@ class Game:
         self.winners = list(winners)
         self.deadline = None
         names = " y ".join(self.players[w].name for w in winners if w in self.players)
+        alive = [w for w in winners if w in self.players]
+        if len(alive) == 1:
+            self._host(self._line("final.ganador", nombre=self.players[alive[0]].name))
+        elif alive:
+            self._host(self._line("final.empate", nombres=names))
         self._say(f"🏆 ¡{'Ganan' if len(winners) > 1 else 'Gana'} {names}!" if names else "Fin de la partida", None, "win")
 
     # ------------------------------------------------------------------ clock
@@ -1642,9 +1613,9 @@ class Game:
             if cur and cur.tiebreak:
                 self._resolve_tiebreak(now)
             else:
-                self._apply_board(now)
+                self._begin_interlude(now)
             return True
-        if self.phase == BOARD and not self.waiting_next and self.deadline is not None and now >= self.deadline:
+        if self.phase == INTERLUDE and not self.waiting_next and self.deadline is not None and now >= self.deadline:
             # the match never moves on by itself: the host or whoever chooses next continues
             if (cur and cur.family) or not self._check_end(end_of_round=False, now=now):
                 self.waiting_next = True
@@ -1674,14 +1645,14 @@ class Game:
             return True
         cur = self.current
         return (
-            self.phase in (REVEAL, BOARD) and not (cur and cur.tiebreak)
+            self.phase in (REVEAL, INTERLUDE) and not (cur and cur.tiebreak)
             and pid == self._upcoming_chooser()
         )
 
     def skip_wait(self, pid: str, now: float) -> None:
-        """«Continuar»: end the reveal / board / tie-break intro and move the match on.
+        """«Continuar»: end the reveal / interlude / tie-break intro and move the match on.
 
-        After the board movement the match waits for this; the host or the player who
+        After the interlude the match waits for this; the host or the player who
         chooses next can send it.
 
         Raises:
@@ -1690,7 +1661,7 @@ class Game:
         self._player(pid)
         if not self._can_continue(pid):
             raise GameError("Solo el anfitrión o quien elige ahora puede continuar")
-        if self.paused or self.phase not in (BRIEFING, REVEAL, BOARD, TIEBREAK):
+        if self.paused or self.phase not in (BRIEFING, REVEAL, INTERLUDE, TIEBREAK):
             return
         cur = self.current
         if self.phase == BRIEFING and cur:
@@ -1699,16 +1670,16 @@ class Game:
             cur.deadline = cur.open_at + cur.duration
             self._touch()
             return
-        if self.phase == BOARD and cur and cur.family and not self.waiting_next:
+        if self.phase == INTERLUDE and cur and cur.family and not self.waiting_next:
             return
-        if self.phase == BOARD:
-            self._after_board(now)  # skips any movement left and starts the next turn
+        if self.phase == INTERLUDE:
+            self._after_interlude(now)  # starts the next turn
             return
         self.deadline = now
         self.tick(now)
 
     def cancel_question(self, pid: str, now: float) -> None:
-        """Replay the turn with no score or board change, even if a plugin failed."""
+        """Replay the turn with no score change, even if a plugin failed."""
         self._require_host(pid)
         cur = self.current
         if self.phase not in (BRIEFING, READING, ANSWERING) or not cur:
@@ -1720,7 +1691,6 @@ class Game:
             self._ask_tiebreak(now)
             return
         self.question_no -= 1
-        self.pending_duels.extend(cur.duels)
         self.chosen_this_round.discard(cur.chooser_id)
         self._begin_choosing(cur.chooser_id if cur.chooser_id in self.players else self._next_chooser(), now)
 
@@ -1811,7 +1781,6 @@ class Game:
         for pid in self.order:
             info = self.players[pid].public()
             info["host"] = pid == host
-            info["onStar"] = self.phase != LOBBY and self.board.spaces[self.players[pid].position] == STAR
             info["answered"] = bool(cur and pid in cur.answers)
             info["exempt"] = bool(cur and pid in cur.exempt)
             info["participant"] = bool(cur and pid in cur.participants)
@@ -1820,7 +1789,7 @@ class Game:
 
     def _question_public(self, pid: str | None = None) -> dict[str, Any] | None:
         cur = self.current
-        if cur is None or self.phase not in (BRIEFING, READING, ANSWERING, REVEAL, BOARD):
+        if cur is None or self.phase not in (BRIEFING, READING, ANSWERING, REVEAL, INTERLUDE):
             return None
         q = cur.question
         info = q.to_public(cur.state)
@@ -1845,15 +1814,13 @@ class Game:
                 "chooser": cur.chooser_id,
                 "subject": cur.subject_id,
                 "stage": cur.stage,
-                "starPlayers": sorted(cur.star_players),
-                "duels": [list(d) for d in cur.duels],
             }
         )
         return info
 
     def _reveal_public(self) -> dict[str, Any] | None:
         cur = self.current
-        if cur is None or self.phase not in (REVEAL, BOARD):
+        if cur is None or self.phase not in (REVEAL, INTERLUDE):
             return None
         reveal = cur.question.to_reveal(cur.state)
         reveal["answers"] = {pid: a.display for pid, a in cur.answers.items()}
@@ -1892,8 +1859,10 @@ class Game:
             "tiebreakPlayers": self.tiebreak_players if in_tiebreak else [],
             "maxPlayers": self.max_players,
             "chooseTime": self.timing.choose,
-            "waitingNext": self.phase == BOARD and self.waiting_next,
-            "nextChooser": self._upcoming_chooser() if self.phase in (REVEAL, BOARD) else None,
+            "waitingNext": self.phase == INTERLUDE and self.waiting_next,
+            "nextChooser": self._upcoming_chooser() if self.phase in (REVEAL, INTERLUDE) else None,
+            "interlude": self.interlude if self.phase == INTERLUDE else None,
+            "host": self.host_line if self.phase != LOBBY else None,
             "saved": self.saved_summary() if self.phase in (LOBBY, FINISHED) else None,
             "paused": self.paused,
             "pausedBy": self.paused_by,
@@ -1913,10 +1882,8 @@ class Game:
         view.update(
             {
                 "before": self.current.before if self.current else {},
-                "board": self.board.spaces,
                 "categories": self._category_list(),
                 "offered": self.offered if self.phase == CHOOSING else [],
-                "moves": self.moves if self.phase == BOARD else [],
                 "log": self.log[-12:],
             }
         )
@@ -1948,11 +1915,8 @@ class Game:
                 "participant": bool(cur and pid in cur.participants),
                 "offered": self.offered if actor else [],
                 "categories": self._category_list() if pid == self.host_id or self.phase in (LOBBY, FINISHED, CHOOSING) else [],
-                "myMoves": [m for m in self.moves if m["player"] == pid] if self.phase == BOARD else [],
                 "palette": [{"color": c, "name": n} for c, n in PALETTE],
                 "takenColors": sorted(self.taken_colors(pid)),
-                "boardSize": len(self.board),
-                "mySpace": self.board.spaces[player.position] if player else None,
             }
         )
         return view

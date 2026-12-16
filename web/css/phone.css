@@ -186,3 +186,14 @@ body.phone { min-height: 100dvh; font-size: 17px; }
 .panel-head { position: sticky; top: -24px; z-index: 3; background: var(--bg); padding: 12px 0; }
 .crow:has(input:focus-visible) { outline: 2px solid var(--accent); }
 .screen.question .sent { font-size: 1.35rem; padding: 24px 0; }
+
+/* interlude: my standing between questions (fits 360x640 without scrolling) */
+.center-msg.il { gap: 8px; padding: 16px 8px; }
+.il-rank { font-size: 3rem; font-weight: 900; line-height: 1; color: var(--accent); }
+.il-points { font-size: 1.4rem; font-weight: 800; }
+.il-gain { color: var(--good); font-size: 1.1rem; }
+.il-move { font-weight: 900; }
+.il-move.up { color: var(--good); }
+.il-move.down { color: var(--bad); }
+.il-streak { font-weight: 900; }
+.il-award { padding: 6px 14px; border-radius: 99px; background: var(--surface-2); color: var(--accent); font-weight: 900; }

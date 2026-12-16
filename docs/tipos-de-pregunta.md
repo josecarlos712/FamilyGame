@@ -63,9 +63,9 @@ archivo: la respuesta buena es la que elige el jugador que sacó la pregunta (el
    elegir, no existe: `solution_data` debe aguantarlo (la pregunta queda anulada).
 
 Puntuación (constantes en `engine.py`): amigo que acierta +100 (sin bonus de rapidez); conocido
-+100 por amigo que acierta y −50 por amigo que falla (el saldo puede ser negativo, también el marcador, y entonces retrocede `SUBJECT_BACK` casilla;
++100 por amigo que acierta y −50 por amigo que falla (el saldo puede ser negativo, también el marcador;
 quien no responde no cuenta).
-El conocido cuenta como acierto (casillas, progreso, ×2) si acierta al menos la mitad. Si se le acaba
+El conocido cuenta como acierto (progreso de categoría) si acierta al menos la mitad. Si se le acaba
 el tiempo, la pregunta se anula y pierde 50; si se va o no puede verla, se anula sin castigo.
 Estas preguntas nunca salen en desempates ni si no hay al menos dos jugadores conectados.
 
@@ -89,8 +89,8 @@ por_defecto)`, `get(clave)` y `has(clave)`. Los campos que nadie lee se avisan c
 
 `Evaluation`:
 
-- `correct`: si cuenta como acierto (puntos, casillas, progreso de categoría).
-- `closeness`: de 0 a 1, lo cerca que estuvo. Desempata duelos y desempates aunque nadie acierte.
+- `correct`: si cuenta como acierto (puntos, progreso de categoría).
+- `closeness`: de 0 a 1, lo cerca que estuvo. Desempata los desempates aunque nadie acierte.
 - `detail`: texto corto para el móvil («A 12 km», «Solape del 60 %»).
 
 Los puntos los calcula el motor, no el tipo: puntos base × (1 + 0,5 × fracción de tiempo restante).
@@ -135,7 +135,7 @@ Si el móvil no puede mostrar la pregunta (no carga un recurso, falta un permiso
 { key, type, prompt, time, read, difficulty, points, image,
   data,                 // lo de public_data()
   number, openAt, deadline, tiebreak,
-  category: { id, name, icon, color }, starPlayers, duels }
+  category: { id, name, icon, color } }
 ```
 
 `reveal`:
@@ -143,7 +143,7 @@ Si el móvil no puede mostrar la pregunta (no carga un recurso, falta un permiso
 ```js
 { explanation, solution,          // lo de solution_data()
   answers: { idJugador: valor },  // lo de answer_for_display()
-  results: { idJugador: { answered, exempt, correct, points, bonus, steps, fastest, closed, detail, duel } } }
+  results: { idJugador: { answered, exempt, correct, points, bonus, fastest, closed, detail } } }
 ```
 
 `ctx` (los dos lados): `h`, `fmt`, `snap`, `avatar`, `OPTION_COLORS`, `OPTION_LETTERS`, `mapsKey`.

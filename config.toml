@@ -17,4 +17,4 @@ evitar_repetidas_entre_partidas = true   # recuerda lo ya preguntado en data/his
 [tiempos]
 elegir_categoria = 20   # segundos para elegir categoría (luego, al azar)
 revelar = 7             # segundos mostrando la solución
-tablero = 4             # segundos mínimos del movimiento en el tablero
+intermedio = 4          # segundos del marcador entre preguntas antes de poder continuar

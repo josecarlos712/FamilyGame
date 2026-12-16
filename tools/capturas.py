@@ -28,7 +28,7 @@ PYTHON = ROOT / ".venv" / "Scripts" / "python.exe"
 EDGE = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
 GAME_PORT = 8001
 DEBUG_PORT = 9333
-SCENES = ["lobby", "choosing", "question", "reveal", "board", "finished"]  # map scenes: see note below
+SCENES = ["lobby", "choosing", "question", "reveal", "interlude", "finished"]  # map scenes: see note below
 PHONE_SCENES = {"lobby": "Ana", "choosing": "Ana", "question": "Ana", "reveal": "Marta",
                 "mapa": "Ana", "mapa-reveal": "Ana"}
 MAP_SCENES = {"mapa", "mapa-reveal"}  # Google Maps tiles take longer to load

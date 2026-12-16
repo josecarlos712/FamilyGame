@@ -19,6 +19,7 @@ let musicOut = null;
 let reverb = null;
 let settings = { music: true, track: "", trackPlay: 0, sfx: true, volume: 70, musicVolume: 100 };
 let ducked = false;
+let voiceDucked = false;
 let endedListener = null;
 let localMute = false;
 const lockListeners = new Set();
@@ -60,7 +61,7 @@ function ensure() {
 // Level of the music bus: the host's music slider (squared, so it feels even), lower while a question is open.
 function musicLevel() {
   const slider = Math.pow(settings.musicVolume / 100, 2);
-  return (ducked ? 0.3 : 0.55) * slider;
+  return (ducked ? 0.3 : 0.55) * slider * (voiceDucked ? 0.35 : 1);
 }
 
 function locked() { return !!ctx && ctx.state !== "running"; }
@@ -299,6 +300,11 @@ export const sound = {
     if (!ctx) return;
     ducked = on;
     musicOut.gain.setTargetAtTime(musicLevel(), ctx.currentTime, 0.6);
+  },
+  /** Lower only the music (to ~35 %) while the presenter speaks. */
+  duckVoice(on) {
+    voiceDucked = on;
+    if (ctx) musicOut.gain.setTargetAtTime(musicLevel(), ctx.currentTime, 0.2);
   },
   /** Local mute for this TV only (key M), on top of the host's setting. */
   toggleLocalMute() {
