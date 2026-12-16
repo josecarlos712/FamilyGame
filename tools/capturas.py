@@ -26,10 +26,10 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "img"
 PYTHON = ROOT / ".venv" / "Scripts" / "python.exe"
 EDGE = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
-GAME_PORT = 8001
+GAME_PORT = 8790
 DEBUG_PORT = 9333
-SCENES = ["lobby", "choosing", "question", "reveal", "interlude", "finished"]  # map scenes: see note below
-PHONE_SCENES = {"lobby": "Ana", "choosing": "Ana", "question": "Ana", "reveal": "Marta",
+SCENES = ["lobby", "choosing", "question", "reveal", "interlude", "interlude-ronda", "finished"]  # map scenes: see note below
+PHONE_SCENES = {"lobby": "Ana", "choosing": "Ana", "question": "Ana", "reveal": "Marta", "interlude": "Ana", "interlude-ronda": "Ana",
                 "mapa": "Ana", "mapa-reveal": "Ana"}
 MAP_SCENES = {"mapa", "mapa-reveal"}  # Google Maps tiles take longer to load
 

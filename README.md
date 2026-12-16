@@ -1,6 +1,6 @@
 # FamilyGame
 
-Trivial familiar para jugar en la tele: las preguntas y el tablero se ven en una pantalla común y
+Trivial familiar para jugar en la tele: las preguntas se ven en una pantalla común y
 cada jugador (hasta 6) responde a la vez desde su móvil.
 
 ![Pregunta en la tele: cuatro opciones y quién ha respondido ya](docs/img/tv-question.png)
@@ -8,8 +8,8 @@ cada jugador (hasta 6) responde a la vez desde su móvil.
 | Lobby | Elegir categoría | Resultados |
 |---|---|---|
 | ![Lobby con QR y jugadores](docs/img/tv-lobby.png) | ![Elección de categoría](docs/img/tv-choosing.png) | ![Resultados de la pregunta](docs/img/tv-reveal.png) |
-| **Tablero** | **Podio** | |
-| ![Circuito con las fichas](docs/img/tv-board.png) | ![Podio final](docs/img/tv-finished.png) | |
+| **Marcador de fin de ronda** | **Podio** | |
+| ![Marcador de fin de ronda](docs/img/tv-interlude-ronda.png) | ![Podio final](docs/img/tv-finished.png) | |
 
 Preguntas de mapa (Google Maps): la tele revela la solución con la marca de cada jugador y el móvil
 la muestra sobre el mapa.
@@ -45,16 +45,24 @@ A mano: `.venv\Scripts\python src\main.py [--puerto 8765] [--sin-internet]`.
 1. Cada jugador entra con nombre, icono (o foto de la galería) y un color.
 2. El primero en entrar es el **anfitrión** 👑: elige cómo se gana, qué categorías se juegan y empieza.
 3. Por turnos se elige la categoría con una mecánica sorteada: ruleta, cara o cruz (mejor/peor categoría), un rival elige por ti o eliges entre 3 (`docs/mecanicas-categoria.md`). **Todos responden a la vez.**
-4. Acertar da puntos (más cuanto antes respondas) y casillas en el tablero:
-   2 por acierto, +1 al más rápido.
-5. Casillas del circuito:
-   - **★ Estrella:** si aciertas la siguiente pregunta estando en ella, cierras su categoría.
-   - **🎲 Evento:** puntos dobles, regalo, mala suerte, avanzar, retroceder, robar al líder, cambiar el sitio.
-   - **⚔️ Duelo:** retas al jugador con puntos más parecidos; en la siguiente, quien lo haga mejor le roba 50.
-   - **Salida:** pasar por ella da +50.
-6. **Victoria** (la elige el anfitrión): llegar a X puntos, jugar X rondas, o cerrar X categorías
-   (con N aciertos en una categoría o acertando desde una estrella).
+4. Acertar da puntos (más cuanto antes respondas). Tras cada resultado la tele muestra el
+   **Marcador** (cambios de puesto, puntos ganados, rachas calientes y frías) y, al acabar una
+   ronda, «Fin de la ronda N» con premios (Más puntos de la ronda, Más aciertos, Velocidad punta,
+   Gafe oficial). La partida espera a «Continuar» (anfitrión o quien elige después).
+5. **Victoria** (la elige el anfitrión): llegar a X puntos, jugar X rondas, o cerrar X categorías
+   (con N aciertos en una categoría).
    Cerrar una categoría da +100 en cualquier modo.
+
+## Presentadora
+
+**La tía Puri** (cotilla y cariñosa, como en una cena de Navidad, con bromas aptas para toda la
+familia) habla en la tele con la voz del navegador y un bocadillo de texto: lee una frase de
+introducción y luego la pregunta tal cual, y comenta los resultados y el marcador.
+
+- El anfitrión tiene en la cabecera del móvil un botón 🗣/💬/🤐 (con voz / solo texto / apagada).
+- La tecla **M** en la tele la silencia.
+- Chrome exige un clic en la tele antes de dejarla hablar.
+- Las frases están en `presentadora/frases.toml`; guía en [docs/presentadora.md](docs/presentadora.md).
 
 ## Añadir preguntas (sin tocar código)
 
@@ -101,7 +109,7 @@ ver los cambios sin reiniciar. Las preguntas con errores se ignoran y la tele la
 
 El anfitrión tiene en su móvil, durante la partida, el botón **«💾 Guardar y volver al menú»**
 (y «Terminar sin guardar» si no quiere conservarla). La partida se guarda en
-`data/partida_guardada.json` con los puntos, casillas, categorías cerradas, rondas y fotos.
+`data/partida_guardada.json` con los puntos, categorías cerradas, rondas y fotos.
 
 - Si había una pregunta abierta, se descarta y vuelve a elegir quien tenía el turno.
 - En el menú (lobby) aparece la tarjeta **«Partida guardada»** con **Continuar** y **Descartar**.
@@ -118,7 +126,7 @@ cuando la partida termina o se vuelve al lobby sin más.
 
 El botón **👥** de la cabecera del móvil abre la pantalla **Jugadores**, en cualquier momento.
 
-- **Salir:** cualquiera puede salir de la partida. Su plaza queda reservada con sus puntos, casilla
+- **Salir:** cualquiera puede salir de la partida. Su plaza queda reservada con sus puntos
   y categorías cerradas, pero **desaparece de la clasificación** mientras esté fuera.
 - **Volver:** si vuelve a abrir el juego desde el mismo móvil (misma IP de la red local), aunque
   escriba otro nombre, el juego le pregunta «¿Ya estabas jugando? Soy …» y recupera su estado.
@@ -143,7 +151,7 @@ El botón **👥** de la cabecera del móvil abre la pantalla **Jugadores**, en 
 
 ## Sonido
 
-La tele reproduce efectos (acierto, fallo, cuenta atrás, eventos del tablero, fanfarria…) y música
+La tele reproduce efectos (acierto, fallo, cuenta atrás, marcador, fanfarria…) y música
 de fondo. Los efectos y la melodía de serie se generan en el navegador con WebAudio; además puedes
 poner tus propias canciones.
 
@@ -217,6 +225,8 @@ El juego descubre la carpeta al arrancar; el valor de `type_id` es lo que se esc
 ```powershell
 .venv\Scripts\python -m pytest
 ```
+
+Página de pruebas **`http://<pc>:8765/espejo`**: la tele y de 1 a 6 móviles lado a lado en el propio PC.
 
 Las capturas de este README se regeneran con `.venv\Scripts\python tools\capturas.py` (usa Edge
 en modo headless y las escenas congeladas de `tools/demo.py`).

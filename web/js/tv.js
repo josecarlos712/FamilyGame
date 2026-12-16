@@ -127,6 +127,7 @@ let fresh = true; // set again on every reconnect
 let hostSeq = null;
 let readKey = null; // question whose prompt was already queued for reading
 let promptPending = false;
+window.__voice = voice; // debug: inspect enabled / locked / queued / voiceName from the console
 voice.onstart = () => sound.duckVoice(true);
 voice.onend = () => sound.duckVoice(false);
 

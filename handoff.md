@@ -10,7 +10,7 @@ móviles en `/`, puerto 8765). Editor local con `editor.bat` (127.0.0.1:8766). P
   y frases de la presentadora.
 - Categorías en `preguntas/`. Para añadir contenido, `docs/editor.md` y `EditorService.review()`.
 
-## Trabajo en curso (rama `codex/ritmo-familiar`, diciembre 2026)
+## Último trabajo (rama `codex/ritmo-familiar`, fusionada en `main`, diciembre 2026)
 
 Peticiones del usuario en `proximos pasos.txt`:
 1. Ver cómo se ve el móvil del jugador → capturas a tamaño móvil con bots (pendiente al final).
@@ -47,9 +47,14 @@ Peticiones del usuario en `proximos pasos.txt`:
 4. **Espejo** para ver los móviles desde el PC: `http://localhost:8765/espejo` (tele + 1-6 móviles en
    marcos; cada marco es `/?movil=N` y guarda su jugador en `localStorage` con prefijo `fg.N.`).
 
-Estado: todo hecho y probado con bots en el navegador (tele 1920x1080 y móvil 375x812): entradilla,
-revelación comentada, marcador con puestos compartidos en empate, fin de ronda con premios. 186 tests
-en verde. Puestos: `Game._ranks()` (los empates comparten puesto); premios de ronda solo con ganador
+Estado: hecho, fusionado en `main` y probado con bots en el navegador (tele 1920x1080 y móvil):
+entradilla, revelación comentada, marcador con puestos compartidos en empate, fin de ronda con
+premios. 186 tests en verde. Capturas en `docs/img/movil-*.png` y `tv-*.png` (`tools/capturas.py`,
+usa su propio servidor en el puerto 8790 y una carpeta de datos temporal).
+Voz: comprobado que la tele, tras un clic, elige «Microsoft Helena» (es-ES) y manda cada oración a
+`speechSynthesis.speak`; **no se ha oído**, porque el navegador integrado de Claude no reproduce voz.
+Falta que el usuario lo oiga en Chrome. Depurar desde la consola de la tele con `window.__voice`
+(`enabled`, `locked`, `queued`, `voiceName`, `speaking`). Puestos: `Game._ranks()` (los empates comparten puesto); premios de ronda solo con ganador
 claro; la presentadora solo habla del líder o del último si lo son sin empate.
 
 ## Pendiente / ideas

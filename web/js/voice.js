@@ -38,6 +38,7 @@ if (synth) {
 }
 
 const unlockNow = () => { unlocked = true; };
+if (navigator.userActivation?.hasBeenActive) unlocked = true;
 for (const ev of ["pointerdown", "keydown", "touchstart"]) addEventListener(ev, unlockNow, { passive: true });
 sound.onLock((blocked) => { if (!blocked) unlocked = true; });
 
@@ -65,11 +66,22 @@ function speakText(text, t, done) {
     u.rate = 1.05;
     u.pitch = 1.15;
     u.volume = level();
-    const end = () => { keep.delete(u); next(); };
+    let over = false;
+    let dog = 0;
+    const end = () => { if (over) return; over = true; clearTimeout(dog); keep.delete(u); next(); };
     u.onend = end;
     u.onerror = end;
     keep.add(u);
-    synth.speak(u);
+    // Chrome drops an utterance spoken in the same tick as cancel(): speak one tick later.
+    setTimeout(() => {
+      if (t !== token) return;
+      if (!chosen) pickVoice();
+      if (chosen && !u.voice) { u.voice = chosen; u.lang = chosen.lang; }
+      synth.resume();
+      synth.speak(u);
+      // if Chrome never fires onend/onerror, don't block the queue forever
+      dog = setTimeout(end, 4000 + part.length * 150);
+    }, 0);
   };
   next();
 }
@@ -100,6 +112,10 @@ function pump() {
 
 export const voice = {
   speaking: false,
+  get enabled() { return enabled; },
+  get locked() { return !unlocked; },
+  get queued() { return items.length; },
+  get voiceName() { return chosen ? chosen.name : null; },
   onstart: null,
   onend: null,
   say(lines) {
