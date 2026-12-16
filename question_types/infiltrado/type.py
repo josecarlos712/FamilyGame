@@ -9,6 +9,7 @@ class InfiltratorQuestion(QuestionType):
     type_id = "infiltrado"
     display_name = "El infiltrado"
     collective = True
+    multistage = True
     min_players = 3
     default_time = 45
     quiet_music = True

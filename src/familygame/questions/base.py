@@ -170,6 +170,11 @@ class QuestionType(ABC):
     rules = ("Lee la pregunta en la tele.", "Responde desde tu móvil.")
     min_players = 1
     collective = False
+    multistage = False
+    source_keys: tuple[str, ...] = ()
+
+    def unused(self, used: set[str]) -> bool:
+        return self.key not in used and used.isdisjoint(self.source_keys)
     quiet_music = False
     answer_delay = 0.0
     standalone: ClassVar[bool] = False

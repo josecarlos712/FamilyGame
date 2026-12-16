@@ -201,6 +201,8 @@ function filters(s, full = true) {
   const count = s.players.filter(p => p.connected).length;
   return [
     h("div.card", h("p.card-title", "Ritmo de la partida"),
+      row("Director del concurso", st.director, { director: !st.director },
+        "Alterna formatos y dificultad dentro de la categoría elegida. Deja un respiro tras los retos largos."),
       row("Modo familiar", st.family, { family: !st.family },
         "Reglas en la tele, más tiempo y pausas para comentar cada resultado."),
       h("p.hint", full ? "El ritmo se aplica a la siguiente pregunta." : "Desmárcalo para jugar con los tiempos originales.")),

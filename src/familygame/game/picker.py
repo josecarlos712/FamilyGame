@@ -9,6 +9,7 @@ from random import Random
 from typing import Callable
 
 from familygame.categories import Category
+from familygame.game.director import ShowDirector
 from familygame.questions.base import QuestionType
 
 log = logging.getLogger(__name__)
@@ -30,9 +31,10 @@ class QuestionHistory:
             except (OSError, ValueError, AttributeError) as exc:
                 log.warning("Historial de preguntas ilegible (%s); se empieza de cero", exc)
 
-    def mark(self, key: str, when: float) -> None:
+    def mark(self, key: str, when: float, sources: tuple[str, ...] = ()) -> None:
         """Record that ``key`` was asked at ``when`` and persist."""
         self.seen[key] = when
+        self.seen.update(dict.fromkeys(sources, when))
         if self.path:
             try:
                 self.path.parent.mkdir(parents=True, exist_ok=True)
@@ -47,6 +49,7 @@ def pick_question(
     history: QuestionHistory,
     rng: Random,
     allowed: Callable[[QuestionType], bool] | None = None,
+    director: ShowDirector | None = None,
 ) -> QuestionType | None:
     """Pick a question never asked in this game.
 
@@ -63,11 +66,13 @@ def pick_question(
     Returns:
         A question, or None if the category is exhausted for this game.
     """
-    candidates = [q for q in category.questions if q.key not in used and (allowed is None or allowed(q))]
+    candidates = [q for q in category.questions if q.unused(used) and (allowed is None or allowed(q))]
     if not candidates:
         return None
-    unseen = [q for q in candidates if q.key not in history.seen]
+    if director:
+        candidates = director.shortlist(candidates, rng)
+    unseen = [q for q in candidates if q.key not in history.seen and not any(k in history.seen for k in q.source_keys)]
     if unseen:
         return rng.choice(unseen)
-    oldest = sorted(candidates, key=lambda q: history.seen[q.key])
+    oldest = sorted(candidates, key=lambda q: max(history.seen.get(k, 0) for k in (q.key, *q.source_keys)))
     return rng.choice(oldest[: max(1, len(oldest) // 3)])

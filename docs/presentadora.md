@@ -132,6 +132,24 @@ frases, el juego prueba con la siguiente más general, y si no hay ninguna, se c
 Las reglas para elegir el comentario (prioridades, rachas, remontadas) están en
 `src/familygame/host/director.py`; el motor solo describe lo que ha pasado.
 
+### Recuerdos de la partida
+
+En una revelación, Alicia puede recuperar algo que ya ocurrió. Usa una sola frase de recuerdo en
+lugar del comentario habitual cuando encaja con lo que acaba de pasar.
+
+| Señal | Cuándo | Huecos |
+|---|---|---|
+| `recuerdo.estrella_recuperada` | Alguien acierta en su estrella tras haber fallado una respuesta en esa categoría | `{nombre}`, `{categoria}` |
+| `recuerdo.racha_rota` | Una respuesta fallada corta una racha de tres aciertos o más | `{nombre}`, `{racha}` |
+| `recuerdo.bache_superado` | Un acierto corta una racha de tres fallos o más | `{nombre}`, `{racha}` |
+| `recuerdo.remontada` | Alguien que estuvo en último puesto en solitario pasa a liderar, con las mismas tres o más personas en juego | `{nombre}` |
+| `recuerdo.rivalidad` | Dos personas vuelven a intercambiar el liderato en solitario | `{nombre}` (nuevo líder), `{otro}` (líder anterior) |
+
+Entre recuerdos quedan al menos dos preguntas sin otro recuerdo. Cada situación se comenta una vez
+por persona o pareja. Se guardan los hechos y los recuerdos ya contados al guardar la partida,
+incluido el autoguardado. Una partida nueva empieza de cero. Las frases usan nombres públicos y
+hechos del marcador. La voz del navegador lee los huecos al vuelo.
+
 ## Formato de `presentadora/frases.toml`
 
 Todas las frases están en ese archivo, agrupadas por situación (inicio, categorías personales,

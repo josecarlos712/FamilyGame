@@ -284,6 +284,7 @@ def test_presenter_settings_toggle_during_match(registry: TypeRegistry) -> None:
 # ----- the real phrase file ---------------------------------------------------
 
 ALLOWED = [  # longest prefix first
+    ("recuerdo", {"nombre", "otro", "categoria", "racha"}),
     ("partida.inicio", {"nombre"}),
     ("elegir", {"nombre", "categoria"}),
     ("especialista", {"nombre"}),

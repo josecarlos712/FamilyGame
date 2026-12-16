@@ -20,9 +20,11 @@ from typing import Any, Callable, Iterable
 
 from familygame.categories import Category, CategoryLibrary
 from familygame.config import TimingConfig
+from familygame.game.director import ShowDirector
 from familygame.game.picker import QuestionHistory, pick_question
 from familygame.game.players import PALETTE, PALETTE_COLORS, Player, clean_name, name_key
 from familygame.host.director import Outcome, Standing, interlude_cues, reveal_cues
+from familygame.host.memory import MatchMemory, Performance
 from familygame.host.presenter import Presenter, speech_seconds
 from familygame.questions.base import AnswerError, Evaluation, QuestionType
 
@@ -75,6 +77,7 @@ class Settings:
     hits_to_close: int = 3
     mechanics: list[str] = field(default_factory=lambda: list(MECHANICS))
     disabled: set[str] = field(default_factory=set)
+    director: bool = True
     family: bool = True
     picks: bool = True  # players pick star, worst and specialist categories at the start
     disabled_types: set[str] = field(default_factory=set)
@@ -99,6 +102,7 @@ class Settings:
             "mechanics": list(self.mechanics),
             "disabled": sorted(self.disabled),
             "family": self.family,
+            "director": self.director,
             "picks": self.picks,
             "disabledTypes": sorted(self.disabled_types),
             "music": self.music,
@@ -247,6 +251,8 @@ class Game:
     def _reset_match(self) -> None:
         self.phase = LOBBY
         self.host_line: dict[str, Any] | None = None  # what the presenter is saying now
+        self.memory = MatchMemory()
+        self.director = ShowDirector()
         self.used: set[str] = set()
         self.round_no = 1
         self.question_no = 0
@@ -340,7 +346,8 @@ class Game:
     def specialist_categories(self) -> list[Category]:
         """Niche categories a player may pick as speciality (never in the normal pool)."""
         return [c for c in self.library.categories.values()
-                if c.specialist and c.playable and c.id not in self.settings.disabled]
+                if c.specialist and c.id not in self.settings.disabled
+                and any(q.standalone and q.type_id not in self.settings.disabled_types for q in c.questions)]
 
     def enabled_categories(self) -> list[Category]:
         """Playable categories the host has not switched off."""
@@ -590,8 +597,12 @@ class Game:
         live = self.phase in PLAYING_PHASES
         if live and set(changes) - {"music", "track", "sfx", "presenter", "presenterVoice", "volume",
                                     "musicVolume", "lateJoin",
-                                    "latePoints", "toggleCategory", "toggleMechanic", "toggleType", "family"}:
+                                    "latePoints", "toggleCategory", "toggleMechanic", "toggleType", "family", "director"}:
             raise GameError("Las opciones se cambian antes de empezar")
+        if "director" in changes:
+            if not isinstance(changes["director"], bool):
+                raise GameError("Ajuste de director no válido")
+            s.director = changes["director"]
         if "family" in changes:
             if not isinstance(changes["family"], bool):
                 raise GameError("Ritmo no válido")
@@ -925,12 +936,15 @@ class Game:
                 "mode": s.mode, "targetPoints": s.target_points, "rounds": s.rounds,
                 "categoriesToClose": s.categories_to_close, "hitsToClose": s.hits_to_close,
                 "mechanics": list(s.mechanics), "disabled": sorted(s.disabled),
+                "director": s.director,
                 "family": s.family, "picks": s.picks, "disabledTypes": sorted(s.disabled_types),
                 "lateJoin": s.late_join, "latePoints": s.late_points,
             },
             "used": sorted(self.used),
+            "director": self.director.snapshot(),
             "roundNo": self.round_no,
             "questionNo": self.question_no,
+            "presenterMemory": self.memory.snapshot(),
             "chosen": sorted(self.chosen_this_round),
             "lastChooser": self.last_chooser,
             "chooser": chooser,
@@ -1025,6 +1039,7 @@ class Game:
         s.mode, s.target_points, s.rounds = cfg["mode"], cfg["targetPoints"], cfg["rounds"]
         s.categories_to_close, s.hits_to_close = cfg["categoriesToClose"], cfg["hitsToClose"]
         s.mechanics = [m for m in MECHANICS if m in cfg.get("mechanics", MECHANICS)] or list(MECHANICS)
+        s.director = cfg.get("director", True)
         s.family = cfg.get("family", True)
         s.picks = cfg.get("picks", True)
         s.disabled_types = set(cfg.get("disabledTypes", [])) & self.types.keys()
@@ -1032,6 +1047,8 @@ class Game:
         s.late_join, s.late_points = cfg.get("lateJoin", s.late_join), cfg.get("latePoints", s.late_points)
         self._reset_match()
         self.used = set(data["used"])
+        self.director = ShowDirector(**(data.get("director") or {}))
+        self.memory = MatchMemory(**(data.get("presenterMemory") or {}))
         self.round_no, self.question_no = data["roundNo"], data["questionNo"]
         self.chosen_this_round = set(data["chosen"])
         self.last_chooser = data["lastChooser"]
@@ -1111,7 +1128,7 @@ class Game:
     def _offer_categories(self, chooser: str | None) -> list[str]:
         allowed = self._allowed(chooser)
         enabled = [c for c in self.enabled_categories() if any(allowed(q) for q in c.questions)]
-        available = [c for c in enabled if any(q.key not in self.used and allowed(q) for q in c.questions)]
+        available = [c for c in enabled if any(q.unused(self.used) and allowed(q) for q in c.questions)]
         if not available and enabled:
             self.used.clear()
             self._say("Se han agotado las preguntas: a partir de ahora se pueden repetir", None, "warn")
@@ -1290,10 +1307,11 @@ class Game:
                                           [c.id for c in self.enabled_categories()])
         category = self.library.categories[category_id]
         allowed = self._allowed(self.chooser_id)
-        question = pick_question(category, self.used, self.history, self.rng, allowed)
+        director = self.director if self.settings.director else None
+        question = pick_question(category, self.used, self.history, self.rng, allowed, director)
         if question is None:  # defensive: category exhausted between offer and pick
             self.used -= {q.key for q in category.questions}
-            question = pick_question(category, self.used, self.history, self.rng, allowed)
+            question = pick_question(category, self.used, self.history, self.rng, allowed, director)
         if question is None:  # only questions about the chooser, who has just gone
             others = [c for c in self.enabled_categories() if any(allowed(q) for q in c.questions)]
             if not others:
@@ -1301,7 +1319,7 @@ class Game:
                 return
             category = self.rng.choice(others)
             self.used -= {q.key for q in category.questions}
-            question = pick_question(category, self.used, self.history, self.rng, allowed)
+            question = pick_question(category, self.used, self.history, self.rng, allowed, director)
             assert question is not None
         participants = [p.id for p in self._connected()]
         self._start_question(category, question, participants, now, tiebreak=False)
@@ -1318,7 +1336,8 @@ class Game:
         tiebreak: bool,
     ) -> None:
         self.used.add(question.key)
-        self.history.mark(question.key, now)
+        self.used.update(question.source_keys)
+        self.history.mark(question.key, now, question.source_keys)
         self.question_no += 0 if tiebreak else 1
         family = self.settings.family
         read = max(question.read_time, 5 + len(question.prompt) / 18) if family else question.read_time
@@ -1499,6 +1518,7 @@ class Game:
                 answer.evaluation = results.get(pid, Evaluation(False))
         correct_times = [a.elapsed for pid, a in cur.answers.items() if a.evaluation.correct and pid != subject]
         fastest = min(correct_times) if correct_times and not q.collective else None
+        previous_streaks = {pid: self.players[pid].streak for pid in cur.participants if pid in self.players}
         hits = misses = 0
         for pid in cur.participants:
             player = self.players.get(pid)
@@ -1543,12 +1563,14 @@ class Game:
         if subject:
             self._score_subject(cur, hits, misses)
         if not cur.tiebreak:
-            self._comment_reveal(cur)
+            if not cur.parts:
+                self.director.record(q, [r.correct for r in cur.results.values() if not r.exempt])
+            self._comment_reveal(cur, previous_streaks)
         self.phase = REVEAL
         self.deadline = None if cur.family else now + self.timing.reveal
         self._touch()
 
-    def _comment_reveal(self, cur: AskedQuestion) -> None:
+    def _comment_reveal(self, cur: AskedQuestion, previous_streaks: dict[str, int]) -> None:
         names = {pid: p.name for pid, p in self.players.items()}
         if cur.subject_id in self.players:
             res = cur.results.get(cur.subject_id or "")
@@ -1561,6 +1583,24 @@ class Game:
             for pid, r in cur.results.items() if not r.exempt and pid in self.players
         ]
         before = {pid: rank for pid, (rank, _) in cur.before.items() if pid in self.players}
+        performances = {
+            outcome.pid: Performance(outcome.correct, outcome.answered, cur.results[outcome.pid].taste == "estrella",
+                                     previous_streaks[outcome.pid])
+            for outcome in outcomes
+        }
+        memories = self.memory.observe(
+            cur.number, cur.category.id, cur.category.name, performances,
+            {pid: rank for pid, (rank, _) in cur.before.items()}, self._ranks(),
+        )
+        if self.settings.presenter and not self.paused:
+            for memory in memories:
+                values = {"nombre": names[memory.players[0]], **memory.values}
+                if len(memory.players) > 1:
+                    values["otro"] = names[memory.players[1]]
+                if line := self._line(memory.cue, **values):
+                    self._host(line)
+                    self.memory.mark_spoken(cur.number, memory)
+                    return
         cues, values = reveal_cues(outcomes, names, before, cur.chooser_id, cur.category.name, self.presenter.rng)
         self._host(self._line(cues, **values))
 
@@ -1735,7 +1775,7 @@ class Game:
     def _ask_tiebreak(self, now: float) -> None:
         pool = [(c, q) for c in self.enabled_categories() for q in c.questions
                 if not q.about_chooser and not q.collective and q.type_id not in self.settings.disabled_types]
-        fresh = [(c, q) for c, q in pool if q.key not in self.used] or pool
+        fresh = [(c, q) for c, q in pool if q.unused(self.used)] or pool
         players = [p for p in self.tiebreak_players if p in self.players]
         if not fresh or len(players) < 2:
             self._finish(players, now)

@@ -661,3 +661,40 @@ a4 = { texto = "{nombres} acaban a la par. Que cada cual presuma por su cuenta."
 a5 = { texto = "No hay solución. Reparto de gloria entre {nombres}, y a otra cosa.", audio = "audio/final/empate/a5.mp3" }  # con huecos: voz del navegador
 a6 = { texto = "Madre mía, qué final. {nombres} se llevan el premio a medias.", audio = "audio/final/empate/a6.mp3" }  # con huecos: voz del navegador
 a7 = { texto = "Fin de la partida. Ganan varios, que es lo más familiar que hay.", audio = "audio/final/empate/a7.mp3" }
+
+# Recuerdos de la partida. Todos tienen huecos y se leen con la voz del navegador.
+
+[recuerdo.estrella_recuperada]
+a1 = { texto = "Antes se te resistió tu estrella de {categoria}, {nombre}. Ahora sí.", audio = "audio/recuerdo/estrella_recuperada/a1.mp3" }
+a2 = { texto = "{nombre}, me quedé con la espinita de tu fallo en {categoria}. Ya nos la hemos quitado.", audio = "audio/recuerdo/estrella_recuperada/a2.mp3" }
+a3 = { texto = "{nombre}, por fin enciendes tu estrella de {categoria}. Como la del árbol cuando das con el enchufe.", audio = "audio/recuerdo/estrella_recuperada/a3.mp3" }
+a4 = { texto = "Antes te la jugó {categoria}, {nombre}. Esta vez te has cobrado el favor.", audio = "audio/recuerdo/estrella_recuperada/a4.mp3" }
+a5 = { texto = "{nombre}, ya decía yo que tu estrella de {categoria} tenía que darte alguna alegría.", audio = "audio/recuerdo/estrella_recuperada/a5.mp3" }
+
+[recuerdo.racha_rota]
+a1 = { texto = "{nombre}, llevabas {racha} aciertos seguidos. Ya me parecía a mí que nos ibas a dejar sin preguntas.", audio = "audio/recuerdo/racha_rota/a1.mp3" }
+a2 = { texto = "Se acabó la racha de {nombre}. {racha} aciertos seguidos, que se dice pronto.", audio = "audio/recuerdo/racha_rota/a2.mp3" }
+a3 = { texto = "{nombre}, con {racha} aciertos seguidos ya te habías ganado el turrón. Este fallo no te lo quita.", audio = "audio/recuerdo/racha_rota/a3.mp3" }
+a4 = { texto = "Llevabas {racha} seguidas, {nombre}. Una se puede escapar, digo yo.", audio = "audio/recuerdo/racha_rota/a4.mp3" }
+a5 = { texto = "A la próxima empezamos otra cuenta, {nombre}. La de hoy se queda en {racha} aciertos seguidos.", audio = "audio/recuerdo/racha_rota/a5.mp3" }
+
+[recuerdo.bache_superado]
+a1 = { texto = "Después de {racha} fallos seguidos, {nombre} vuelve a acertar. ¡Ya tocaba una alegría!", audio = "audio/recuerdo/bache_superado/a1.mp3" }
+a2 = { texto = "{nombre}, {racha} fallos de un tirón y mira, esta sí. Eso es seguir al pie del cañón.", audio = "audio/recuerdo/bache_superado/a2.mp3" }
+a3 = { texto = "Se acabaron los fallos seguidos de {nombre}. ¡Que alguien abra el turrón!", audio = "audio/recuerdo/bache_superado/a3.mp3" }
+a4 = { texto = "Ay, {nombre}, {racha} seguidas que se te escapan y esta la clavas. Qué gusto da.", audio = "audio/recuerdo/bache_superado/a4.mp3" }
+a5 = { texto = "Ya iba yo por {racha} fallos seguidos, {nombre}. Gracias por ahorrarme seguir contando.", audio = "audio/recuerdo/bache_superado/a5.mp3" }
+
+[recuerdo.remontada]
+a1 = { texto = "Hace un rato, {nombre} iba en el último puesto. Mirad ahora quién va en cabeza.", audio = "audio/recuerdo/remontada/a1.mp3" }
+a2 = { texto = "{nombre}, del último puesto al primero. A ver quién se atreve ahora a dar nada por hecho.", audio = "audio/recuerdo/remontada/a2.mp3" }
+a3 = { texto = "{nombre} estaba al fondo del marcador y ahora va en cabeza. Eso sí que es un giro de sobremesa.", audio = "audio/recuerdo/remontada/a3.mp3" }
+a4 = { texto = "{nombre} ha remontado desde abajo. Como me despiste dos minutos, me cambiáis el marcador entero.", audio = "audio/recuerdo/remontada/a4.mp3" }
+a5 = { texto = "{nombre}, de ir a la cola a llevar la voz cantante. Cómo cambia el cuento.", audio = "audio/recuerdo/remontada/a5.mp3" }
+
+[recuerdo.rivalidad]
+a1 = { texto = "{nombre} le devuelve el adelantamiento a {otro}. Me tenéis el marcador que parece un ascensor.", audio = "audio/recuerdo/rivalidad/a1.mp3" }
+a2 = { texto = "Antes, {otro} le quitó el primer puesto a {nombre}. Ahora han vuelto a cambiarse de sitio.", audio = "audio/recuerdo/rivalidad/a2.mp3" }
+a3 = { texto = "{nombre} vuelve a ponerse por delante de {otro}. Parece que os estáis disputando el último polvorón.", audio = "audio/recuerdo/rivalidad/a3.mp3" }
+a4 = { texto = "{otro}, ya has visto lo que le ha durado a {nombre} el disgusto de perder el primer puesto.", audio = "audio/recuerdo/rivalidad/a4.mp3" }
+a5 = { texto = "Otra vez arriba, {nombre}. A este paso voy a ponerle ruedas al primer puesto para que se lo lleve {otro}.", audio = "audio/recuerdo/rivalidad/a5.mp3" }

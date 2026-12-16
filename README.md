@@ -76,6 +76,17 @@ introducción y luego la pregunta tal cual, y comenta los resultados y el marcad
 - Lo que lee en cada pregunta está aparte, por categorías: `presentadora/audio/preguntas/<categoria>/`
   (`lecturas.toml` y sus audios). `tools\voz.py --sincronizar` lo actualiza al añadir preguntas.
 
+### Director del concurso y recuerdos de Alicia
+
+En **Ritmo, categorías y mecánicas**, el anfitrión puede activar o desactivar el director incluso durante
+la partida. Está activo de serie. Una vez elegida la categoría, alterna formatos y dificultades, busca
+una pregunta más fácil si nadie acertó e intercala preguntas sociales cuando hay suficientes jugadores.
+La ruleta, la moneda y el turno de elección funcionan igual. Siempre se respetan los tipos desactivados.
+
+Alicia recuerda remontadas, cambios de líder, rachas y aciertos después de fallar en la categoría
+estrella. Puede comentarlos durante la revelación. Al guardar la partida se conservan los recuerdos y
+el ritmo del concurso. Al empezar una nueva se reinician.
+
 ## Añadir preguntas (sin tocar código)
 
 La forma cómoda es el **editor de preguntas**: doble clic en **`editor.bat`**, elige categoría y

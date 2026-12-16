@@ -10,10 +10,15 @@ móviles en `/`, puerto 8765). Editor local con `editor.bat` (127.0.0.1:8766). P
   y frases de la presentadora.
 - Categorías en `preguntas/`. Para añadir contenido, `docs/editor.md` y `EditorService.review()`.
 
-## Último trabajo (rama `codex/ritmo-familiar`, fusionada en `main`, diciembre 2026)
+## Director y recuerdos
+
+- `game/director.py` elige formato dentro de la categoría, con interruptor del anfitrión en «Ritmo, categorías y mecánicas». Guarda tres formatos recientes, frecuencias, dificultad y ritmo. No dirige especialistas ni desempates. `host/director.py` sigue dedicado al comentario de Alicia.
+- `host/memory.py` recuerda acontecimientos públicos de la partida. Hay 25 frases dinámicas en `recuerdo.*`, con un mínimo de dos preguntas intermedias. Se guarda todo en el snapshot. Pruebas en `test_director.py` y `test_recuerdos.py`. La gran final queda aplazada.
+
+## Base de la partida
 
 Peticiones del usuario en `proximos pasos.txt`:
-1. Ver cómo se ve el móvil del jugador → capturas a tamaño móvil con bots (pendiente al final).
+1. Ver cómo se ve el móvil del jugador → capturas en `docs/img/movil-*` y vista `/espejo`.
 2. **Quitar el tablero** (fichas, casillas, estrellas, duelos, eventos, salida, puntos dobles) →
    HECHO en el motor. La fase `board` es ahora `interlude` (marcador entre preguntas): misma espera a
    «Continuar» (anfitrión o quien elige después), `interlude` en la vista con `changes` (puesto
@@ -100,6 +105,13 @@ claro; la presentadora solo habla del líder o del último si lo son sin empate.
   de tests para que sigan empezando directamente en el primer turno.
 
 ## Pendiente / ideas
+
+- Revisión en `main` (f8311d3). 218 pruebas pasan con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`.
+  Hay 7.618 preguntas válidas contando mapas. Las 12 mecánicas nuevas suman 40, en tres categorías.
+- En desempate, si gana el segundo por orden de entrada,
+  `winners` da el ganador correcto pero `ranking` conserva el orden anterior y `finishedScreen` lo usa
+  para el podio. Pendiente para la revisión de la final. La selección de especialistas ya descarta
+  categorías sin tipos habilitados.
 
 - Que el usuario escuche la voz del navegador en su tele y ajuste `rate`/`pitch` en `voice.js` si no le
   gusta; revisar el tono de las 348 frases (`presentadora/frases.toml`, escritas por un agente y

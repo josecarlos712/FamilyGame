@@ -7,6 +7,7 @@ class BluffQuestion(QuestionType):
     type_id = "mentiroso"
     display_name = "Mentiroso"
     collective = True
+    multistage = True
     min_players = 3
     default_time = 30
     rules = ("Inventa una respuesta creíble y luego vota la verdadera.",
