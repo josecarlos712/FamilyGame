@@ -1,6 +1,7 @@
 """Additional adaptations based on explicit relations in the source questions."""
 
 from collections import Counter
+from itertools import combinations
 import re
 
 from familygame.questions import grouped, individual, salon
@@ -9,6 +10,9 @@ from familygame.questions.registry import normalize_key
 
 # The label describes the answer type, and the final hint restates the tested relation.
 _RELATIONS = {
+    "animales-y-naturaleza": (
+        (r"¿(?:Qué animal|Cuál es el animal) ([^?]+)\?", "Animales", ""),
+    ),
     "geografia": (
         (r"¿Cuál es la capital (?:de |del )(.+?)\?", "Capitales", "Se pregunta por la capital de"),
         (r"¿Cuál es la moneda (?:de |del )(.+?)\?", "Monedas", "Se pregunta por la moneda de"),
@@ -98,6 +102,9 @@ def variants(category):
         return True
 
     social_prompts = {
+        "Animales": "¿Cuál de estos animales os gustaría ver en un documental?",
+        "Apodos deportivos": "¿Cuál de estos apodos elegiríais para un equipo familiar?",
+        "Interpretación": "¿Con quién compartiríais una escena de comedia?",
         "Capitales": "¿En cuál de estas capitales os gustaría pasar un puente?",
         "Pintura": "¿A quién elegiríais para pintar un retrato de vuestra familia?",
         "Literatura": "¿De quién os gustaría recibir una recomendación de lectura?",
@@ -124,6 +131,9 @@ def variants(category):
                         "opciones": [answer for _, answer, _ in group],
                     }, sources
         for kind, width in (("parejas", 3), ("infiltrado", 2)):
+            if kind == "parejas" and label == "Animales":
+                # These prompts describe attributes, not names of the left column.
+                continue
             pool = list(_distinct(record for record in records if (kind, record[2].key) not in existing))
             for group in _chunks(pool, width):
                 sources = [q for _, _, q in group]
@@ -138,18 +148,40 @@ def variants(category):
 
     if category.id == "geografia":
         # These bank families explicitly identify the geographical kind.
-        for pattern, label in ((r"¿Cuál es el río [^?]+\?", "Ríos"),
-                               (r"¿Cuál es el lago [^?]+\?", "Lagos"),
-                               (r"¿Cuál es el (?:monte|pico) [^?]+\?", "Montañas")):
-            families.append((label, list(_distinct(
+        patterns = (
+            (r"¿Cuál es el río [^?]+\?", "Ríos"),
+            (r"¿Cuál es el lago [^?]+\?", "Lagos"),
+            (r"¿Cuál es el (?:monte|pico) [^?]+\?", "Montañas"),
+            (r"¿Cuál es el (?:[a-z]+ )?país [^?]+\?", "Países"),
+        )
+        for pattern, label in patterns:
+            records = list(_distinct(
                 (q.prompt, grouped._answer(q), q) for q in questions
-                if re.fullmatch(pattern, q.prompt) and len(grouped._answer(q)) <= 65
-            ))))
+                if re.fullmatch(pattern, q.prompt) and len(grouped._answer(q)) <= 55
+            ))
+            families.append((label, records))
+            unused = [record for record in records if ("infiltrado", record[2].key) not in existing]
+            for first, last in _chunks(unused, 2):
+                sources = [first[2], last[2]]
+                if fresh("infiltrado", sources):
+                    yield {
+                        "tipo": "infiltrado", "enunciado": f"{label}. Dad una pista por turno.",
+                        "palabra": first[1], "variante": last[1],
+                    }, sources
 
     # Use disjoint groups so a fact only appears once per mechanic in this catalogue.
     if category.id in ("geografia", "ciencia", "deportes"):
-        for (left, first), (right, second) in _chunks(families, 2):
-            for a, b in zip(_chunks(first, 2), _chunks(second, 2)):
+        # Geography has several precise kinds with uneven counts. Reuse unused
+        # records to offer additional combinations of kinds as well.
+        pairings = combinations(families, 2) if category.id == "geografia" else _chunks(families, 2)
+        for (left, first), (right, second) in pairings:
+            if "Capitales" in (left, right) and "Países" in (left, right):
+                # For example, a capital may also be a sovereign city-state.
+                continue
+            unavailable = existing | emitted
+            available_left = [r for r in first if ("clasifica", r[2].key) not in unavailable]
+            available_right = [r for r in second if ("clasifica", r[2].key) not in unavailable]
+            for a, b in zip(_chunks(available_left, 2), _chunks(available_right, 2)):
                 pool = a + b
                 if len({normalize_key(record[1]) for record in pool}) != 4:
                     continue
@@ -179,6 +211,7 @@ def variants(category):
             "correcta": str(year), "dificultad": q.difficulty,
         }, [q]
 
+    all_dates = dated
     unique_years = {}
     for record in dated:
         unique_years.setdefault(record[1], record)
@@ -189,14 +222,24 @@ def variants(category):
                 "parejas", "Relaciona cada hecho con su año.", batch,
                 parejas=[[title, str(year)] for title, year, _ in batch],
             )
-    unused_dates = [record for record in dated if ("cronologia", record[2].key) not in existing]
-    for batch in _chunks(unused_dates, 3):
+    dates_by_year = {}
+    for record in all_dates:
+        if ("cronologia", record[2].key) not in existing:
+            dates_by_year.setdefault(record[1], []).append(record)
+    # Each timeline needs distinct years. Choose years with more waiting events
+    # first so an unusually eventful year does not leave a large unpaired tail.
+    while len(dates_by_year) >= 3:
+        years = sorted(dates_by_year, key=lambda year: (-len(dates_by_year[year]), year))[:3]
+        batch = [dates_by_year[year].pop(0) for year in years]
+        dates_by_year = {year: records for year, records in dates_by_year.items() if records}
         if fresh("cronologia", [q for _, _, q in batch]):
             yield grouped._pack(
                 "cronologia", "Ordena por fecha estos hechos.", batch,
                 eventos=[[year, title] for title, year, _ in batch],
             )
-    unpublished = [record for record in dated if ("clasifica", record[2].key) not in existing]
+    # A classification can use separate events from the same year because
+    # each card is judged against the cut-off, independently of other cards.
+    unpublished = [record for record in all_dates if ("clasifica", record[2].key) not in existing]
     if len(unpublished) >= 4:
         pivot = sorted(year for _, year, _ in unpublished)[len(unpublished) // 2]
         before = [record for record in unpublished if record[1] < pivot]

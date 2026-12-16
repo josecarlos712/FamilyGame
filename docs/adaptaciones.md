@@ -1,30 +1,31 @@
 # Reparto de las preguntas del banco
 
-Al cargar el juego, 773 tests y 378 preguntas numéricas de fechas permiten crear 1.475 variantes.
+Al cargar el juego, 875 tests y 505 preguntas numéricas permiten crear 1.730 variantes.
 Una variante puede agrupar varias preguntas. Las doce mecánicas conservan también sus 40 preguntas
 originales. Las cifras cambian al editar el banco.
 
-| Mecánica | Variantes |
-| --- | ---: |
-| Memoria visual | 132 |
-| Señala | 132 |
-| Cronología | 139 |
-| Clasifica | 116 |
-| Audio | 71 |
-| Imagen oculta | 68 |
-| Mentiroso | 119 |
-| Parejas | 198 |
-| Conexión | 84 |
-| Infiltrado | 129 |
-| Pistas | 254 |
-| Votación | 33 |
+| Mecánica | Variantes | Con originales | Objetivo |
+| --- | ---: | ---: | ---: |
+| Memoria visual | 132 | 135 | 50 |
+| Señala | 132 | 135 | 50 |
+| Cronología | 172 | 176 | 150 |
+| Clasifica | 147 | 151 | 150 |
+| Audio | 107 | 110 | 100 |
+| Imagen oculta | 121 | 124 | 100 |
+| Mentiroso | 119 | 122 | 100 |
+| Parejas | 198 | 202 | 150 |
+| Conexión | 98 | 101 | 100 |
+| Infiltrado | 152 | 155 | 150 |
+| Pistas | 254 | 258 | 150 |
+| Votación | 98 | 101 | 100 |
 
-El reparto por categoría es Geografía (211), Arte (198), Historia (173), Cine y TV (171),
-Deportes (170), Ciencia (136), Cultura (128), La que se avecina (101), Años 80 y 90 (80),
-Animales y naturaleza (60) y Tecnología (47). Las especialidades se mantienen aparte.
+El reparto por categoría es Geografía (233), Cine y TV (217), Arte (215), Historia (202),
+Deportes (196), Ciencia (157), Cultura (146), La que se avecina (108), Animales y naturaleza (99),
+Años 80 y 90 (94) y Tecnología (63). Las especialidades se mantienen aparte.
 
-El [segundo catálogo](adaptaciones-extra.md) aporta 619 variantes. Las doce mecánicas suman
-1.515 versiones jugables antes de los rechazos.
+El [segundo catálogo](adaptaciones-extra.md) aporta 720 variantes. Hay otras 65 votaciones
+en `salon.py` y 89 variantes en `sensory.py` con pictogramas y campanadas. Las doce mecánicas
+suman 1.770 versiones jugables antes de los rechazos.
 
 ## Cómo funciona
 

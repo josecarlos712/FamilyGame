@@ -118,9 +118,9 @@ claro; la presentadora solo habla del líder o del último si lo son sin empate.
 ## Pendiente / ideas
 
 - Pasan 235 pruebas con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`. Hay 7.654 originales
-  contando mapas. Las 12 mecánicas suman 40 originales y 1.475 variantes en 11 categorías normales.
-  F4 incluye el segundo catálogo `questions/extra.py`. Ver `docs/adaptaciones.md` y `tests/test_adaptations.py`. Solo `load_library` genera variantes.
-  El editor sigue trabajando con originales. El motor reserva las claves de origen y reutiliza
+  contando mapas. Las 12 mecánicas suman 40 originales y 1.730 variantes en 11 categorías normales.
+  F4 incluye el segundo catálogo `questions/extra.py` y `questions/sensory.py`. Ver `docs/adaptaciones.md` y `tests/test_adaptations.py`. Solo `load_library` genera variantes.
+  El editor permite revisar tanto originales como variantes. El motor reserva las claves de origen y reutiliza
   las lecturas por enunciado. Prueba visual en Edge con seis jugadores simulados y sonido silenciado.
 - F0 corregida. El podio respeta el desempate y la selección de especialidades filtra los tipos apagados.
 - Que el usuario escuche la voz del navegador en su tele y ajuste `rate`/`pitch` en `voice.js` si no le
