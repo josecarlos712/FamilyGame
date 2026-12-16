@@ -1,6 +1,6 @@
 # Reparto de las preguntas del banco
 
-Al cargar el juego, 699 tests y 296 preguntas numéricas de fechas permiten crear 856 variantes.
+Al cargar el juego, 773 tests y 378 preguntas numéricas de fechas permiten crear 1.475 variantes.
 Una variante puede agrupar varias preguntas. Las doce mecánicas conservan también sus 40 preguntas
 originales. Las cifras cambian al editar el banco.
 
@@ -8,20 +8,23 @@ originales. Las cifras cambian al editar el banco.
 | --- | ---: |
 | Memoria visual | 132 |
 | Señala | 132 |
-| Cronología | 111 |
-| Clasifica | 80 |
+| Cronología | 139 |
+| Clasifica | 116 |
 | Audio | 71 |
 | Imagen oculta | 68 |
-| Mentiroso | 67 |
-| Parejas | 55 |
-| Conexión | 37 |
-| Infiltrado | 37 |
-| Pistas | 33 |
+| Mentiroso | 119 |
+| Parejas | 198 |
+| Conexión | 84 |
+| Infiltrado | 129 |
+| Pistas | 254 |
 | Votación | 33 |
 
-El reparto por categoría es Deportes (116), Historia (107), Ciencia (95), Arte (90), Cine y TV (87),
-Geografía (81), Cultura (72), Animales y naturaleza (60), Años 80 y 90 (56), La que se avecina (48)
-y Tecnología (44). La categoría de especialista se mantiene aparte.
+El reparto por categoría es Geografía (211), Arte (198), Historia (173), Cine y TV (171),
+Deportes (170), Ciencia (136), Cultura (128), La que se avecina (101), Años 80 y 90 (80),
+Animales y naturaleza (60) y Tecnología (47). Las especialidades se mantienen aparte.
+
+El [segundo catálogo](adaptaciones-extra.md) aporta 619 variantes. Las doce mecánicas suman
+1.515 versiones jugables antes de los rechazos.
 
 ## Cómo funciona
 

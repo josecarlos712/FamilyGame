@@ -12,7 +12,7 @@ from typing import Any
 
 from familygame.questions.base import Environment, QuestionFormatError, QuestionType
 from familygame.questions.registry import TypeRegistry, normalize_key
-from familygame.questions import grouped, individual, salon, visual
+from familygame.questions import extra, grouped, individual, salon, visual
 
 log = logging.getLogger(__name__)
 
@@ -212,7 +212,7 @@ def _add_variants(category: Category, registry: TypeRegistry, env: Environment) 
         return
     added = []
     seen = {q.key for q in category.questions}
-    for catalogue in (grouped, individual, salon, visual):
+    for catalogue in (grouped, individual, salon, visual, extra):
         for raw, originals in catalogue.variants(category):
             cls = registry.get(raw["tipo"])
             if not cls:  # an optional plugin failed to load

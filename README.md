@@ -107,7 +107,7 @@ para incorporar los cambios. [Detalles del banco de revisión](docs/editor.md).
 
 ### Variantes de las preguntas
 
-El juego aprovecha el banco de tests y fechas para ofrecer [856 variantes en doce mecánicas](docs/adaptaciones.md).
+El juego aprovecha el banco de tests y fechas para ofrecer [1.475 variantes en doce mecánicas](docs/adaptaciones.md).
 Si sale una variante, se reservan sus preguntas de origen para que no vuelvan a salir en esa partida.
 El menú muestra por separado las preguntas originales y sus variantes.
 
