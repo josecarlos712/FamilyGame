@@ -76,6 +76,15 @@ introducción y luego la pregunta tal cual, y comenta los resultados y el marcad
 - Lo que lee en cada pregunta está aparte, por categorías: `presentadora/audio/preguntas/<categoria>/`
   (`lecturas.toml` y sus audios). `tools\voz.py --sincronizar` lo actualiza al añadir preguntas.
 
+### Accesibilidad
+
+En **Ritmo, categorías y mecánicas** puedes cambiar el tiempo, el premio por rapidez, las reglas,
+el avance, la lectura, el tamaño del texto y las animaciones. Sin límite se espera a todos o a que
+el anfitrión cierre las respuestas. La rapidez deja de dar puntos en ese modo.
+Pulsa una vez en la tele para activar la voz. Al leer opciones, Alicia respeta el orden de pantalla
+y omite los contenidos privados y los juegos de memoria. El anfitrión puede pedir que repita la
+pregunta o pasar directamente a las respuestas.
+
 ### Director del concurso y recuerdos de Alicia
 
 En **Ritmo, categorías y mecánicas**, el anfitrión puede activar o desactivar el director incluso durante

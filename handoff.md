@@ -10,6 +10,11 @@ móviles en `/`, puerto 8765). Editor local con `editor.bat` (127.0.0.1:8766). P
   y frases de la presentadora.
 - Categorías en `preguntas/`. Para añadir contenido, `docs/editor.md` y `EditorService.review()`.
 
+## Accesibilidad
+
+F1 en `Settings.access`, pruebas en `tests/test_access.py`. La tele avisa al servidor al empezar y
+terminar de leer. El anfitrión puede saltar o repetir la lectura y cerrar las respuestas sin límite.
+
 ## Director y recuerdos
 
 - `game/director.py` elige formato dentro de la categoría, con interruptor del anfitrión en «Ritmo, categorías y mecánicas». Guarda tres formatos recientes, frecuencias, dificultad y ritmo. No dirige especialistas ni desempates. `host/director.py` sigue dedicado al comentario de Alicia.

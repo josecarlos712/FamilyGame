@@ -332,3 +332,9 @@ body[data-bubble="compact"] .q-side { padding-bottom: 230px; }
 .spec-solution { margin: 0; color: var(--good); font-size: 28px; font-weight: 800; }
 .spec-explain { margin: 0; color: var(--accent); font-size: 26px; }
 .spec-rest { margin: 0; color: var(--muted); font-size: 28px; }
+
+html[data-size="large"] { --reading-scale: 1.12; }
+html[data-size="xl"] { --reading-scale: 1.24; }
+html:is([data-size="large"],[data-size="xl"]) :is(.q-prompt,.qt-test-text,.brief-step span,.qt-media-detail,.il-row .name) {
+  zoom: var(--reading-scale);
+}

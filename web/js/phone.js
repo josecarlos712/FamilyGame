@@ -87,6 +87,13 @@ const catById = (id) => state?.categories.find((c) => c.id === id);
 const timers = new Set();
 (function loop() {
   for (const t of timers) {
+    const mark = state.phase === "answering" && state.question?.unlimited ? "∞"
+      : state.phase === "reading" && state.question?.speaking ? "…" : "";
+    if (mark) {
+      document.querySelectorAll("[data-timenum]").forEach(n => n.textContent = mark);
+      document.querySelectorAll("[data-timebar] > i").forEach(i => i.style.transform = "scaleX(1)");
+      continue;
+    }
     const [start, end] = t();
     const left = secondsLeft(end);
     const frac = Math.max(0, Math.min(1, left / Math.max(0.1, end - start)));
@@ -109,6 +116,10 @@ function keyFor() {
 }
 
 function render(force = false) {
+  if (state?.settings) {
+    document.documentElement.dataset.size = state.settings.textSize;
+    document.documentElement.dataset.motion = state.settings.motion;
+  }
   const key = keyFor();
   if (force || key !== screenKey) {
     screen?.destroy?.();
@@ -198,6 +209,9 @@ function filters(s, full = true) {
         e.target.checked = checked;
         send(changes);
       } }), h("span.cname", label, hint && h("small", hint)));
+  const setting = (key, label, options) => h("label.access-field", h("span", label),
+    h("select", { onchange: event => send({ [key]: event.target.value }) },
+      Object.entries(options).map(([value, name]) => h("option", { value, selected: st[key] === value }, name))));
   const count = s.players.filter(p => p.connected).length;
   return [
     h("div.card", h("p.card-title", "Ritmo de la partida"),
@@ -206,6 +220,15 @@ function filters(s, full = true) {
       row("Modo familiar", st.family, { family: !st.family },
         "Reglas en la tele, más tiempo y pausas para comentar cada resultado."),
       h("p.hint", full ? "El ritmo se aplica a la siguiente pregunta." : "Desmárcalo para jugar con los tiempos originales.")),
+    h("div.card.access-settings", h("p.card-title", "Accesibilidad"),
+      setting("answerTime", "Tiempo de respuesta", { default: "Según el ritmo", normal: "Normal", long: "×1,5", double: "×2", unlimited: "Sin límite" }),
+      setting("speedBonus", "Premio por rapidez", { normal: "Normal", half: "La mitad", off: "Desactivado" }),
+      st.answerTime === "unlimited" && h("p.hint", "Sin límite se desactiva el premio por rapidez."),
+      setting("rulesMode", "Mostrar las reglas", { default: "Según el ritmo", always: "Siempre", first: "La primera vez", never: "Nunca" }),
+      setting("advance", "Avance de fases", { default: "Según el ritmo", manual: "Manual", auto: "Automático" }),
+      setting("narration", "Lectura de Alicia", { none: "Sin lectura", prompt: "Enunciado", options: "Y opciones" }),
+      setting("textSize", "Tamaño del texto", { normal: "Normal", large: "Grande", xl: "Extragrande" }),
+      setting("motion", "Animaciones", { normal: "Normales", reduced: "Reducidas" })),
     full && h("div.card", h("p.card-title", "Categorías"),
       s.categories.filter(c => !c.special && !c.specialist).map(c => row(c.icon + " " + c.name, c.enabled, { toggleCategory: c.id },
         c.playable ? "" : "Sin preguntas disponibles", !c.playable)),
@@ -823,11 +846,12 @@ function questionScreen() {
   const timebar = h("div.timebar", { dataset: { timebar: "" } }, h("i"));
   const qnum = h("span.q-num", { dataset: { timenum: "" } });
   let head = header(s0, qnum);
+  const controls = h("div.question-actions");
   const endSlot = h("div.end-slot"); // host: save and leave the match from any moment
   const el = h("div.screen.question", { style: { "--cc": q.category.color } },
     head,
     qcat,
-    flash, prompt, hint, (!q.family || q.specialist) && q.image ? h("img.q-image", { src: q.image, alt: "" }) : null, timebar, result, canvas, status, endSlot);
+    flash, prompt, hint, (!q.family || q.specialist) && q.image ? h("img.q-image", { src: q.image, alt: "" }) : null, timebar, result, canvas, status, controls, endSlot);
   let disposed = false;
   let mod = null;
   let loading = false;
@@ -882,14 +906,24 @@ function questionScreen() {
     if (disposed || !s.question) return;
     Object.assign(q, s.question);
     const my = q.myCategory;
+    const active = s.phase === "reading" || s.phase === "answering";
+    const action = (t, label) => h("button.btn.ghost.block", { type: "button", onclick: () =>
+      net.sendLive({ t, readingId: s.question.readingId }) }, label);
+    fill(controls, s.me.host && active && [
+      !q.specialist && s.settings.presenter && s.settings.presenterVoice && s.settings.narration !== "none" &&
+        !(q.quietMusic && s.phase === "answering") && action("repeat", "Repetir pregunta"),
+      s.phase === "reading" && action("skipReading", "Pasar a las respuestas"),
+      s.phase === "answering" && q.unlimited && action("closeAnswers", "Cerrar respuestas"),
+      filterButton(),
+    ]);
+    const newHead = header(s, qnum);
+    head.replaceWith(newHead);
+    head = newHead;
     if (q.specialist) el.style.setProperty("--cc", (my || q.category).color);
     fill(qcat, q.specialist
       ? (q.type && my ? `🎓 Tu especialidad: ${my.icon} ${my.name}` : "🎓 Ronda de especialistas")
       : [q.category.icon, " ", q.category.name, q.tiebreak ? " · Desempate" : ""]);
     if (q.specialist && !q.type) { // resting this round: no speciality, no question for this phone
-      const newHead = header(s, qnum);
-      head.replaceWith(newHead);
-      head = newHead;
       fill(endSlot, hostEnd(s));
       prompt.hidden = canvas.hidden = hint.hidden = true;
       timebar.hidden = s.phase === "reveal";
@@ -915,9 +949,6 @@ function questionScreen() {
         return;
       }
     }
-    const newHead = header(s, qnum);
-    head.replaceWith(newHead);
-    head = newHead;
     fill(endSlot, q.tiebreak ? null : hostEnd(s));
     el.classList.toggle("is-reading", s.phase === "reading");
     const subject = s.question.subject ? playerById(s.question.subject) : null;

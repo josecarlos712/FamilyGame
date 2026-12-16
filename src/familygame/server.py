@@ -403,6 +403,8 @@ class GameServer:
             game.submit_answer(pid, msg.get("value"), now)
         elif kind == "unavailable":
             game.report_unavailable(pid, now)
+        elif kind in ("repeat", "closeAnswers", "skipReading"):
+            game.host_question_action(pid, kind, msg.get("readingId"), now)
         elif kind == "cancelQuestion":
             game.cancel_question(pid, now)
         elif kind == "next":
@@ -456,7 +458,10 @@ class GameServer:
             self.recent_tracks = [*(t for t in self.recent_tracks if t != track), track][-50:]
 
     def handle_tv(self, msg: Any) -> None:
-        """A TV only reports that a song finished: {t: "ended", track, play}."""
+        """Synchronise the voice and the background music with the shared TV."""
+        if isinstance(msg, dict) and msg.get("t") in ("readingStart", "readingEnd"):
+            self.game.reading_signal(msg.get("readingId"), msg["t"] == "readingStart", time.time())
+            return
         if not isinstance(msg, dict) or msg.get("t") != "ended":
             return
         ended, play = msg.get("track"), msg.get("play")
@@ -507,7 +512,7 @@ class GameServer:
             await self.broadcast(force=True)
         try:
             while True:
-                text = await ws.receive_text()  # the TV only says when a song has finished
+                text = await ws.receive_text()
                 async with self.lock:
                     with contextlib.suppress(ValueError):
                         self.handle_tv(json.loads(text) if len(text) < 2000 else None)

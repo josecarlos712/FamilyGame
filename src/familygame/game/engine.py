@@ -66,6 +66,17 @@ class GameError(Exception):
     """An action that is not allowed; the message is shown to the player."""
 
 
+ACCESS = {
+    "answerTime": ("default", "normal", "long", "double", "unlimited"),
+    "speedBonus": ("normal", "half", "off"),
+    "rulesMode": ("default", "always", "first", "never"),
+    "advance": ("default", "manual", "auto"),
+    "textSize": ("normal", "large", "xl"),
+    "narration": ("prompt", "options", "none"),
+    "motion": ("normal", "reduced"),
+}
+
+
 @dataclass
 class Settings:
     """Options the host picks in the lobby."""
@@ -77,6 +88,7 @@ class Settings:
     hits_to_close: int = 3
     mechanics: list[str] = field(default_factory=lambda: list(MECHANICS))
     disabled: set[str] = field(default_factory=set)
+    access: dict[str, str] = field(default_factory=lambda: {k: v[0] for k, v in ACCESS.items()})
     director: bool = True
     family: bool = True
     picks: bool = True  # players pick star, worst and specialist categories at the start
@@ -102,6 +114,7 @@ class Settings:
             "mechanics": list(self.mechanics),
             "disabled": sorted(self.disabled),
             "family": self.family,
+            **self.access,
             "director": self.director,
             "picks": self.picks,
             "disabledTypes": sorted(self.disabled_types),
@@ -195,6 +208,12 @@ class AskedQuestion:
     stage: str = ""  # about_chooser: "subject" (they pick) then "guess" (the others)
     void: str = ""  # why the question was cancelled ("" = it was not)
     lead: dict[str, Any] | None = None  # presenter's lead-in said just before reading the prompt
+    unlimited: bool = False
+    speed_factor: float = 1
+    advance: str = "default"
+    reading_id: str = field(default_factory=lambda: secrets.token_hex(8))
+    speaking: bool = False
+    repeat: int = 0
     parts: dict[str, SpecialPart] = field(default_factory=dict)  # specialist round: by category id
     part_of: dict[str, str] = field(default_factory=dict)  # specialist round: player -> category id
 
@@ -253,6 +272,7 @@ class Game:
         self.host_line: dict[str, Any] | None = None  # what the presenter is saying now
         self.memory = MatchMemory()
         self.director = ShowDirector()
+        self.shown_rules: set[str] = set()
         self.used: set[str] = set()
         self.round_no = 1
         self.question_no = 0
@@ -595,10 +615,14 @@ class Game:
         self._require_host(pid)
         s = self.settings
         live = self.phase in PLAYING_PHASES
-        if live and set(changes) - {"music", "track", "sfx", "presenter", "presenterVoice", "volume",
+        if live and set(changes) - ACCESS.keys() - {"music", "track", "sfx", "presenter", "presenterVoice", "volume",
                                     "musicVolume", "lateJoin",
                                     "latePoints", "toggleCategory", "toggleMechanic", "toggleType", "family", "director"}:
             raise GameError("Las opciones se cambian antes de empezar")
+        for name in changes.keys() & ACCESS.keys():
+            if changes[name] not in ACCESS[name]:
+                raise GameError("Opción de accesibilidad no válida")
+        s.access.update({k: changes[k] for k in changes.keys() & ACCESS.keys()})
         if "director" in changes:
             if not isinstance(changes["director"], bool):
                 raise GameError("Ajuste de director no válido")
@@ -847,7 +871,7 @@ class Game:
             self.history.mark(part.question.key, now)
         self.question_no += 1
         duration = max(
-            p.question.read_time + (max(20, round(p.question.time_limit * 1.5)) if family else p.question.time_limit)
+            p.question.read_time + self._duration(p.question)
             for p in parts.values()
         )
         open_at = now + SPECIALIST_INTRO
@@ -863,6 +887,7 @@ class Game:
         asked.parts = parts
         asked.part_of = {pid: cid for cid, part in parts.items() for pid in part.players}
         asked.exempt = {pid for pid in participants if pid not in asked.part_of}
+        self._apply_access(asked)
         self.current = asked
         resting = [self.players[pid].name for pid in sorted(asked.exempt)]
         self._host(self._line("especialista", nombre=resting[0] if resting else None))
@@ -936,10 +961,12 @@ class Game:
                 "mode": s.mode, "targetPoints": s.target_points, "rounds": s.rounds,
                 "categoriesToClose": s.categories_to_close, "hitsToClose": s.hits_to_close,
                 "mechanics": list(s.mechanics), "disabled": sorted(s.disabled),
+                "access": dict(s.access),
                 "director": s.director,
                 "family": s.family, "picks": s.picks, "disabledTypes": sorted(s.disabled_types),
                 "lateJoin": s.late_join, "latePoints": s.late_points,
             },
+            "shownRules": sorted(self.shown_rules),
             "used": sorted(self.used),
             "director": self.director.snapshot(),
             "roundNo": self.round_no,
@@ -1039,6 +1066,7 @@ class Game:
         s.mode, s.target_points, s.rounds = cfg["mode"], cfg["targetPoints"], cfg["rounds"]
         s.categories_to_close, s.hits_to_close = cfg["categoriesToClose"], cfg["hitsToClose"]
         s.mechanics = [m for m in MECHANICS if m in cfg.get("mechanics", MECHANICS)] or list(MECHANICS)
+        s.access = {k: cfg.get("access", {}).get(k, v[0]) for k, v in ACCESS.items()}
         s.director = cfg.get("director", True)
         s.family = cfg.get("family", True)
         s.picks = cfg.get("picks", True)
@@ -1046,6 +1074,7 @@ class Game:
         s.disabled = {c for c in cfg["disabled"] if c in self.library.categories}
         s.late_join, s.late_points = cfg.get("lateJoin", s.late_join), cfg.get("latePoints", s.late_points)
         self._reset_match()
+        self.shown_rules = set(data.get("shownRules", []))
         self.used = set(data["used"])
         self.director = ShowDirector(**(data.get("director") or {}))
         self.memory = MatchMemory(**(data.get("presenterMemory") or {}))
@@ -1327,6 +1356,61 @@ class Game:
             self.chosen_this_round.add(self.chooser_id)
             self.last_chooser = self.chooser_id
 
+    def _duration(self, question: QuestionType) -> float:
+        mode = self.settings.access["answerTime"]
+        if mode == "default" and self.settings.family:
+            return max(20, round(question.time_limit * 1.5))
+        return question.time_limit * {"long": 1.5, "double": 2}.get(mode, 1)
+
+    def _apply_access(self, cur: AskedQuestion) -> None:
+        options = self.settings.access
+        cur.unlimited = options["answerTime"] == "unlimited"
+        cur.speed_factor = 0 if cur.unlimited else {"normal": 1, "half": .5, "off": 0}[options["speedBonus"]]
+        cur.advance = options["advance"]
+
+    def reading_signal(self, key: str, started: bool, now: float) -> None:
+        """A speaking TV owns the reading clock until its queue drains or the watchdog expires."""
+        cur = self.current
+        if self.phase != READING or not cur or cur.parts or key != cur.reading_id:
+            return
+        if started and not cur.speaking:
+            cur.speaking = True
+            cur.open_at = self.deadline = now + min(180, max(45, 3 * cur.read + 30))
+        elif not started and cur.speaking:
+            cur.speaking = False
+            cur.open_at = self.deadline = now
+        else:
+            return
+        cur.deadline = cur.open_at + cur.duration
+        self._touch()
+        if not self.paused:
+            self._step(now)
+
+    def host_question_action(self, pid: str, action: str, key: str, now: float) -> None:
+        self._require_host(pid)
+        cur = self.current
+        if not cur or key != cur.reading_id or self.paused or self.phase not in (READING, ANSWERING):
+            raise GameError("La pregunta ya ha cambiado o está en pausa")
+        if action == "repeat" and not cur.parts:
+            cur.repeat += 1
+            if self.phase == READING:
+                cur.speaking = False
+                cur.reading_id = secrets.token_hex(8)
+                cur.open_at = self.deadline = now + max(3, cur.read)
+                cur.deadline = cur.open_at + cur.duration
+        elif action == "closeAnswers" and cur.unlimited and self.phase == ANSWERING:
+            if cur.stage == "subject":
+                self._void(now, penalty=False)
+            else:
+                self._reveal(now)
+        elif action == "skipReading" and self.phase == READING:
+            cur.open_at = self.deadline = now
+            cur.deadline = now + cur.duration
+            self._step(now)
+        else:
+            raise GameError("Acción no disponible")
+        self._touch()
+
     def _start_question(
         self,
         category: Category,
@@ -1349,7 +1433,7 @@ class Game:
             lead["gap"] = LEAD_PAUSE_MS if lead["text"].rstrip().endswith(("…", "...")) else 250
             if self.settings.presenter:
                 read += speech_seconds(lead["text"]) + lead["gap"] / 1000
-        duration = max(20, round(question.time_limit * 1.5)) if family else question.time_limit
+        duration = self._duration(question)
         open_at = now + read
         subject = None
         if question.about_chooser and not tiebreak and self.chooser_id in participants:
@@ -1372,10 +1456,17 @@ class Game:
         if question.collective:
             question.begin(asked.state, {p: self.players[p].name for p in participants}, self.rng)
             asked.stage = asked.state["stage"]
+        self._apply_access(asked)
         self.current = asked
         self._host(intro)
-        self.phase = BRIEFING if family else READING
-        self.deadline = None if family else open_at
+        rules = self.settings.access["rulesMode"]
+        brief = (rules == "always" or (rules == "default" and family)
+                 or (rules == "first" and question.type_id not in self.shown_rules))
+        if brief:
+            self.shown_rules.add(question.type_id)
+        self.phase = BRIEFING if brief else READING
+        self.deadline = (now + max(8, sum(map(len, question.rules)) / 12)
+                         if asked.advance == "auto" else None) if brief else open_at
         self._touch()
 
     def _intro_line(self, category: Category, question: QuestionType, tiebreak: bool) -> dict[str, Any] | None:
@@ -1418,7 +1509,7 @@ class Game:
         if choosing_self and pid != cur.subject_id:
             subject = self.players.get(cur.subject_id or "")
             raise GameError(f"Espera: primero elige {subject.name if subject else 'el otro jugador'}")
-        if now > cur.deadline + ANSWER_GRACE:
+        if not cur.unlimited and now > cur.deadline + ANSWER_GRACE:
             raise GameError("¡Se acabó el tiempo!")
         try:
             value = (question.normalize_player(raw, state, pid) if question.collective
@@ -1427,7 +1518,7 @@ class Game:
             raise GameError(str(exc)) from exc
         if choosing_self:
             cur.question.set_reference(value, cur.state)
-        elapsed = max(0.0, min(now - cur.open_at, cur.duration))
+        elapsed = max(0.0, now - cur.open_at if cur.unlimited else min(now - cur.open_at, cur.duration))
         cur.answers[pid] = Answer(
             value,
             question.answer_for_display(value, state),
@@ -1469,7 +1560,7 @@ class Game:
             self._say(f"Pregunta anulada: {name} no puede responder", cur.subject_id, "warn")
         self._host(self._line("revelar.anulada", nombre=subject.name if subject else None))
         self.phase = REVEAL
-        self.deadline = None if cur.family else now + self.timing.reveal
+        self.deadline = None if cur.advance == "manual" or (cur.advance == "default" and cur.family) else now + self.timing.reveal
         self._touch()
 
     def report_unavailable(self, pid: str, now: float) -> None:
@@ -1551,7 +1642,7 @@ class Game:
                     res.points = custom.get(pid, q.base_points)
                 else:
                     speed = max(0.0, 1 - answer.elapsed / cur.duration)
-                    res.points = own.base_points + round(own.base_points * SPEED_BONUS * speed)
+                    res.points = own.base_points + round(own.base_points * SPEED_BONUS * speed * cur.speed_factor)
                 self._credit_hit(cur, player, res, fastest=answer.elapsed == fastest)
             else:
                 res.points = custom.get(pid, 0)
@@ -1567,7 +1658,7 @@ class Game:
                 self.director.record(q, [r.correct for r in cur.results.values() if not r.exempt])
             self._comment_reveal(cur, previous_streaks)
         self.phase = REVEAL
-        self.deadline = None if cur.family else now + self.timing.reveal
+        self.deadline = None if cur.advance == "manual" or (cur.advance == "default" and cur.family) else now + self.timing.reveal
         self._touch()
 
     def _comment_reveal(self, cur: AskedQuestion, previous_streaks: dict[str, int]) -> None:
@@ -1658,7 +1749,7 @@ class Game:
         answer = cur.answers.get(pid)
         if answer is None:
             return (False, -1.0, 0.0)
-        return (answer.evaluation.correct, answer.evaluation.closeness, -answer.elapsed)
+        return (answer.evaluation.correct, answer.evaluation.closeness, -answer.elapsed if cur.speed_factor else 0.0)
 
     # ------------------------------------------------------------------ interlude
 
@@ -1848,6 +1939,9 @@ class Game:
             else:
                 self._ask(self.rng.choice(self.offered), now)
             return True
+        if self.phase == BRIEFING and cur and self.deadline is not None and now >= self.deadline:
+            self.skip_wait(self.host_id, now)
+            return True
         if self.phase == READING and cur and now >= cur.open_at:
             self.phase = ANSWERING
             self.deadline = cur.deadline
@@ -1857,11 +1951,11 @@ class Game:
             if cur.subject_id not in self.players or cur.subject_id in cur.exempt:
                 self._void(now, penalty=False)
                 return True
-            if now >= cur.deadline + ANSWER_GRACE:
+            if not cur.unlimited and now >= cur.deadline + ANSWER_GRACE:
                 self._void(now, penalty=True)
                 return True
             return False
-        if self.phase == ANSWERING and cur and (now >= cur.deadline + ANSWER_GRACE or self._everyone_answered()):
+        if self.phase == ANSWERING and cur and ((not cur.unlimited and now >= cur.deadline + ANSWER_GRACE) or self._everyone_answered()):
             self._reveal(now)
             return True
         if self.phase == REVEAL and self.deadline is not None and now >= self.deadline:
@@ -1871,8 +1965,10 @@ class Game:
                 self._begin_interlude(now)
             return True
         if self.phase == INTERLUDE and not self.waiting_next and self.deadline is not None and now >= self.deadline:
-            # the match never moves on by itself: the host or whoever chooses next continues
-            if (cur and cur.family) or not self._check_end(end_of_round=False, now=now):
+            if cur and cur.advance == "auto":
+                self._after_interlude(now)
+                return True
+            if (cur and (cur.family or cur.advance == "manual")) or not self._check_end(end_of_round=False, now=now):
                 self.waiting_next = True
                 self.deadline = None
                 self._touch()
@@ -2058,11 +2154,13 @@ class Game:
         cur = self.current
         if cur is None or self.phase not in (BRIEFING, READING, ANSWERING, REVEAL, INTERLUDE):
             return None
+        common = {"unlimited": cur.unlimited, "readingId": cur.reading_id, "speaking": cur.speaking,
+                  "repeat": cur.repeat, "advance": cur.advance}
         if cur.parts:
-            return self._specialist_public(cur, pid)
+            return {**self._specialist_public(cur, pid), **common}
         q = cur.question
         info = q.to_public(cur.state)
-        info.update(read=cur.read, time=cur.duration, flash=q.flash and not cur.family)
+        info.update(read=cur.read, time=cur.duration, flash=q.flash and not cur.family and not cur.unlimited)
         if self.phase == BRIEFING:
             info = {k: info[k] for k in ("key", "type", "points", "time")}
         elif self.phase == READING:
@@ -2074,6 +2172,11 @@ class Game:
         if pid is None and self.phase in (BRIEFING, READING):  # what the TV says aloud (lecturas.toml)
             info["reading"] = self.presenter.reading(q.reading_key)
             info["lead"] = cur.lead
+        if pid is None and self.phase in (READING, ANSWERING) and self.settings.access["narration"] == "options":
+            options = q.public_data(cur.state).get("options")
+            if not q.answer_delay and not q.collective and isinstance(options, list) and all(isinstance(x, str) for x in options):
+                info["spokenOptions"] = options
+        info.update(common)
         info.update(
             {
                 "title": q.display_name, "rules": q.rules, "family": cur.family,

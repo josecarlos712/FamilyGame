@@ -42,13 +42,19 @@ lobby ─► [picking] ─► choosing ─► [briefing] ─► reading ─► a
 | `picking` | Elección opcional de estrella, peor categoría y especialidad. Termina al confirmar todos, al cumplirse el plazo o si avanza el anfitrión. |
 | `briefing` | La tele presenta las reglas antes de leer el enunciado. El anfitrión puede continuar. |
 | `choosing` | Se sortea una mecánica (ruleta, moneda, rival, elección; ver `docs/mecanicas-categoria.md`); quien actúa tiene `elegir_categoria` s tras la intro, o el motor actúa por él (1,5 s si está desconectado). |
-| `reading` | Pasan los segundos de `lectura` de la pregunta. |
-| `answering` | Todos los conectados respondieron (o están exentos), o se acaba `tiempo` + 0,6 s de margen de red. |
+| `reading` | La tele comunica `readingStart` y `readingEnd` con el identificador de lectura. Sin voz se usa el plazo previsto. Si se pierde la tele hay un tiempo de respaldo. |
+| `answering` | Todos los conectados respondieron (o están exentos), o se acaba `tiempo` + 0,6 s de margen de red. Sin límite el anfitrión puede cerrar las respuestas. |
 | `reveal` | Pasan `revelar` s (el anfitrión o quien elige a continuación pueden saltarlo con «Continuar»). |
 | `interlude` | Marcador entre preguntas: `intermedio` s (de `config.toml`) y luego **se espera sin límite** a que el anfitrión o quien elige a continuación pulse «Continuar» (`waitingNext`). Al terminar una ronda se reparten los premios. Si alguien ha ganado, se pasa al podio sin esperar. |
 | `tiebreak` | Tras la presentación empieza el desempate. Sus ganadores encabezan la clasificación aunque se mantenga el empate a puntos. |
 
 Si no queda ningún móvil conectado, todos los relojes se congelan.
+
+El ajuste de avance manual espera confirmación en las reglas, la solución y el marcador. El automático
+da tiempo para leer cada fase y continúa. Los tiempos y la bonificación quedan fijados al abrir cada
+pregunta. En modo sin límite se desactiva la bonificación y el tiempo deja de decidir el desempate.
+El móvil del anfitrión envía `repeat`, `skipReading` o `closeAnswers` con el `readingId` vigente.
+La repetición durante las respuestas conserva lo enviado y no reinicia el tiempo.
 
 ## Puntuación
 

@@ -58,6 +58,8 @@ function keyFor(s) {
 }
 
 function render(s) {
+  document.documentElement.dataset.size = s.settings.textSize;
+  document.documentElement.dataset.motion = s.settings.motion;
   const prev = state;
   state = s;
   sound.apply(s.question?.quietMusic && s.phase === "answering" ? { ...s.settings, musicVolume: 0, sfx: false } : s.settings);
@@ -131,14 +133,19 @@ let readKey = null; // question whose prompt was already queued for reading
 let promptPending = false;
 window.__voice = voice; // debug: inspect enabled / locked / queued / voiceName from the console
 voice.onstart = () => sound.duckVoice(true);
-voice.onend = () => sound.duckVoice(false);
+let readingSession = null;
+voice.onend = () => {
+  sound.duckVoice(false);
+  if (readingSession) net.sendLive({ t: "readingEnd", readingId: readingSession });
+  readingSession = null;
+};
 
 function presenterCues(prev, s) {
   const st = s.settings;
   const on = !!st.presenter;
   const voiceOn = on && !!st.presenterVoice;
   const q = s.question;
-  const qid = q ? `${q.key}:${q.number}:${q.tiebreak}` : null;
+  const qid = q?.readingId;
   voice.setEnabled(voiceOn);
   voice.setVolume((st.volume ?? 70) / 100);
   bubble.setEnabled(on && s.phase !== "lobby");
@@ -157,12 +164,20 @@ function presenterCues(prev, s) {
     if (on && s.host.lines.length) bubble.show(s.host.lines.map((l) => l.text));
     if (voiceOn) { voice.say(s.host.lines); promptPending = false; }
   }
-  if (s.phase === "reading" && qid !== readKey) {
+  const repeat = s.phase === "answering" && q?.repeat && q.repeat !== prev?.question?.repeat;
+  if (s.phase === "answering" && prev?.phase === "reading" && readingSession) voice.stop();
+  if ((s.phase === "reading" && qid !== readKey) || repeat) {
     readKey = qid;
-    if (voiceOn && q.prompt && !q.specialist) {
+    if (voiceOn && q.prompt && !q.specialist && st.narration !== "none") {
+      if (repeat || q.repeat) voice.stop();
+      if (!repeat && voice.audible) {
+        readingSession = qid;
+        net.sendLive({ t: "readingStart", readingId: qid });
+      }
       // a stock lead-in ("Vamos a ver…"), a breath, then the question itself
-      if (q.lead) { voice.queue(q.lead); voice.queue({ pause: q.lead.gap || 600 }); }
+      if (q.lead && !q.repeat) { voice.queue(q.lead); voice.queue({ pause: q.lead.gap || 600 }); }
       voice.queue(q.reading || q.prompt);
+      q.spokenOptions?.forEach((option, i) => voice.queue(OPTION_LETTERS[i] + ". " + option));
       promptPending = true;
     }
   }
@@ -172,7 +187,7 @@ function presenterCues(prev, s) {
 // last seconds of a question: one tick per second
 let lastTick = null;
 setInterval(() => {
-  if (state?.phase !== "answering" || !state.question) { lastTick = null; return; }
+  if (state?.phase !== "answering" || !state.question || state.question.unlimited) { lastTick = null; return; }
   const left = secondsLeft(state.question.deadline);
   const whole = Math.ceil(left);
   if (left > 0 && whole <= 3 && whole !== lastTick) { lastTick = whole; sound.play(whole === 1 ? "ticfinal" : "tic"); }
@@ -223,6 +238,13 @@ function timer(barEl, numEl, getRange) {
 }
 (function loop() {
   for (const t of timers) {
+    const mark = state.phase === "answering" && state.question?.unlimited ? "∞"
+      : state.phase === "reading" && state.question?.speaking ? "…" : "";
+    if (mark) {
+      if (t.numEl) t.numEl.textContent = mark;
+      if (t.barEl) t.barEl.firstChild.style.transform = "scaleX(1)";
+      continue;
+    }
     const range = t.getRange();
     if (!range) continue;
     const [start, end] = range;
@@ -455,8 +477,8 @@ function briefingScreen() {
     foot);
   return { el, update(s) {
     const host = playerById(s.hostId);
-    fill(foot, h("strong", q.time + " s para responder"),
-      host && h("span", nameTag(host), ", pulsa «Empezar» cuando estéis listos"));
+    fill(foot, h("strong", q.unlimited ? "Sin límite de tiempo" : q.time + " s para responder"),
+      q.advance === "auto" ? "Empezamos en unos segundos" : host && h("span", nameTag(host), ", pulsa «Empezar» cuando estéis listos"));
   } };
 }
 

@@ -214,3 +214,11 @@ body.phone { min-height: 100dvh; font-size: 17px; }
 .taste-badge.t-estrella { color: var(--star); }
 .taste-badge.t-peor { color: var(--muted); }
 .il-points .taste-badge { margin-left: 8px; }
+
+html[data-size="large"] { font-size: 112.5%; }
+html[data-size="xl"] { font-size: 125%; }
+.access-field { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; padding: 9px 0; }
+.access-field select { font: inherit; max-width: 100%; color: inherit; background: var(--surface); padding: 8px; border: 1px solid currentColor; border-radius: 9px; }
+.access-field option { background: #202531; color: white; }
+.question-actions:not(:empty) { display: grid; gap: 8px; margin-top: 12px; }
+.question-actions:empty { display: none; }

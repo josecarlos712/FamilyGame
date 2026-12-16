@@ -129,6 +129,7 @@ export const voice = {
   speaking: false,
   get enabled() { return enabled; },
   get locked() { return !unlocked; },
+  get audible() { return enabled && unlocked && level() > 0 && !!synth; },
   get queued() { return items.length; },
   get voiceName() { return chosen ? chosen.name : null; },
   onstart: null,
