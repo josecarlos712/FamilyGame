@@ -216,7 +216,8 @@ class QuestionType(ABC):
         Raises:
             QuestionFormatError: If any field is missing or invalid.
         """
-        fields = FieldReader(raw)
+        self.raw = dict(raw)
+        fields = FieldReader(self.raw)
         fields.get("tipo")
         self.key = key
         self.prompt = fields.text("enunciado", max_len=300)

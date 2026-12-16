@@ -55,6 +55,8 @@ const net = connect("/ws/phone", {
       render();
     } else if (msg.t === "music") {
       musicCard.setData(msg);
+    } else if (msg.t === "reviewSaved") {
+      toast("Pregunta apartada para revisión");
     } else if (msg.t === "error") {
       toast(msg.msg);
     } else if (msg.t === "kicked") {
@@ -198,6 +200,37 @@ function filterButton() {
     updateOverlay(state);
     overlay.scrollTop = 0;
   } }, "Ritmo, categorías y mecánicas");
+}
+
+function reviewButton(s) {
+  if (!s.me.host || !s.question) return null;
+  const q = s.question;
+  const candidates = (q.specialist ? q.parts.map(part => part.category) : [q.category])
+    .filter(cat => !s.reviewedCategories?.includes(cat.id));
+  if (!candidates.length) return h("p.hint.center", "✓ Apartada para revisión");
+  return h("button.btn.ghost.block", { type: "button", onclick: () => {
+    const settled = ["reveal", "interlude"].includes(s.phase);
+    const category = h("select", candidates.map(cat => h("option", { value: cat.id }, cat.name)));
+    const reason = h("select", ["Respuesta incorrecta", "Enunciado ambiguo", "Información desactualizada",
+      "Demasiado difícil", "Imagen o sonido", "Fallo de la mecánica", "Otro motivo"].map(text => h("option", text)));
+    const note = h("textarea", { rows: 3, maxLength: 190, placeholder: "Detalles opcionales" });
+    const dialog = h("dialog.review-dialog", { "aria-label": "Rechazar pregunta" },
+      h("h2", "Rechazar pregunta"),
+      h("p", settled ? "Se conservarán los puntos ya repartidos." :
+        "Se anulará el turno sin puntos y se volverá a elegir." + (q.specialist ? " Solo se apartará la especialidad elegida." : "")),
+      h("p.hint", "Quedará fuera del juego hasta que la revises en el editor."),
+      h("label", q.specialist ? "Especialidad" : "Categoría", category),
+      h("label", "Motivo", reason), h("label", "Nota para el editor", note),
+      h("button.btn.danger.block", { type: "button", onclick: () => {
+        net.sendLive({ t: "rejectQuestion", category: category.value, readingId: q.readingId, settled,
+          reason: [reason.value, note.value.trim()].filter(Boolean).join(" · ") });
+        dialog.close();
+      } }, "Apartar para revisión"),
+      h("button.btn.ghost.block", { type: "button", onclick: () => dialog.close() }, "Cancelar"));
+    dialog.addEventListener("close", () => dialog.remove(), { once: true });
+    document.body.append(dialog);
+    dialog.showModal();
+  } }, "Rechazar pregunta");
 }
 
 function filters(s, full = true) {
@@ -829,7 +862,7 @@ function briefingScreen() {
     fill(el, header(s), h("div.center-msg", h("p.q-cat", s.question.category.name),
       h("p.big", s.question.title), h("p", "Mirad las reglas en la tele."),
       !s.me.host && h("p.hint", "El anfitrión dará paso a la pregunta.")),
-      hostBar(s, "Empezar"), s.me.host && filterButton(), hostEnd(s));
+      hostBar(s, "Empezar"), reviewButton(s), s.me.host && filterButton(), hostEnd(s));
   } };
 }
 
@@ -909,7 +942,7 @@ function questionScreen() {
     const active = s.phase === "reading" || s.phase === "answering";
     const action = (t, label) => h("button.btn.ghost.block", { type: "button", onclick: () =>
       net.sendLive({ t, readingId: s.question.readingId }) }, label);
-    fill(controls, s.me.host && active && [
+    fill(controls, reviewButton(s), s.me.host && active && [
       !q.specialist && s.settings.presenter && s.settings.presenterVoice && s.settings.narration !== "none" &&
         !(q.quietMusic && s.phase === "answering") && action("repeat", "Repetir pregunta"),
       s.phase === "reading" && action("skipReading", "Pasar a las respuestas"),
@@ -1019,7 +1052,7 @@ function interludeScreen() {
         streak >= 3 ? h("p.il-streak", `🔥 ${streak} seguidas`) : streak <= -3 ? h("p.il-streak", `🔥 ${-streak} fallos seguidos`) : null,
         awards.map((a) => h("p.il-award", `🏅 ${AWARD_LABELS[a.kind] || a.kind}`)),
         h("p.hint", "👀 Mira la tele"), waitingLine(s)),
-        hostBar(s), s.me.host && filterButton(), hostEnd(s));
+        hostBar(s), reviewButton(s), s.me.host && filterButton(), hostEnd(s));
     },
   };
 }

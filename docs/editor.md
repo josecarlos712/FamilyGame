@@ -137,3 +137,18 @@ Cada mecánica describe su formato en `question_types/<tipo>/editor.py` (ver
 `question_types/_plantilla/editor.py` y [tipos-de-pregunta.md](tipos-de-pregunta.md)). Un tipo sin
 `editor.py` usa un formato genérico: cada `clave: valor` pasa tal cual al archivo y las líneas
 `- opción` van a `opciones`.
+## Preguntas apartadas durante la partida
+
+Abre **Preguntas apartadas** en el editor local. Cada entrada muestra el enunciado, la categoría,
+la mecánica y el motivo que indicó el anfitrión.
+
+- **Recuperar tal cual** devuelve la pregunta al juego.
+- **Ver datos y corregir** muestra el bloque TOML completo, incluida la solución. Edita el bloque y
+  pulsa **Guardar corrección y recuperar**. El tipo de pregunta valida el resultado antes de guardarlo.
+- **Eliminar definitivamente** requiere confirmación. Si era original, se retira su bloque y queda
+  una copia de la categoría en `data/editor_copias`. Si era una variante generada, se bloquea esa
+  variante y se conservan sus originales.
+
+El banco local está en `data/revision.sqlite3`. Rechazar un original aparta también las variantes que
+lo usan. Las correcciones de variantes conservan su mecánica y quedan en el banco local. Para ver
+en el juego las correcciones y recuperaciones, usa **Recargar** desde el vestíbulo.

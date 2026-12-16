@@ -21,7 +21,10 @@
         <p class="muted" id="stats">Cargando…</p>
       </div>
     </div>
-    <button class="btn ghost small" id="reload" type="button" title="Vuelve a leer los tipos y las categorías del disco">Recargar del disco</button>
+    <div class="bank-actions">
+      <button class="btn primary small" id="open-review-bank" type="button">Preguntas apartadas</button>
+      <button class="btn ghost small" id="reload" type="button" title="Vuelve a leer los tipos y las categorías del disco">Recargar del disco</button>
+    </div>
   </header>
 
   <main class="layout">
@@ -79,5 +82,13 @@
       <ol class="cards" id="cards"></ol>
     </section>
   </main>
+  <dialog id="review-bank" class="pane bank-dialog" aria-labelledby="bank-title">
+    <div class="review-bar">
+      <h2 id="bank-title">Preguntas apartadas</h2>
+      <form method="dialog"><button class="btn ghost small">Cerrar</button></form>
+    </div>
+    <p id="bank-status" class="muted" role="status" aria-live="polite"></p>
+    <ol id="bank-items" class="cards"></ol>
+  </dialog>
 </body>
 </html>

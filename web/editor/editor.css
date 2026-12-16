@@ -184,3 +184,20 @@ input[type="color"] { padding: 4px; cursor: pointer; }
   .row, .new-cat { flex-wrap: wrap; }
   .review-bar { flex-direction: column; align-items: stretch; }
 }
+.bank-dialog {
+  width: min(94vw, 48rem);
+  max-height: 88vh;
+  overflow: auto;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.bank-dialog:not([open]) { display: none; }
+.bank-dialog::backdrop { background: rgb(0 0 0 / 65%); }
+.bank-actions { display: flex; flex-wrap: wrap; gap: .55rem; }
+.bank-dialog textarea { min-height: 12rem; margin-block: .5rem; resize: vertical; }
+.bank-question { margin-block: .3rem; font-size: 1.1rem; }
+.bank-dialog .muted { white-space: normal; overflow-wrap: anywhere; }
+.bank-dialog .card { --edge: var(--warn); }
+.bank-dialog .bank-actions { margin-top: .75rem; }

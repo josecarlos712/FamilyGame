@@ -5,6 +5,62 @@ const $ = (id) => document.getElementById(id);
 const DRAFT_KEY = "familygame.editor.draft";
 const NEW = "__nueva__";
 
+const reviewBank = $("review-bank");
+const bankStatus = $("bank-status");
+
+function renderBank(items) {
+  const entries = items.map((item, index) => {
+    const fire = (action, text) => resolveBank(item, action, text);
+    const editor = h("textarea", { id: `review-question-${index}`, spellcheck: "false" }, item.text);
+    const details = h("details", { class: "help" },
+      h("summary", "Ver datos y corregir"),
+      h("label.field", { for: editor.id }, "Bloque TOML de la pregunta", editor),
+      h("button.btn.primary.small", { type: "button", onclick: () => fire("edit", editor.value) },
+        "Guardar corrección y recuperar"));
+    return h("li.card",
+      h("p.muted.tiny", `${item.category} · ${item.type}${item.variant ? " · Variante" : ""}`),
+      h("h3.bank-question", item.prompt),
+      h("p", item.reason),
+      details,
+      h("div.bank-actions",
+        h("button.btn.ghost.small", { type: "button", onclick: () => fire("restore") }, "Recuperar tal cual"),
+        h("button.btn.ghost.small", { type: "button", onclick: () => fire("delete") }, "Eliminar definitivamente")));
+  });
+  fill($("bank-items"), entries);
+  bankStatus.textContent = items.length
+    ? `${items.length} ${items.length === 1 ? "pregunta pendiente" : "preguntas pendientes"}`
+    : "No hay preguntas pendientes.";
+}
+
+$("open-review-bank").addEventListener("click", async () => {
+  reviewBank.showModal();
+  fill($("bank-items"));
+  bankStatus.textContent = "Cargando…";
+  try {
+    renderBank((await api("/api/banco-revision")).items);
+  } catch (error) {
+    bankStatus.textContent = error.message;
+  }
+});
+
+async function resolveBank(item, action, text) {
+  const deleting = action === "delete";
+  if (deleting && !window.confirm(`¿Eliminar definitivamente «${item.prompt}»?`)) return;
+  const buttons = [...$("bank-items").querySelectorAll("button")];
+  buttons.forEach((button) => { button.disabled = true; });
+  try {
+    const data = await api("/api/banco-revision", { key: item.key, action, text, confirm: deleting });
+    state.categories = data.categories;
+    renderCategories();
+    renderStats();
+    renderBank(data.items);
+    bankStatus.textContent = (deleting ? "Pregunta eliminada. " : "Pregunta recuperada. ") + bankStatus.textContent;
+  } catch (error) {
+    bankStatus.textContent = error.message;
+    buttons.forEach((button) => { button.disabled = false; });
+  }
+}
+
 const state = { categories: [], types: [], type: "test", items: [], timer: 0, seq: 0, busy: false };
 
 function store(key, value) {

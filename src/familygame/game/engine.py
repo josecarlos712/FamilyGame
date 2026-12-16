@@ -214,6 +214,7 @@ class AskedQuestion:
     reading_id: str = field(default_factory=lambda: secrets.token_hex(8))
     speaking: bool = False
     repeat: int = 0
+    rejected: set[str] = field(default_factory=set)
     parts: dict[str, SpecialPart] = field(default_factory=dict)  # specialist round: by category id
     part_of: dict[str, str] = field(default_factory=dict)  # specialist round: player -> category id
 
@@ -2034,6 +2035,29 @@ class Game:
         self.deadline = now
         self.tick(now)
 
+    def review_target(self, pid: str, reading_id: str, category_id: str) -> tuple[Category, QuestionType]:
+        self._require_host(pid)
+        cur = self.current
+        if not cur or cur.reading_id != reading_id or self.phase not in (BRIEFING, READING, ANSWERING, REVEAL, INTERLUDE):
+            raise GameError("La pregunta ya ha cambiado")
+        part = cur.parts.get(category_id) if isinstance(category_id, str) else None
+        if cur.parts and not part or not cur.parts and category_id != cur.category.id:
+            raise GameError("Selecciona la pregunta que hay que revisar")
+        if category_id in cur.rejected:
+            raise GameError("La pregunta ya está apartada")
+        return (part.category, part.question) if part else (cur.category, cur.question)
+
+    def rejected_question(self, pid: str, category_id: str, now: float) -> None:
+        """Only called after the server has committed the report to the local bank."""
+        self._require_host(pid)
+        self.current.rejected.add(category_id)
+        self._index_types()
+        self._say("Pregunta apartada para revisión", pid, "warn")
+        if self.phase in (BRIEFING, READING, ANSWERING):
+            self.cancel_question(pid, now)
+        else:
+            self._touch()
+
     def cancel_question(self, pid: str, now: float) -> None:
         """Replay the turn with no score change, even if a plugin failed."""
         self._require_host(pid)
@@ -2316,6 +2340,8 @@ class Game:
         """What one phone needs (other players' answers are never included early)."""
         view = self._common_view(pid)
         if pid == self.host_id:
+            if self.current and view["question"]:
+                view["reviewedCategories"] = sorted(self.current.rejected)
             view["questionTypes"] = [
                 {"id": key, "name": type(q).display_name, "minimum": max(q.min_players, 2 if q.about_chooser else 1)}
                 for key, q in sorted(self.types.items())

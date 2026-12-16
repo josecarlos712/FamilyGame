@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import sqlite3
+import tomllib
 from pathlib import Path
 from typing import Any
 
@@ -13,6 +15,8 @@ from starlette.routing import Mount, Route
 from starlette.staticfiles import StaticFiles
 
 from familygame.editor.service import EditorError, EditorPaths, EditorService
+from familygame.editor.reviews import ReviewEditor
+from familygame.review import ReviewBank
 
 MAX_TEXT = 400_000
 
@@ -45,6 +49,7 @@ def create_editor_app(root: Path, paths: EditorPaths | None = None) -> Starlette
         paths: Folders to work on; by default the project's own.
     """
     service = EditorService(paths or EditorPaths.from_root(root))
+    reviews = ReviewEditor(service, ReviewBank(root, service.paths.backups.parent))
     web = root / "web"
 
     def state() -> dict[str, Any]:
@@ -87,6 +92,23 @@ def create_editor_app(root: Path, paths: EditorPaths | None = None) -> Starlette
         result["categories"] = service.categories()
         return JSONResponse(result)
 
+    async def review_bank(_: Request) -> Response:
+        try:
+            return JSONResponse({"items": reviews.pending()})
+        except (OSError, sqlite3.Error) as exc:
+            return JSONResponse({"error": f"No se ha podido abrir el banco de revisión. {exc}"}, status_code=500)
+
+    async def resolve_review(request: Request) -> Response:
+        try:
+            data = await _body(request)
+            action = str(data.get("action", ""))
+            if action == "delete" and data.get("confirm") is not True:
+                raise EditorError("Confirma el descarte de esta pregunta")
+            reviews.resolve(str(data.get("key", "")), action, str(data.get("text", "")))
+        except (EditorError, OSError, sqlite3.Error, tomllib.TOMLDecodeError) as exc:
+            return JSONResponse({"error": str(exc)}, status_code=400)
+        return JSONResponse({"items": reviews.pending(), "categories": service.categories()})
+
     app = Starlette(
         routes=[
             Route("/", page),
@@ -94,6 +116,8 @@ def create_editor_app(root: Path, paths: EditorPaths | None = None) -> Starlette
             Route("/api/recargar", reload, methods=["POST"]),
             Route("/api/revisar", review, methods=["POST"]),
             Route("/api/anadir", add, methods=["POST"]),
+            Route("/api/banco-revision", review_bank),
+            Route("/api/banco-revision", resolve_review, methods=["POST"]),
             Mount("/static", StaticFiles(directory=web), name="static"),
         ]
     )

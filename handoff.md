@@ -10,6 +10,12 @@ móviles en `/`, puerto 8765). Editor local con `editor.bat` (127.0.0.1:8766). P
   y frases de la presentadora.
 - Categorías en `preguntas/`. Para añadir contenido, `docs/editor.md` y `EditorService.review()`.
 
+## Revisión de preguntas
+
+F3 en `review.py`, `editor/reviews.py` y `data/revision.sqlite3`. Rechazar antes de puntuar repite
+turno, tras puntuar conserva el marcador. Para volver a incorporar correcciones, Recargar en el lobby.
+El editor hace copia de las categorías y guarda las correcciones de variantes fuera de los TOML.
+
 ## Accesibilidad
 
 F1 en `Settings.access`, pruebas en `tests/test_access.py`. La tele avisa al servidor al empezar y

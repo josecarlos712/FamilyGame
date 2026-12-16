@@ -96,6 +96,15 @@ Alicia recuerda remontadas, cambios de líder, rachas y aciertos después de fal
 estrella. Puede comentarlos durante la revelación. Al guardar la partida se conservan los recuerdos y
 el ritmo del concurso. Al empezar una nueva se reinician.
 
+### Rechazar una pregunta
+
+El anfitrión puede pulsar **Rechazar pregunta** en su móvil, elegir un motivo y añadir una nota.
+Antes de puntuar se anula el turno y se vuelve a elegir. Al ver la solución o el marcador se respetan
+los puntos ya otorgados. En especialistas se indica qué especialidad se aparta.
+La pregunta queda fuera del juego hasta revisarla en **Preguntas apartadas** de `editor.bat`.
+Allí se puede recuperar, corregir o eliminar con confirmación. Usa **Recargar** en el vestíbulo
+para incorporar los cambios. [Detalles del banco de revisión](docs/editor.md).
+
 ### Variantes de las preguntas
 
 El juego aprovecha el banco de tests y fechas para ofrecer [856 variantes en doce mecánicas](docs/adaptaciones.md).

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import asyncio
+import sqlite3
 import base64
 import binascii
 import contextlib
@@ -25,6 +26,7 @@ from starlette.staticfiles import StaticFiles
 from starlette.websockets import WebSocket, WebSocketDisconnect
 
 from familygame.categories import load_library
+from familygame.review import ReviewBank
 from familygame.config import AppConfig
 from familygame.game.engine import Game, GameError
 from familygame.game.picker import QuestionHistory
@@ -132,7 +134,9 @@ class GameServer:
             google_maps_api_key=config.google_maps_api_key,
         )
         self.registry = load_question_types(paths.question_types)
-        library = load_library(paths.questions, self.registry, self.env)
+        self.reviews = ReviewBank(paths.root, paths.data)
+        self.reviews.questions = paths.questions
+        library = self.reviews.apply(load_library(paths.questions, self.registry, self.env))
         self.icons = sorted(p.stem for p in (paths.web / "icons").glob("*.svg"))
         history = QuestionHistory(paths.data / "historial.json" if config.remember_questions else None)
         self.game = Game(
@@ -253,7 +257,7 @@ class GameServer:
             google_maps_api_key=self.config.google_maps_api_key,
         )
         self.env = env
-        self.game.set_library(load_library(self.paths.questions, self.registry, env))
+        self.game.set_library(self.reviews.apply(load_library(self.paths.questions, self.registry, env)))
         self.game.presenter = Presenter.load(self.paths.presenter)  # her lines can be edited too
 
     # ----------------------------------------------------------------- sending
@@ -405,6 +409,20 @@ class GameServer:
             game.report_unavailable(pid, now)
         elif kind in ("repeat", "closeAnswers", "skipReading"):
             game.host_question_action(pid, kind, msg.get("readingId"), now)
+        elif kind == "rejectQuestion":
+            cat, question = game.review_target(pid, msg.get("readingId"), msg.get("category"))
+            settled = game.phase in ("reveal", "interlude")
+            if settled != msg.get("settled"):
+                raise GameError("Ya se ha puntuado. Vuelve a abrir la revisión para confirmar.")
+            try:
+                self.reviews.reject(cat, question, msg.get("reason"))
+                self.reviews.apply(game.library)
+            except ValueError as exc:
+                raise GameError(str(exc)) from exc
+            except (OSError, sqlite3.Error) as exc:
+                raise GameError("No se pudo guardar la revisión. Comprueba el banco local.") from exc
+            game.rejected_question(pid, cat.id, now)
+            await self._send(ws, {"t": "reviewSaved"})
         elif kind == "cancelQuestion":
             game.cancel_question(pid, now)
         elif kind == "next":

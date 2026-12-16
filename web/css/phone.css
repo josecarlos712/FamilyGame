@@ -222,3 +222,10 @@ html[data-size="xl"] { font-size: 125%; }
 .access-field option { background: #202531; color: white; }
 .question-actions:not(:empty) { display: grid; gap: 8px; margin-top: 12px; }
 .question-actions:empty { display: none; }
+
+.review-dialog { color: inherit; background: #1b2030; border: 1px solid #525d73; border-radius: 20px; width: min(94vw, 430px); max-height: 92dvh; padding: 20px; }
+.review-dialog::backdrop { background: rgb(5 8 15 / .82); }
+.review-dialog h2 { margin: 0 0 12px; }
+.review-dialog label { display: grid; gap: 5px; font-weight: 700; }
+.review-dialog :is(select, textarea) { width: 100%; min-width: 0; color: white; font: inherit; background: #10131d; border: 1px solid #525d73; border-radius: 10px; padding: 12px; }
+.review-dialog :is(label, button) { margin-top: 12px; }
