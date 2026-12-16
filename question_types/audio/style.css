@@ -13,3 +13,6 @@
 }
 .qt-audio-play:disabled { opacity: .58; }
 .q-canvas:has(.qt-audio-play) { flex-direction: column; }
+.qt-audio-answer { font-size: 41px; margin: 0 0 18px; color: var(--accent); }
+.q-canvas:has(.qt-audio-answer) { flex-direction: column; }
+.q-main:has(.qt-audio-answer, .qt-audio-play) .qt-test-opt { font-size: 44px; min-height: 118px; }

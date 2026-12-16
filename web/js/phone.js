@@ -686,7 +686,8 @@ function lobbyScreen() {
             h("input", { type: "checkbox", checked: c.enabled, disabled: !me.host || !c.playable,
               onchange: () => send({ toggleCategory: c.id }) }),
             h("span.cicon", c.icon),
-            h("span.cname", c.name, h("small", reason || `${c.count} preguntas` + (c.errorCount ? ` · ${c.errorCount} con errores` : ""))));
+            h("span.cname", c.name, h("small", reason || `${c.count} preguntas` +
+              (c.variants ? ` · ${c.variants} adaptaciones` : "") + (c.errorCount ? ` · ${c.errorCount} con errores` : ""))));
           return row;
         })),
         me.host ? h("button.btn.ghost.block", { type: "button", onclick: () => net.send({ t: "reload" }) }, "↻ Recargar preguntas") : null);

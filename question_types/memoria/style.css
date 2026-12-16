@@ -12,6 +12,34 @@
   margin-block: 0 14px;
 }
 .q-main .qt-media-detail { font-size: 46px; }
+.q-main:has(.qt-media-detail) .qt-test-opt { font-size: 40px; min-height: 114px; padding: 14px 22px; }
+.q-main:has(.qt-memory-cards) .qt-memory-card { font-size: 44px; }
 
 .q-canvas:has(.qt-media-detail) { flex-direction: column; }
 .q-canvas:has(.qt-media-scene) { justify-content: center; }
+
+.qt-memory-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(8px, 1.5vw, 24px);
+  width: min(100%, 980px);
+  margin: auto;
+}
+.qt-memory-card {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 1.5vw, 20px);
+  padding: clamp(8px, 1.6vw, 24px);
+  border: 2px solid color-mix(in srgb, var(--oc) 65%, transparent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-size: clamp(1rem, 3vw, 2.4rem);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+.qt-memory-symbol {
+  flex: none;
+  color: var(--oc);
+  font-size: 1.65em;
+  line-height: 1;
+}

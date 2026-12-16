@@ -32,3 +32,27 @@
 }
 .qt-point-confirm:disabled { opacity: .58; }
 
+.qt-word-help { margin: 0 0 10px; text-align: center; }
+.qt-word-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  gap: clamp(2px, .7vw, 8px);
+  width: min(100%, 500px);
+  margin-inline: auto;
+}
+.qt-word-cell {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  min-width: 0;
+  padding: 0;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  font: 800 clamp(.9rem, 3vw, 1.8rem) / 1 system-ui;
+}
+button.qt-word-cell:active { scale: .96; }
+.qt-word-cell.is-right { background: var(--good); color: var(--bg); }
+.qt-word-cell.is-picked { box-shadow: inset 0 0 0 2px var(--accent); }
+

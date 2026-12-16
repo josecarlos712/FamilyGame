@@ -242,6 +242,7 @@ class QuestionType(ABC):
         if explicit_id is not None:
             self.key = f"{key.split(':', 1)[0]}:{explicit_id}"
         self.parse(fields)
+        self.reading_key = self.key
         self.warnings = [f"campo desconocido «{k}» (se ignora)" for k in fields.unknown()]
 
     # ----- methods each type overrides -------------------------------------------

@@ -2066,7 +2066,7 @@ class Game:
         elif pid in cur.participants:
             info["data"] = {**info["data"], **q.private_data(cur.state, pid)}
         if pid is None and self.phase in (BRIEFING, READING):  # what the TV says aloud (lecturas.toml)
-            info["reading"] = self.presenter.reading(q.key)
+            info["reading"] = self.presenter.reading(q.reading_key)
             info["lead"] = cur.lead
         info.update(
             {
@@ -2208,7 +2208,7 @@ class Game:
         view = self._common_view(pid)
         if pid == self.host_id:
             view["questionTypes"] = [
-                {"id": key, "name": q.display_name, "minimum": max(q.min_players, 2 if q.about_chooser else 1)}
+                {"id": key, "name": type(q).display_name, "minimum": max(q.min_players, 2 if q.about_chooser else 1)}
                 for key, q in sorted(self.types.items())
             ]
         player = self.players.get(pid)

@@ -8,6 +8,9 @@ const cues = {
 
 export function renderTV(canvas, q, ctx) {
   const options = renderOptions(canvas, q, ctx);
+  const tones = q.data.bells
+    ? Array.from({ length: q.data.bells }, (_, i) => [i * .75, 784, 784, .58])
+    : cues[q.data.sound];
   let audio;
   let playing = false;
   let finished = false;
@@ -36,11 +39,11 @@ export function renderTV(canvas, q, ctx) {
       }
       syncLevel();
       const start = audio.currentTime + 0.02;
-      for (const [offset, from, to, duration] of cues[q.data.sound]) {
+      for (const [offset, from, to, duration] of tones) {
         const osc = audio.createOscillator();
         const volume = audio.createGain();
         const at = start + offset;
-        osc.type = q.data.sound === "timbre" ? "sine" : "triangle";
+        osc.type = q.data.bells || q.data.sound === "timbre" ? "sine" : "triangle";
         osc.frequency.setValueAtTime(from, at);
         osc.frequency.exponentialRampToValueAtTime(to, at + duration);
         volume.gain.setValueAtTime(0.001, at);
@@ -52,7 +55,7 @@ export function renderTV(canvas, q, ctx) {
         osc.onended = () => {
           osc.disconnect();
           volume.disconnect();
-          if (offset === cues[q.data.sound].at(-1)[0]) {
+          if (offset === tones.at(-1)[0]) {
             cancelAnimationFrame(levelFrame);
             master.disconnect();
             playing = false;
@@ -78,6 +81,9 @@ export function renderTV(canvas, q, ctx) {
     reveal(reveal, players) {
       stop();
       options.reveal(reveal, players);
+      const { quantity, bells } = reveal.solution;
+      if (bells) canvas.prepend(ctx.h("p.qt-audio-answer",
+        "Respuesta correcta: " + quantity + "   ·   Campanadas: " + bells));
     },
     destroy() {
       stop();

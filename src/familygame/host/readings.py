@@ -125,7 +125,7 @@ def sync_readings(library: CategoryLibrary, folder: Path) -> dict[str, dict[str,
         added = kept = 0
         seen: set[str] = set()
         for q in questions:
-            digest = q.key.split(":", 1)[1]
+            digest = q.reading_key.split(":", 1)[1]
             if digest in seen:
                 continue
             seen.add(digest)

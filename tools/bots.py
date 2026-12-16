@@ -150,6 +150,8 @@ def answer_for(q: dict, n: int = 0) -> object:
     if kind == "mapa":
         return {"lat": 40.4, "lng": -3.7}
     if kind == "senala":
+        if d.get("rows"):
+            return 0
         return {"x": .5, "y": .5}
     if kind == "cronologia":
         return list(range(len(d["cards"])))

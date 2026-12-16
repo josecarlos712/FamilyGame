@@ -106,15 +106,18 @@ claro; la presentadora solo habla del líder o del último si lo son sin empate.
 
 ## Pendiente / ideas
 
-- Revisión en `main` (f8311d3). 218 pruebas pasan con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`.
-  Hay 7.618 preguntas válidas contando mapas. Las 12 mecánicas nuevas suman 40, en tres categorías.
+- Pasan 235 pruebas con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`. Hay 7.618 originales
+  contando mapas. Las 12 mecánicas suman 40 originales y 856 variantes en 11 categorías normales.
+  Ver `docs/adaptaciones.md` y `tests/test_adaptations.py`. Solo `load_library` genera variantes.
+  El editor sigue trabajando con originales. El motor reserva las claves de origen y reutiliza
+  las lecturas por enunciado. Prueba visual en Edge con seis jugadores simulados y sonido silenciado.
 - En desempate, si gana el segundo por orden de entrada,
   `winners` da el ganador correcto pero `ranking` conserva el orden anterior y `finishedScreen` lo usa
   para el podio. Pendiente para la revisión de la final. La selección de especialistas ya descarta
   categorías sin tipos habilitados.
 
 - Que el usuario escuche la voz del navegador en su tele y ajuste `rate`/`pitch` en `voice.js` si no le
-  gusta; revisar el tono de las 348 frases (`presentadora/frases.toml`, escritas por un agente y
+  gusta; revisar el tono de las frases (`presentadora/frases.toml`, escritas por un agente y
   repasadas).
 - Grabar con IndexTTS las frases sin huecos en la ruta de su campo `audio` (`tools/voz.py --csv`).
 - Más pantallas intermedias propuestas al usuario (sin hacer): predicción/apuesta de quién acierta,

@@ -3,11 +3,12 @@ import { renderTV as renderOptions } from "../test/tv.js";
 
 export function renderTV(canvas, q, ctx) {
   const options = renderOptions(canvas, q, ctx);
-  const scene = ctx.h("img.qt-media-scene", { src: q.data.scene, alt: "Imagen por descubrir" });
+  const scene = q.data.picture
+    ? ctx.h("div.qt-hidden-picture", q.data.picture)
+    : ctx.h("img.qt-media-scene", { src: q.data.scene, alt: "Imagen por descubrir" });
   const frame = ctx.h("div.qt-hidden-frame", scene);
   canvas.prepend(frame);
   let animation;
-  let openAt = q.openAt;
   function draw() {
     const elapsed = Math.max(0, serverNow() - q.openAt);
     const progress = Math.min(1, elapsed / q.data.duration);
@@ -16,7 +17,6 @@ export function renderTV(canvas, q, ctx) {
   }
   draw();
   return {
-    update(question) { openAt = question.openAt; },
     reveal(reveal, players) {
       cancelAnimationFrame(animation);
       scene.style.clipPath = "none";

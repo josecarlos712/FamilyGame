@@ -12,6 +12,7 @@ from typing import Any
 
 from familygame.questions.base import Environment, QuestionFormatError, QuestionType
 from familygame.questions.registry import TypeRegistry, normalize_key
+from familygame.questions import grouped, individual, salon, visual
 
 log = logging.getLogger(__name__)
 
@@ -50,6 +51,7 @@ class Category:
     errors: list[str] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
     specialist: bool = False  # only asked to players who pick it as their speciality
+    variant_count: int = 0
 
     @property
     def playable(self) -> bool:
@@ -64,7 +66,8 @@ class Category:
             "icon": self.icon,
             "color": self.color,
             "description": self.description,
-            "count": len(self.questions),
+            "count": len(self.questions) - self.variant_count,
+            "variants": self.variant_count,
             "unavailable": len(self.unavailable),
             "unavailableReasons": sorted({reason for _, reason in self.unavailable}),
             "errors": self.errors[:8],
@@ -203,6 +206,36 @@ def load_category_file(
     return category
 
 
+def _add_variants(category: Category, registry: TypeRegistry, env: Environment) -> None:
+    """Keep authoring files intact. Each alternative claims all facts used to build it."""
+    if category.specialist or not category.playable:
+        return
+    added = []
+    seen = {q.key for q in category.questions}
+    for catalogue in (grouped, individual, salon, visual):
+        for raw, originals in catalogue.variants(category):
+            cls = registry.get(raw["tipo"])
+            if not cls:  # an optional plugin failed to load
+                continue
+            sources = tuple(dict.fromkeys(q.key for q in originals))
+            key = question_key(category.id, "|".join((cls.type_id, *sources, raw["enunciado"])))
+            if key in seen:
+                continue
+            try:
+                variant = cls(raw, key)
+            except QuestionFormatError as exc:
+                category.warnings.append(f"Adaptación {cls.type_id} de {sources}: {exc}")
+                continue
+            if not variant.is_available(env)[0]:
+                continue
+            seen.add(key)
+            variant.source_keys = sources
+            variant.reading_key = question_key(category.id, variant.prompt)
+            added.append(variant)
+    category.questions.extend(added)
+    category.variant_count = len(added)
+
+
 def load_library(folder: Path, registry: TypeRegistry, env: Environment) -> CategoryLibrary:
     """Load every ``*.toml`` under ``folder`` (files starting with ``_`` are skipped).
 
@@ -224,6 +257,7 @@ def load_library(folder: Path, registry: TypeRegistry, env: Environment) -> Cate
         if category.id != base_id:
             for q in category.questions:
                 q.key = q.key.replace(f"{base_id}:", f"{category.id}:", 1)
+        _add_variants(category, registry, env)
         library.categories[category.id] = category
         log.info("Categoría %s: %d preguntas, %d errores", category.name, len(category.questions), len(category.errors))
     return library

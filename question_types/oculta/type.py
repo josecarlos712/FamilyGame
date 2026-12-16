@@ -16,8 +16,12 @@ class HiddenQuestion(TestQuestion):
 
     def parse(self, fields):
         super().parse(fields)
-        self.scene = image(fields, self.type_id)
+        self.picture = fields.text("pictograma", "", max_len=12)
+        self.scene = None if self.picture else image(fields, self.type_id)
+        if self.picture:
+            self.rules = ("Resuelve la pregunta mientras aparece una pista visual en la tele.",
+                          "Toca la respuesta en el móvil. Solo tienes un intento.")
         self.duration = fields.number("descubrir", min(12, self.time_limit - 1), 1, self.time_limit)
 
     def tv_data(self, state):
-        return {"scene": self.scene, "duration": self.duration}
+        return {"scene": self.scene, "duration": self.duration, "picture": self.picture}

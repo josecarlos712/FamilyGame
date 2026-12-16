@@ -205,7 +205,7 @@ function showToasts(log) {
     if (entry.id <= lastLogId) continue;
     lastLogId = entry.id;
     logSound(entry);
-    if (entry.kind === "choose") continue; // already shown on screen
+    if (entry.kind === "choose" || (entry.kind === "close" && state.phase === "reveal")) continue; // already shown on screen
     const p = entry.player && playerById(entry.player);
     const t = h(`div.toast.k-${entry.kind}`, p ? avatar(p, 40) : null, h("span", entry.text));
     toasts.append(t);
@@ -607,6 +607,7 @@ function questionScreen() {
       else if (p.answered) status = h("span.st.st-done", isSubject ? "🔒" : "✓");
       else status = h("span.st.st-wait", h("i"), h("i"), h("i"));
       const marks = [];
+      if (r?.closed) marks.push(h("span.badge.b-subject", "🔒"));
       if (isSubject) marks.push(h("span.badge.b-subject", "🎯"));
       return h("div.side-row", { style: { "--c": p.color }, class: r?.correct ? "is-good" : r ? "is-bad" : p.answered ? "is-done" : "" },
         avatar(p, 58), h("span.side-name", nameTag(p), marks, tasteMark(r)), status);
@@ -634,6 +635,8 @@ function questionScreen() {
         "   ·   ", { reading: "Leemos juntos", answering: "Responde en el móvil", reveal: "Solución" }[s.phase]);
       if (s.phase === "reading") side.append(h("p.side-next", "Espera a que aparezcan los controles en tu móvil."));
     }
+    const closed = Object.values(s.reveal?.results || {}).filter(r => r.closed);
+    if (closed.length) side.append(h("p.close-note", "🔒 Categoría cerrada · +100"));
     fill(about, aboutLine(s));
     timers.clear();
     if (s.phase === "reading") timer(bar, num, () => [s.question.openAt - s.question.read, s.question.openAt]);

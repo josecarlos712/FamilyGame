@@ -1,17 +1,22 @@
-import { afterObservation } from "./clock.js";
+import { afterObservation, labelledOptions } from "./clock.js";
 import { renderPhone as renderOptions } from "../test/phone.js";
 
 export function renderPhone(canvas, q, ctx) {
-  const waiting = ctx.h("p", { role: "status" }, "Memoriza la escena de la tele.");
+  const waiting = ctx.h("p", { role: "status" },
+    q.data.cards ? "Memoriza los símbolos de la tele." : "Memoriza la escena de la tele.");
   canvas.append(waiting);
   let options;
+  let detail;
   function showOptions() {
     waiting.remove();
-    options ??= renderOptions(canvas, q, ctx);
+    if (q.data.cards && !detail) {
+      detail = ctx.h("p.qt-media-detail", q.data.question);
+      canvas.append(detail);
+    }
+    options ??= renderOptions(canvas, labelledOptions(q), ctx);
   }
   const observation = afterObservation(q, showOptions);
   return {
-    update: observation.update,
     lock(answer) {
       showOptions();
       options.lock(answer);
@@ -19,7 +24,7 @@ export function renderPhone(canvas, q, ctx) {
     reveal(reveal, result) {
       observation.stop();
       showOptions();
-      canvas.prepend(ctx.h("p.qt-media-detail", reveal.solution.question));
+      if (!detail) canvas.prepend(ctx.h("p.qt-media-detail", reveal.solution.question));
       options.reveal(reveal, result);
     },
     destroy() {

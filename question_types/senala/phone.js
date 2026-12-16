@@ -1,6 +1,25 @@
 import { frame, marker } from "./scene.js";
+import { wordGrid } from "./words.js";
 
 export function renderPhone(canvas, q, ctx) {
+  if (q.data.rows) {
+    const grid = wordGrid(q, ctx, (index) => {
+      lock(index);
+      ctx.submit(index);
+    });
+    function lock(index) {
+      grid.pick(index);
+      grid.lock();
+    }
+    canvas.append(ctx.h("p.qt-word-help", "Toca una letra de la respuesta."), grid.node);
+    return {
+      lock,
+      reveal(reveal) {
+        grid.lock();
+        grid.reveal(reveal.solution);
+      },
+    };
+  }
   const stage = frame(ctx, q.data.scene, "Imagen donde debes señalar el objetivo");
   const image = stage.firstElementChild;
   const confirm = ctx.h("button.qt-point-confirm", {

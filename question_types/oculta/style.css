@@ -8,3 +8,5 @@
 }
 .q-main:has(.qt-hidden-frame) .qt-test-opt { min-height: 98px; }
 .q-canvas:has(.qt-hidden-frame) { flex-direction: column; justify-content: flex-start; }
+.qt-hidden-picture { text-align: center; font: 166px/1.35 "Segoe UI Emoji", sans-serif; }
+.q-main:has(.qt-hidden-picture) .qt-test-opt { font-size: 41px; padding: 14px 22px; }
