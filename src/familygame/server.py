@@ -395,6 +395,8 @@ class GameServer:
             game.start(pid, now)
         elif kind == "choose":
             game.choose(pid, str(msg.get("category")), now)
+        elif kind == "picks":
+            game.set_picks(pid, {k: msg[k] for k in ("star", "worst", "specialist") if k in msg}, now)
         elif kind == "spin":
             game.spin(pid, now)
         elif kind == "answer":

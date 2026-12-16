@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
+import random
 
 import websockets
 
@@ -35,7 +36,7 @@ async def bot(n: int, args: argparse.Namespace) -> None:
         me = None
         configured = started = False
         acted: set[str] = set()
-        seen_match = False
+        seen_match = picked = False
         last_choice: dict | None = None
         done_rounds = 0
         answered: set[tuple] = set()
@@ -54,6 +55,9 @@ async def bot(n: int, args: argparse.Namespace) -> None:
                 return
             if phase != "lobby":
                 seen_match = True
+            if phase == "picking" and not picked:
+                picked = True
+                await ws.send(json.dumps({"t": "picks", **pick_categories(s.get("categories", []))}))
             choice = s.get("choice") or {}
             if phase == "choosing" and choice.get("result"):
                 last_choice = choice
@@ -100,6 +104,14 @@ async def bot(n: int, args: argparse.Namespace) -> None:
             if can_continue(s, me) and nkey not in continued:
                 continued.add(nkey)
                 await press_continue(ws, args.continuar)
+
+
+def pick_categories(categories: list[dict]) -> dict:
+    """Mensaje `picks`: estrella y peor distintas al azar, y una especialidad (o None)."""
+    normal = [c["id"] for c in categories if c.get("enabled") and not c.get("specialist") and not c.get("special")]
+    special = [c["id"] for c in categories if c.get("enabled") and c.get("specialist") and not c.get("special")]
+    star, worst = random.sample(normal, 2) if len(normal) >= 2 else (None, None)
+    return {"star": star, "worst": worst, "specialist": random.choice(special) if special else None}
 
 
 def should_answer(state: dict, player: str) -> bool:

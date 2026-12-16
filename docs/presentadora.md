@@ -63,6 +63,10 @@ Una pulla buena se ríe con el jugador, no del jugador. Si dudas, ablándala.
 1. **Entradilla** (suya): una frase corta según el tipo de pregunta, la categoría o en general.
 2. **Enunciado literal**: la tele lo lee tal cual viene en la pregunta. Ella no lo reescribe.
 
+**Preguntas de especialista:** en la ronda «Especialista» cada jugador contesta en su móvil una
+pregunta de su especialidad. Ella **nunca las lee en voz alta**: dice una frase de la señal
+`especialista` («yo de eso no entiendo»).
+
 Reglas de la entradilla:
 
 - **Nunca da pistas** ni insinúa la respuesta, ni dice si la pregunta es fácil o difícil de forma que
@@ -112,6 +116,11 @@ frases, el juego prueba con la siguiente más general, y si no hay ninguna, se c
 | `intermedio.ultimo` | Pulla al último | `{nombre}` |
 | `intermedio.lider` | Pulla al primero | `{nombre}` |
 | `intermedio.cotilleo` | Comodín del marcador | `{nombre}` (alguien al azar), `{ronda}` |
+| `elegir.inicio` | Al empezar, cuando todos eligen estrella, peor y especialidad en el móvil | (ninguno) |
+| `elegir.fin` | Cuando alguien ha elegido su categoría estrella | `{nombre}`, `{categoria}` (su estrella) |
+| `especialista` | Arranca la ronda «Especialista» (frase en lugar de leer preguntas) | (ninguno) o `{nombre}` (quien no tiene especialidad y descansa) |
+| `pregunta.estrella` | La categoría de la pregunta es la estrella de alguien | `{nombre}`, `{categoria}` |
+| `pregunta.peor` | La categoría de la pregunta es la peor de alguien | `{nombre}`, `{categoria}` |
 | `final.ganador` | Gana una persona | `{nombre}` |
 | `final.empate` | Ganan varias | `{nombres}` |
 

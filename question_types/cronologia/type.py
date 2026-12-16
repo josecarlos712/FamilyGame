@@ -8,6 +8,7 @@ class Cronologia(QuestionType):
     type_id = "cronologia"
     aliases = ("cronología",)
     display_name = "Cronología"
+    standalone = True  # the phone shows the whole question
     default_time = 32
     rules = ("Ordena los hechos del más antiguo al más reciente.", "Mueve las tarjetas con las flechas y confirma el orden.")
 

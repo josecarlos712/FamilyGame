@@ -172,6 +172,8 @@ class QuestionType(ABC):
     collective = False
     quiet_music = False
     answer_delay = 0.0
+    standalone: ClassVar[bool] = False
+    """True if the phone alone shows everything needed to answer (no TV): usable as a specialist question."""
 
     def tv_data(self, state):
         return {}
@@ -274,6 +276,11 @@ class QuestionType(ABC):
     def answer_for_display(self, answer: Any, state: dict[str, Any]) -> Any:
         """How a player's answer is shown on the TV at reveal time."""
         return answer
+
+    def answer_text(self, answer: Any, state: dict[str, Any]) -> str:
+        """A player's answer as plain text (specialist round, where the TV has no plugin loaded)."""
+        shown = self.answer_for_display(answer, state)
+        return shown if isinstance(shown, str) else ""
 
     def set_reference(self, answer: Any, state: dict[str, Any]) -> None:
         """Store the subject's normalized answer (only for ``about_chooser`` types).

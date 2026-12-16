@@ -75,6 +75,9 @@ class Player:
     connected: bool = True
     points: int = 0
     streak: int = 0  # consecutive hits (> 0) or misses (< 0), this match
+    star: str | None = None  # category that scores more (and costs on a miss), this match
+    worst: str | None = None  # category that scores less (and gives a bit on a miss)
+    specialist: str | None = None  # niche category only this player is asked about
     closed: list[str] = field(default_factory=list)
     progress: dict[str, int] = field(default_factory=dict)
     correct_count: int = 0
@@ -89,6 +92,7 @@ class Player:
         self.right = {}
         self.points = 0
         self.streak = 0
+        self.star = self.worst = self.specialist = None
         self.closed = []
         self.progress = {}
         self.correct_count = 0
@@ -105,6 +109,9 @@ class Player:
             "connected": self.connected,
             "points": self.points,
             "streak": self.streak,
+            "star": self.star,
+            "worst": self.worst,
+            "specialist": self.specialist,
             "closed": list(self.closed),
             "progress": dict(self.progress),
             "correct": self.correct_count,

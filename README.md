@@ -49,7 +49,12 @@ A mano: `.venv\Scripts\python src\main.py [--puerto 8765] [--sin-internet]`.
    **Marcador** (cambios de puesto, puntos ganados, rachas calientes y frías) y, al acabar una
    ronda, «Fin de la ronda N» con premios (Más puntos de la ronda, Más aciertos, Velocidad punta,
    Gafe oficial). La partida espera a «Continuar» (anfitrión o quien elige después).
-5. **Victoria** (la elige el anfitrión): llegar a X puntos, jugar X rondas, o cerrar X categorías
+5. **Categorías personales** (opción de ajustes): al empezar cada jugador elige en el móvil una
+   ⭐ **estrella** (acierto ×1,5; fallo resta el 50 % de los puntos base, sin bajar de 0), una
+   👎 **peor** (acierto ×0,5; si fallas aun así ganas +25 %) y una 🎓 **especialidad** (categorías de
+   nicho con `especialista = true`). En la porción «Especialista» cada uno responde en su móvil una
+   pregunta de lo suyo; quien no tiene especialidad descansa.
+6. **Victoria** (la elige el anfitrión): llegar a X puntos, jugar X rondas, o cerrar X categorías
    (con N aciertos en una categoría).
    Cerrar una categoría da +100 en cualquier modo.
 

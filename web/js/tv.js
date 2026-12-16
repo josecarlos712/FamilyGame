@@ -51,6 +51,8 @@ function keyFor(s) {
   if (s.phase === "lobby") return "lobby";
   if (s.phase === "finished") return "finished";
   if (s.phase === "tiebreak") return "tiebreak:" + s.tiebreakPlayers.join(",");
+  if (s.phase === "picking") return "picking";
+  if (["reading", "answering", "reveal"].includes(s.phase) && s.question.specialist) return "sp:" + s.question.key + ":" + s.question.number;
   if (["reading", "answering", "reveal"].includes(s.phase)) return "q:" + s.question.key + ":" + s.question.number + ":" + s.question.tiebreak + ":" + s.question.stage;
   return "choosing";
 }
@@ -65,7 +67,7 @@ function render(s) {
   if (key !== screenKey) {
     screen?.destroy?.();
     screenKey = key;
-    const make = { briefing: briefingScreen, interlude: interludeScreen, lobby: lobbyScreen, finished: finishedScreen, choosing: choosingScreen }[key.split(":")[0]]
+    const make = { briefing: briefingScreen, interlude: interludeScreen, lobby: lobbyScreen, finished: finishedScreen, choosing: choosingScreen, picking: pickingScreen, sp: specialistScreen }[key.split(":")[0]]
       || (key.startsWith("q:") ? questionScreen : tiebreakScreen);
     screen = make();
     fill(stage, screen.el);
@@ -157,7 +159,7 @@ function presenterCues(prev, s) {
   }
   if (s.phase === "reading" && qid !== readKey) {
     readKey = qid;
-    if (voiceOn && q.prompt) { voice.queue(q.prompt); promptPending = true; }
+    if (voiceOn && q.prompt && !q.specialist) { voice.queue(q.prompt); promptPending = true; }
   }
   if (s.phase === "answering" && q?.quietMusic) { voice.stop(); promptPending = false; }
 }
@@ -346,6 +348,93 @@ function choosingScreen() {
   };
 }
 
+// ----- personal categories: picking screen and specialist round ------------------------------------
+const tasteMark = (r) => r?.taste === "estrella" ? h("span.taste.t-estrella", { title: "Categoría estrella" }, "⭐")
+  : r?.taste === "peor" ? h("span.taste.t-peor", { title: "Peor categoría" }, "👎") : null;
+
+function pickingScreen() {
+  let total = 1;
+  const num = h("span.q-timer");
+  const bar = h("div.timebar.q-bar", h("i"));
+  const grid = h("div.pick-grid");
+  const el = h("main.picking", h("header.pick-head", h("div", h("p.kicker", "Antes de empezar"), h("h1", "Elegid vuestras categorías")), num), bar,
+    h("div.pick-rules",
+      h("p", h("b", "⭐ Estrella"), " aciertas: ×1,5 · fallas: −50 %"),
+      h("p", h("b", "👎 Peor"), " aciertas: ×0,5 · fallas: +25 %"),
+      h("p", h("b", "🎓 Especialidad"), " preguntas de nicho solo para ti")), grid);
+  const pick = (mark, id) => {
+    const c = id && catById(id);
+    return h("span.pick-slot", { class: c ? "is-set" : "", style: { "--cc": c?.color || "#888" } }, mark, " ", c ? [c.icon, " ", c.name] : "pensando…");
+  };
+  return {
+    el,
+    update(s) {
+      total = Math.max(total, secondsLeft(s.deadline));
+      timers.clear();
+      timer(bar, num, () => [s.deadline - total, s.deadline]);
+      const hasSpec = s.categories.some((c) => c.specialist && c.enabled && !c.special);
+      fill(grid, s.players.map((p) => {
+        const ready = !!p.star && !!p.worst && (!hasSpec || !!p.specialist);
+        return h("div.pick-card", { style: { "--c": p.color }, class: ready ? "is-ready" : "" },
+          h("div.pick-who", avatar(p, 72), h("span.pick-name", nameTag(p)), h("span.pick-tick", ready ? "✓" : "")),
+          pick("⭐", p.star), pick("👎", p.worst), hasSpec ? pick("🎓", p.specialist) : null);
+      }));
+    },
+    destroy() { timers.clear(); },
+  };
+}
+
+function specialistScreen() {
+  const num = h("span.q-timer");
+  const bar = h("div.timebar.q-bar", h("i"));
+  const meta = h("span.q-meta");
+  const parts = h("div.spec-parts");
+  const resting = h("p.spec-rest");
+  const el = h("div.spec", h("header.q-head", h("span.cat-chip.big", { style: { "--cc": "var(--accent)" } }, "🎓 Ronda de especialistas"), meta, num), bar,
+    h("p.spec-sub", "Cada uno responde en su móvil"), parts, resting);
+
+  const answerText = (a) => typeof a === "string" ? a : "";
+  const solutionText = (sol) => typeof sol === "string" ? sol : typeof sol?.text === "string" ? sol.text : "";
+  function playerLine(s, p, rp) {
+    const r = s.reveal?.results?.[p.id];
+    let status;
+    if (r) {
+      const total = (r.points || 0) + (r.bonus || 0);
+      status = r.exempt ? h("span.st.st-skip", "—")
+        : h(r.correct || total > 0 ? "span.st.st-good" : "span.st.st-bad", r.correct || total ? `${total >= 0 ? "+" : "−"}${fmt(Math.abs(total))}` : r.answered ? "✗" : "⏱");
+    } else status = p.answered ? h("span.st.st-done", "✓") : h("span.st.st-wait", h("i"), h("i"), h("i"));
+    const ans = s.reveal ? (rp?.answerTexts?.[p.id] ?? answerText(s.reveal.answers?.[p.id])) : "";
+    return h("div.spec-player", { style: { "--c": p.color }, class: r?.correct ? "is-good" : r ? "is-bad" : p.answered ? "is-done" : "" },
+      avatar(p, 56), h("span.spec-pname", nameTag(p), tasteMark(r), ans ? h("small", ans) : null), status);
+  }
+  return {
+    el,
+    update(s) {
+      const q = s.question;
+      meta.textContent = `Pregunta ${q.number}` + (s.round.rounds ? ` · Ronda ${s.round.round}/${s.round.rounds}` : "");
+      timers.clear();
+      if (s.phase === "reading") timer(bar, num, () => [q.openAt - q.read, q.openAt]);
+      else if (s.phase === "answering") timer(bar, num, () => [q.openAt, q.deadline]);
+      else { num.textContent = ""; bar.firstChild.style.transform = "scaleX(0)"; }
+      const rev = s.phase === "reveal" ? s.reveal?.parts || [] : [];
+      fill(parts, (q.parts || []).map((part, i) => {
+        const rp = rev.find((x) => x.category?.id === part.category.id) || rev[i];
+        const c = part.category;
+        return h("section.spec-part", { style: { "--cc": c.color } },
+          h("div.spec-part-head", h("span.cat-chip.big", { style: { "--cc": c.color } }, c.icon, " ", c.name), h("small", part.title)),
+          rp?.prompt ? h("p.spec-prompt", rp.prompt) : null,
+          part.players.map(playerById).filter(Boolean).map((p) => playerLine(s, p, rp)),
+          solutionText(rp?.solution) ? h("p.spec-solution", "✔ ", solutionText(rp.solution)) : null,
+          rp?.explanation ? h("p.spec-explain", "💡 ", rp.explanation) : null);
+      }));
+      const rest = (q.resting || []).map(playerById).filter(Boolean);
+      fill(resting, rest.length ? ["😴 Descansan: ", rest.map((p, i) => [i ? ", " : "", nameTag(p)])] : null);
+      resting.hidden = !rest.length;
+    },
+    destroy() { timers.clear(); },
+  };
+}
+
 // ----- question -------------------------------------------------------------------------
 function briefingScreen() {
   const q = state.question;
@@ -422,7 +511,7 @@ function interludeScreen() {
           const streak = p.streak || 0;
           return h("div.il-row", { dataset: { pid: p.id }, style: { "--c": p.color }, class: s.chooserId === p.id ? "is-chooser" : "" },
             h("span.il-pos", ch ? ch.to : i + 1), avatar(p, size),  // ties share the place
-            h("span.il-name", nameTag(p),
+            h("span.il-name", nameTag(p), tasteMark(s.reveal?.results?.[p.id]),
               streak >= 3 ? h("span.il-streak.is-hot", "🔥", streak) : null,
               streak <= -3 ? h("span.il-streak.is-cold", "❄", -streak) : null),
             ch && ch.gained ? h("span.il-gain", (ch.gained > 0 ? "+" : "−") + fmt(Math.abs(ch.gained))) : h("span"),
@@ -515,7 +604,7 @@ function questionScreen() {
       const marks = [];
       if (isSubject) marks.push(h("span.badge.b-subject", "🎯"));
       return h("div.side-row", { style: { "--c": p.color }, class: r?.correct ? "is-good" : r ? "is-bad" : p.answered ? "is-done" : "" },
-        avatar(p, 58), h("span.side-name", nameTag(p), marks), status);
+        avatar(p, 58), h("span.side-name", nameTag(p), marks, tasteMark(r)), status);
     });
   }
 

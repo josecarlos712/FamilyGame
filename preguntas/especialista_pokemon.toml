@@ -1,0 +1,77 @@
+# Categoría especialista: solo sale en la ronda «Especialista» para quien la haya elegido.
+[categoria]
+nombre = "Pokémon"
+icono = "⚡"
+color = "#ffd43b"
+descripcion = "Pokédex, tipos y gimnasios de las primeras generaciones"
+especialista = true
+
+[[pregunta]]
+enunciado = "¿Qué Pokémon es el número 151 de la Pokédex nacional?"
+opciones = ["Mewtwo", "Mew", "Celebi", "Jirachi"]
+correcta = "Mew"
+tiempo = 10
+dificultad = 2
+
+[[pregunta]]
+enunciado = "¿De qué tipos es Gengar?"
+opciones = ["Fantasma y Veneno", "Fantasma y Siniestro", "Veneno y Siniestro", "Psíquico y Fantasma"]
+correcta = "Fantasma y Veneno"
+tiempo = 12
+dificultad = 2
+
+[[pregunta]]
+enunciado = "¿Qué piedra evolutiva hace evolucionar a Pikachu?"
+opciones = ["Piedra Fuego", "Piedra Trueno", "Piedra Agua", "Piedra Lunar"]
+correcta = "Piedra Trueno"
+tiempo = 8
+dificultad = 2
+
+[[pregunta]]
+enunciado = "¿Cuál es el Pokémon inicial de tipo planta de la región de Johto?"
+opciones = ["Treecko", "Turtwig", "Chikorita", "Bulbasaur"]
+correcta = "Chikorita"
+tiempo = 8
+dificultad = 2
+
+[[pregunta]]
+enunciado = "¿En qué Pokémon evoluciona Eevee con una Piedra Agua?"
+opciones = ["Vaporeon", "Jolteon", "Flareon", "Espeon"]
+correcta = "Vaporeon"
+tiempo = 8
+dificultad = 2
+
+[[pregunta]]
+enunciado = "¿Qué tipo es inmune a los ataques de tipo Normal?"
+opciones = ["Siniestro", "Acero", "Fantasma", "Roca"]
+correcta = "Fantasma"
+tiempo = 10
+dificultad = 2
+
+[[pregunta]]
+enunciado = "¿Quién es el líder del gimnasio de Ciudad Plateada en Pokémon Rojo y Azul?"
+opciones = ["Misty", "Brock", "Erika", "Sabrina"]
+correcta = "Brock"
+tiempo = 10
+dificultad = 2
+
+[[pregunta]]
+enunciado = "¿Qué Pokémon legendario aparece en la portada de Pokémon Oro?"
+opciones = ["Lugia", "Entei", "Ho-Oh", "Celebi"]
+correcta = "Ho-Oh"
+tiempo = 10
+dificultad = 2
+
+[[pregunta]]
+enunciado = "¿Cuántos tipos de Pokémon existían en la cuarta generación (Diamante y Perla)?"
+opciones = ["15", "16", "17", "18"]
+correcta = "17"
+tiempo = 12
+dificultad = 2
+
+[[pregunta]]
+enunciado = "¿Qué Pokémon se revive a partir del Ámbar Viejo?"
+opciones = ["Kabutops", "Aerodactyl", "Omastar", "Lapras"]
+correcta = "Aerodactyl"
+tiempo = 12
+dificultad = 2

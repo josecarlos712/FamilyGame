@@ -20,6 +20,23 @@ color = "#f783ac"           # #rrggbb; si falta, se asigna uno
 descripcion = "Opcional"
 ```
 
+## Categorías especialistas
+
+Una categoría de nicho (Pokémon, Star Wars…) se marca en la cabecera con `especialista = true`:
+
+```toml
+[categoria]
+nombre = "Pokémon"
+especialista = true
+```
+
+- No entra en el reparto normal de categorías: solo sale en la ronda «Especialista».
+- Cada jugador elige una especialidad al empezar (si la opción «Categorías personales» está activa).
+  En esa ronda cada uno responde en su móvil una pregunta de la suya; quienes comparten especialidad
+  reciben la misma pregunta y quien no tiene, descansa. La presentadora no lee estas preguntas.
+- Solo valen tipos que se juegan con el móvil solo: `test`, `slider`, `rango`, `cronologia`,
+  `clasifica`, `parejas`, `senala` y `mapa`. Las demás van a «no disponibles».
+
 ## Campos comunes a todas las preguntas
 
 Cada pregunta empieza con `[[pregunta]]` (doble corchete).

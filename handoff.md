@@ -57,6 +57,29 @@ Falta que el usuario lo oiga en Chrome. Depurar desde la consola de la tele con 
 (`enabled`, `locked`, `queued`, `voiceName`, `speaking`). Puestos: `Game._ranks()` (los empates comparten puesto); premios de ronda solo con ganador
 claro; la presentadora solo habla del líder o del último si lo son sin empate.
 
+## Categorías personales (estrella, peor, especialista) — diciembre 2026
+
+- Ajuste `settings.picks` (por defecto activo; casilla «Categorías personales» en el lobby del anfitrión).
+  Si está activo y hay ≥2 categorías, `start()` pasa a la fase **`picking`** (`PICK_TIME` = 60 s): cada
+  móvil elige ⭐ estrella, 👎 peor y 🎓 especialidad (mensaje `{t:"picks", star, worst, specialist}` →
+  `Game.set_picks`). Cuando todos están listos el plazo baja a `PICK_DONE`; el anfitrión puede saltarlo con
+  «Continuar» (`next`). Alicia: señales `elegir.inicio` / `elegir.fin`.
+- Puntos (`_apply_taste`, constantes `STAR_*`/`WORST_*`): estrella acierto ×1,5, fallo o sin responder −50 %
+  de la base (nunca por debajo de 0); peor acierto ×0,5, fallo respondido +25 % de la base. No se aplica en
+  desempates, preguntas colectivas, «¿Lo conoces?» ni en la ronda especialista. `Result.taste` lo marca.
+- **Especialistas**: categorías con `especialista = true` en `[categoria]`. Fuera del pool normal
+  (`enabled_categories` las excluye). Solo admiten tipos con `standalone = True` (el móvil muestra toda la
+  pregunta: test, slider, rango, cronologia, clasifica, parejas, senala, mapa); el resto va a «no disponibles».
+  En la elección aparece la pseudo-categoría `_especialista` (🎓) si alguien conectado tiene especialidad.
+  `_ask_specialist` crea una `SpecialPart` por especialidad (misma pregunta para quien la comparte); quien no
+  tiene especialidad queda `exempt` (descansa). `_qs(cur, pid)` da la pregunta de cada jugador. La tele no
+  carga plugin: pantalla `specialistScreen` en `tv.js`; Alicia no lee el enunciado (señal `especialista`).
+  Las vistas: `_specialist_public` y la rama `parts` de `_reveal_public` (con `answerTexts`, que salen del
+  nuevo gancho `QuestionType.answer_text`).
+- Ejemplo: `preguntas/especialista_pokemon.toml` (10 preguntas test, sin contrastar con fuentes).
+- Tests: `tests/test_picks.py` (marcados `@pytest.mark.picks`). `tests/conftest.py` apaga `picks` en el resto
+  de tests para que sigan empezando directamente en el primer turno.
+
 ## Pendiente / ideas
 
 - Que el usuario escuche la voz del navegador en su tele y ajuste `rate`/`pitch` en `voice.js` si no le
@@ -70,6 +93,9 @@ claro; la presentadora solo habla del líder o del último si lo son sin empate.
 - En las pruebas con bots se han marcado algunas preguntas como usadas en `data/historial.json`.
 
 ## Trampas
+
+- Tests nuevos que necesiten la fase de elección: márcalos con `@pytest.mark.picks` (si no, `conftest` la apaga).
+- La lista de categorías de la tele en el lobby muestra también las especialistas mezcladas con las normales.
 
 - No meter lógica de un tipo de pregunta en el motor ni en las pantallas.
 - Chrome no deja hablar a `speechSynthesis` sin un clic previo en la tele (se desbloquea con el mismo

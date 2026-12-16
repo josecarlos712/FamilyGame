@@ -12,6 +12,7 @@ image = run_path(str(Path(__file__).resolve().parents[1] / "_media/resources.py"
 class PointQuestion(QuestionType):
     type_id = "senala"
     display_name = "Señala en la imagen"
+    standalone = True  # the phone shows the whole question
     tiebreak_priority = 1
     rules = ("Localiza el objetivo en la imagen.", "Toca la imagen y confirma tu punto.")
 

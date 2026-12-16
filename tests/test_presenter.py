@@ -239,6 +239,8 @@ def test_presenter_settings_toggle_during_match(registry: TypeRegistry) -> None:
 
 ALLOWED = [  # longest prefix first
     ("partida.inicio", {"nombre"}),
+    ("elegir", {"nombre", "categoria"}),
+    ("especialista", {"nombre"}),
     ("turno", {"nombre", "otro"}),
     ("desempate.pregunta", {"categoria", "tipo"}),
     ("desempate", {"nombres"}),

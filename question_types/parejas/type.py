@@ -5,6 +5,7 @@ from familygame.questions.registry import normalize_key
 class Parejas(QuestionType):
     type_id = "parejas"
     display_name = "Parejas"
+    standalone = True  # the phone shows the whole question
     default_time = 32
     rules = ("Relaciona los elementos de las dos columnas.", "Toca un elemento de cada lado para unirlos. Envía al terminar.")
 

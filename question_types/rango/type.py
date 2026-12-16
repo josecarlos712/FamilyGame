@@ -35,6 +35,7 @@ class RangeQuestion(QuestionType):
     aliases = ("doble slider", "doble_slider", "range")
     rules = ('Busca el intervalo que encaja con la pregunta.', 'Ajusta los dos extremos y confirma tu intervalo.')
     display_name = "Doble slider"
+    standalone = True  # the phone shows the whole question
     default_time = 25
     tiebreak_priority = 8
 
@@ -131,3 +132,6 @@ class RangeQuestion(QuestionType):
 
     def answer_for_display(self, answer: tuple[float, float], state: dict[str, Any]) -> list[float]:
         return list(answer)
+
+    def answer_text(self, answer: tuple[float, float], state: dict[str, Any]) -> str:
+        return f"{format_number(answer[0])} – {format_number(answer[1], self.unit)}"

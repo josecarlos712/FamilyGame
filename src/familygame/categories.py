@@ -35,6 +35,8 @@ class Category:
         unavailable: (question, reason) pairs valid but not playable now.
         errors: Human-readable problems (file or per-question).
         warnings: Non-blocking remarks (unknown fields, duplicates).
+        specialist: Niche category (``especialista = true``): kept out of the normal pool and
+            asked only to whoever picked it; its questions must be playable on the phone alone.
     """
 
     id: str
@@ -47,6 +49,7 @@ class Category:
     unavailable: list[tuple[QuestionType, str]] = field(default_factory=list)
     errors: list[str] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
+    specialist: bool = False  # only asked to players who pick it as their speciality
 
     @property
     def playable(self) -> bool:
@@ -69,6 +72,7 @@ class Category:
             "warnings": self.warnings[:8],
             "playable": self.playable,
             "file": self.source.name,
+            "specialist": self.specialist,
         }
 
 
@@ -150,6 +154,10 @@ def load_category_file(
     desc = meta.get("descripcion")
     if isinstance(desc, str):
         category.description = desc.strip()[:120]
+    special = meta.get("especialista", False)
+    if not isinstance(special, bool):
+        category.warnings.append("«especialista» debe ser true o false")
+    category.specialist = special is True
 
     raw_questions = data.get("pregunta", [])
     if not isinstance(raw_questions, list):
@@ -186,6 +194,8 @@ def load_category_file(
         seen.add(question.key)
         category.warnings.extend(f"{label}: {w}" for w in question.warnings)
         ok, reason = question.is_available(env)
+        if ok and category.specialist and not question.standalone:
+            ok, reason = False, "en una categoría especialista solo valen tipos que se juegan con el móvil"
         if ok:
             category.questions.append(question)
         else:

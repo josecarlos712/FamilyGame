@@ -18,13 +18,13 @@ body.phone { min-height: 100dvh; font-size: 17px; }
 
 /* ----- header ----- */
 .bar {
-  position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 12px;
+  position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
   margin: 0 -16px; padding: 10px 16px; background: rgba(20, 21, 28, 0.92); backdrop-filter: blur(10px);
   box-shadow: 0 1px 0 var(--line);
 }
 .bar-who { display: flex; flex-direction: column; flex: 1; min-width: 0; line-height: 1.2; }
 .bar-who .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 1.1rem; }
-.bar-who small { color: var(--muted); font-weight: 700; }
+.bar-who small { color: var(--muted); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .q-num { font-size: 1.8rem; font-weight: 900; color: var(--accent); font-variant-numeric: tabular-nums; min-width: 2ch; text-align: right; }
 
 /* ----- profile ----- */
@@ -197,3 +197,20 @@ body.phone { min-height: 100dvh; font-size: 17px; }
 .il-move.down { color: var(--bad); }
 .il-streak { font-weight: 900; }
 .il-award { padding: 6px 14px; border-radius: 99px; background: var(--surface-2); color: var(--accent); font-weight: 900; }
+
+/* ----- personal categories: picking, chips and taste badges ----- */
+.pick-group { display: grid; gap: 10px; }
+.pick-btn { min-height: 76px; flex-direction: row; gap: 10px; animation: none; }
+.pick-btn .cat-icon { font-size: 1.6rem; }
+.pick-btn.is-on { background: var(--cc); color: #101216; box-shadow: 0 0 0 3px #fff; }
+.pick-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+.screen.picking .sent { margin: 0; text-align: center; font-weight: 900; color: var(--good); font-size: 1.3rem; }
+.sub-title { margin-top: 10px; }
+.bar .pick-chips { flex-basis: 100%; display: flex; gap: 6px; margin-top: -2px; }
+.pick-chip { padding: 0 6px; border-radius: 99px; font-size: 0.8rem; line-height: 1.6; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 0 1 auto; background: color-mix(in srgb, var(--cc, #888) 25%, var(--surface)); }
+.taste { margin: 6px 0 0; text-align: center; }
+.taste:empty { display: none; }
+.taste-badge { display: inline-block; padding: 2px 12px; border-radius: 99px; background: var(--surface-2); font-size: 0.85rem; font-weight: 900; }
+.taste-badge.t-estrella { color: var(--star); }
+.taste-badge.t-peor { color: var(--muted); }
+.il-points .taste-badge { margin-left: 8px; }

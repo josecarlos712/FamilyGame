@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import secrets
 from dataclasses import dataclass, field
+from pathlib import Path
 from random import Random
 from typing import Any, Callable, Iterable
 
@@ -27,8 +28,8 @@ from familygame.questions.base import AnswerError, Evaluation, QuestionType
 
 LOBBY, CHOOSING, READING, ANSWERING = "lobby", "choosing", "reading", "answering"
 REVEAL, INTERLUDE, TIEBREAK, FINISHED = "reveal", "interlude", "tiebreak", "finished"
-BRIEFING = "briefing"
-PLAYING_PHASES = (BRIEFING, CHOOSING, READING, ANSWERING, REVEAL, INTERLUDE, TIEBREAK)
+BRIEFING, PICKING = "briefing", "picking"
+PLAYING_PHASES = (PICKING, BRIEFING, CHOOSING, READING, ANSWERING, REVEAL, INTERLUDE, TIEBREAK)
 
 MODES = ("points", "rounds", "categories")
 MECHANICS = ("ruleta", "moneda", "rival", "eleccion")  # how the category is picked, see docs/mecanicas-categoria.md
@@ -40,6 +41,12 @@ CHOICE_OFFER = 3       # categories offered by "eleccion"
 
 SPEED_BONUS = 0.5      # up to +50 % of base points for answering instantly
 CLOSE_BONUS = 100      # points for closing a category
+PICK_TIME = 60.0       # seconds to pick star / worst / specialist categories at the start
+PICK_DONE = 1.5        # once everyone is ready, pause this long before the first turn
+STAR_HIT, STAR_MISS = 1.5, 0.5     # star category: points x1.5 on a hit, lose 50 % of the base on a miss
+WORST_HIT, WORST_MISS = 0.5, 0.25  # worst category: points x0.5 on a hit, 25 % of the base for a wrong answer
+SPECIALIST_ID = "_especialista"    # pseudo-category: each player answers a question of their speciality
+SPECIALIST_INTRO = 4.0  # seconds announcing the specialist round before the phones open
 # questions about a player (QuestionType.about_chooser): the subject answers, the rest guess
 GUESS_POINTS = 100     # a friend who guesses the subject's answer
 SUBJECT_HIT = 100      # the subject, for each friend who guessed right
@@ -68,6 +75,7 @@ class Settings:
     mechanics: list[str] = field(default_factory=lambda: list(MECHANICS))
     disabled: set[str] = field(default_factory=set)
     family: bool = True
+    picks: bool = True  # players pick star, worst and specialist categories at the start
     disabled_types: set[str] = field(default_factory=set)
     music: bool = True  # False = the background music is paused
     track: str = ""  # background music: a file in musica/ ("" = the built-in tune)
@@ -90,6 +98,7 @@ class Settings:
             "mechanics": list(self.mechanics),
             "disabled": sorted(self.disabled),
             "family": self.family,
+            "picks": self.picks,
             "disabledTypes": sorted(self.disabled_types),
             "music": self.music,
             "track": self.track,
@@ -139,6 +148,7 @@ class Result:
     fastest: bool = False
     closed: str = ""
     detail: str = ""
+    taste: str = ""  # "estrella" / "peor": the player's star or worst category changed the points
     elapsed: float | None = None
 
     def public(self) -> dict[str, Any]:
@@ -151,6 +161,7 @@ class Result:
             "fastest": self.fastest,
             "closed": self.closed,
             "detail": self.detail,
+            "taste": self.taste,
             "elapsed": None if self.elapsed is None else round(self.elapsed, 2),
         }
 
@@ -178,6 +189,18 @@ class AskedQuestion:
     subject_id: str | None = None  # question about this player (about_chooser types)
     stage: str = ""  # about_chooser: "subject" (they pick) then "guess" (the others)
     void: str = ""  # why the question was cancelled ("" = it was not)
+    parts: dict[str, SpecialPart] = field(default_factory=dict)  # specialist round: by category id
+    part_of: dict[str, str] = field(default_factory=dict)  # specialist round: player -> category id
+
+
+@dataclass
+class SpecialPart:
+    """In a specialist round, the question of one speciality (shared by whoever picked it)."""
+
+    category: Category
+    question: QuestionType
+    state: dict[str, Any]
+    players: list[str]
 
 
 class Game:
@@ -312,9 +335,14 @@ class Game:
         if pid != self.host_id:
             raise GameError("Solo el anfitrión puede hacer esto")
 
+    def specialist_categories(self) -> list[Category]:
+        """Niche categories a player may pick as speciality (never in the normal pool)."""
+        return [c for c in self.library.categories.values()
+                if c.specialist and c.playable and c.id not in self.settings.disabled]
+
     def enabled_categories(self) -> list[Category]:
         """Playable categories the host has not switched off."""
-        return [c for c in self.library.playable() if c.id not in self.settings.disabled]
+        return [c for c in self.library.playable() if c.id not in self.settings.disabled and not c.specialist]
 
     # ------------------------------------------------------------------ players
 
@@ -518,7 +546,8 @@ class Game:
         if away is None:
             raise GameError("Esa persona ya no está en la lista de ausentes")
         old = away.player
-        for attr in ("points", "closed", "progress", "streak", "correct_count", "asked_count"):
+        for attr in ("points", "closed", "progress", "streak", "correct_count", "asked_count",
+                     "star", "worst", "specialist"):
             setattr(new, attr, getattr(old, attr))
         new.asked, new.right = dict(old.asked), dict(old.right)
         del self.away[away_pid]
@@ -565,6 +594,10 @@ class Game:
             if not isinstance(changes["family"], bool):
                 raise GameError("Ritmo no válido")
             s.family = changes["family"]
+        if "picks" in changes:
+            if not isinstance(changes["picks"], bool):
+                raise GameError("Valor no válido para picks")
+            s.picks = changes["picks"]
         for key in ("presenter", "presenterVoice"):
             if key in changes:
                 if not isinstance(changes[key], bool):
@@ -689,8 +722,146 @@ class Game:
         self._check_filters(pid)
         self._reset_match()
         self._say("¡Empieza la partida!", None, "start")
+        if self.settings.picks and len(enabled) >= 2:
+            self._begin_picking(now)
+            return
         self._begin_choosing(self._next_chooser(), now)
         self._host(self._line("partida.inicio", nombre=self._name_of(self.chooser_id)), prepend=True)
+
+    # ------------------------------------------------------------------ personal categories
+
+    def _begin_picking(self, now: float) -> None:
+        """Everyone picks a star, a worst and (if there are any) a specialist category."""
+        self.phase = PICKING
+        self.deadline = now + PICK_TIME
+        self._host(self._line("partida.inicio"), self._line("elegir.inicio"))
+        self._touch()
+
+    def _pick_ready(self, player: Player) -> bool:
+        need_special = bool(self.specialist_categories())
+        return bool(player.star and player.worst and (player.specialist or not need_special))
+
+    def set_picks(self, pid: str, changes: dict[str, Any], now: float) -> None:
+        """A player picks (or changes) their star, worst or specialist category.
+
+        Raises:
+            GameError: Not the picking phase, or an invalid category.
+        """
+        player = self._player(pid)
+        if self.phase != PICKING or self.paused:
+            raise GameError("Ahora no se eligen categorías")
+        normal = {c.id for c in self.enabled_categories()}
+        special = {c.id for c in self.specialist_categories()}
+        star = changes.get("star", player.star)
+        worst = changes.get("worst", player.worst)
+        specialist = changes.get("specialist", player.specialist)
+        for value, allowed, what in ((star, normal, "estrella"), (worst, normal, "peor"),
+                                     (specialist, special, "especialista")):
+            if value is not None and value not in allowed:
+                raise GameError(f"Categoría {what} no válida")
+        if star is not None and star == worst:
+            raise GameError("La estrella y la peor tienen que ser distintas")
+        player.star, player.worst, player.specialist = star, worst, specialist
+        if all(self._pick_ready(p) for p in self._connected()):
+            self.deadline = min(self.deadline or now, now + PICK_DONE)
+        self._touch()
+
+    def _end_picking(self, now: float) -> None:
+        self._begin_choosing(self._next_chooser(), now)
+        ready = [p for p in self._connected() if p.star]
+        if ready:
+            someone = self.presenter.rng.choice(ready)
+            star = self.library.categories.get(someone.star or "")
+            self._host(self._line("elegir.fin", nombre=someone.name, categoria=star.name if star else None),
+                       prepend=True)
+
+    def _apply_taste(self, player: Player, cur: AskedQuestion, res: Result, base: int) -> None:
+        """Star category: more on a hit, a loss on a miss. Worst: less on a hit, a bit for trying."""
+        cat = cur.category.id
+        if cat == player.star:
+            res.taste = "estrella"
+            if res.correct:
+                res.points = round(res.points * STAR_HIT)
+            else:  # a miss or no answer; the total never drops below zero
+                res.points = -min(round(base * STAR_MISS), max(0, player.points))
+        elif cat == player.worst:
+            res.taste = "peor"
+            if res.correct:
+                res.points = round(res.points * WORST_HIT)
+            elif res.answered:
+                res.points = round(base * WORST_MISS)
+
+    # ------------------------------------------------------------------ specialist round
+
+    SPECIAL_CATEGORY = Category(
+        id=SPECIALIST_ID, name="Especialista", icon="🎓", color="#e0b13a",
+        description="Cada uno responde en su móvil una pregunta de su especialidad", source=Path("."),
+        specialist=True,
+    )
+
+    def _specialist_available(self) -> bool:
+        """True if the specialist round can be offered: someone here has a speciality with questions."""
+        if not self.settings.picks:
+            return False
+        special = {c.id for c in self.specialist_categories()}
+        return any(p.specialist in special for p in self._connected())
+
+    def _ask_specialist(self, now: float) -> bool:
+        """Each player answers a question of their speciality; ``False`` if none can be built."""
+        special = {c.id: c for c in self.specialist_categories()}
+        groups: dict[str, list[str]] = {}
+        for p in self._connected():
+            if p.specialist in special:
+                groups.setdefault(p.specialist, []).append(p.id)
+
+        def allowed(q: QuestionType) -> bool:
+            return q.standalone and q.type_id not in self.settings.disabled_types
+
+        parts: dict[str, SpecialPart] = {}
+        for cid, pids in groups.items():
+            cat = special[cid]
+            question = pick_question(cat, self.used, self.history, self.rng, allowed)
+            if question is None:
+                self.used -= {q.key for q in cat.questions}
+                question = pick_question(cat, self.used, self.history, self.rng, allowed)
+            if question is not None:
+                parts[cid] = SpecialPart(cat, question, question.prepare(self.rng), pids)
+        if not parts:
+            return False
+        family = self.settings.family
+        for part in parts.values():
+            self.used.add(part.question.key)
+            self.history.mark(part.question.key, now)
+        self.question_no += 1
+        duration = max(
+            p.question.read_time + (max(20, round(p.question.time_limit * 1.5)) if family else p.question.time_limit)
+            for p in parts.values()
+        )
+        open_at = now + SPECIALIST_INTRO
+        first = next(iter(parts.values()))
+        participants = [p.id for p in self._connected()]
+        asked = AskedQuestion(
+            number=self.question_no, category=self.SPECIAL_CATEGORY, question=first.question, state=first.state,
+            chooser_id=self.chooser_id, open_at=open_at, deadline=open_at + duration, family=family,
+            read=SPECIALIST_INTRO, duration=duration,
+            before={pid: (rank, self.players[pid].points) for pid, rank in self._ranks().items()},
+            participants=participants,
+        )
+        asked.parts = parts
+        asked.part_of = {pid: cid for cid, part in parts.items() for pid in part.players}
+        asked.exempt = {pid for pid in participants if pid not in asked.part_of}
+        self.current = asked
+        resting = [self.players[pid].name for pid in sorted(asked.exempt)]
+        self._host(self._line("especialista", nombre=resting[0] if resting else None))
+        self.phase = READING
+        self.deadline = open_at
+        self._touch()
+        return True
+
+    def _qs(self, cur: AskedQuestion, pid: str) -> tuple[QuestionType, dict[str, Any]]:
+        """The question (and its state) this player answers: their speciality's in a specialist round."""
+        part = cur.parts.get(cur.part_of.get(pid, ""))
+        return (part.question, part.state) if part else (cur.question, cur.state)
 
     def back_to_lobby(self, pid: str) -> None:
         """Host ends the match (or leaves the podium) and returns to the lobby."""
@@ -752,7 +923,7 @@ class Game:
                 "mode": s.mode, "targetPoints": s.target_points, "rounds": s.rounds,
                 "categoriesToClose": s.categories_to_close, "hitsToClose": s.hits_to_close,
                 "mechanics": list(s.mechanics), "disabled": sorted(s.disabled),
-                "family": s.family, "disabledTypes": sorted(s.disabled_types),
+                "family": s.family, "picks": s.picks, "disabledTypes": sorted(s.disabled_types),
                 "lateJoin": s.late_join, "latePoints": s.late_points,
             },
             "used": sorted(self.used),
@@ -766,6 +937,7 @@ class Game:
                 {
                     "id": p.id, "token": p.token, "name": p.name, "color": p.color, "avatar": p.avatar,
                     "photoVersion": p.photo_version, "points": p.points, "streak": p.streak,
+                    "picks": [p.star, p.worst, p.specialist],
                     "closed": list(p.closed), "progress": dict(p.progress),
                     "correct": p.correct_count, "asked": p.asked_count,
                     "catAsked": dict(p.asked), "catRight": dict(p.right),
@@ -777,6 +949,7 @@ class Game:
                     "id": a.player.id, "token": a.player.token, "name": a.player.name, "color": a.player.color,
                     "avatar": a.player.avatar, "photoVersion": a.player.photo_version,
                     "points": a.player.points, "streak": a.player.streak,
+                    "picks": [a.player.star, a.player.worst, a.player.specialist],
                     "closed": list(a.player.closed), "progress": dict(a.player.progress),
                     "correct": a.player.correct_count,
                     "asked": a.player.asked_count, "catAsked": dict(a.player.asked),
@@ -851,6 +1024,7 @@ class Game:
         s.categories_to_close, s.hits_to_close = cfg["categoriesToClose"], cfg["hitsToClose"]
         s.mechanics = [m for m in MECHANICS if m in cfg.get("mechanics", MECHANICS)] or list(MECHANICS)
         s.family = cfg.get("family", True)
+        s.picks = cfg.get("picks", True)
         s.disabled_types = set(cfg.get("disabledTypes", [])) & self.types.keys()
         s.disabled = {c for c in cfg["disabled"] if c in self.library.categories}
         s.late_join, s.late_points = cfg.get("lateJoin", s.late_join), cfg.get("latePoints", s.late_points)
@@ -871,6 +1045,7 @@ class Game:
                 for attr, key in (("points", "points"), ("correct_count", "correct"), ("asked_count", "asked")):
                     setattr(ghost, attr, saved[key])
                 ghost.streak = saved.get("streak", 0)
+                ghost.star, ghost.worst, ghost.specialist = (list(saved.get("picks") or []) + [None] * 3)[:3]
                 ghost.closed, ghost.progress = list(saved["closed"]), dict(saved["progress"])
                 ghost.asked, ghost.right = dict(saved.get("catAsked", {})), dict(saved.get("catRight", {}))
                 self.away[ghost.id] = Away(ghost, saved["away"], saved.get("slot", 0))
@@ -888,6 +1063,7 @@ class Game:
                 player.photo_version = saved.get("photoVersion", 0)
                 self.players[player.id] = player
             player.points, player.streak = saved["points"], saved.get("streak", 0)
+            player.star, player.worst, player.specialist = (list(saved.get("picks") or []) + [None] * 3)[:3]
             player.closed, player.progress = list(saved["closed"]), dict(saved["progress"])
             player.correct_count, player.asked_count = saved["correct"], saved["asked"]
             player.asked, player.right = dict(saved.get("catAsked", {})), dict(saved.get("catRight", {}))
@@ -953,15 +1129,17 @@ class Game:
         return order[-1], order[0]
 
     def _begin_choosing(self, chooser: str | None, now: float) -> None:
-        available = self._offer_categories(chooser)
-        if not available:
+        normal = self._offer_categories(chooser)
+        if not normal:
             self._finish(self._ranking_ids()[:1], now)
             return
+        available = normal + ([SPECIALIST_ID] if self._specialist_available() else [])
         others = [p.id for p in self._connected() if p.id != chooser]
         enabled = [m for m in MECHANICS if m in self.settings.mechanics]
         usable = [
             m for m in enabled
-            if (m != "rival" or others) and (m not in ("ruleta", "moneda") or len(available) >= 2)
+            if (m != "rival" or others) and (m != "ruleta" or len(available) >= 2)
+            and (m != "moneda" or len(normal) >= 2)
             and (m == "eleccion" or chooser)
         ]
         mechanic = self.rng.choice(usable) if usable else "eleccion"
@@ -971,7 +1149,7 @@ class Game:
             offered = self.rng.sample(available, min(CHOICE_OFFER, len(available)))
         elif mechanic == "moneda":
             assert chooser
-            offered = list(self._best_worst(chooser, available))
+            offered = list(self._best_worst(chooser, normal))
             player = self.players[chooser]
             stats = {
                 face: (player.right.get(cat, 0) / player.asked[cat] if player.asked.get(cat) else None)
@@ -1054,7 +1232,7 @@ class Game:
         return player.name if player else "Alguien"
 
     def _cat_text(self, cid: str) -> str:
-        cat = self.library.categories[cid]
+        cat = self.SPECIAL_CATEGORY if cid == SPECIALIST_ID else self.library.categories[cid]
         return f"{cat.icon} {cat.name}"
 
     def _do_spin(self, now: float) -> None:
@@ -1100,6 +1278,14 @@ class Game:
             self.log[-1]["text"] += " (al azar: se acabó el tiempo)"
 
     def _ask(self, category_id: str, now: float) -> None:
+        if category_id == SPECIALIST_ID:
+            if self._ask_specialist(now):
+                if self.chooser_id:
+                    self.chosen_this_round.add(self.chooser_id)
+                    self.last_chooser = self.chooser_id
+                return
+            category_id = self.rng.choice(self._offer_categories(self.chooser_id) or
+                                          [c.id for c in self.enabled_categories()])
         category = self.library.categories[category_id]
         allowed = self._allowed(self.chooser_id)
         question = pick_question(category, self.used, self.history, self.rng, allowed)
@@ -1171,6 +1357,14 @@ class Game:
             cues = ["desempate.pregunta", "pregunta"]
         else:
             roll = self.presenter.rng.random()
+            fans = [p for p in self._connected() if p.star == category.id]
+            haters = [p for p in self._connected() if p.worst == category.id]
+            if (fans or haters) and roll < 0.6:
+                who = self.presenter.rng.choice(fans or haters)
+                line = self._line("pregunta.estrella" if fans else "pregunta.peor", nombre=who.name,
+                                  categoria=category.name)
+                if line:
+                    return line
             cues = [f"pregunta.tipo.{question.type_id}"] if roll < 0.5 else []
             cues += [f"pregunta.categoria.{category.id}"] if roll < 0.8 else []
             cues.append("pregunta")
@@ -1190,7 +1384,8 @@ class Game:
             raise GameError("No participas en esta pregunta")
         if pid in cur.answers or pid in cur.exempt:
             raise GameError("Ya has respondido")
-        if now < cur.open_at + cur.question.answer_delay:
+        question, state = self._qs(cur, pid)
+        if now < cur.open_at + question.answer_delay:
             raise GameError("Espera a que termine la presentación")
         choosing_self = cur.stage == "subject"
         if choosing_self and pid != cur.subject_id:
@@ -1199,8 +1394,8 @@ class Game:
         if now > cur.deadline + ANSWER_GRACE:
             raise GameError("¡Se acabó el tiempo!")
         try:
-            value = (cur.question.normalize_player(raw, cur.state, pid) if cur.question.collective
-                     else cur.question.normalize_answer(raw, cur.state))
+            value = (question.normalize_player(raw, state, pid) if question.collective
+                     else question.normalize_answer(raw, state))
         except AnswerError as exc:
             raise GameError(str(exc)) from exc
         if choosing_self:
@@ -1208,9 +1403,9 @@ class Game:
         elapsed = max(0.0, min(now - cur.open_at, cur.duration))
         cur.answers[pid] = Answer(
             value,
-            cur.question.answer_for_display(value, cur.state),
+            question.answer_for_display(value, state),
             elapsed,
-            Evaluation(False) if cur.question.collective else cur.question.evaluate(value, cur.state),
+            Evaluation(False) if question.collective else question.evaluate(value, state),
         )
         if choosing_self:
             self._begin_guessing(now)
@@ -1307,9 +1502,11 @@ class Game:
                 res.exempt = True
                 continue
             answer = cur.answers.get(pid)
+            own, _ = self._qs(cur, pid)
             if not cur.tiebreak:
                 player.asked_count += 1
-                player.asked[cur.category.id] = player.asked.get(cur.category.id, 0) + 1
+                if not cur.parts:
+                    player.asked[cur.category.id] = player.asked.get(cur.category.id, 0) + 1
             if answer is not None:
                 res.answered = True
                 res.correct = answer.evaluation.correct
@@ -1326,11 +1523,13 @@ class Game:
                     res.points = custom.get(pid, q.base_points)
                 else:
                     speed = max(0.0, 1 - answer.elapsed / cur.duration)
-                    res.points = q.base_points + round(q.base_points * SPEED_BONUS * speed)
+                    res.points = own.base_points + round(own.base_points * SPEED_BONUS * speed)
                 self._credit_hit(cur, player, res, fastest=answer.elapsed == fastest)
             else:
                 res.points = custom.get(pid, 0)
                 misses += int(res.answered)
+            if not (subject or q.collective or cur.parts):
+                self._apply_taste(player, cur, res, own.base_points)
             player.points += res.points + res.bonus
             self._track(player, res)
         if subject:
@@ -1372,6 +1571,8 @@ class Game:
         """A good answer: category progress and closing (``res.points`` already set)."""
         res.fastest = fastest
         player.correct_count += 1
+        if cur.parts:  # a speciality is not a category of the match: no progress to close
+            return
         cat = cur.category.id
         player.right[cat] = player.right.get(cat, 0) + 1
         player.progress[cat] = player.progress.get(cat, 0) + 1
@@ -1585,6 +1786,9 @@ class Game:
 
     def _step(self, now: float) -> bool:
         cur = self.current
+        if self.phase == PICKING and self.deadline is not None and now >= self.deadline:
+            self._end_picking(now)
+            return True
         if self.phase == CHOOSING and self.deadline is not None and now >= self.deadline:
             if self.choice and self.choice["result"] is None:
                 self._auto_choice(now)
@@ -1661,9 +1865,14 @@ class Game:
         self._player(pid)
         if not self._can_continue(pid):
             raise GameError("Solo el anfitrión o quien elige ahora puede continuar")
-        if self.paused or self.phase not in (BRIEFING, REVEAL, INTERLUDE, TIEBREAK):
+        if self.paused or self.phase not in (PICKING, BRIEFING, REVEAL, INTERLUDE, TIEBREAK):
             return
         cur = self.current
+        if self.phase == PICKING:
+            if pid != self.host_id:
+                raise GameError("Solo el anfitrión puede empezar sin esperar")
+            self._end_picking(now)
+            return
         if self.phase == BRIEFING and cur:
             self.phase = READING
             cur.open_at = self.deadline = now + cur.read
@@ -1772,6 +1981,10 @@ class Game:
             info = cat.summary()
             info["enabled"] = cat.playable and cat.id not in self.settings.disabled
             items.append(info)
+        if self.phase != LOBBY and self.settings.picks and self.specialist_categories():  # one more slice
+            info = self.SPECIAL_CATEGORY.summary()
+            info.update(enabled=True, special=True)
+            items.append(info)
         return items
 
     def _players_public(self) -> list[dict[str, Any]]:
@@ -1791,6 +2004,8 @@ class Game:
         cur = self.current
         if cur is None or self.phase not in (BRIEFING, READING, ANSWERING, REVEAL, INTERLUDE):
             return None
+        if cur.parts:
+            return self._specialist_public(cur, pid)
         q = cur.question
         info = q.to_public(cur.state)
         info.update(read=cur.read, time=cur.duration, flash=q.flash and not cur.family)
@@ -1818,10 +2033,58 @@ class Game:
         )
         return info
 
-    def _reveal_public(self) -> dict[str, Any] | None:
+    def _specialist_public(self, cur: AskedQuestion, pid: str | None) -> dict[str, Any]:
+        """Specialist round: the TV gets who answers what; each phone gets its own question."""
+        common = {
+            "specialist": True, "number": cur.number, "openAt": cur.open_at, "deadline": cur.deadline,
+            "time": cur.duration, "read": cur.read, "family": cur.family, "tiebreak": False,
+            "collective": False, "quietMusic": False, "chooser": cur.chooser_id, "subject": None, "stage": "",
+            "title": "Especialistas", "rules": ("Cada uno responde en su móvil la pregunta de su especialidad.",),
+            "category": {k: cur.category.summary()[k] for k in ("id", "name", "icon", "color")},
+            "parts": [
+                {"category": {k: part.category.summary()[k] for k in ("id", "name", "icon", "color")},
+                 "players": list(part.players), "title": part.question.display_name}
+                for part in cur.parts.values()
+            ],
+            "resting": sorted(cur.exempt - set(cur.part_of)),
+        }
+        part = cur.parts.get(cur.part_of.get(pid or "", ""))
+        if pid is None or part is None:
+            return {**common, "key": f"especialista-{cur.number}", "type": None, "prompt": "", "points": 0,
+                    "image": None, "data": {}, "difficulty": None, "flash": False}
+        q = part.question
+        info = q.to_public(part.state)
+        if self.phase in (READING, BRIEFING):
+            info["data"] = {}  # the plugin loads once answering opens, as for any question
+        else:
+            info["data"] = {**info["data"], **q.private_data(part.state, pid)}
+        info.update(common)
+        info.update(time=cur.duration, flash=False, title=q.display_name, rules=q.rules,
+                    myCategory={k: part.category.summary()[k] for k in ("id", "name", "icon", "color")})
+        return info
+
+    def _reveal_public(self, pid: str | None = None) -> dict[str, Any] | None:
         cur = self.current
         if cur is None or self.phase not in (REVEAL, INTERLUDE):
             return None
+        if cur.parts:
+            reveal: dict[str, Any] = {"specialist": True, "parts": [
+                {"category": {k: part.category.summary()[k] for k in ("id", "name", "icon", "color")},
+                 "players": list(part.players), "prompt": part.question.prompt,
+                 "type": part.question.type_id, "title": part.question.display_name,
+                 "answerTexts": {p: part.question.answer_text(cur.answers[p].value, part.state)
+                                 for p in part.players if p in cur.answers},
+                 **part.question.to_reveal(part.state)}
+                for part in cur.parts.values()
+            ]}
+            own = cur.parts.get(cur.part_of.get(pid or "", ""))
+            if own is not None:  # the phone's plugin reveals its own question
+                reveal.update(own.question.to_reveal(own.state))
+            reveal["answers"] = {p: a.display for p, a in cur.answers.items()}
+            reveal["results"] = {p: r.public() for p, r in cur.results.items()}
+            reveal["subject"] = None
+            reveal["void"] = cur.void
+            return reveal
         reveal = cur.question.to_reveal(cur.state)
         reveal["answers"] = {pid: a.display for pid, a in cur.answers.items()}
         reveal["results"] = {pid: r.public() for pid, r in cur.results.items()}
@@ -1853,7 +2116,7 @@ class Game:
             "chooserId": self.chooser_id if self.phase == CHOOSING else None,
             "choice": dict(self.choice) if self.phase == CHOOSING and self.choice else None,
             "question": self._question_public(pid),
-            "reveal": self._reveal_public(),
+            "reveal": self._reveal_public(pid),
             "winners": self.winners,
             "ranking": self._ranking_ids(),
             "tiebreakPlayers": self.tiebreak_players if in_tiebreak else [],
@@ -1914,7 +2177,7 @@ class Game:
                 "exempt": bool(cur and pid in cur.exempt),
                 "participant": bool(cur and pid in cur.participants),
                 "offered": self.offered if actor else [],
-                "categories": self._category_list() if pid == self.host_id or self.phase in (LOBBY, FINISHED, CHOOSING) else [],
+                "categories": self._category_list() if pid == self.host_id or self.phase in (LOBBY, FINISHED, CHOOSING, PICKING) else [],
                 "palette": [{"color": c, "name": n} for c, n in PALETTE],
                 "takenColors": sorted(self.taken_colors(pid)),
             }

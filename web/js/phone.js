@@ -116,7 +116,7 @@ function render(force = false) {
     setTimer(null);
     const make = key.startsWith("q:") ? questionScreen : key.startsWith("gate:") ? gateScreen : {
       loading: () => ({ el: h("div.center-msg", "Conectando…"), update() {} }),
-      profile: profileScreen, lobby: lobbyScreen, choosing: choosingScreen,
+      profile: profileScreen, lobby: lobbyScreen, picking: pickingScreen, choosing: choosingScreen,
       briefing: briefingScreen, interlude: interludeScreen, tiebreak: tiebreakScreen, finished: finishedScreen,
     }[key];
     screen = make();
@@ -205,7 +205,10 @@ function filters(s, full = true) {
         "Reglas en la tele, más tiempo y pausas para comentar cada resultado."),
       h("p.hint", full ? "El ritmo se aplica a la siguiente pregunta." : "Desmárcalo para jugar con los tiempos originales.")),
     full && h("div.card", h("p.card-title", "Categorías"),
-      s.categories.map(c => row(c.icon + " " + c.name, c.enabled, { toggleCategory: c.id },
+      s.categories.filter(c => !c.special && !c.specialist).map(c => row(c.icon + " " + c.name, c.enabled, { toggleCategory: c.id },
+        c.playable ? "" : "Sin preguntas disponibles", !c.playable)),
+      s.categories.some(c => !c.special && c.specialist) ? h("p.card-title.sub-title", "Especialistas") : null,
+      s.categories.filter(c => !c.special && c.specialist).map(c => row(c.icon + " " + c.name, c.enabled, { toggleCategory: c.id },
         c.playable ? "" : "Sin preguntas disponibles", !c.playable))),
     h("div.card", h("p.card-title", "Tipos de pregunta"),
       (s.questionTypes || []).map(t => row(t.name, !st.disabledTypes.includes(t.id),
@@ -422,6 +425,17 @@ const musicCard = (() => {
 })();
 
 // ----- header ------------------------------------------------------------------------------
+// My personal categories as tiny chips (⭐ star, 🎓 speciality, 👎 worst)
+function pickChips(p) {
+  const chips = [["⭐", p.star], ["🎓", p.specialist], ["👎", p.worst]]
+    .map(([mark, id]) => [mark, id && catById(id)]).filter(([, c]) => c)
+    .map(([mark, c]) => h("span.pick-chip", { title: c.name, style: { "--cc": c.color } }, mark, c.icon, " ", c.name));
+  return chips.length ? h("span.pick-chips", chips) : null;
+}
+
+const TASTE = { estrella: "⭐ Categoría estrella", peor: "👎 Peor categoría" };
+const tasteBadge = (r) => r?.taste && TASTE[r.taste] ? h("span.taste-badge", { class: "t-" + r.taste }, TASTE[r.taste]) : null;
+
 function header(s, extra) {
   const me = s.me;
   const rank = s.ranking.indexOf(me.id) + 1;
@@ -432,7 +446,8 @@ function header(s, extra) {
     pauseButton(s),
     h("button.btn.ghost.mini", { type: "button", "aria-label": "Jugadores", onclick: () => { showPlayers = true; musicCard.reset(); updateOverlay(state); } }, "👥"),
     presenterButton(s),
-    soundButton(s));
+    soundButton(s),
+    ["lobby", "finished"].includes(s.phase) ? null : pickChips(playerById(me.id) || me)); // own line under the bar
 }
 
 // The host cycles the presenter from any screen: voice -> text only -> off -> voice.
@@ -614,7 +629,8 @@ function lobbyScreen() {
           me.host && p.id !== me.id ? h("button.kick", { type: "button", "aria-label": `Sacar a ${p.name}`, onclick: () => {
             if (confirm(`¿Sacar a ${p.name} de la partida?`)) net.send({ t: "kick", player: p.id });
           } }, "✕") : null))));
-      const enabled = s.categories.filter((c) => c.enabled);
+      const lobbyCats = s.categories.filter((c) => !c.special);
+      const enabled = lobbyCats.filter((c) => c.enabled);
       let settings;
       if (me.host) {
         const modeBtn = (mode, label) => h("button.seg-btn", { type: "button", class: st.mode === mode ? "is-on" : "", onclick: () => send({ mode }) }, label);
@@ -632,6 +648,8 @@ function lobbyScreen() {
           h("p.hint", st.mode === "categories"
             ? "Una categoría se cierra con esos aciertos."
             : "Cerrar una categoría con esos aciertos da +100 puntos."),
+          h("label.crow", h("input", { type: "checkbox", checked: !!st.picks, onchange: (e) => { e.target.checked = !!st.picks; send({ picks: !st.picks }); } }),
+            h("span.cicon", "⭐"), h("span.cname", "Categorías personales (estrella, peor y especialista)")),
           h("p.card-title", "Cómo se elige la categoría"),
           h("div.mech-row", Object.entries(MECHANICS).map(([id, m]) => h("button.mech-chip", {
             type: "button", class: (st.mechanics || []).includes(id) ? "is-on" : "", onclick: () => send({ toggleMechanic: id }),
@@ -659,7 +677,8 @@ function lobbyScreen() {
         stepper("Volumen", st.volume, 0, 100, 10, (v) => sendSound({ volume: v }), (v) => `${v}%`)) : null;
       const cats = h("div.card",
         h("p.card-title", `Categorías (${enabled.length} activas)`),
-        h("div.clist", s.categories.map((c) => {
+        h("div.clist", [...lobbyCats.filter((c) => !c.specialist), ...(lobbyCats.some((c) => c.specialist) ? [null] : []), ...lobbyCats.filter((c) => c.specialist)].map((c) => {
+          if (!c) return h("p.card-title.sub-title", "Especialistas");
           const reason = c.errorCount && !c.playable ? `archivo con errores` : !c.playable ? (c.unavailableReasons[0] || "sin preguntas") : "";
           const row = h("label.crow", { class: !c.playable ? "is-bad" : "" },
             h("input", { type: "checkbox", checked: c.enabled, disabled: !me.host || !c.playable,
@@ -676,6 +695,38 @@ function lobbyScreen() {
         header(s, h("button.btn.ghost.mini", { type: "button", onclick: () => { editing = true; render(true); } }, "Editar")),
         savedCard, actions, players, settings || null, me.host && filters(s, false), soundCard, cats,
         h("button.btn.danger.block", { type: "button", onclick: () => { if (confirm("¿Salir de la partida?")) net.send({ t: "leave" }); } }, "Salir de la partida"));
+    },
+  };
+}
+
+// ----- picking: star, worst and speciality categories ---------------------------------------------
+function pickingScreen() {
+  const el = h("div.screen.picking");
+  let total = 1;
+  return {
+    el,
+    update(s) {
+      total = Math.max(total, secondsLeft(s.deadline));
+      setTimer(() => [s.deadline - total, s.deadline]);
+      const me = playerById(s.me.id) || s.me;
+      const regular = s.categories.filter((c) => c.enabled && !c.specialist && !c.special);
+      const special = s.categories.filter((c) => c.enabled && c.specialist && !c.special);
+      const group = (key, other, icon, title, rule, cats) => h("div.card.pick-group", h("p.card-title", `${icon} ${title}`), h("p.hint", rule),
+        h("div.cat-grid", cats.map((c) => h("button.cat-btn.pick-btn", {
+          type: "button", class: me[key] === c.id ? "is-on" : "", "aria-pressed": me[key] === c.id ? "true" : "false",
+          disabled: !!other && me[other] === c.id, style: { "--cc": c.color },
+          onclick: () => net.send({ t: "picks", [key]: me[key] === c.id ? null : c.id }),
+        }, h("span.cat-icon", c.icon), h("span", c.name)))));
+      const ready = !!me.star && !!me.worst && (!special.length || !!me.specialist);
+      fill(el, header(s),
+        h("h1.title", "Tus categorías"),
+        h("div.timebar", { dataset: { timebar: "" } }, h("i")),
+        h("p.hint.center", "Quedan ", h("b", { dataset: { timenum: "" } }), " s"),
+        ready ? h("p.sent", "Listo ✓") : null,
+        group("star", "worst", "⭐", "Tu categoría estrella", "Si aciertas, ganas ×1,5. Si fallas, pierdes la mitad de lo que vale la pregunta.", regular),
+        group("worst", "star", "👎", "Tu peor categoría", "Si aciertas, ganas la mitad. Si fallas, te llevas un cuarto de lo que vale (si has respondido).", regular),
+        special.length ? group("specialist", null, "🎓", "Tu especialidad", "Preguntas de nicho solo para ti.", special) : null,
+        s.me.host ? h("button.btn.primary.block", { type: "button", onclick: () => net.send({ t: "next" }) }, "Empezar ya") : null);
     },
   };
 }
@@ -762,8 +813,9 @@ function questionScreen() {
   const canvas = h("div.q-canvas");
   const status = h("div.q-status");
   const result = h("div.q-result");
-  const prompt = h("h1.q-prompt", q.family ? "Mira la tele" : q.prompt);
+  const prompt = h("h1.q-prompt", q.family && !q.specialist ? "Mira la tele" : q.prompt);
   const flash = q.flash ? h("p.q-flash", "⚡ ¡Pregunta relámpago!") : null;
+  const qcat = h("p.q-cat"); // category, or «Tu especialidad» in a specialist round
   const hint = h("p.q-about"); // questions about a player: whose answer counts
   const timebar = h("div.timebar", { dataset: { timebar: "" } }, h("i"));
   const qnum = h("span.q-num", { dataset: { timenum: "" } });
@@ -771,8 +823,8 @@ function questionScreen() {
   const endSlot = h("div.end-slot"); // host: save and leave the match from any moment
   const el = h("div.screen.question", { style: { "--cc": q.category.color } },
     head,
-    h("p.q-cat", q.category.icon, " ", q.category.name, q.tiebreak ? " · Desempate" : ""),
-    flash, prompt, hint, !q.family && q.image ? h("img.q-image", { src: q.image, alt: "" }) : null, timebar, result, canvas, status, endSlot);
+    qcat,
+    flash, prompt, hint, (!q.family || q.specialist) && q.image ? h("img.q-image", { src: q.image, alt: "" }) : null, timebar, result, canvas, status, endSlot);
   let disposed = false;
   let mod = null;
   let loading = false;
@@ -780,7 +832,7 @@ function questionScreen() {
   let revealed = false;
 
   async function ensureModule() {
-    if (mod || loading) return;
+    if (mod || loading || !q.type) return;
     loading = true;
     try {
       const m = await loadType(q.type, "phone", info.types);
@@ -826,7 +878,26 @@ function questionScreen() {
   function update(s) {
     if (disposed || !s.question) return;
     Object.assign(q, s.question);
-    if (q.family) {
+    const my = q.myCategory;
+    if (q.specialist) el.style.setProperty("--cc", (my || q.category).color);
+    fill(qcat, q.specialist
+      ? (q.type && my ? `🎓 Tu especialidad: ${my.icon} ${my.name}` : "🎓 Ronda de especialistas")
+      : [q.category.icon, " ", q.category.name, q.tiebreak ? " · Desempate" : ""]);
+    if (q.specialist && !q.type) { // resting this round: no speciality, no question for this phone
+      const newHead = header(s, qnum);
+      head.replaceWith(newHead);
+      head = newHead;
+      fill(endSlot, hostEnd(s));
+      prompt.hidden = canvas.hidden = hint.hidden = true;
+      timebar.hidden = s.phase === "reveal";
+      qnum.textContent = "";
+      setTimer(s.phase === "reveal" ? null : () => [s.question.openAt - s.question.read, s.question.deadline]);
+      fill(status, h("div.center-msg", h("p.big", "Esta ronda descansas"),
+        h("p", q.resting?.includes(s.me.id) ? "No tienes especialidad: mira la tele." : "Mira la tele.")));
+      fill(result, s.phase === "reveal" ? [hostBar(s, "Ver marcador"), s.me.host && filterButton()] : null);
+      return;
+    }
+    if (q.family && !q.specialist) {
       prompt.hidden = s.phase !== "reading";
       if (s.phase === "reveal") {
         timebar.hidden = true;
@@ -875,7 +946,7 @@ function questionScreen() {
       if (s.myAnswer && s.phase === "answering") {
         sent = h("p.sent", isSubject ? "🔒 Elegido. Ahora adivinan los demás" : "✓ Respuesta enviada");
       }
-      if (q.family && sent) {
+      if (q.family && !q.specialist && sent) {
         canvas.hidden = true;
         sent.append(h("p.hint", "Sigue la partida en la tele."));
       }
@@ -888,7 +959,7 @@ function questionScreen() {
     } else fill(hint);
     if (s.phase === "reveal" && s.reveal) {
       if (mod && !revealed) { revealed = true; mod.reveal(s.reveal, s.reveal.results?.[s.me.id]); }
-      fill(result, resultBanner(s), s.reveal.explanation ? h("p.explain", "💡 ", s.reveal.explanation) : null, hostBar(s));
+      fill(result, resultBanner(s), h("p.taste", tasteBadge(s.reveal.results?.[s.me.id])), s.reveal.explanation ? h("p.explain", "💡 ", s.reveal.explanation) : null, hostBar(s));
     }
   }
   return { el, update, destroy() { disposed = true; mod?.destroy?.(); } };
@@ -909,7 +980,7 @@ function interludeScreen() {
       const awards = (il.awards || []).filter((a) => a.player === s.me.id);
       fill(el, header(s), h("div.center-msg.il",
         h("p.il-rank", rank ? `#${rank} de ${s.ranking.length}` : "—"),
-        h("p.il-points", `${fmt(s.me.points)} puntos`, ch && ch.gained ? h("small.il-gain", ` ${ch.gained > 0 ? "+" : "−"}${Math.abs(ch.gained)}`) : null),
+        h("p.il-points", `${fmt(s.me.points)} puntos`, tasteBadge(s.reveal?.results?.[s.me.id]), ch && ch.gained ? h("small.il-gain", ` ${ch.gained > 0 ? "+" : "−"}${Math.abs(ch.gained)}`) : null),
         moved ? h("p.il-move" + (moved > 0 ? ".up" : ".down"), `${moved > 0 ? "▲ Subes" : "▼ Bajas"} ${Math.abs(moved)} ${Math.abs(moved) === 1 ? "puesto" : "puestos"}`) : null,
         streak >= 3 ? h("p.il-streak", `🔥 ${streak} seguidas`) : streak <= -3 ? h("p.il-streak", `🔥 ${-streak} fallos seguidos`) : null,
         awards.map((a) => h("p.il-award", `🏅 ${AWARD_LABELS[a.kind] || a.kind}`)),

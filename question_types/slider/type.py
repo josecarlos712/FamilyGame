@@ -32,6 +32,7 @@ class SliderQuestion(QuestionType):
     aliases = ("deslizador", "numero")
     rules = ('Averigua la cifra que pide la pregunta.', 'Mueve el selector hasta tu respuesta y confirma.')
     display_name = "Slider"
+    standalone = True  # the phone shows the whole question
     default_time = 20
     tiebreak_priority = 10
 
@@ -82,6 +83,9 @@ class SliderQuestion(QuestionType):
         correct = diff <= self.tolerance + 1e-9
         detail = "¡Clavado!" if diff < 1e-9 else f"Te has desviado {format_number(diff, self.unit)}"
         return Evaluation(correct, max(0.0, 1 - diff / span), detail)
+
+    def answer_text(self, answer: float, state: dict[str, Any]) -> str:
+        return format_number(answer, self.unit)
 
     def solution_data(self, state: dict[str, Any]) -> dict[str, Any]:
         return {

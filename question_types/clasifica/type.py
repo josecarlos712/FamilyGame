@@ -5,6 +5,7 @@ from familygame.questions.registry import normalize_key
 class Clasifica(QuestionType):
     type_id = "clasifica"
     display_name = "Clasifica"
+    standalone = True  # the phone shows the whole question
     default_time = 38
     rules = ("Coloca cada tarjeta en uno de los dos grupos.", "Desliza la tarjeta o toca un grupo. Envía al terminar.")
 

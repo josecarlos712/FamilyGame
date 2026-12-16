@@ -296,3 +296,35 @@ body[data-bubble="big"] .interlude, body[data-bubble="big"] .choosing { padding-
 /* the rules move up so her bubble sits between them and the footer */
 body[data-bubble="brief"] .brief-steps { margin-bottom: 250px; }
 body[data-bubble="compact"] .q-side { padding-bottom: 230px; }
+
+/* ----- personal categories: picking, specialist round, taste marks ----- */
+.taste { margin-left: 0.3em; font-size: 0.8em; }
+.picking { display: flex; flex-direction: column; gap: 22px; height: 100%; padding: 44px 60px 50px; }
+.pick-head { display: flex; align-items: flex-end; justify-content: space-between; }
+.pick-head h1 { margin: 0; font-size: 72px; }
+.pick-rules { display: flex; gap: 40px; color: var(--muted); font-size: 26px; }
+.pick-rules p { margin: 0; }
+.pick-rules b { color: var(--text, #fff); }
+.pick-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; flex: 1; align-content: start; }
+.pick-card { display: grid; gap: 10px; padding: 20px 24px; border-radius: 26px; background: var(--surface); box-shadow: inset 0 0 0 3px transparent; transition: box-shadow 0.3s; }
+.pick-card.is-ready { box-shadow: inset 0 0 0 3px var(--good); }
+.pick-who { display: flex; align-items: center; gap: 16px; font-size: 38px; font-weight: 900; }
+.pick-name { flex: 1; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.pick-tick { color: var(--good); font-size: 46px; }
+.pick-slot { padding: 6px 16px; border-radius: 14px; background: var(--bg-2); color: var(--muted); font-size: 28px; font-weight: 800; }
+.pick-slot.is-set { background: color-mix(in srgb, var(--cc) 22%, var(--surface)); color: inherit; }
+.spec { display: flex; flex-direction: column; gap: 22px; height: 100%; padding: 44px 60px 50px; }
+.spec-sub { margin: 0; color: var(--muted); font-size: 34px; font-weight: 800; }
+.spec-parts { display: grid; grid-template-columns: repeat(auto-fit, minmax(520px, 1fr)); gap: 22px; flex: 1; align-content: start; min-height: 0; }
+.spec-part { display: grid; gap: 12px; align-content: start; padding: 22px 26px; border-radius: 26px; background: color-mix(in srgb, var(--cc) 12%, var(--bg-2)); }
+.spec-part-head { display: flex; align-items: center; gap: 18px; }
+.spec-part-head small { color: var(--muted); font-size: 24px; text-transform: uppercase; letter-spacing: 0.08em; }
+.spec-prompt { margin: 0; font-size: 34px; font-weight: 800; line-height: 1.15; }
+.spec-player { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; padding: 8px 14px 8px 8px; border-radius: 18px; background: var(--surface); }
+.spec-player.is-done { background: color-mix(in srgb, var(--c) 14%, var(--surface)); }
+.spec-player.is-good { background: color-mix(in srgb, var(--good) 20%, var(--surface)); }
+.spec-pname { font-size: 28px; display: grid; }
+.spec-pname small { color: var(--muted); font-size: 22px; }
+.spec-solution { margin: 0; color: var(--good); font-size: 28px; font-weight: 800; }
+.spec-explain { margin: 0; color: var(--accent); font-size: 26px; }
+.spec-rest { margin: 0; color: var(--muted); font-size: 28px; }

@@ -482,3 +482,45 @@ a4 = "{nombres} acaban a la par. Que cada cual presuma por su cuenta."
 a5 = "No hay solución. Reparto de gloria entre {nombres}, y a otra cosa."
 a6 = "Madre mía, qué final. {nombres} se llevan el premio a medias."
 a7 = "Fin de la partida. Ganan varios, que es lo más familiar que hay."
+
+[elegir.inicio]
+a1 = "Antes de empezar, cada uno elige en el móvil su estrella, su categoría peor y su especialidad. Y sed sinceros, que aquí nos conocemos."
+a2 = "Ay, familia, a elegir. Una categoría estrella, una que se os da fatal y una especialidad. Que nadie mire la pantalla del vecino."
+a3 = "Móviles en mano. Estrella, peor categoría y especialidad. Y a ver quién se tira el moco."
+a4 = "Pues mira, toca confesarse. Decidme en qué sois buenos y en qué sois un desastre, que yo ya me lo imagino."
+a5 = "Elegid con cabeza, criaturas. La estrella da puntos, la peor perdona, y la especialidad os hace lucir."
+a6 = "Silencio y a pensar. Cada cual con su estrella, su patata caliente y su especialidad. Qué emoción."
+
+[elegir.fin]
+a1 = "{nombre} ha elegido {categoria} como estrella. Qué seguridad, cariño. Ya veremos si dura."
+a2 = "Ay, {nombre}, {categoria} como categoría estrella. Eso es confianza o es mucho teatro."
+a3 = "{nombre} presume de {categoria}. Que conste que lo he apuntado."
+a4 = "Madre mía, {nombre} va con {categoria} de estrella. Yo, de ti, rezaba un poquito."
+a5 = "{categoria} es la estrella de {nombre}. Se la juega, y eso me encanta."
+a6 = "Pues mira, {nombre} dice que lo suyo es {categoria}. Que se prepare, que la mesa va a estar muy atenta."
+
+[especialista]
+a1 = "Ronda de especialistas. Cada uno contesta en su móvil una pregunta de lo suyo. Yo no las leo, que de eso no entiendo."
+a2 = "Llega la hora de los especialistas. Mirad vuestro móvil, que las preguntas son de nicho y yo de eso, ni idea."
+a3 = "Cada cual a lo suyo. Yo no leo estas preguntas, que de eso yo no entiendo, y no pienso disimular."
+a4 = "Especialistas, a vuestros móviles. Esto es entre vosotros y vuestra manía favorita."
+a5 = "{nombre}, tú no tienes especialidad, así que descansa. Tómate un turrón, que te lo has ganado."
+a6 = "Ay, {nombre}, sin especialidad no hay pregunta. Descansa, corazón, y mira cómo sufren los demás."
+a7 = "{nombre} se queda sin pregunta esta ronda. Qué vida más tranquila, a mí me da envidia."
+a8 = "Para {nombre} no hay nada en esta ronda. Siéntate, cariño, y cotillea con la tía."
+
+[pregunta.estrella]
+a1 = "Esta es la categoría estrella de {nombre}. {categoria}, ni más ni menos. Aquí no valen excusas."
+a2 = "Ay, {categoria}, la estrella de {nombre}. Si falla, lo comentamos en Nochebuena."
+a3 = "{nombre} se la juega con {categoria}. La presión se corta con cuchillo."
+a4 = "Esto es de {categoria}, lo que {nombre} dice que domina. Ya veremos."
+a5 = "Categoría estrella de {nombre}: {categoria}. Todos mirando, cariño, sin presión."
+a6 = "Madre mía, {categoria}, y {nombre} se ha dado por estrella. Que no le tiemble el pulso."
+
+[pregunta.peor]
+a1 = "Esta es la peor categoría de {nombre}. {categoria}. Qué pena, de verdad. Bueno, un poquito."
+a2 = "Ay, {nombre}, {categoria} es lo tuyo menos tuyo. Un abrazo desde aquí."
+a3 = "{categoria}, la patata caliente de {nombre}. Qué pena, qué pena. Ánimo."
+a4 = "Categoría que {nombre} lleva fatal: {categoria}. Aquí falla cualquiera, no pasa nada."
+a5 = "Pues mira, {categoria}. {nombre} ya avisó de que no era lo suyo. Al menos avisó, que eso se agradece."
+a6 = "{nombre}, cariño, esta es la tuya peor. Respira hondo, que perder menos puntos también es ganar."

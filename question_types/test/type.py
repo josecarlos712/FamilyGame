@@ -28,6 +28,7 @@ class TestQuestion(QuestionType):
     aliases = ("opciones", "multiple", "tipo test")
     rules = ('Lee la pregunta y las opciones en la tele.', 'Toca una respuesta. Se envía al instante.')
     display_name = "Tipo test"
+    standalone = True  # the phone shows the whole question
     default_time = 20
 
     def parse(self, fields: FieldReader) -> None:
@@ -90,3 +91,6 @@ class TestQuestion(QuestionType):
 
     def answer_for_display(self, answer: int, state: dict[str, Any]) -> int:
         return state["order"].index(answer)
+
+    def answer_text(self, answer: int, state: dict[str, Any]) -> str:
+        return self.options[answer]
