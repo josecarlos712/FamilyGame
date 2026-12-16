@@ -632,7 +632,7 @@ function lobbyScreen() {
             if (confirm(`¿Sacar a ${p.name} de la partida?`)) net.send({ t: "kick", player: p.id });
           } }, "✕") : null))));
       const lobbyCats = s.categories.filter((c) => !c.special);
-      const enabled = lobbyCats.filter((c) => c.enabled);
+      const enabled = lobbyCats.filter((c) => c.enabled && !c.specialist);
       let settings;
       if (me.host) {
         const modeBtn = (mode, label) => h("button.seg-btn", { type: "button", class: st.mode === mode ? "is-on" : "", onclick: () => send({ mode }) }, label);
@@ -713,7 +713,7 @@ function pickingScreen() {
       setTimer(() => [s.deadline - total, s.deadline]);
       const me = playerById(s.me.id) || s.me;
       const regular = s.categories.filter((c) => c.enabled && !c.specialist && !c.special);
-      const special = s.categories.filter((c) => c.enabled && c.specialist && !c.special);
+      const special = s.categories.filter((c) => c.enabled && c.specialist && c.available && !c.special);
       const group = (key, other, icon, title, rule, cats) => h("div.card.pick-group", h("p.card-title", `${icon} ${title}`), h("p.hint", rule),
         h("div.cat-grid", cats.map((c) => h("button.cat-btn.pick-btn", {
           type: "button", class: me[key] === c.id ? "is-on" : "", "aria-pressed": me[key] === c.id ? "true" : "false",

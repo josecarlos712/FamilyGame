@@ -111,11 +111,7 @@ claro; la presentadora solo habla del líder o del último si lo son sin empate.
   Ver `docs/adaptaciones.md` y `tests/test_adaptations.py`. Solo `load_library` genera variantes.
   El editor sigue trabajando con originales. El motor reserva las claves de origen y reutiliza
   las lecturas por enunciado. Prueba visual en Edge con seis jugadores simulados y sonido silenciado.
-- En desempate, si gana el segundo por orden de entrada,
-  `winners` da el ganador correcto pero `ranking` conserva el orden anterior y `finishedScreen` lo usa
-  para el podio. Pendiente para la revisión de la final. La selección de especialistas ya descarta
-  categorías sin tipos habilitados.
-
+- F0 corregida. El podio respeta el desempate y la selección de especialidades filtra los tipos apagados.
 - Que el usuario escuche la voz del navegador en su tele y ajuste `rate`/`pitch` en `voice.js` si no le
   gusta; revisar el tono de las frases (`presentadora/frases.toml`, escritas por un agente y
   repasadas).
@@ -129,7 +125,6 @@ claro; la presentadora solo habla del líder o del último si lo son sin empate.
 ## Trampas
 
 - Tests nuevos que necesiten la fase de elección: márcalos con `@pytest.mark.picks` (si no, `conftest` la apaga).
-- La lista de categorías de la tele en el lobby muestra también las especialistas mezcladas con las normales.
 
 - No meter lógica de un tipo de pregunta en el motor ni en las pantallas.
 - Chrome no deja hablar a `speechSynthesis` sin un clic previo en la tele (se desbloquea con el mismo

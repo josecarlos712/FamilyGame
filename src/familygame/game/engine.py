@@ -1732,11 +1732,14 @@ class Game:
 
     def _ranks(self) -> dict[str, int]:
         """Place of each player, in ranking order; ties share it (1, 1, 3...)."""
-        keys = {pid: self._rank_key(self.players[pid]) for pid in self.order}
+        keys = {pid: self._podium_key(pid) for pid in self.order}
         return {pid: 1 + sum(k > keys[pid] for k in keys.values()) for pid in self._ranking_ids()}
 
+    def _podium_key(self, pid: str) -> tuple:
+        return (self.phase == FINISHED and pid in self.winners, self._rank_key(self.players[pid]))
+
     def _ranking_ids(self) -> list[str]:
-        return sorted(self.order, key=lambda pid: self._rank_key(self.players[pid]), reverse=True)
+        return sorted(self.order, key=self._podium_key, reverse=True)
 
     def _check_end(self, end_of_round: bool, now: float) -> bool:
         """Finish or start a tie-break if someone met the victory condition."""
@@ -2028,6 +2031,9 @@ class Game:
         for cat in self.library.categories.values():
             info = cat.summary()
             info["enabled"] = cat.playable and cat.id not in self.settings.disabled
+            if cat.specialist:
+                info["available"] = any(q.standalone and q.type_id not in self.settings.disabled_types
+                                        for q in cat.questions)
             items.append(info)
         if self.phase != LOBBY and self.settings.picks and self.specialist_categories():  # one more slice
             info = self.SPECIAL_CATEGORY.summary()

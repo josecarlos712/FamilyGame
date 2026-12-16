@@ -266,10 +266,11 @@ function lobbyScreen() {
       mode.textContent = s.saved
         ? `💾 Partida guardada · ronda ${s.saved.round} · el anfitrión puede continuarla`
         : modeText(s.settings);
-      const enabled = s.categories.filter((c) => c.enabled);
+      const enabled = s.categories.filter((c) => c.enabled && !c.specialist);
+      const specialists = s.categories.filter(c => c.enabled && c.specialist && c.available);
       const total = enabled.reduce((n, c) => n + c.count, 0);
       fill(cats,
-        h("p.cats-title", `${enabled.length} categorías · ${total} preguntas`),
+        h("p.cats-title", `${enabled.length} categorías · ${total} preguntas${s.settings.picks && specialists.length ? " · 🎓 " + specialists.length + " especialidades" : ""}`),
         h("div.cat-strip", enabled.map((c) => h("span.cat-chip", { style: { "--cc": c.color } }, c.icon, " ", c.name, h("small", c.count)))));
       const problems = [];
       for (const err of info.typeErrors || []) problems.push(["⚠️", err]);
@@ -377,7 +378,7 @@ function pickingScreen() {
       total = Math.max(total, secondsLeft(s.deadline));
       timers.clear();
       timer(bar, num, () => [s.deadline - total, s.deadline]);
-      const hasSpec = s.categories.some((c) => c.specialist && c.enabled && !c.special);
+      const hasSpec = s.categories.some((c) => c.specialist && c.enabled && c.available && !c.special);
       fill(grid, s.players.map((p) => {
         const ready = !!p.star && !!p.worst && (!hasSpec || !!p.specialist);
         return h("div.pick-card", { style: { "--c": p.color }, class: ready ? "is-ready" : "" },
@@ -683,7 +684,7 @@ function finishedScreen() {
         h("div.podium", podium.map((p, i) => p ? h("div.step", { style: { "--c": p.color, "--hgt": heights[i] + "px" }, class: s.winners.includes(p.id) ? "is-winner" : "" },
           s.winners.includes(p.id) ? h("span.crown", "👑") : null,
           avatar(p, i === 1 ? 170 : 130), h("span.step-name", nameTag(p)),
-          h("div.step-block", h("b", [2, 1, 3][i]), h("span", `${fmt(p.points)} pts`), h("small", `${p.correct}/${p.asked} aciertos`)))
+          h("div.step-block", h("b", s.winners.includes(p.id) ? 1 : [2, 1, 3][i]), h("span", `${fmt(p.points)} pts`), h("small", `${p.correct}/${p.asked} aciertos`)))
           : h("div.step.is-empty"))),
         ranked.length > 3 ? h("div.rest", ranked.slice(3).map((p, i) => h("span.rest-item", `${i + 4}.`, avatar(p, 44), nameTag(p), h("small", fmt(p.points))))) : null,
         h("p.finish-hint", "El anfitrión puede volver al lobby desde su móvil"));

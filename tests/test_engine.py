@@ -199,6 +199,9 @@ def test_rounds_mode_ends_and_ties_go_to_tiebreak(registry: TypeRegistry, clock:
     game.tick(clock())
     game.tick(clock(10))
     assert game.phase == E.FINISHED and game.winners == [b]
+    assert game.tv_view()["ranking"] == [b, a]
+    assert game.phone_view(a)["ranking"] == [b, a]
+    assert game._ranks() == {b: 1, a: 2}
 
 
 def test_tiebreak_prefers_slider(registry: TypeRegistry, clock: Clock) -> None:

@@ -31,7 +31,7 @@ recorren partidas enteras en milisegundos (`tests/test_engine.py`).
 ## Fases
 
 ```
-lobby ─► choosing ─► reading ─► answering ─► reveal ─► interlude ─┬─► choosing …
+lobby ─► [picking] ─► choosing ─► [briefing] ─► reading ─► answering ─► reveal ─► interlude ─┬─► choosing …
                                                                   └─► finished
                      empate al final ─► tiebreak ─► reading ─► answering ─► reveal ─┬─► finished
                                                                                     └─► tiebreak
@@ -39,12 +39,14 @@ lobby ─► choosing ─► reading ─► answering ─► reveal ─► inter
 
 | Fase | Termina cuando |
 |---|---|
+| `picking` | Elección opcional de estrella, peor categoría y especialidad. Termina al confirmar todos, al cumplirse el plazo o si avanza el anfitrión. |
+| `briefing` | La tele presenta las reglas antes de leer el enunciado. El anfitrión puede continuar. |
 | `choosing` | Se sortea una mecánica (ruleta, moneda, rival, elección; ver `docs/mecanicas-categoria.md`); quien actúa tiene `elegir_categoria` s tras la intro, o el motor actúa por él (1,5 s si está desconectado). |
 | `reading` | Pasan los segundos de `lectura` de la pregunta. |
 | `answering` | Todos los conectados respondieron (o están exentos), o se acaba `tiempo` + 0,6 s de margen de red. |
 | `reveal` | Pasan `revelar` s (el anfitrión o quien elige a continuación pueden saltarlo con «Continuar»). |
 | `interlude` | Marcador entre preguntas: `intermedio` s (de `config.toml`) y luego **se espera sin límite** a que el anfitrión o quien elige a continuación pulse «Continuar» (`waitingNext`). Al terminar una ronda se reparten los premios. Si alguien ha ganado, se pasa al podio sin esperar. |
-| `tiebreak` | 4 s de presentación y empieza la pregunta de desempate. |
+| `tiebreak` | Tras la presentación empieza el desempate. Sus ganadores encabezan la clasificación aunque se mantenga el empate a puntos. |
 
 Si no queda ningún móvil conectado, todos los relojes se congelan.
 
