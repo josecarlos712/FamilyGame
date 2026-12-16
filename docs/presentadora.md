@@ -61,7 +61,11 @@ Una pulla buena se ríe con el jugador, no del jugador. Si dudas, ablándala.
 ## Cómo lee las preguntas
 
 1. **Entradilla** (suya): una frase corta según el tipo de pregunta, la categoría o en general.
-2. **Enunciado literal**: la tele lo lee tal cual viene en la pregunta. Ella no lo reescribe.
+2. **Muletilla** justo antes del enunciado, al estilo de los concursos: «Vamos a ver…», «La pregunta
+   dice…», «Tendréis que adivinar…». Son fijas (sin huecos), así que se graban una vez. Si acaba en
+   «…», hay un silencio de 0,7 s (`LEAD_PAUSE_MS` en el motor) antes de la pregunta; si no, uno
+   mínimo. Señal `pregunta.muletilla`, audios en `audio/entradilla/muletilla/`.
+3. **Enunciado literal**: la tele lo lee tal cual (o como diga su `lecturas.toml`). Ella no lo reescribe.
 
 **Preguntas de especialista:** en la ronda «Especialista» cada jugador contesta en su móvil una
 pregunta de su especialidad. Ella **nunca las lee en voz alta**: dice una frase de la señal
@@ -89,6 +93,7 @@ frases, el juego prueba con la siguiente más general, y si no hay ninguna, se c
 | `turno.ruleta` / `turno.moneda` / `turno.eleccion` | Según la mecánica de elección | `{nombre}` (le toca) |
 | `turno.rival` | Otro elige la categoría por él | `{nombre}` (le toca), `{otro}` (quien elige) |
 | `pregunta` | Entradilla genérica | `{categoria}`, `{tipo}`, `{nombre}` (quien eligió) |
+| `pregunta.muletilla` | Coletilla justo antes de leer el enunciado («Vamos a ver…») | ninguno (siempre fija) |
 | `pregunta.tipo.<tipo>` | Entradilla para un tipo (`test`, `slider`, `cronologia`…) | igual |
 | `pregunta.categoria.<id>` | Entradilla para una categoría (`cine_y_tv`…) | igual |
 | `desempate` | Se anuncia un desempate | `{nombres}` («Ana y Luis») |

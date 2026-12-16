@@ -1,7 +1,7 @@
 // The presenter's voice (TV only): speechSynthesis, or a recorded clip for lines with audio: true.
 //
 //   voice.say(lines)       cancel everything, then speak lines in order ({id, text, audio} or plain strings)
-//   voice.queue(text)      append one more thing to say
+//   voice.queue(text)      append one more thing to say ({pause: ms} = a short silence)
 //   voice.stop()           silence and empty the queue
 //   voice.setEnabled(on)   off = stop and ignore everything
 //   voice.setVolume(0..1)  voice.setMuted(bool) for the local mute (key M)
@@ -43,8 +43,22 @@ for (const ev of ["pointerdown", "keydown", "touchstart"]) addEventListener(ev, 
 sound.onLock((blocked) => { if (!blocked) unlocked = true; });
 
 /** Split into sentences: long utterances get cut off by Chrome. */
-function sentences(text) {
-  return (String(text).match(/[^.!?…]+[.!?…]*\s*/g) || []).map((s) => s.trim()).filter(Boolean);
+// Short words that end in a dot without ending the sentence ("Mambo No. 5", "J. R. R. Tolkien").
+const ABBR = /(?:^|[\s(«"])(?:n[oº]|núm|sr|sra|srta|dr|dra|ud|uds|etc|p[aá]g|vol|cap|st|mr|mrs|ms|jr|vs|av|[a-záéíóúñ])$/i;
+
+// Split into sentences only where a new one clearly starts (capital letter, ¿ or ¡ after the stop).
+export function sentences(text) {
+  const s = String(text);
+  const out = [];
+  let start = 0;
+  for (const m of s.matchAll(/[.!?…]+(?=\s+["«“'(¿¡]?[A-ZÁÉÍÓÚÜÑ¿¡])/g)) {
+    if (m[0] === "." && ABBR.test(s.slice(start, m.index))) continue;
+    const end = m.index + m[0].length;
+    out.push(s.slice(start, end));
+    start = end;
+  }
+  out.push(s.slice(start));
+  return out.map((x) => x.trim()).filter(Boolean);
 }
 
 function level() { return muted ? 0 : volume; }
@@ -105,7 +119,8 @@ function pump() {
   if (!voice.speaking) { voice.speaking = true; voice.onstart?.(); }
   const t = token;
   const done = () => finish(t);
-  if (item.audio && item.id) playClip(item, t, done);
+  if (item.pause) setTimeout(() => { if (t === token) done(); }, item.pause);
+  else if (item.audio && item.id) playClip(item, t, done);
   else if (synth && item.text) speakText(item.text, t, done);
   else done();
 }
@@ -124,7 +139,7 @@ export const voice = {
   },
   queue(line) {
     const item = typeof line === "string" ? { text: line } : line;
-    if (!enabled || !unlocked || (!item?.text && !item?.audio)) return;
+    if (!enabled || !unlocked || (!item?.text && !item?.audio && !item?.pause)) return;
     items.push(item);
     pump();
   },

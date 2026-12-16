@@ -126,6 +126,24 @@ a13 = { texto = "Silencio, que leo. Y a ver si hay suerte.", audio = "audio/entr
 a14 = { texto = "Pregunta de {categoria}, cortesía de {nombre}. Luego no quiero quejas.", audio = "audio/entradilla/a14.mp3" }  # con huecos: voz del navegador
 a15 = { texto = "Venga, corazones, a por ella. Que se note quién estudió.", audio = "audio/entradilla/a15.mp3" }
 
+[pregunta.muletilla]
+# Coletilla justo antes de leer el enunciado (siempre fija, sin huecos). Si acaba en «…»,
+# hay una pausa corta antes de la pregunta.
+m1 = { texto = "Vamos a ver…", audio = "audio/entradilla/muletilla/m1.mp3" }
+m2 = { texto = "La pregunta dice…", audio = "audio/entradilla/muletilla/m2.mp3" }
+m3 = { texto = "Tendréis que adivinar…", audio = "audio/entradilla/muletilla/m3.mp3" }
+m4 = { texto = "A ver, a ver… escuchad…", audio = "audio/entradilla/muletilla/m4.mp3" }
+m5 = { texto = "Ahí va…", audio = "audio/entradilla/muletilla/m5.mp3" }
+m6 = { texto = "Dice así…", audio = "audio/entradilla/muletilla/m6.mp3" }
+m7 = { texto = "Atención, que dice…", audio = "audio/entradilla/muletilla/m7.mp3" }
+m8 = { texto = "Os la leo despacito…", audio = "audio/entradilla/muletilla/m8.mp3" }
+m9 = { texto = "Pues mira, la pregunta es…", audio = "audio/entradilla/muletilla/m9.mp3" }
+m10 = { texto = "Ojo, que esta tiene miga…", audio = "audio/entradilla/muletilla/m10.mp3" }
+m11 = { texto = "Leo, leo…", audio = "audio/entradilla/muletilla/m11.mp3" }
+m12 = { texto = "Esta me la sé yo… bueno, más o menos. Dice…", audio = "audio/entradilla/muletilla/m12.mp3" }
+m13 = { texto = "Agarraos a la silla…", audio = "audio/entradilla/muletilla/m13.mp3" }
+m14 = { texto = "Silencio en la mesa, que leo…", audio = "audio/entradilla/muletilla/m14.mp3" }
+
 [pregunta.tipo.test]
 # Entradilla para preguntas de tipo «test». {tipo}, {categoria}, {nombre}.
 a1 = { texto = "Varias opciones y solo una buena. Tocad la que os parezca, que no muerde.", audio = "audio/entradilla/tipo/test/a1.mp3" }
@@ -228,15 +246,15 @@ a1 = { texto = "Aquí se vota a quién es más probable. Ojo, que luego se comen
 a2 = { texto = "Votad a quien os parezca. Acertáis si coincidís con la mayoría, así que lo suyo es pensar en voz baja.", audio = "audio/entradilla/tipo/votacion/a2.mp3" }
 a3 = { texto = "Que cada uno vote a quien vea más capaz de la cosa. Sin rencores, que es Navidad.", audio = "audio/entradilla/tipo/votacion/a3.mp3" }
 
-[pregunta.categoria.animales_y_naturaleza]
+[pregunta.categoria.animales-y-naturaleza]
 # Entradilla para la categoría «animales_y_naturaleza». {categoria}, {tipo}, {nombre}.
-a1 = { texto = "Animales y naturaleza. Que cada uno saque su vena de documental.", audio = "audio/entradilla/categoria/animales_y_naturaleza/a1.mp3" }
-a2 = { texto = "Toca campo, bichos y plantas. Ojo con lo que pisáis.", audio = "audio/entradilla/categoria/animales_y_naturaleza/a2.mp3" }
+a1 = { texto = "Animales y naturaleza. Que cada uno saque su vena de documental.", audio = "audio/entradilla/categoria/animales-y-naturaleza/a1.mp3" }
+a2 = { texto = "Toca campo, bichos y plantas. Ojo con lo que pisáis.", audio = "audio/entradilla/categoria/animales-y-naturaleza/a2.mp3" }
 
-[pregunta.categoria.anos_80_90]
+[pregunta.categoria.anos-80-90]
 # Entradilla para la categoría «anos_80_90». {categoria}, {tipo}, {nombre}.
-a1 = { texto = "Años ochenta y noventa. Aquí sale la nostalgia, y los que éramos jóvenes se emocionan.", audio = "audio/entradilla/categoria/anos_80_90/a1.mp3" }
-a2 = { texto = "Vuelve el pasado. Que levanten la mano los que tenían walkman.", audio = "audio/entradilla/categoria/anos_80_90/a2.mp3" }
+a1 = { texto = "Años ochenta y noventa. Aquí sale la nostalgia, y los que éramos jóvenes se emocionan.", audio = "audio/entradilla/categoria/anos-80-90/a1.mp3" }
+a2 = { texto = "Vuelve el pasado. Que levanten la mano los que tenían walkman.", audio = "audio/entradilla/categoria/anos-80-90/a2.mp3" }
 
 [pregunta.categoria.arte]
 # Entradilla para la categoría «arte». {categoria}, {tipo}, {nombre}.
@@ -248,10 +266,10 @@ a2 = { texto = "Toca cultura de museo y de biblioteca. Con calma y buenos modale
 a1 = { texto = "Ciencia. Bata blanca puesta y cerebro a punto, si puede ser.", audio = "audio/entradilla/categoria/ciencia/a1.mp3" }
 a2 = { texto = "Vamos con un poco de ciencia. No hace falta ser de laboratorio, con ganas de saber.", audio = "audio/entradilla/categoria/ciencia/a2.mp3" }
 
-[pregunta.categoria.cine_y_tv]
+[pregunta.categoria.cine-y-tv]
 # Entradilla para la categoría «cine_y_tv». {categoria}, {tipo}, {nombre}.
-a1 = { texto = "Cine y tele. Aquí han pasado muchas tardes de sofá, así que a lucirse.", audio = "audio/entradilla/categoria/cine_y_tv/a1.mp3" }
-a2 = { texto = "Toca pantalla grande y pequeña. Que cada cual presuma de maratones.", audio = "audio/entradilla/categoria/cine_y_tv/a2.mp3" }
+a1 = { texto = "Cine y tele. Aquí han pasado muchas tardes de sofá, así que a lucirse.", audio = "audio/entradilla/categoria/cine-y-tv/a1.mp3" }
+a2 = { texto = "Toca pantalla grande y pequeña. Que cada cual presuma de maratones.", audio = "audio/entradilla/categoria/cine-y-tv/a2.mp3" }
 
 [pregunta.categoria.cultura]
 # Entradilla para la categoría «cultura». {categoria}, {tipo}, {nombre}.
@@ -268,10 +286,10 @@ a2 = { texto = "Toca deporte. Que se calienten los que ven los partidos con come
 a1 = { texto = "Desafíos. Aquí se viene a sufrir un poquito, pero con cariño.", audio = "audio/entradilla/categoria/desafios/a1.mp3" }
 a2 = { texto = "Retos para todos. Que no cunda el pánico, que es un juego.", audio = "audio/entradilla/categoria/desafios/a2.mp3" }
 
-[pregunta.categoria.en_familia]
+[pregunta.categoria.en-familia]
 # Entradilla para la categoría «en_familia». {categoria}, {tipo}, {nombre}.
-a1 = { texto = "En familia. Aquí os conozco a todos, así que ni intentéis disimular.", audio = "audio/entradilla/categoria/en_familia/a1.mp3" }
-a2 = { texto = "Toca hablar de nosotros mismos. Y de los trapos sucios, con gracia.", audio = "audio/entradilla/categoria/en_familia/a2.mp3" }
+a1 = { texto = "En familia. Aquí os conozco a todos, así que ni intentéis disimular.", audio = "audio/entradilla/categoria/en-familia/a1.mp3" }
+a2 = { texto = "Toca hablar de nosotros mismos. Y de los trapos sucios, con gracia.", audio = "audio/entradilla/categoria/en-familia/a2.mp3" }
 
 [pregunta.categoria.geografia]
 # Entradilla para la categoría «geografia». {categoria}, {tipo}, {nombre}.
@@ -283,10 +301,10 @@ a2 = { texto = "Toca viajar sin salir del salón. Abrochaos el cinturón.", audi
 a1 = { texto = "Historia. Lo que pasó hace mucho, que es más de lo que parece.", audio = "audio/entradilla/categoria/historia/a1.mp3" }
 a2 = { texto = "Vamos con el pasado. Que no os pillen los años sin repasar.", audio = "audio/entradilla/categoria/historia/a2.mp3" }
 
-[pregunta.categoria.la_que_se_avecina]
+[pregunta.categoria.la-que-se-avecina]
 # Entradilla para la categoría «la_que_se_avecina». {categoria}, {tipo}, {nombre}.
-a1 = { texto = "La que se avecina. Aquí se sabe quién ve la serie y quién dice que no.", audio = "audio/entradilla/categoria/la_que_se_avecina/a1.mp3" }
-a2 = { texto = "Toca vecinos de Mirador de Montepinar. Que se prepare la comunidad.", audio = "audio/entradilla/categoria/la_que_se_avecina/a2.mp3" }
+a1 = { texto = "La que se avecina. Aquí se sabe quién ve la serie y quién dice que no.", audio = "audio/entradilla/categoria/la-que-se-avecina/a1.mp3" }
+a2 = { texto = "Toca vecinos de Mirador de Montepinar. Que se prepare la comunidad.", audio = "audio/entradilla/categoria/la-que-se-avecina/a2.mp3" }
 
 [pregunta.categoria.observacion]
 # Entradilla para la categoría «observacion». {categoria}, {tipo}, {nombre}.

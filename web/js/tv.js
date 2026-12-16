@@ -159,7 +159,12 @@ function presenterCues(prev, s) {
   }
   if (s.phase === "reading" && qid !== readKey) {
     readKey = qid;
-    if (voiceOn && q.prompt && !q.specialist) { voice.queue(q.reading || q.prompt); promptPending = true; }
+    if (voiceOn && q.prompt && !q.specialist) {
+      // a stock lead-in ("Vamos a ver…"), a breath, then the question itself
+      if (q.lead) { voice.queue(q.lead); voice.queue({ pause: q.lead.gap || 600 }); }
+      voice.queue(q.reading || q.prompt);
+      promptPending = true;
+    }
   }
   if (s.phase === "answering" && q?.quietMusic) { voice.stop(); promptPending = false; }
 }

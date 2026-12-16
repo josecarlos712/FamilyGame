@@ -45,6 +45,12 @@ Peticiones del usuario en `proximos pasos.txt`:
      `sync_readings`); `Presenter.reading(key)`; el motor pone `question.reading` en la vista de la tele
      (briefing/reading) y `tv.js` hace `voice.queue(q.reading || q.prompt)`. Id de audio
      `pregunta:<cat>:<clave>` en `/voz/`. Sincronizar tras añadir preguntas: `tools/voz.py --sincronizar`.
+   - Muletillas (`pregunta.muletilla`, 14 fijas): el motor elige una por pregunta (`AskedQuestion.lead`,
+     con `gap` en ms: 700 si acaba en «…»), va en `question.lead` de la vista de la tele y `tv.js` encola
+     muletilla → `{pause: gap}` → lectura. `voice.js` acepta elementos `{pause: ms}` y parte las frases
+     solo donde empieza otra (mayúscula, ¿, ¡) y no tras abreviaturas («No. 5», «J. R. R.»).
+   - Las entradillas por categoría usan el id de la categoría con guiones (`pregunta.categoria.cine-y-tv`);
+     un test comprueba que coinciden con categorías reales.
    - Ojo rendimiento: la carga lista cada carpeta una vez (7.608 lecturas en ~0,4 s); no hacer
      `resolve()`/`stat` por entrada.
    - Tele: voz del navegador (`web/js/voice.js`), bocadillo, lee el enunciado literal tras la

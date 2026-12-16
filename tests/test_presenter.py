@@ -401,3 +401,26 @@ def test_tv_view_carries_the_question_reading(registry) -> None:
     key = game.current.question.key
     assert game.tv_view()["question"]["reading"] == {"id": f"pregunta:{key}", "text": f"Lectura {key}", "audio": True}
     assert "reading" not in game.phone_view(a)["question"]
+
+
+def test_tv_view_carries_a_lead_in_with_a_pause(registry) -> None:
+    lines = {**LINES, "pregunta": {**LINES["pregunta"], "muletilla": {"m1": "Vamos a ver…"}}}
+    game, (a, _) = new_game(registry, Presenter(parse_lines(lines)[0], rng=Random(0)))
+    clock = Clock()
+    game.start(a, clock())
+    act(game, clock)
+    assert game.phase in (E.BRIEFING, E.READING), game.phase
+    lead = game.tv_view()["question"]["lead"]
+    assert lead["text"] == "Vamos a ver…" and lead["id"] == "pregunta.muletilla.m1" and lead["gap"] == E.LEAD_PAUSE_MS
+    assert "lead" not in game.phone_view(a)["question"]
+
+
+def test_real_category_intros_match_real_categories(registry, env, root: Path) -> None:
+    from familygame.categories import load_library
+
+    ids = set(load_library(root / "preguntas", registry, env).categories)
+    cues = Presenter.load(root / "presentadora").cues
+    named = {c.split(".", 2)[2] for c in cues if c.startswith("pregunta.categoria.")}
+    assert named and named <= ids, named - ids
+    assert len(cues.get("pregunta.muletilla", [])) >= 10
+    assert all(line.fixed for line in cues["pregunta.muletilla"])

@@ -46,6 +46,7 @@ PICK_DONE = 1.5        # once everyone is ready, pause this long before the firs
 STAR_HIT, STAR_MISS = 1.5, 0.5     # star category: points x1.5 on a hit, lose 50 % of the base on a miss
 WORST_HIT, WORST_MISS = 0.5, 0.25  # worst category: points x0.5 on a hit, 25 % of the base for a wrong answer
 SPECIALIST_ID = "_especialista"    # pseudo-category: each player answers a question of their speciality
+LEAD_PAUSE_MS = 700    # silence after a lead-in ending in "…" before the prompt is read
 SPECIALIST_INTRO = 4.0  # seconds announcing the specialist round before the phones open
 # questions about a player (QuestionType.about_chooser): the subject answers, the rest guess
 GUESS_POINTS = 100     # a friend who guesses the subject's answer
@@ -189,6 +190,7 @@ class AskedQuestion:
     subject_id: str | None = None  # question about this player (about_chooser types)
     stage: str = ""  # about_chooser: "subject" (they pick) then "guess" (the others)
     void: str = ""  # why the question was cancelled ("" = it was not)
+    lead: dict[str, Any] | None = None  # presenter's lead-in said just before reading the prompt
     parts: dict[str, SpecialPart] = field(default_factory=dict)  # specialist round: by category id
     part_of: dict[str, str] = field(default_factory=dict)  # specialist round: player -> category id
 
@@ -1323,6 +1325,11 @@ class Game:
         intro = self._intro_line(category, question, tiebreak)
         if intro and self.settings.presenter and not family:
             read += min(INTRO_READ_MAX, speech_seconds(intro["text"]))  # she says it before the prompt
+        lead = self._line("pregunta.muletilla")  # "Vamos a ver…", then a pause, then the prompt
+        if lead:
+            lead["gap"] = LEAD_PAUSE_MS if lead["text"].rstrip().endswith(("…", "...")) else 250
+            if self.settings.presenter:
+                read += speech_seconds(lead["text"]) + lead["gap"] / 1000
         duration = max(20, round(question.time_limit * 1.5)) if family else question.time_limit
         open_at = now + read
         subject = None
@@ -1341,6 +1348,7 @@ class Game:
             tiebreak=tiebreak,
             subject_id=subject,
             stage="subject" if subject else "",
+            lead=lead,
         )
         if question.collective:
             question.begin(asked.state, {p: self.players[p].name for p in participants}, self.rng)
@@ -2019,6 +2027,7 @@ class Game:
             info["data"] = {**info["data"], **q.private_data(cur.state, pid)}
         if pid is None and self.phase in (BRIEFING, READING):  # what the TV says aloud (lecturas.toml)
             info["reading"] = self.presenter.reading(q.key)
+            info["lead"] = cur.lead
         info.update(
             {
                 "title": q.display_name, "rules": q.rules, "family": cur.family,
