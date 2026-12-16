@@ -1662,7 +1662,7 @@ class Game:
         if not cur.tiebreak:
             if not cur.parts:
                 self.director.record(q, [r.correct for r in cur.results.values() if not r.exempt])
-            self.ceremony.record(cur, self._ranks(), self._qs)
+            self.ceremony.record(cur, self._ranks(), self._qs, {pid: p.points for pid, p in self.players.items()})
             self._comment_reveal(cur, previous_streaks)
         self.phase = REVEAL
         self.deadline = None if cur.advance == "manual" or (cur.advance == "default" and cur.family) else now + self.timing.reveal

@@ -23,7 +23,7 @@ class Ceremony:
     def discard(self, number):
         self.rounds = [row for row in self.rounds if row["number"] != number]
 
-    def record(self, cur, ranks, question_for):
+    def record(self, cur, ranks, question_for, points):
         if cur.void or cur.tiebreak or any(row["number"] == cur.number for row in self.rounds):
             return
         q = cur.question
@@ -61,7 +61,7 @@ class Ceremony:
         self.rounds.append({
             "number": cur.number, "prompt": q.prompt if not cur.parts else "Ronda de especialistas",
             "before": {pid: previous[0] for pid, previous in cur.before.items()},
-            "ranks": dict(ranks), "results": results, "lie": best_lie,
+            "ranks": dict(ranks), "points": dict(points), "results": results, "lie": best_lie,
         })
 
     def public(self, players):
@@ -83,10 +83,14 @@ class Ceremony:
         chart = []
 
         for row in self.rounds:
+            # Older saves contain positions only. They still count towards awards.
+            points = {p: score for p, score in row.get("points", {}).items() if p in ids}
+            if points:
+                chart.append({"number": row["number"], "points": points})
             results = {pid: r for pid, r in row["results"].items() if pid in ids}
             if not results:
                 continue
-            chart.append({"number": row["number"], "ranks": {p: n for p, n in row["ranks"].items() if p in ids}})
+
             moment = {"number": row["number"], "prompt": row["prompt"]}
             correct = [pid for pid, result in results.items() if result["correct"]]
             if len(results) >= 2 and not correct:

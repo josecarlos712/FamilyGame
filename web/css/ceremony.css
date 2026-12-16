@@ -51,34 +51,44 @@
 .ceremony-plot {
   position: relative;
   height: 265px;
-  margin: 1em .45em 0 1.7em;
+  margin: 1em .45em 0 4.5em;
 }
-.ceremony-grid { position: absolute; inset: 0; }
-.ceremony-grid span {
+.ceremony-plot svg {
   position: absolute;
-  text-align: left;
-  left: -1.6em;
-  right: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: none;
+  stroke-width: 5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.ceremony-plot .grid-line {
+  position: absolute;
+  width: 100%;
   border-top: 1px solid color-mix(in srgb, currentColor 32%, transparent);
-  line-height: 0;
+}
+.ceremony-plot .grid-line span {
+  position: absolute;
+  right: calc(100% + .65em);
+  transform: translateY(-50%);
+  font-size: .85em;
+  font-variant-numeric: tabular-nums;
 }
 .ceremony-dot {
   position: absolute;
   transform: translate(-50%, -50%);
-  width: .32em;
-  height: .32em;
+  width: .36em;
+  height: .36em;
   border-radius: 50%;
   background: var(--player);
 }
-.ceremony-segment {
-  position: absolute;
-  min-height: 4px;
-  background: linear-gradient(var(--diagonal), transparent calc(50% - 2px),
-    var(--player) 50%, transparent calc(50% + 2px));
-}
-.ceremony-axis { display: flex; justify-content: space-between; margin: .5em 0 1em 1.7em; }
-.ceremony-legend { grid-template-columns: repeat(auto-fit, minmax(min(100%, 165px), 1fr)); }
-.ceremony-legend li { display: grid; padding-inline-start: .55em; border-inline-start: 4px solid var(--player); }
+.ceremony-axis { display: flex; justify-content: space-between; margin: .55em .45em .9em 4.5em; }
+.ceremony-axis span:only-child { margin: auto; }
+.ceremony-legend li { display: flex; justify-content: space-between; gap: .5em; padding-inline: .55em; border-inline-start: 6px solid var(--player); }
+.ceremony-legend strong { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.ceremony-legend span { white-space: nowrap; font-weight: 800; font-variant-numeric: tabular-nums; }
 .ceremony-moments li + li { margin-top: .2em; }
 
 .ceremony-page { margin: 0; text-align: end; font-variant-numeric: tabular-nums; }

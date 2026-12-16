@@ -8,40 +8,60 @@ function quantity(award) {
 }
 
 function trend(h, chart, playerById) {
-  const ids = [...new Set(chart.flatMap(entry => Object.keys(entry.ranks)))];
-  const maxRank = Math.max(2, ...chart.flatMap(entry => Object.values(entry.ranks)));
-  const x = i => chart.length < 2 ? 50 : i * 100 / (chart.length - 1);
-  const y = rank => (rank - 1) * 100 / (maxRank - 1);
+  const ids = [...new Set(chart.flatMap(entry => Object.keys(entry.points)))];
+  const scores = chart.flatMap(entry => Object.values(entry.points));
+  const low = Math.min(0, ...scores);
+  const high = Math.max(0, ...scores);
+  const target = (high - low || 100) / 4;
+  const unit = 10 ** Math.floor(Math.log10(target));
+  const step = Math.max(1, [1, 2, 2.5, 5, 10].find(n => n * unit >= target) * unit);
+  const bottom = Math.floor(low / step) * step;
+  const top = Math.ceil(high / step) * step || (low < 0 ? 0 : step * 4);
+  const x = i => chart.length === 1 ? 50 : i * 100 / (chart.length - 1);
+  const y = score => (top - score) * 100 / (top - bottom);
+  const ticks = Array.from({ length: 1 + Math.round((top - bottom) / step) }, (_, i) => bottom + step * i);
+  const lines = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  lines.setAttribute("viewBox", "0 0 100 100");
+  lines.setAttribute("preserveAspectRatio", "none");
+  const legend = ids.map(id => {
+    const player = playerById(id);
+    const color = player?.color ?? "white";
+    const path = document.createElementNS(lines.namespaceURI, "path");
+    let last;
+    let connected = false;
+    const commands = [];
+    chart.forEach((entry, i) => {
+      const score = entry.points[id];
+      if (!Number.isFinite(score)) { connected = false; return; }
+      const point = x(i) + " " + y(score);
+      // A zero-length segment with round caps shows isolated scores, too.
+      commands.push((connected ? "L" : "M" + point + " L") + point);
+      connected = true;
+      last = score;
+    });
+    path.setAttribute("d", commands.join(" "));
+    path.setAttribute("stroke", color);
+    path.setAttribute("vector-effect", "non-scaling-stroke");
+    lines.append(path);
+    return h("li", { style: { "--player": color } },
+      h("strong", player?.name ?? "Jugador"), h("span", format.format(last) + " pts"));
+  });
   return h("section.ceremony-trend",
-    h("h2", "Evolución de la clasificación"),
+    h("h2", "Evolución de los puntos"),
     h("div.ceremony-plot", { "aria-hidden": "true" },
-      h("div.ceremony-grid", Array.from({ length: maxRank }, (_, i) =>
-        h("span", { style: { top: y(i + 1) + "%" } }, i + 1))),
-      ids.map(id => {
-        const color = playerById(id)?.color ?? "white";
-        return chart.map((entry, i) => {
-          const rank = entry.ranks[id];
-          if (!rank) return null;
-          const previous = chart[i - 1]?.ranks[id];
-          const endpoint = h("i.ceremony-dot", { style: {
-            left: x(i) + "%", top: y(rank) + "%", "--player": color,
-          } });
-          return previous ? [endpoint, h("i.ceremony-segment", { style: {
-            left: x(i - 1) + "%", top: Math.min(y(previous), y(rank)) + "%",
-            width: x(i) - x(i - 1) + "%", height: Math.abs(y(rank) - y(previous)) + "%",
-            "--player": color, "--diagonal": rank >= previous ? "to top right" : "to bottom right",
-          } })] : endpoint;
-        });
-      })),
-    h("div.ceremony-axis", "Pregunta " + chart[0].number,
-      h("span", chart.length > 1 ? "Pregunta " + chart.at(-1).number : "")),
-    h("ul.ceremony-legend", ids.map(id => {
-      const player = playerById(id);
-      const ranks = chart.map(entry => entry.ranks[id]).filter(Boolean);
-      return h("li", { style: { "--player": player?.color ?? "white" } },
-        h("strong", player?.name ?? "Jugador"),
-        h("span", ranks[0] === ranks.at(-1) ? "Puesto final · " + ranks[0] : "Del puesto " + ranks[0] + " al " + ranks.at(-1)));
-    })));
+      ticks.map(tick => h("div.grid-line", { style: { top: y(tick) + "%" } },
+        h("span", format.format(tick)))),
+      lines,
+      ids.map(id => chart.map((entry, i) => {
+        const score = entry.points[id];
+        if (!Number.isFinite(score) || (chart.length > 35 && i !== chart.length - 1)) return null;
+        return h("i.ceremony-dot", { style: {
+          left: x(i) + "%", top: y(score) + "%", "--player": playerById(id)?.color,
+        } });
+      }))),
+    h("div.ceremony-axis", h("span", "Pregunta " + chart[0].number),
+      chart.length > 1 && h("span", "Pregunta " + chart.at(-1).number)),
+    h("ul.ceremony-legend", legend));
 }
 
 function pagesFor({ awards, chart, moments }) {

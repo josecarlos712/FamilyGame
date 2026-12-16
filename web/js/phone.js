@@ -1102,7 +1102,7 @@ function finishedScreen() {
         h("p.big", won ? "🏆 ¡Has ganado!" : `Quedas ${pos}º`),
         !won && winners.length ? h("p", "Gana ", winners.map((p, i) => [i ? " y " : "", nameTag(p)])) : null,
         h("p.hint", `${s.me.correct} aciertos de ${s.me.asked} preguntas · ${fmt(s.me.points)} puntos`)),
-        s.me.host && s.ceremony.chart.length > 0 && go(0, "Premios y resumen", true),
+        s.me.host && (s.ceremony.chart.length || s.ceremony.awards.length || s.ceremony.moments.length) > 0 && go(0, "Premios y resumen", true),
         s.me.host
           ? h("button.btn.ghost.block", { type: "button", onclick: () => net.send({ t: "lobby" }) }, "Volver al lobby")
           : h("p.waiting", "El anfitrión decidirá si echáis otra"));

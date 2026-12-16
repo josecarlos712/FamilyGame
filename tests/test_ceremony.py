@@ -18,10 +18,11 @@ def round_(number, kind, answers, *, void="", tiebreak=False, collective=False,
     ), ranks or {"a": 1, "b": 2}
 
 
-def add(ceremony, *data, unlimited=False, **kwargs):
+def add(ceremony, *data, unlimited=False, points=None, **kwargs):
     cur, ranks = round_(*data, **kwargs)
     cur.unlimited = unlimited
-    ceremony.record(cur, ranks, lambda c, _pid: (c.question, c.state))
+    ceremony.record(cur, ranks, lambda c, _pid: (c.question, c.state),
+                    points if points is not None else {pid: 0 for pid in ranks})
 
 
 def test_statistics_use_real_results_and_survive_snapshot():
@@ -71,6 +72,8 @@ def test_host_controls_tv_after_finish_and_stats_resume(registry):
     g.set_settings(a, {"mode": "rounds", "rounds": 1})
     g.start(a, clock())
     play(g, clock, {a: 0, b: 1})
+    first_points = {pid: g.players[pid].points for pid in (a, b)}
+    assert first_points[a] > 0 and first_points[b] == 0
     assert "ceremony" not in g.phone_view(b)
     g.save_and_exit(a, clock())
     g.resume(a, clock())
@@ -78,7 +81,11 @@ def test_host_controls_tv_after_finish_and_stats_resume(registry):
     assert g.phase == "finished"
     result = g.tv_view()
     assert result["ranks"] == g.phone_view(a)["ranks"] == {a: 1, b: 2}
-    assert len(result["ceremony"]["chart"]) == 2
+    chart = result["ceremony"]["chart"]
+    assert len(chart) == 2
+    assert chart[0]["points"] == first_points
+    assert chart[1]["points"] == {pid: g.players[pid].points for pid in (a, b)}
+    assert all(chart[1]["points"][pid] > chart[0]["points"][pid] for pid in (a, b))
     assert result["ceremonyPage"] == -1
     with pytest.raises(GameError):
         g.show_ceremony(b, 0)
@@ -91,3 +98,23 @@ def test_host_controls_tv_after_finish_and_stats_resume(registry):
     assert g.tv_view()["winners"] == [a]
     g.back_to_lobby(a)
     assert g.ceremony.snapshot() == []
+
+
+def test_points_chart_keeps_zero_losses_and_filters_old_rows():
+    ceremony = Ceremony()
+    answers = {"a": (True, 4, 1, 1), "b": (False, 6, 2, 0)}
+    add(ceremony, 1, "test", answers, points={"a": 0, "b": 500})
+    add(ceremony, 2, "test", answers, points={"a": 120, "b": 100})
+    add(ceremony, 3, "test", answers, points={"a": 220, "b": 0})
+    saved = json.loads(json.dumps(ceremony.snapshot()))
+    saved[1].pop("points")
+    resumed = Ceremony.restore(saved)
+    add(resumed, 4, "test", answers, points={"a": 200, "b": 0, "left": 400})
+    summary = resumed.public(["a", "b"])
+    assert summary["chart"] == [
+        {"number": 1, "points": {"a": 0, "b": 500}},
+        {"number": 3, "points": {"a": 220, "b": 0}},
+        {"number": 4, "points": {"a": 200, "b": 0}},
+    ]
+    streak = next(award for award in summary["awards"] if award["title"] == "En racha")
+    assert streak["value"] == 4

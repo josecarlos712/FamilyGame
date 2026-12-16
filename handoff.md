@@ -30,6 +30,7 @@ terminar de leer. El anfitrión puede saltar o repetir la lectura y cerrar las r
 
 F7 en `game/ceremony.py`, `web/js/ceremony.js` y `web/css/ceremony.css`. El anfitrión abre
 «Premios y resumen» desde el podio y pasa páginas. `ceremonyPage = -1` devuelve al podio.
+La gráfica usa los puntos acumulados tras cada pregunta. Los puestos se conservan para los premios.
 Ver `docs/ceremonia.md` y `tests/test_ceremony.py`. Se excluyen anulaciones y desempates.
 Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final jugable) aplazada.
 
@@ -53,7 +54,7 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
 
 ## Verificación y trampas
 
-- 255 pruebas pasan con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`.
+- 256 pruebas pasan con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`.
   `pytest.ini` restringe el descubrimiento a `tests/` para evitar carpetas de datos de Edge.
   Marcar pruebas de elección personal con `@pytest.mark.picks`. El resto salta esa fase.
 - `/espejo` muestra la tele y varios móviles. `tools/capturas.py` arranca un servidor de prueba

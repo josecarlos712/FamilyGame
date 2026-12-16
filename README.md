@@ -108,7 +108,7 @@ para incorporar los cambios. [Detalles del banco de revisión](docs/editor.md).
 ### Premios y resumen
 
 Al acabar la partida, el anfitrión puede abrir **Premios y resumen** desde el podio y pasar las
-páginas de la tele. Alicia anuncia premios, se ve cómo han cambiado los puestos y se recuerdan
+páginas de la tele. Alicia anuncia premios, se ve la evolución de los puntos acumulados y se recuerdan
 respuestas destacadas. [Criterios de la ceremonia](docs/ceremonia.md).
 
 ### Especialidades
