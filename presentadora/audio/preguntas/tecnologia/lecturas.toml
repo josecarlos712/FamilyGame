@@ -1,0 +1,259 @@
+# Lecturas de «💻 Tecnología» (tecnologia.toml): lo que lee la presentadora en cada pregunta.
+# clave = { texto = "lo que lee", audio = "clave.mp3" }   (el audio va en esta misma carpeta)
+# Puedes retocar «texto» (p. ej. cómo se pronuncia algo); las claves no se cambian.
+# Se actualiza con: .venv\Scripts\python tools\voz.py --sincronizar
+
+03c0ece29bd8 = { texto = "¿Qué significa la «W» de Wi-Fi en el uso cotidiano?", audio = "03c0ece29bd8.mp3" }
+61c78a1a0db8 = { texto = "¿Qué app de mensajería es la más usada en España?", audio = "61c78a1a0db8.mp3" }
+29387eb52027 = { texto = "¿Qué icono suele indicar que el móvil tiene internet por datos?", audio = "29387eb52027.mp3" }
+159ced2f2bce = { texto = "¿Qué modo del móvil corta redes y llamadas?", audio = "159ced2f2bce.mp3" }
+7a03a0d5af5b = { texto = "¿Para qué sirve un router en casa?", audio = "7a03a0d5af5b.mp3" }
+dbccfcaeca00 = { texto = "¿Qué cable se usa hoy casi para todo (cargas, discos, teclados)?", audio = "dbccfcaeca00.mp3" }
+3c8a7901c409 = { texto = "¿Qué conector pequeño usa el iPhone desde hace años (hasta el USB-C)?", audio = "3c8a7901c409.mp3" }
+c9e8e7f152a4 = { texto = "¿Qué sistema operativo usan la mayoría de móviles Android?", audio = "c9e8e7f152a4.mp3" }
+6b4471db156d = { texto = "¿Qué sistema operativo usan los iPhone?", audio = "6b4471db156d.mp3" }
+274beb4db511 = { texto = "¿Quién fabrica los iPhone?", audio = "274beb4db511.mp3" }
+a74812bfddd7 = { texto = "¿Qué empresa es dueña de Android?", audio = "a74812bfddd7.mp3" }
+c99f7866fded = { texto = "¿Qué buscador domina internet en España?", audio = "c99f7866fded.mp3" }
+48390f4ebc8f = { texto = "¿Qué es un «spam»?", audio = "48390f4ebc8f.mp3" }
+50a6533ed731 = { texto = "¿Qué debes hacer si te llega un SMS diciendo que has ganado un iPhone?", audio = "50a6533ed731.mp3" }
+23b8e03fcc60 = { texto = "¿Qué es una contraseña robusta, en la práctica?", audio = "23b8e03fcc60.mp3" }
+98a279552ca2 = { texto = "¿Para qué sirve la autenticación en dos pasos?", audio = "98a279552ca2.mp3" }
+d5e9996a6ae9 = { texto = "¿Qué es la «nube» (cloud) en informática?", audio = "d5e9996a6ae9.mp3" }
+6ddf03bf46fc = { texto = "¿Qué servicio de Apple guarda fotos en la nube?", audio = "6ddf03bf46fc.mp3" }
+20a78a705333 = { texto = "¿Qué servicio de Google guarda archivos en la nube?", audio = "20a78a705333.mp3" }
+d004b28a1e5e = { texto = "¿Qué es un PDF?", audio = "d004b28a1e5e.mp3" }
+2eeffee97af9 = { texto = "¿Qué tecla suele usarse con C para copiar en Windows?", audio = "2eeffee97af9.mp3" }
+2e939d3b2eb2 = { texto = "¿Qué combinación pega lo copiado en Windows?", audio = "2e939d3b2eb2.mp3" }
+aff01f368fac = { texto = "¿Qué hace Ctrl + Z en la mayoría de programas?", audio = "aff01f368fac.mp3" }
+e15033c205ec = { texto = "¿Qué es un «emoji»?", audio = "e15033c205ec.mp3" }
+d629fe942359 = { texto = "¿Qué es un código QR?", audio = "d629fe942359.mp3" }
+43addd983a7d = { texto = "¿Para qué sirve el Bluetooth?", audio = "43addd983a7d.mp3" }
+ad6791822e27 = { texto = "¿Qué auriculares famosos de Apple se conectan sin cable?", audio = "ad6791822e27.mp3" }
+2358f18375d9 = { texto = "¿Qué es un «screenshot» o captura de pantalla?", audio = "2358f18375d9.mp3" }
+a624bd204677 = { texto = "¿Qué hace el botón de «compartir» en el móvil?", audio = "a624bd204677.mp3" }
+5add9072752d = { texto = "¿Qué es actualizar una app?", audio = "5add9072752d.mp3" }
+906594d0fb40 = { texto = "¿Qué tienda de apps usa un iPhone?", audio = "906594d0fb40.mp3" }
+45c53a0dcae2 = { texto = "¿Qué tienda de apps usa un Android típico?", audio = "45c53a0dcae2.mp3" }
+be071e17c0bc = { texto = "¿Qué es el «modo oscuro»?", audio = "be071e17c0bc.mp3" }
+069c73c79aba = { texto = "¿Qué dispositivo suele usarse para ver películas en el salón conectado a internet?", audio = "069c73c79aba.mp3" }
+65123b558854 = { texto = "¿Qué servicio de música en streaming es el más conocido?", audio = "65123b558854.mp3" }
+471919902485 = { texto = "¿Para qué se usa Zoom o Meet en muchas familias?", audio = "471919902485.mp3" }
+8f3223a10004 = { texto = "¿Qué red social se basaba en «me gusta» y muros de amigos?", audio = "8f3223a10004.mp3" }
+4dc1fc851dbf = { texto = "¿Cómo se llama ahora la empresa madre de Facebook e Instagram?", audio = "4dc1fc851dbf.mp3" }
+77f0cb144af7 = { texto = "¿Qué red social es de vídeos cortos verticales muy popular?", audio = "77f0cb144af7.mp3" }
+6a0dbdc27093 = { texto = "¿Quién es dueña de YouTube?", audio = "6a0dbdc27093.mp3" }
+73734c38e8bd = { texto = "¿Qué es un «influencer»?", audio = "73734c38e8bd.mp3" }
+7e7c45ac87bb = { texto = "¿Qué símbolo empieza casi todas las direcciones web?", audio = "7e7c45ac87bb.mp3" }
+9a33588bef1e = { texto = "¿Qué indica el candado junto a la dirección web?", audio = "9a33588bef1e.mp3" }
+1189c2dbc936 = { texto = "¿Qué es un «navegador»?", audio = "1189c2dbc936.mp3" }
+038a16253581 = { texto = "¿Qué navegador hace Google?", audio = "038a16253581.mp3" }
+8a700269a42a = { texto = "¿Qué navegador trae de serie el iPhone?", audio = "8a700269a42a.mp3" }
+940a756e9d78 = { texto = "¿Qué navegador es el actual de Microsoft?", audio = "940a756e9d78.mp3" }
+f300ab5d3c45 = { texto = "¿Qué navegador antiguo de Microsoft ya no se recomienda?", audio = "f300ab5d3c45.mp3" }
+6ea3192216dd = { texto = "¿Qué es «descargar» un archivo?", audio = "6ea3192216dd.mp3" }
+87a5ef5d6642 = { texto = "¿Qué es «subir» una foto a la nube?", audio = "87a5ef5d6642.mp3" }
+2bcc56714a4d = { texto = "¿Qué unidad mide más o menos el tamaño de un archivo de foto?", audio = "2bcc56714a4d.mp3" }
+dcaff95a8ad9 = { texto = "¿Qué es más grande: 1 GB o 1 MB?", audio = "dcaff95a8ad9.mp3" }
+fabc3f1ef396 = { texto = "¿Cuántos megabytes hay, aprox., en un gigabyte?", audio = "fabc3f1ef396.mp3" }
+207e5ff6fc0f = { texto = "¿Qué es la «batería» del móvil?", audio = "207e5ff6fc0f.mp3" }
+c9f712464710 = { texto = "¿Qué suele gastar más batería?", audio = "c9f712464710.mp3" }
+69c2cccbf034 = { texto = "¿Para qué sirve el GPS del móvil?", audio = "69c2cccbf034.mp3" }
+6c2d582282ea = { texto = "¿Qué app de mapas es de Google?", audio = "6c2d582282ea.mp3" }
+bbcb254ff0d1 = { texto = "¿Qué es un «pendrive» o memoria USB?", audio = "bbcb254ff0d1.mp3" }
+8cfda21cc885 = { texto = "¿Qué es formatear un disco, en lenguaje llano?", audio = "8cfda21cc885.mp3" }
+274fa1312871 = { texto = "¿Qué es un «backup» o copia de seguridad?", audio = "274fa1312871.mp3" }
+eb35fed8ba55 = { texto = "¿Qué extensión suele tener un documento de Word?", audio = "eb35fed8ba55.mp3" }
+133ea24e1f57 = { texto = "¿Qué extensión suele tener una foto?", audio = "133ea24e1f57.mp3" }
+cf7644f153ab = { texto = "¿Qué extensión suele tener una canción comprimida?", audio = "cf7644f153ab.mp3" }
+1b279b625ba4 = { texto = "¿Qué programa de Microsoft sirve para hojas de cálculo?", audio = "1b279b625ba4.mp3" }
+fdea8b0e2e51 = { texto = "¿Qué programa de Microsoft sirve para escribir textos?", audio = "fdea8b0e2e51.mp3" }
+7bc562f71191 = { texto = "¿Qué programa sirve para presentaciones con diapositivas?", audio = "7bc562f71191.mp3" }
+6fdf7dba90a3 = { texto = "¿Qué es el «escritorio» del ordenador?", audio = "6fdf7dba90a3.mp3" }
+ea7fa3ccd299 = { texto = "¿Qué es un «archivo adjunto» en un correo?", audio = "ea7fa3ccd299.mp3" }
+d762cccdbcc1 = { texto = "¿Qué símbolo introduce una dirección de correo?", audio = "d762cccdbcc1.mp3" }
+51ce72264205 = { texto = "¿Qué es «CC» en un correo?", audio = "51ce72264205.mp3" }
+1155f96c71cf = { texto = "¿Qué es «instalar» un programa?", audio = "1155f96c71cf.mp3" }
+e815be5e7cd1 = { texto = "¿Qué es la «papelera» de Windows?", audio = "e815be5e7cd1.mp3" }
+eba20df63861 = { texto = "¿Qué tecla abre el menú Inicio en muchos teclados Windows?", audio = "eba20df63861.mp3" }
+75883e1fd925 = { texto = "¿Qué es un «touchpad» o panel táctil?", audio = "75883e1fd925.mp3" }
+45316d0493e1 = { texto = "¿Qué es una webcam?", audio = "45316d0493e1.mp3" }
+1035bbbd65d1 = { texto = "¿Qué puerto usa muchos monitores y TVs para imagen y sonido?", audio = "1035bbbd65d1.mp3" }
+8486ed110b08 = { texto = "¿Qué es un «pixel»?", audio = "8486ed110b08.mp3" }
+9df0e33e7504 = { texto = "¿Qué significa que una foto sea de «alta resolución»?", audio = "9df0e33e7504.mp3" }
+c7f673e29e90 = { texto = "¿Qué es el «brillo» de la pantalla?", audio = "c7f673e29e90.mp3" }
+6985e1a8ff03 = { texto = "¿Qué es un «hashtag»?", audio = "6985e1a8ff03.mp3" }
+5db29477a585 = { texto = "¿Qué es un «meme»?", audio = "5db29477a585.mp3" }
+a76fef7584d6 = { texto = "¿Qué empresa fundaron Bill Gates y Paul Allen?", audio = "a76fef7584d6.mp3" }
+0281f2e257ba = { texto = "¿Quiénes fundaron Apple?", audio = "0281f2e257ba.mp3" }
+4d3d8ad0b840 = { texto = "¿Quiénes fundaron Google?", audio = "4d3d8ad0b840.mp3" }
+09a7c1fa1748 = { texto = "¿Quién fundó Amazon?", audio = "09a7c1fa1748.mp3" }
+eb982f7455c8 = { texto = "¿Quién fundó Facebook?", audio = "eb982f7455c8.mp3" }
+de0e256b3d6e = { texto = "¿Quién compra Twitter y lo renombra a X?", audio = "de0e256b3d6e.mp3" }
+bd9de9eeaa36 = { texto = "¿Qué empresa de Elon Musk fabrica coches eléctricos?", audio = "bd9de9eeaa36.mp3" }
+96a4e890e372 = { texto = "¿Qué es la «IA» de la que tanto se habla?", audio = "96a4e890e372.mp3" }
+50731c60bacd = { texto = "¿Qué chatbot popularizó OpenAI?", audio = "50731c60bacd.mp3" }
+c3016897c94e = { texto = "¿Verdadero o falso? Conviene usar la misma contraseña en todos los sitios.", audio = "c3016897c94e.mp3" }
+410c6de3a2dc = { texto = "¿Verdadero o falso? El Wi-Fi de casa puede tener contraseña.", audio = "410c6de3a2dc.mp3" }
+99dc01592ace = { texto = "¿Verdadero o falso? Borrar un WhatsApp en tu móvil lo borra siempre del móvil del otro.", audio = "99dc01592ace.mp3" }
+de262d9b1155 = { texto = "¿Verdadero o falso? Un correo del banco pidiendo tu clave por enlace suele ser una estafa.", audio = "de262d9b1155.mp3" }
+e2fc612b8618 = { texto = "¿Qué es el «disco duro» o SSD del ordenador?", audio = "e2fc612b8618.mp3" }
+ff77cb187167 = { texto = "¿Qué ventaja principal tiene un SSD frente a un disco duro antiguo?", audio = "ff77cb187167.mp3" }
+52269dd20cfe = { texto = "¿Qué es la RAM?", audio = "52269dd20cfe.mp3" }
+6652197c2b59 = { texto = "¿Qué es el procesador o CPU?", audio = "6652197c2b59.mp3" }
+e57a6e17f39c = { texto = "¿Qué marcas de procesadores para PC son las más conocidas?", audio = "e57a6e17f39c.mp3" }
+5a11f2d23e59 = { texto = "¿Qué es la GPU o tarjeta gráfica?", audio = "5a11f2d23e59.mp3" }
+b2113fcb6edd = { texto = "¿Qué empresa es famosa por tarjetas gráficas GeForce?", audio = "b2113fcb6edd.mp3" }
+24d50b4920ae = { texto = "¿Qué es un «bit»?", audio = "24d50b4920ae.mp3" }
+e268220b5c3c = { texto = "Si un megabit son 1000 kilobits en marketing, ¿cuántos bits hay en un kilobit?", audio = "e268220b5c3c.mp3" }
+3dd1362a0173 = { texto = "¿Qué sistema de numeración usan los ordenadores por dentro?", audio = "3dd1362a0173.mp3" }
+2f02971a5e9c = { texto = "¿Qué es un «sistema operativo»?", audio = "2f02971a5e9c.mp3" }
+68b816296ee9 = { texto = "¿Qué sistema operativo domina los PC de casa y oficina?", audio = "68b816296ee9.mp3" }
+d1c49898b5b6 = { texto = "¿Qué sistema operativo de código abierto es famoso en servidores?", audio = "d1c49898b5b6.mp3" }
+565a943111b1 = { texto = "¿Qué sistema usan muchos Mac?", audio = "565a943111b1.mp3" }
+c23c8f93fda6 = { texto = "¿Qué es un «driver» o controlador?", audio = "c23c8f93fda6.mp3" }
+8962be225a92 = { texto = "¿Qué es la «placa base» o motherboard?", audio = "8962be225a92.mp3" }
+ea37da45a1b8 = { texto = "¿Qué ventilador evita que el PC se caliente demasiado?", audio = "ea37da45a1b8.mp3" }
+5c40fff65a36 = { texto = "¿Qué es un «servidor»?", audio = "5c40fff65a36.mp3" }
+e81f5a3344db = { texto = "¿Qué es un «cliente» en una red?", audio = "e81f5a3344db.mp3" }
+3a17e5c9946d = { texto = "¿Qué dispositivo convierte la señal de fibra/ADSL para tu red?", audio = "3a17e5c9946d.mp3" }
+44519563100e = { texto = "¿Qué es la fibra óptica en casa?", audio = "44519563100e.mp3" }
+b29feb3ae3ed = { texto = "¿Qué es más rápido en condiciones normales: fibra o ADSL antiguo?", audio = "b29feb3ae3ed.mp3" }
+bc7cab029d3b = { texto = "¿Qué unidad mide la velocidad de internet en casa?", audio = "bc7cab029d3b.mp3" }
+38b332cd83d4 = { texto = "¿Por qué un archivo de 100 MB no baja en un segundo a «100 megas»?", audio = "38b332cd83d4.mp3" }
+f9fa097da368 = { texto = "¿Qué es un «firewall» o cortafuegos?", audio = "f9fa097da368.mp3" }
+c7e3e3f90ed7 = { texto = "¿Qué es un antivirus?", audio = "c7e3e3f90ed7.mp3" }
+3853c3925e8e = { texto = "¿Qué es un «phishing»?", audio = "3853c3925e8e.mp3" }
+1c56a9edfb3e = { texto = "¿Qué es un «ransomware»?", audio = "1c56a9edfb3e.mp3" }
+4768cb592902 = { texto = "¿Qué conviene hacer antes de tirar un PC viejo?", audio = "4768cb592902.mp3" }
+adcc959e86b6 = { texto = "¿Qué red militar/universitaria se considera el origen de internet?", audio = "adcc959e86b6.mp3" }
+9081622bb348 = { texto = "¿Quién se considera inventor de la World Wide Web?", audio = "9081622bb348.mp3" }
+6967f69c32a2 = { texto = "¿En qué laboratorio nació la Web?", audio = "6967f69c32a2.mp3" }
+dde44098127f = { texto = "¿Qué significa www en las direcciones?", audio = "dde44098127f.mp3" }
+f57a629eabb6 = { texto = "¿Qué es un «dominio» .es o .com?", audio = "f57a629eabb6.mp3" }
+6946379169e0 = { texto = "¿Qué sistema traduce nombres como google.com a números IP?", audio = "6946379169e0.mp3" }
+acfb6c0cd28b = { texto = "¿Qué es una dirección IP, en lenguaje sencillo?", audio = "acfb6c0cd28b.mp3" }
+e140ba58e2a2 = { texto = "¿Qué protocolo seguro usan casi todas las webs de bancos?", audio = "e140ba58e2a2.mp3" }
+9d7b987b7435 = { texto = "¿Qué es un «cookie» en el navegador?", audio = "9d7b987b7435.mp3" }
+b0781338f8b7 = { texto = "¿Qué ley europea regula muchos avisos de cookies?", audio = "b0781338f8b7.mp3" }
+bb43a4e6739d = { texto = "¿Qué es Wikipedia?", audio = "bb43a4e6739d.mp3" }
+a02f41eb380d = { texto = "¿Qué es un «blog»?", audio = "a02f41eb380d.mp3" }
+22ef02e00ca6 = { texto = "¿Qué servicio de correo de Google es el más conocido?", audio = "22ef02e00ca6.mp3" }
+bc23ef43305d = { texto = "¿Qué correo usa mucha gente con @outlook o @hotmail?", audio = "bc23ef43305d.mp3" }
+44a034f94b82 = { texto = "¿Qué es «streaming»?", audio = "44a034f94b82.mp3" }
+6c8972041eaa = { texto = "¿Qué empresa de búsqueda es de Microsoft?", audio = "6c8972041eaa.mp3" }
+58ebb4f15fdd = { texto = "¿Qué asistente de voz tiene Amazon en el Echo?", audio = "58ebb4f15fdd.mp3" }
+a170e9b67ddb = { texto = "¿Cómo se llama el asistente de voz de Apple?", audio = "a170e9b67ddb.mp3" }
+e7ff289825a5 = { texto = "¿Qué asistente de voz es de Google?", audio = "e7ff289825a5.mp3" }
+3bddf7461ef4 = { texto = "¿Qué era Clippy?", audio = "3bddf7461ef4.mp3" }
+544a98964640 = { texto = "¿Qué red social de mensajes cortos se llamaba Twitter?", audio = "544a98964640.mp3" }
+847a45d87398 = { texto = "¿Qué red usan muchos profesionales para el currículum?", audio = "847a45d87398.mp3" }
+eddf606a0f89 = { texto = "¿Qué plataforma es famosa por streams de videojuegos?", audio = "eddf606a0f89.mp3" }
+fa914345751f = { texto = "¿Qué es un «podcast»?", audio = "fa914345751f.mp3" }
+bad9d5455e38 = { texto = "¿Qué móvil «inteligente» de Apple de 2007 cambió el mercado?", audio = "bad9d5455e38.mp3" }
+ff486d8170ff = { texto = "¿En qué década se popularizaron los smartphones con pantalla táctil?", audio = "ff486d8170ff.mp3" }
+95f64d9cdd24 = { texto = "¿Qué empresa finlandesa dominó los móviles antes del iPhone?", audio = "95f64d9cdd24.mp3" }
+b4b686188557 = { texto = "¿Qué teclado físico tenían muchos BlackBerry?", audio = "b4b686188557.mp3" }
+912386724e1a = { texto = "¿Qué es el «jailbreak» en el mundo Apple, en pocas palabras?", audio = "912386724e1a.mp3" }
+930ab2f82ad1 = { texto = "¿Qué es «rootear» un Android, en pocas palabras?", audio = "930ab2f82ad1.mp3" }
+f890a6d433a3 = { texto = "¿Qué es un «algoritmo», en lenguaje llano?", audio = "f890a6d433a3.mp3" }
+5b3220c28932 = { texto = "¿Qué lenguaje se usa para maquetar páginas web básicas?", audio = "5b3220c28932.mp3" }
+20106a8642e7 = { texto = "¿Qué lenguaje da estilo (colores, fuentes) a las webs?", audio = "20106a8642e7.mp3" }
+04c919476516 = { texto = "¿Qué lenguaje hace muchas webs interactivas en el navegador?", audio = "04c919476516.mp3" }
+67fd02c30b4e = { texto = "¿Qué lenguaje es muy popular para datos, IA y scripts?", audio = "67fd02c30b4e.mp3" }
+5be56e500133 = { texto = "¿Qué es GitHub?", audio = "5be56e500133.mp3" }
+880622054790 = { texto = "¿Qué empresa compró GitHub?", audio = "880622054790.mp3" }
+49c2739a7794 = { texto = "¿Qué es un «open source» o código abierto?", audio = "49c2739a7794.mp3" }
+4106163a4318 = { texto = "¿Qué sistema de edición de fotos es el clásico profesional de Adobe?", audio = "4106163a4318.mp3" }
+d6bb73052c81 = { texto = "¿Qué programa gratis de GIMP rivaliza un poco con Photoshop?", audio = "d6bb73052c81.mp3" }
+aada2b595ab5 = { texto = "¿Qué es un «pixel art»?", audio = "aada2b595ab5.mp3" }
+9f1d41388663 = { texto = "¿Qué juego venía con Windows y era de cartas?", audio = "9f1d41388663.mp3" }
+e071df058bd2 = { texto = "¿Qué juego de minas venía con Windows?", audio = "e071df058bd2.mp3" }
+e4e1aa077288 = { texto = "¿Qué atajo guarda el documento en muchos programas?", audio = "e4e1aa077288.mp3" }
+09d0b8bfa0b0 = { texto = "¿Qué atajo cierra la ventana en Windows?", audio = "09d0b8bfa0b0.mp3" }
+79793e3b96d3 = { texto = "¿Qué atajo bloquea el PC en Windows?", audio = "79793e3b96d3.mp3" }
+30193c0084e2 = { texto = "¿Qué hace Alt + Tab en Windows?", audio = "30193c0084e2.mp3" }
+2d32130111d4 = { texto = "¿Qué es la «bandeja del sistema» junto al reloj?", audio = "2d32130111d4.mp3" }
+13788c7df014 = { texto = "¿Qué es la BIOS/UEFI, en pocas palabras?", audio = "13788c7df014.mp3" }
+37196b6b6225 = { texto = "¿Qué código HTTP significa que la página no existe?", audio = "37196b6b6225.mp3" }
+20c85d978500 = { texto = "¿Qué código HTTP significa «OK»?", audio = "20c85d978500.mp3" }
+cd7836f75580 = { texto = "¿Qué puerto usa por defecto el HTTP clásico?", audio = "cd7836f75580.mp3" }
+f997e2cd8088 = { texto = "¿Qué puerto usa por defecto el HTTPS?", audio = "f997e2cd8088.mp3" }
+7d1c86d36ec0 = { texto = "¿Qué comando de Windows muestra la configuración IP?", audio = "7d1c86d36ec0.mp3" }
+fe044c9f6db2 = { texto = "¿Qué comando comprueba si un servidor responde (eco)?", audio = "fe044c9f6db2.mp3" }
+1b0196e36526 = { texto = "¿Qué dirección IP de bucle local es la clásica?", audio = "1b0196e36526.mp3" }
+82f5dd4b2e92 = { texto = "¿Qué DNS públicos famosos son 8.8.8.8?", audio = "82f5dd4b2e92.mp3" }
+427f2881a990 = { texto = "¿Cuántos bytes tiene un kilobyte «de verdad» en muchos contextos informáticos?", audio = "427f2881a990.mp3" }
+86179fdb020d = { texto = "¿Qué significa CPU?", audio = "86179fdb020d.mp3" }
+e7520ae9f7a0 = { texto = "¿Qué significa RAM?", audio = "e7520ae9f7a0.mp3" }
+893d70605538 = { texto = "¿Qué significa URL?", audio = "893d70605538.mp3" }
+dcd10f6e4009 = { texto = "¿Qué significa PDF?", audio = "dcd10f6e4009.mp3" }
+8f89e9eff50f = { texto = "¿Qué base numérica es la hexadecimal?", audio = "8f89e9eff50f.mp3" }
+301661ecbfb1 = { texto = "¿Qué color en web se escribe a menudo como #FF0000?", audio = "301661ecbfb1.mp3" }
+1fa97f618f0a = { texto = "¿Qué es un «array» o lista en programación?", audio = "1fa97f618f0a.mp3" }
+9b6986bb44ff = { texto = "¿Qué es un bucle «for»?", audio = "9b6986bb44ff.mp3" }
+535000a3eff0 = { texto = "¿Qué es la «latencia» en redes?", audio = "535000a3eff0.mp3" }
+084f65b1c4c5 = { texto = "¿Qué tecnología móvil vino después del 4G de forma masiva?", audio = "084f65b1c4c5.mp3" }
+5387d32c98c1 = { texto = "¿Qué es un «SSID»?", audio = "5387d32c98c1.mp3" }
+196255aa0ea3 = { texto = "¿Qué gafas de realidad virtual vende Meta?", audio = "196255aa0ea3.mp3" }
+66ea204d7ce8 = { texto = "¿Qué lector de libros electrónicos popularizó Amazon?", audio = "66ea204d7ce8.mp3" }
+f8e0133e71ac = { texto = "¿Qué consola híbrida de Nintendo se usa en casa y fuera?", audio = "f8e0133e71ac.mp3" }
+435914e29aa1 = { texto = "¿Qué reloj inteligente hace Apple?", audio = "435914e29aa1.mp3" }
+828a480c83a3 = { texto = "¿Qué es un «wearable»?", audio = "828a480c83a3.mp3" }
+91b27b9e508a = { texto = "¿Qué aspirador robot es una marca muy conocida?", audio = "91b27b9e508a.mp3" }
+39b5e151f477 = { texto = "¿Qué enchufe «inteligente» permite encender luces con el móvil?", audio = "39b5e151f477.mp3" }
+24d903122f9d = { texto = "¿Qué protocolo casero usan muchas bombillas inteligentes (además de Wi-Fi)?", audio = "24d903122f9d.mp3" }
+11885761d6ef = { texto = "¿Qué es el «Internet de las cosas» (IoT)?", audio = "11885761d6ef.mp3" }
+12344ba0eb97 = { texto = "¿Qué sistema de pago móvil usa mucho Android?", audio = "12344ba0eb97.mp3" }
+5f809bed0557 = { texto = "¿Qué es un «datáfono» o TPV?", audio = "5f809bed0557.mp3" }
+9e606179eebf = { texto = "¿Qué chip de la tarjeta permite pagar sin contactar?", audio = "9e606179eebf.mp3" }
+4914b72a4812 = { texto = "¿Qué es un «captcha»?", audio = "4914b72a4812.mp3" }
+f092266a4384 = { texto = "¿Qué es el «modo incógnito» del navegador?", audio = "f092266a4384.mp3" }
+ce96958eaa17 = { texto = "¿Verdadero o falso? El modo incógnito te hace anónimo para tu proveedor de internet.", audio = "ce96958eaa17.mp3" }
+14ad961f343c = { texto = "¿Qué es un «VPN»?", audio = "14ad961f343c.mp3" }
+cf014d68b42e = { texto = "¿Qué empresa española de telecomunicaciones es histórica?", audio = "cf014d68b42e.mp3" }
+3aad1cde5d04 = { texto = "¿Qué operador nació como Amena y luego fue Orange?", audio = "3aad1cde5d04.mp3" }
+e2b93d736119 = { texto = "¿Qué es la «banda ancha»?", audio = "e2b93d736119.mp3" }
+96b570988276 = { texto = "¿En qué año presentó Apple el primer iPhone?", audio = "96b570988276.mp3" }
+3bf4ee209cd1 = { texto = "¿En qué año nació el buscador de Page y Brin en Stanford?", audio = "3bf4ee209cd1.mp3" }
+dedb658e11da = { texto = "¿En qué año se fundó Facebook?", audio = "dedb658e11da.mp3" }
+5b75b75bd4b5 = { texto = "¿En qué año salió WhatsApp (aprox.)?", audio = "5b75b75bd4b5.mp3" }
+4f64d62f4838 = { texto = "¿Cuántos bits tiene, de forma típica, una dirección IPv6?", audio = "4f64d62f4838.mp3" }
+47c8839b3bfb = { texto = "¿Cuántos megabytes caben, aprox., en 1 GB (potencia de 2)?", audio = "47c8839b3bfb.mp3" }
+4f96624f241c = { texto = "¿Qué puerto numérico usa HTTPS por defecto?", audio = "4f96624f241c.mp3" }
+1e29e4936dbe = { texto = "¿Qué código de error web es el de «no encontrado»?", audio = "1e29e4936dbe.mp3" }
+d34eef4f6957 = { texto = "¿En qué año nació la World Wide Web en el CERN (propuesta inicial ~1989; ¿año del primer sitio)?", audio = "d34eef4f6957.mp3" }
+49b51943bf9f = { texto = "¿Cuántos bits tiene, típicamente, una dirección IPv4?", audio = "49b51943bf9f.mp3" }
+aa676b7dc5db = { texto = "¿En qué año Microsoft lanzó Windows 10?", audio = "aa676b7dc5db.mp3" }
+ae11c25c397e = { texto = "¿En qué año se popularizó ChatGPT de forma masiva?", audio = "ae11c25c397e.mp3" }
+223923538101 = { texto = "¿Entre qué años, más o menos, Nokia dominó el mercado mundial de móviles?", audio = "223923538101.mp3" }
+319fa2e8769f = { texto = "¿Entre qué años se popularizó el ADSL en muchos hogares españoles?", audio = "319fa2e8769f.mp3" }
+a1e815eb53f2 = { texto = "¿Qué tecla borra el carácter a la izquierda del cursor?", audio = "a1e815eb53f2.mp3" }
+334e4f350b6e = { texto = "¿Qué tecla salta de línea o acepta en muchos formularios?", audio = "334e4f350b6e.mp3" }
+62f53daec702 = { texto = "¿Qué tecla suele cancelar un cuadro de diálogo?", audio = "62f53daec702.mp3" }
+dc10d3a60036 = { texto = "¿Qué es un «portátil»?", audio = "dc10d3a60036.mp3" }
+d074dccb6713 = { texto = "¿Qué es una «tablet»?", audio = "d074dccb6713.mp3" }
+9b6171637082 = { texto = "¿Qué tablet popularizó Apple?", audio = "9b6171637082.mp3" }
+277d471fdf06 = { texto = "¿Qué es el «Bluetooth» respecto al Wi-Fi?", audio = "277d471fdf06.mp3" }
+c7564de87745 = { texto = "¿Qué símbolo de carpeta suele abrir el explorador de archivos?", audio = "c7564de87745.mp3" }
+3b0f11555592 = { texto = "¿Qué es «arrastrar y soltar»?", audio = "3b0f11555592.mp3" }
+9bc4334eb61a = { texto = "¿Qué es un doble clic?", audio = "9bc4334eb61a.mp3" }
+df0b5f400d65 = { texto = "¿Qué botón del ratón suele abrir el menú contextual?", audio = "df0b5f400d65.mp3" }
+f51947fde361 = { texto = "¿Qué es la «rueda» del ratón?", audio = "f51947fde361.mp3" }
+50b5fe5000c8 = { texto = "¿Qué es un «monitor»?", audio = "50b5fe5000c8.mp3" }
+69351e8cab66 = { texto = "¿Qué medida en pulgadas se usa para pantallas?", audio = "69351e8cab66.mp3" }
+61eb28b43523 = { texto = "¿Qué es Full HD, en resolución aproximada?", audio = "61eb28b43523.mp3" }
+4516ddbeeb47 = { texto = "¿Qué es «4K» en televisiones?", audio = "4516ddbeeb47.mp3" }
+6551dcad2636 = { texto = "¿Qué cable antiguo de monitor era azul y de muchos pines?", audio = "6551dcad2636.mp3" }
+6e9e211330c4 = { texto = "¿Qué es un «hub» USB?", audio = "6e9e211330c4.mp3" }
+ab24a0cea157 = { texto = "¿Qué es la «bandeja de entrada» del correo?", audio = "ab24a0cea157.mp3" }
+a3d8a1429c58 = { texto = "¿Qué es «responder a todos»?", audio = "a3d8a1429c58.mp3" }
+128ec98ce0bf = { texto = "¿Qué conviene revisar antes de reenviar un correo familiar?", audio = "128ec98ce0bf.mp3" }
+bedaf3467e78 = { texto = "¿Qué es un «filtro antispam»?", audio = "bedaf3467e78.mp3" }
+7105dd3c0596 = { texto = "¿Qué empresa fabricó el PC IBM original de 1981 que popularizó el clon?", audio = "7105dd3c0596.mp3" }
+f3c7ede9f33e = { texto = "¿Qué empresa rivalizó con Microsoft en ofimática con LibreOffice/OpenOffice?", audio = "f3c7ede9f33e.mp3" }
+9038fc90c076 = { texto = "¿Qué navegador de código abierto hace la Fundación Mozilla?", audio = "9038fc90c076.mp3" }
+9d2c6e45586e = { texto = "¿Qué es «descargar una actualización de seguridad»?", audio = "9d2c6e45586e.mp3" }
+c420749620a5 = { texto = "¿Verdadero o falso? Conviene actualizar el sistema cuando hay parches de seguridad.", audio = "c420749620a5.mp3" }
+0e99c363f245 = { texto = "¿Verdadero o falso? Es buena idea publicar en redes la foto de tu boarding pass con código de barras.", audio = "0e99c363f245.mp3" }
+2e12845998cc = { texto = "¿Qué es «cifrado de extremo a extremo»?", audio = "2e12845998cc.mp3" }

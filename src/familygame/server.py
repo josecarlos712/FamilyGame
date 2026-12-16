@@ -28,7 +28,7 @@ from familygame.categories import load_library
 from familygame.config import AppConfig
 from familygame.game.engine import Game, GameError
 from familygame.game.picker import QuestionHistory
-from familygame.host.presenter import Presenter
+from familygame.host.presenter import Presenter, is_real_audio
 from familygame.music import AUDIO_TYPES, MusicLibrary
 from familygame.questions.base import Environment
 from familygame.questions.registry import load_question_types
@@ -553,9 +553,9 @@ def create_app(config: AppConfig, paths: Paths, check_internet: bool | None = No
         return FileResponse(target, media_type=MEDIA_TYPES[suffix])
 
     async def voice(request: Request) -> Response:
-        """A recorded presenter line (only files listed at start-up, by line id)."""
+        """A recorded presenter line or question reading (by id; an empty or fake file is not served)."""
         target = server.game.presenter.audio.get(request.path_params["line"])
-        if target is None or not target.is_file():
+        if target is None or not is_real_audio(target):
             return Response(status_code=404)
         return FileResponse(target, media_type=AUDIO_TYPES.get(target.suffix.lower(), "audio/mpeg"))
 

@@ -129,25 +129,68 @@ Las reglas para elegir el comentario (prioridades, rachas, remontadas) están en
 
 ## Formato de `presentadora/frases.toml`
 
+Todas las frases están en ese archivo, agrupadas por situación (inicio, categorías personales,
+turno, antes de la pregunta, ronda especialista, solución, marcador, desempate y final). El juego
+las lee de ahí: para cambiar o añadir una frase basta con editar el archivo.
+
 ```toml
 [intermedio.ultimo]
-a1 = "Ay, {nombre}, a la cola otra vez… Bueno, alguien tiene que sujetar el marcador por abajo."
-a2 = "{nombre}, corazón, no pasa nada. La tía también iba última en el bingo y mírame."
+# Pulla a quien va último ({nombre}).
+a1 = { texto = "Ay, {nombre}, a la cola otra vez…", audio = "audio/marcador/ultimo/a1.mp3" }
+a9 = { texto = "Ánimo, que de abajo solo se puede subir.", audio = "audio/marcador/ultimo/a9.mp3" }
 ```
 
 - Cada sección es una señal y cada clave una frase. El **id** de la frase es la ruta completa
-  (`intermedio.ultimo.a1`): **no lo cambies ni lo reutilices**, porque el audio grabado se busca por
-  él. Si borras una frase, deja su clave sin usar.
+  (`intermedio.ultimo.a1`): **no lo cambies ni lo reutilices**. Si borras una frase, deja su clave
+  sin usar.
+- `texto` es lo que dice. `audio` es el **puntero** a su grabación, relativo a `presentadora/`
+  (por costumbre, en la carpeta de su situación: ver «Carpetas de audio»). Si se omite, o se
+  escribe solo el texto (`a1 = "..."`), se usa esa ruta por defecto. Debe ser relativa y acabar en .mp3, .ogg o .wav.
 - Los huecos van entre llaves. Una frase solo se usa si el juego tiene todos sus huecos en ese
   momento, así que en una misma señal pueden convivir frases con nombre y sin él.
 - No repite una frase hasta haber dicho otras 40.
 - Para cambiar las frases sin reiniciar: el anfitrión pulsa «Recargar» en el lobby.
 
+## Carpetas de audio
+
+```
+presentadora/
+  frases.toml                      ← todas las frases de diálogo
+  audio/
+    inicio/  eleccion/  turno/ruleta/  entradilla/tipo/test/  especialista/
+    solucion/nadie/  marcador/ultimo/  desempate/  final/ganador/ ...   ← audio del diálogo
+    preguntas/<categoria>/
+      lecturas.toml                ← lo que lee en cada pregunta de esa categoría
+      <clave>.mp3                  ← su grabación
+```
+
+- El diálogo va por situaciones: `inicio`, `eleccion` (categorías personales), `turno`,
+  `entradilla` (antes de la pregunta), `especialista`, `solucion`, `marcador`, `desempate` y `final`;
+  el resto de la señal son subcarpetas (`revelar.solitario.bien` → `audio/solucion/solitario/bien/`).
+- La **lectura literal de las preguntas** no está en `frases.toml` (serían miles de líneas): cada
+  categoría tiene su `lecturas.toml` junto a sus audios, con una entrada por pregunta:
+  `<clave> = { texto = "¿Cuál es el símbolo químico del oro?", audio = "<clave>.mp3" }`. La clave es
+  la de la pregunta (un resumen del enunciado), así que si cambias el enunciado en `preguntas/` la
+  pregunta pasa a ser otra. Puedes retocar `texto` (por ejemplo para que pronuncie bien una sigla)
+  sin tocar la pregunta. Las categorías especialistas no tienen lecturas: no se leen en voz alta.
+- `.venv\Scripts\python tools\voz.py --sincronizar` crea o actualiza los `lecturas.toml` cuando
+  añades preguntas: mantiene los textos retocados y no borra nada (las de preguntas que ya no existen
+  quedan al final de su archivo).
+
 ## Audio grabado (IndexTTS, más adelante)
 
-- Las frases **sin huecos** son fijas: graba cada una como `presentadora/audio/<id>.mp3`
-  (por ejemplo `intermedio.ultimo.a2.mp3`). Al arrancar, el servidor las detecta y la tele las
-  reproduce en lugar de la voz del navegador.
+- Mientras el archivo al que apunta `audio` no exista, o no sea una grabación de verdad, la frase es
+  solo un puntero y la tele usa la voz del navegador. El juego lo comprueba al cargar
+  (`is_real_audio` en `src/familygame/host/presenter.py`): mira la firma del archivo (MP3, OGG, WAV o
+  FLAC) y que no sea diminuto, así que un archivo vacío o una nota de texto con ese nombre cuentan
+  como puntero: no se reproduce y se usa la voz del navegador. El servidor lo vuelve a comprobar cada
+  vez que la tele pide el audio, y si falla, la tele también vuelve a la voz del navegador.
+- `--crear-vacios` deja un archivo vacío en cada ruta de diálogo (con `--preguntas`, también en las
+  de preguntas) para ver la estructura y sustituirlos uno a uno por las grabaciones.
+- Para grabarlas: `.venv\Scripts\python tools\voz.py` da el resumen por situación;
+  `--pendientes` lista texto y ruta de cada frase fija sin audio; `--csv voz.csv` las exporta
+  (id;texto;ruta) para generarlas por lotes. Añade `--preguntas` para incluir las lecturas. Deja cada
+  audio en su ruta y pulsa «Recargar».
 - Las frases **con huecos** siguen con la voz del navegador. Opciones para el futuro:
   - grabar los nombres de los jugadores al unirse (un audio por nombre) y montar la frase en trozos
     (por eso conviene que el hueco vaya al principio o al final);

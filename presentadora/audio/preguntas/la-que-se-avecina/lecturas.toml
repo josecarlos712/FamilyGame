@@ -1,0 +1,221 @@
+# Lecturas de «🏘️ La que se avecina» (la_que_se_avecina.toml): lo que lee la presentadora en cada pregunta.
+# clave = { texto = "lo que lee", audio = "clave.mp3" }   (el audio va en esta misma carpeta)
+# Puedes retocar «texto» (p. ej. cómo se pronuncia algo); las claves no se cambian.
+# Se actualiza con: .venv\Scripts\python tools\voz.py --sincronizar
+
+0c689364994a = { texto = "¿En qué año se estrenó «La que se avecina»?", audio = "0c689364994a.mp3" }
+2febe1c35cac = { texto = "¿En qué cadena se estrenó «La que se avecina»?", audio = "2febe1c35cac.mp3" }
+cffe2380ddd9 = { texto = "¿Qué día de la semana se emitió el primer capítulo?", audio = "cffe2380ddd9.mp3" }
+fe71aa92e39d = { texto = "¿Qué hermanos crearon la serie, junto con Daniel Deorador?", audio = "fe71aa92e39d.mp3" }
+02e7015db239 = { texto = "¿De qué serie toma el relevo, con otro edificio y otros personajes?", audio = "02e7015db239.mp3" }
+4e55d8018715 = { texto = "¿Qué productora de José Luis Moreno hizo las cuatro primeras temporadas?", audio = "4e55d8018715.mp3" }
+d29187072a8c = { texto = "¿Desde qué temporada se preestrenan capítulos en Prime Video?", audio = "d29187072a8c.mp3" }
+33fb68f7fcb8 = { texto = "¿Quién compuso la sintonía de las seis primeras temporadas?", audio = "33fb68f7fcb8.mp3" }
+e85331576fb5 = { texto = "¿Qué estructura tienen casi todos los títulos de los capítulos?", audio = "e85331576fb5.mp3" }
+e33b4436e845 = { texto = "¿Qué objeto forma el logotipo de la cabecera de las dos primeras temporadas?", audio = "e33b4436e845.mp3" }
+fb8047d242d3 = { texto = "¿En qué canal temático de Mediaset se repone a diario desde 2010?", audio = "fb8047d242d3.mp3" }
+2c77dcd90273 = { texto = "¿Qué otra serie de sus creadores transcurre en un pueblo?", audio = "2c77dcd90273.mp3" }
+cfaf4e48cdc9 = { texto = "¿Cómo se llama el edificio del centro de Madrid al que se mudan en la temporada 13?", audio = "cfaf4e48cdc9.mp3" }
+5a8083ca448d = { texto = "Según la promotora, ¿a cuántos minutos del centro estaba Mirador de Montepinar?", audio = "5a8083ca448d.mp3" }
+aed21050b835 = { texto = "¿En qué municipio estaban los platós de las doce primeras temporadas?", audio = "aed21050b835.mp3" }
+8f0586a74036 = { texto = "¿En qué municipio están los platós desde la temporada 13?", audio = "8f0586a74036.mp3" }
+836582470d48 = { texto = "¿Cuántas viviendas tenía el bloque original de Montepinar?", audio = "836582470d48.mp3" }
+9183c7909cfe = { texto = "¿En qué temporada dejan Mirador de Montepinar?", audio = "9183c7909cfe.mp3" }
+0a209cd1b3bb = { texto = "¿Entre qué temporadas transcurre la serie en Mirador de Montepinar?", audio = "0a209cd1b3bb.mp3" }
+606dae11dda7 = { texto = "¿Cuántos minutos duraba, más o menos, un capítulo de las temporadas 1 a 15?", audio = "606dae11dda7.mp3" }
+572ced7a36ec = { texto = "¿En qué año se emitió el capítulo número 100?", audio = "572ced7a36ec.mp3" }
+5a465d2ffe06 = { texto = "¿A qué se dedica Antonio Recio?", audio = "5a465d2ffe06.mp3" }
+d5cbca67651b = { texto = "¿Cómo se llama la empresa de pescado de Antonio Recio?", audio = "d5cbca67651b.mp3" }
+22d7811c8c22 = { texto = "¿Cuál es el latiguillo de Antonio sobre su oficio?", audio = "22d7811c8c22.mp3" }
+5c8e6cbe4171 = { texto = "¿Con qué frase ofrece Amador salami para colarse en casa ajena?", audio = "5c8e6cbe4171.mp3" }
+cfcc212d6e74 = { texto = "¿Qué le espeta Amador a Leo cuando se le acerca?", audio = "cfcc212d6e74.mp3" }
+9c6244afba9b = { texto = "¿De qué se dice concejal Enrique Pastor al presentarse?", audio = "9c6244afba9b.mp3" }
+47f174649ea3 = { texto = "¿Qué suelta Estela Reynolds cuando se siente atacada?", audio = "47f174649ea3.mp3" }
+e503c77dda12 = { texto = "¿Cuál es el nombre de pila de Coque?", audio = "e503c77dda12.mp3" }
+04c468ee1d5b = { texto = "¿De qué trabajaba Coque al empezar la serie?", audio = "04c468ee1d5b.mp3" }
+d82f2a5edbb7 = { texto = "¿Quién era el portero al empezar la serie?", audio = "d82f2a5edbb7.mp3" }
+a18bcf5a7d12 = { texto = "¿Dónde vivían Coque y Maxi en la primera temporada?", audio = "a18bcf5a7d12.mp3" }
+7bc88acb73e8 = { texto = "¿Qué negocio tiene Araceli Madariaga en la urbanización?", audio = "7bc88acb73e8.mp3" }
+206b378eca8b = { texto = "¿De qué trabaja Judith Bécker?", audio = "206b378eca8b.mp3" }
+e69eac8026d7 = { texto = "¿De qué trabaja Bruno Quiroga?", audio = "e69eac8026d7.mp3" }
+0bb84c246c42 = { texto = "¿Para quién trabaja Rosario Parrales?", audio = "0bb84c246c42.mp3" }
+605f2bc0a43d = { texto = "¿Quién sale elegido presidente por sorteo en la primera junta?", audio = "605f2bc0a43d.mp3" }
+dea30240aa0e = { texto = "¿Cuántos euros le prestó Leo a Amador para que comprara un piso mejor?", audio = "dea30240aa0e.mp3" }
+9ed26dfee5fe = { texto = "¿Cómo se llama la mujer de Antonio Recio?", audio = "9ed26dfee5fe.mp3" }
+aacfb234997c = { texto = "¿Cómo se apellida Antonio Recio?", audio = "aacfb234997c.mp3" }
+186e4ee23869 = { texto = "¿Cómo se llama la hija de Antonio y Berta?", audio = "186e4ee23869.mp3" }
+bcd67929d3da = { texto = "Antes de llamarse Alba, el hijo de Antonio y Berta se llamaba…", audio = "bcd67929d3da.mp3" }
+6e478f3aa2e8 = { texto = "¿Quién interpreta a Violeta, la hermana de Antonio?", audio = "6e478f3aa2e8.mp3" }
+b83ae094e211 = { texto = "¿Cómo se llama el hijo de Antonio y Nines?", audio = "b83ae094e211.mp3" }
+1ee3abd507aa = { texto = "¿De quién es prima Nines?", audio = "1ee3abd507aa.mp3" }
+441b04b61aa2 = { texto = "¿Quiénes son «los Cuquis»?", audio = "441b04b61aa2.mp3" }
+8c6fd383404c = { texto = "¿Cómo se llaman los tres hijos mayores de Amador y Maite?", audio = "8c6fd383404c.mp3" }
+e6e1495c49c5 = { texto = "¿Cómo se llama de verdad Nano Rivas?", audio = "e6e1495c49c5.mp3" }
+f3818b76de0c = { texto = "¿Qué apodo tiene el hijo pequeño de Maite?", audio = "f3818b76de0c.mp3" }
+fdf03e182e6e = { texto = "¿Quién interpreta a Teodoro, el padre de Amador?", audio = "fdf03e182e6e.mp3" }
+9140f5aae065 = { texto = "¿Cómo se llama la madre de Amador?", audio = "9140f5aae065.mp3" }
+bac1004b7136 = { texto = "¿Quién es el padre de Lola?", audio = "bac1004b7136.mp3" }
+52d85b2def34 = { texto = "¿Cuál es el verdadero nombre de Estela Reynolds?", audio = "52d85b2def34.mp3" }
+f2d4da09aa35 = { texto = "¿Qué parentesco tiene Estela Reynolds con Lola?", audio = "f2d4da09aa35.mp3" }
+11541c11721e = { texto = "¿Cómo se llama de verdad Lola?", audio = "11541c11721e.mp3" }
+26a0152248c6 = { texto = "¿Cómo se llaman los padres de Javi Maroto?", audio = "26a0152248c6.mp3" }
+f0a0c2558c6b = { texto = "¿Cómo se llama de verdad Goya?", audio = "f0a0c2558c6b.mp3" }
+d4c70377ee61 = { texto = "¿Cómo se llama el hijo de Enrique y Araceli?", audio = "d4c70377ee61.mp3" }
+fdd07cb16b2c = { texto = "¿Quién interpreta a Charo, la madre de Araceli?", audio = "fdd07cb16b2c.mp3" }
+4e225b36dd0b = { texto = "¿Cómo se llama el hijo de Enrique y Judith?", audio = "4e225b36dd0b.mp3" }
+e99a31bbf457 = { texto = "¿Qué dos vecinas okupan el piso piloto en la primera temporada?", audio = "e99a31bbf457.mp3" }
+fe1cf86735c1 = { texto = "¿Quién es la exnovia de Coque a la que interpreta Paz Padilla?", audio = "fe1cf86735c1.mp3" }
+64b0f5a153a2 = { texto = "¿Verdadero o falso? Paz Padilla interpreta a la Chusa y también aparece como ella misma.", audio = "64b0f5a153a2.mp3" }
+4af7d13a453c = { texto = "¿Quién interpreta a Amador Rivas?", audio = "4af7d13a453c.mp3" }
+df535168553f = { texto = "¿Quién interpreta a Maite Figueroa?", audio = "df535168553f.mp3" }
+62eebf30d35a = { texto = "¿Quién interpreta a Berta Escobar?", audio = "62eebf30d35a.mp3" }
+f4c0619cf394 = { texto = "¿Quién interpreta a Coque Calatrava?", audio = "f4c0619cf394.mp3" }
+adb81c34bada = { texto = "¿Quién interpreta a Enrique Pastor?", audio = "adb81c34bada.mp3" }
+e936f234e774 = { texto = "¿Quién interpreta a Lola Trujillo?", audio = "e936f234e774.mp3" }
+6ee9ec452cad = { texto = "¿Quién interpreta a Javi Maroto?", audio = "6ee9ec452cad.mp3" }
+13207260535c = { texto = "¿Quién interpreta a Judith Bécker?", audio = "13207260535c.mp3" }
+00e2251cd8d0 = { texto = "¿Quién interpreta a Estela Reynolds?", audio = "00e2251cd8d0.mp3" }
+41d271cce970 = { texto = "¿Quién interpreta a Fermín Trujillo?", audio = "41d271cce970.mp3" }
+1185b8b1f748 = { texto = "¿Quién interpreta a Araceli Madariaga?", audio = "1185b8b1f748.mp3" }
+93c7bf6c0cb2 = { texto = "¿Quién interpreta a Raquel Villanueva?", audio = "93c7bf6c0cb2.mp3" }
+692c35303c80 = { texto = "¿Quién interpreta a Vicente Maroto?", audio = "692c35303c80.mp3" }
+58e93bdc4d8e = { texto = "¿Quién interpreta a Leo Romaní?", audio = "58e93bdc4d8e.mp3" }
+2d0aba26bb36 = { texto = "¿Quién interpreta a Maxi Angulo?", audio = "2d0aba26bb36.mp3" }
+80b04d75608a = { texto = "¿Quién interpreta a Nines Chacón?", audio = "80b04d75608a.mp3" }
+a9613d599dde = { texto = "¿Quién interpreta a Yoli Morcillo?", audio = "a9613d599dde.mp3" }
+31658baa6cf7 = { texto = "¿Quién interpreta a Menchu Carrascosa?", audio = "31658baa6cf7.mp3" }
+9ff4e95fb432 = { texto = "¿Quién interpreta a doña Fina?", audio = "9ff4e95fb432.mp3" }
+da0a250196db = { texto = "¿Quién interpreta a la abogada Rebeca Ortiz?", audio = "da0a250196db.mp3" }
+822a2011dd58 = { texto = "¿Quién interpreta a Izaskun Sagastume?", audio = "822a2011dd58.mp3" }
+60847c817781 = { texto = "Antes de ser Enrique Pastor, ¿a qué presidente de comunidad daba vida José Luis Gil?", audio = "60847c817781.mp3" }
+f9230d1f9719 = { texto = "¿A qué portero de «Aquí no hay quien viva» interpretaba Fernando Tejero antes de ser Fermín?", audio = "f9230d1f9719.mp3" }
+1904515b149e = { texto = "¿A qué personaje de «Toy Story» puso voz en España José Luis Gil?", audio = "1904515b149e.mp3" }
+0a92343d8e23 = { texto = "Isabel Ordaz es Araceli. ¿A qué vecina daba vida en «Aquí no hay quien viva»?", audio = "0a92343d8e23.mp3" }
+373055b3a8dc = { texto = "¿Entre qué años interpretó José Luis Gil a Enrique Pastor?", audio = "373055b3a8dc.mp3" }
+abee51ea7aa0 = { texto = "¿Verdadero o falso? En la sexta temporada, Antonio descubre que fue adoptado.", audio = "abee51ea7aa0.mp3" }
+e2f5146f0061 = { texto = "¿Con qué vecino descubre Antonio, al final de la cuarta temporada, que Berta le es infiel?", audio = "e2f5146f0061.mp3" }
+05ff09c56013 = { texto = "¿Qué vecina muere al final de la cuarta temporada?", audio = "05ff09c56013.mp3" }
+c06ae91e7eee = { texto = "¿A qué organización dice Lola que se une al marcharse, al final de la temporada 7?", audio = "c06ae91e7eee.mp3" }
+11ab1037ee59 = { texto = "¿En qué ciudad acaba Alba después de la temporada 12?", audio = "11ab1037ee59.mp3" }
+175e10ac0449 = { texto = "¿Qué dos hermanos se apellidan Arias y viven en el ático al empezar la serie?", audio = "175e10ac0449.mp3" }
+aa66afeee6c3 = { texto = "Al principio, ¿de quién es jefa Raquel en la constructora?", audio = "aa66afeee6c3.mp3" }
+2e63886feb51 = { texto = "¿Quién es el segundo presidente de la comunidad, tras Javi?", audio = "2e63886feb51.mp3" }
+2d57d9d8e1e0 = { texto = "¿Quién es el primer vicepresidente y administrador de la comunidad?", audio = "2d57d9d8e1e0.mp3" }
+f752420e5d6a = { texto = "¿Cómo se llama el grupo de amigos del bar (Amador, Javi, Leo, Vicente…)?", audio = "f752420e5d6a.mp3" }
+3e8cff92c675 = { texto = "¿Cómo se llama el bar que abren Enrique y Maxi en el local de la antigua peluquería?", audio = "3e8cff92c675.mp3" }
+f1e486dc618d = { texto = "¿Qué local comercial había antes en el sitio del Max & Henry?", audio = "f1e486dc618d.mp3" }
+562cacad6168 = { texto = "¿Qué local había antes en el sitio de la pescadería de Mariscos Recio?", audio = "562cacad6168.mp3" }
+786d2811aab2 = { texto = "Cuando Parrales y Berta le montan a Antonio una pescadería en la urbanización, ¿qué dice él?", audio = "786d2811aab2.mp3" }
+d59e2d10208b = { texto = "¿Cómo se llama el bar cuando Coque se lo compra a Enrique?", audio = "d59e2d10208b.mp3" }
+623c81044e05 = { texto = "¿Cómo se llama el local de yoga y bienestar que abre Maite?", audio = "623c81044e05.mp3" }
+9491e83c4cfa = { texto = "¿Cómo se llama el local que Bruno abre en Contubernio 49, mezcla de café y libros?", audio = "9491e83c4cfa.mp3" }
+2503416ffca5 = { texto = "¿Cómo se llama el misterioso vecino del 2º C al que nadie ve al empezar la serie?", audio = "2503416ffca5.mp3" }
+b9189f8a46a4 = { texto = "¿Qué parentesco tiene Germán Palomares, el Moroso, con doña Fina?", audio = "b9189f8a46a4.mp3" }
+d2abee62faba = { texto = "¿Por cuánto compran Izaskun y Mari Tere el piso piloto a la constructora?", audio = "d2abee62faba.mp3" }
+4e8104ef948d = { texto = "¿De dónde se escapan Izaskun y Mari Tere antes de okupar el piso piloto?", audio = "4e8104ef948d.mp3" }
+4f827a6d544c = { texto = "¿Con quién intercambian piso los Cuquis en la tercera temporada?", audio = "4f827a6d544c.mp3" }
+b93f87cc0a6f = { texto = "¿De qué trabaja Amador al empezar la serie?", audio = "b93f87cc0a6f.mp3" }
+d477947f8aad = { texto = "¿De qué trabaja Leo Romaní?", audio = "d477947f8aad.mp3" }
+9ceb78eca81f = { texto = "¿De qué trabaja Javi Maroto?", audio = "9ceb78eca81f.mp3" }
+27be95d3c8e3 = { texto = "¿De qué trabaja Reyes, la pareja de Araceli?", audio = "27be95d3c8e3.mp3" }
+d4ac7eeef03e = { texto = "¿Quién es el padre biológico de «Ojos de Pollo»?", audio = "d4ac7eeef03e.mp3" }
+10bf09d99f56 = { texto = "¿Cómo se llama el personaje de culebrón que interpreta Sergio Arias?", audio = "10bf09d99f56.mp3" }
+3331cc107340 = { texto = "¿Cómo se llama la telenovela ficticia en la que trabaja Sergio?", audio = "3331cc107340.mp3" }
+eac59d0da344 = { texto = "¿Cómo se llama la serie que graba Lola en Miami?", audio = "eac59d0da344.mp3" }
+fdee4d366dbb = { texto = "¿Cómo se llama la serie española de terror en la que triunfa Lola?", audio = "fdee4d366dbb.mp3" }
+6dee5de1af3c = { texto = "¿Cómo se llama la hija de Javi y Lola?", audio = "6dee5de1af3c.mp3" }
+d360dfcb5c9a = { texto = "¿Dónde quiere Lola que nazca Úrsula?", audio = "d360dfcb5c9a.mp3" }
+db6e1728ea6f = { texto = "¿Qué anuncio de cereales le quita Lola a su madre Estela?", audio = "db6e1728ea6f.mp3" }
+b4778f1ed2cd = { texto = "Cuando Estela miente otra vez sobre el padre de Lola, ¿a quién dice que es?", audio = "b4778f1ed2cd.mp3" }
+c74c7760a364 = { texto = "¿En qué ciudad busca Javi a Fermín para presentárselo a Lola?", audio = "c74c7760a364.mp3" }
+c65716466a75 = { texto = "¿Qué le hacía creer Fermín a Estela, durante años, sobre Lola?", audio = "c65716466a75.mp3" }
+1422fcc04e09 = { texto = "¿Haciendo qué muere Goya?", audio = "1422fcc04e09.mp3" }
+8b436300b4dd = { texto = "¿De dónde es Justi, la madre de Amador?", audio = "8b436300b4dd.mp3" }
+f4b8703cab9d = { texto = "¿Qué le pasa a Teodoro, según la versión que cuenta a su madre?", audio = "f4b8703cab9d.mp3" }
+542c418a5e0b = { texto = "¿Cómo se llama el éxito musical de Amador y Teodoro?", audio = "542c418a5e0b.mp3" }
+745685077a4f = { texto = "¿En qué género literario triunfa Maite como escritora?", audio = "745685077a4f.mp3" }
+eb49d00f32a5 = { texto = "¿Por qué entra Maite en la cárcel?", audio = "eb49d00f32a5.mp3" }
+f8a73bea1d79 = { texto = "¿Quién es el vientre de alquiler de Toñín?", audio = "f8a73bea1d79.mp3" }
+3031cc8c46e5 = { texto = "¿Para quién quería Antonio el bebé Toñín en un principio?", audio = "3031cc8c46e5.mp3" }
+ffc589dbcb35 = { texto = "¿Cómo se llama el perro de Silvio?", audio = "ffc589dbcb35.mp3" }
+fd03def529e4 = { texto = "¿Cómo se llama la muñeca hinchable de Maxi?", audio = "fd03def529e4.mp3" }
+2e2834531792 = { texto = "¿Quiénes viven de alquiler en el 1º A de los Recio al empezar?", audio = "2e2834531792.mp3" }
+4c4d9fecffcb = { texto = "¿De qué trabaja Cris Aguilera?", audio = "4c4d9fecffcb.mp3" }
+075425c302c3 = { texto = "¿Quiénes trabajan con Araceli en la peluquería al empezar?", audio = "075425c302c3.mp3" }
+586d855f3628 = { texto = "¿Cómo se llama el padre de Enrique?", audio = "586d855f3628.mp3" }
+931e68c8cf57 = { texto = "¿A qué país se muda Fran con su novia?", audio = "931e68c8cf57.mp3" }
+5f29c63f248c = { texto = "¿A dónde se fugan Berta y Coque durante su aventura?", audio = "5f29c63f248c.mp3" }
+3c0d76c4d464 = { texto = "¿Quién oculta a Antonio, durante un tiempo, la aventura de Berta y Coque?", audio = "3c0d76c4d464.mp3" }
+c9d85e129b53 = { texto = "¿Con quién se casa Enrique al final de la quinta temporada?", audio = "c9d85e129b53.mp3" }
+7c658516a982 = { texto = "¿Quién llega a ser presidenta de la comunidad y aguanta los ataques de Antonio?", audio = "7c658516a982.mp3" }
+7aadde413867 = { texto = "¿De qué profesión es Rebeca Ortiz?", audio = "7aadde413867.mp3" }
+6861890894ae = { texto = "¿Cómo se llama el hijo de doña Fina que sale con Raquel?", audio = "6861890894ae.mp3" }
+7757feb7120d = { texto = "¿Cómo se llama el negocio de costura de Yoli?", audio = "7757feb7120d.mp3" }
+c9e0b0bd0ad2 = { texto = "¿Cómo se llama el hermano de Yoli?", audio = "c9e0b0bd0ad2.mp3" }
+18cd4f34d40c = { texto = "¿Quién es Menchu respecto a Yoli?", audio = "18cd4f34d40c.mp3" }
+ac8a52359591 = { texto = "¿Qué trastorno atribuyen a Agustín Gordillo?", audio = "ac8a52359591.mp3" }
+819923beb811 = { texto = "En Contubernio 49, ¿con quién vive Amador al llegar?", audio = "819923beb811.mp3" }
+9c8f7cbe1d2e = { texto = "¿A dónde se va Enrique cuando deja Contubernio, al cuidar de su hijo?", audio = "9c8f7cbe1d2e.mp3" }
+66857b40dcb5 = { texto = "¿Cómo se llama la marquesa arruinada de Contubernio 49?", audio = "66857b40dcb5.mp3" }
+bc5980cb59f2 = { texto = "¿Quién es Logi respecto a la marquesa Victoria Rafaela?", audio = "bc5980cb59f2.mp3" }
+ea9e3bcf58fd = { texto = "¿Quién es la presidenta estricta de Contubernio 49 al mudarse los vecinos?", audio = "ea9e3bcf58fd.mp3" }
+bce05d7da7c7 = { texto = "¿De qué trabaja Esteban, el marido de Greta?", audio = "bce05d7da7c7.mp3" }
+4cb4a8ddbcf0 = { texto = "¿Cómo se llama la hija de Greta y Esteban?", audio = "4cb4a8ddbcf0.mp3" }
+367c6c015da5 = { texto = "¿De qué trabaja Óscar Serra en Contubernio?", audio = "367c6c015da5.mp3" }
+086b2e9da8e1 = { texto = "¿De qué pueblo ficticio llegan Cristina y Martín a Contubernio 49?", audio = "086b2e9da8e1.mp3" }
+41c6a66c85b8 = { texto = "¿De qué trabaja Martín Segurola?", audio = "41c6a66c85b8.mp3" }
+34ce5d97f45a = { texto = "¿De qué trabaja Cristina San Román?", audio = "34ce5d97f45a.mp3" }
+ef04b3cb822c = { texto = "¿Cómo se llama el restaurante que abre Martín en Contubernio?", audio = "ef04b3cb822c.mp3" }
+ed9c4a58f1fa = { texto = "¿Cómo muere Leo Romaní?", audio = "ed9c4a58f1fa.mp3" }
+8cddc56414b0 = { texto = "¿Con quién se casa Leo poco antes de morir?", audio = "8cddc56414b0.mp3" }
+1dc082e3f506 = { texto = "¿Quién llega a ser alcalde del ayuntamiento, tras años de concejal?", audio = "1dc082e3f506.mp3" }
+63ec0f26d94a = { texto = "¿Cómo se llama el sacerdote al que acude Berta?", audio = "63ec0f26d94a.mp3" }
+d833226792e0 = { texto = "¿Cómo se llama la amiga beata de Berta?", audio = "d833226792e0.mp3" }
+acf2bd28bb14 = { texto = "¿Verdadero o falso? Coque entra en la urbanización como preso en reinserción.", audio = "acf2bd28bb14.mp3" }
+f3941e83570d = { texto = "¿Quién despide a Maxi de la portería y nombra a Coque?", audio = "f3941e83570d.mp3" }
+d2587f5908c4 = { texto = "¿Qué apodo tiene Raquel entre los vecinos?", audio = "d2587f5908c4.mp3" }
+a9743493737a = { texto = "¿Qué apodo tiene Nines?", audio = "a9743493737a.mp3" }
+c3d4d964c7ff = { texto = "¿Qué apodo tiene Lola?", audio = "c3d4d964c7ff.mp3" }
+6b6b7f9a24fa = { texto = "¿Qué apodo tiene Javi?", audio = "6b6b7f9a24fa.mp3" }
+1cba4e3126c7 = { texto = "¿Qué apodo tiene Leo?", audio = "1cba4e3126c7.mp3" }
+8790d0af2a38 = { texto = "¿Qué apodo tiene Maxi?", audio = "8790d0af2a38.mp3" }
+81bf9aacd10c = { texto = "¿Qué apodo tiene Menchu?", audio = "81bf9aacd10c.mp3" }
+c95656955a3b = { texto = "¿Qué apodo tiene Fermín, por su pasado en la playa?", audio = "c95656955a3b.mp3" }
+ef5edd5b885a = { texto = "¿Verdadero o falso? Amador llega a trabajar de gigoló y de detective «león».", audio = "ef5edd5b885a.mp3" }
+bc4e4cca9c5e = { texto = "¿Quiénes forman «los chiques» en Contubernio 49?", audio = "bc4e4cca9c5e.mp3" }
+28b36910e841 = { texto = "¿Qué dos escaleras tiene Contubernio 49?", audio = "28b36910e841.mp3" }
+c027259a43b9 = { texto = "¿Quién gestiona el apartamento turístico de Lola en Contubernio?", audio = "c027259a43b9.mp3" }
+be12bb0adfed = { texto = "¿Qué le pasa a Antonio justo antes de mudarse a Contubernio 49?", audio = "be12bb0adfed.mp3" }
+e9fadb58c0d4 = { texto = "Tras la expropiación de Montepinar, ¿en qué dice Amador que se gasta el dinero?", audio = "e9fadb58c0d4.mp3" }
+9e6ef8040246 = { texto = "¿Verdadero o falso? Berta es muy católica y poco dada a olvidar agravios.", audio = "9e6ef8040246.mp3" }
+58d979bd48a1 = { texto = "¿Con qué vecina tiene Berta una breve relación cuando se separa de Antonio?", audio = "58d979bd48a1.mp3" }
+75ef95420efc = { texto = "¿A qué ciudad se va Raquel a vivir una temporada con Diego?", audio = "75ef95420efc.mp3" }
+12625a9d4716 = { texto = "¿A qué país se marcha Raquel con Sergio y vuelve pronto, engañada?", audio = "12625a9d4716.mp3" }
+c7173bbaccb2 = { texto = "¿Cómo se llama el grupo de amigas de Judith, Raquel, Lola y Nines?", audio = "c7173bbaccb2.mp3" }
+9ec86e8ec258 = { texto = "¿Quién es Edurne respecto a Izaskun?", audio = "9ec86e8ec258.mp3" }
+295bd0fde87c = { texto = "¿Dónde muere Izaskun, según cuentan?", audio = "295bd0fde87c.mp3" }
+1675f903324a = { texto = "¿Verdadero o falso? Antonio Recio es mayorista de pescado congelado, no de fresco.", audio = "1675f903324a.mp3" }
+19769e027c73 = { texto = "¿Quién llega a ser cuidada por Amador cuando su hijo la interna?", audio = "19769e027c73.mp3" }
+292eeea65801 = { texto = "¿Con quién empieza Vicente una relación tras su etapa de cuidadora?", audio = "292eeea65801.mp3" }
+06d32059e126 = { texto = "¿Dónde conocieron Fermín y Raluka?", audio = "06d32059e126.mp3" }
+c1ce0bdbf1c2 = { texto = "¿Verdadero o falso? Lola y Javi se divorcian en la temporada 12.", audio = "c1ce0bdbf1c2.mp3" }
+0e14c858c0f5 = { texto = "¿Quién es Blanca Neruda respecto a Raquel?", audio = "0e14c858c0f5.mp3" }
+35473febac0e = { texto = "¿Cómo se llama el empleado chino de «La Grulla Shaolin»?", audio = "35473febac0e.mp3" }
+e32e2f850a14 = { texto = "¿Quién es Ongombo en Montepinar?", audio = "e32e2f850a14.mp3" }
+2247ae56fa82 = { texto = "¿Verdadero o falso? Amador y Maite llegan a casarse dos veces.", audio = "2247ae56fa82.mp3" }
+0d502bb8617c = { texto = "¿Qué le regala Carlota a su abuela Justi con una llamada, al principio?", audio = "0d502bb8617c.mp3" }
+1e144f69df56 = { texto = "¿De qué trabaja Vicente antes de prejubilarse?", audio = "1e144f69df56.mp3" }
+29f0e76133d0 = { texto = "¿Verdadero o falso? El primer presidente de Montepinar sale elegido por sorteo, no por votos.", audio = "29f0e76133d0.mp3" }
+949e14f5757a = { texto = "¿Cuántos euros aportaría cada vivienda, según el plan de Enrique, para comprar entre todos el piso del moroso?", audio = "949e14f5757a.mp3" }
+48c78748aaa7 = { texto = "¿Cuántos hijos tienen entre Amador y Maite, contando a Ojos de Pollo?", audio = "48c78748aaa7.mp3" }
+63af6a802bcd = { texto = "¿En qué temporada se incorpora Estela Reynolds?", audio = "63af6a802bcd.mp3" }
+9209100286ae = { texto = "¿En qué temporada se incorpora Fermín Trujillo de forma fija?", audio = "9209100286ae.mp3" }
+2dee2c624f61 = { texto = "¿En qué temporada se incorpora doña Fina?", audio = "2dee2c624f61.mp3" }
+e080bb039415 = { texto = "¿Entre qué temporadas vive la comunidad sobre todo en Contubernio 49?", audio = "e080bb039415.mp3" }
+56f76c560d63 = { texto = "¿Verdadero o falso? Parrales llega a ser propietario del 2º C porque Berta se lo ofrece.", audio = "56f76c560d63.mp3" }
+c6e8efd76c1e = { texto = "¿Quién convence a Enrique de convertir la peluquería en bar?", audio = "c6e8efd76c1e.mp3" }
+dc400e120bba = { texto = "¿Verdadero o falso? El Max & Henry llega a ser bar de ambiente y bar de alterne para intentar cuadrar las cuentas.", audio = "dc400e120bba.mp3" }
+ec5cfd327ee2 = { texto = "¿Quién es Clara «Clarita» respecto a Menchu?", audio = "ec5cfd327ee2.mp3" }
+fd08cfa185c2 = { texto = "¿Qué le dice Estela a Lola que le hizo Fernando Esteso?", audio = "fd08cfa185c2.mp3" }
+83593523a511 = { texto = "¿Cuál de estos latiguillos es de Estela Reynolds?", audio = "83593523a511.mp3" }
+d7bb16f4c10b = { texto = "¿Verdadero o falso? Coque hereda una fortuna de su padre antes de comprar el bar.", audio = "d7bb16f4c10b.mp3" }

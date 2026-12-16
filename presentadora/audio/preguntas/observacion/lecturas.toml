@@ -1,0 +1,17 @@
+# Lecturas de «👁️ Ojo y oído» (observacion.toml): lo que lee la presentadora en cada pregunta.
+# clave = { texto = "lo que lee", audio = "clave.mp3" }   (el audio va en esta misma carpeta)
+# Puedes retocar «texto» (p. ej. cómo se pronuncia algo); las claves no se cambian.
+# Se actualiza con: .venv\Scripts\python tools\voz.py --sincronizar
+
+taza-verde = { texto = "Observa los objetos de la mesa.", audio = "taza-verde.mp3" }
+tres-manzanas = { texto = "Observa las manzanas de la mesa.", audio = "tres-manzanas.mp3" }
+libro-rojo = { texto = "Observa los objetos de la mesa.", audio = "libro-rojo.mp3" }
+bandera-japon = { texto = "¿De qué país es esta bandera?", audio = "bandera-japon.mp3" }
+bandera-francia = { texto = "¿De qué país es esta bandera?", audio = "bandera-francia.mp3" }
+bandera-ucrania = { texto = "¿De qué país es esta bandera?", audio = "bandera-ucrania.mp3" }
+circulo-rojo = { texto = "Señala el centro del círculo rojo.", audio = "circulo-rojo.mp3" }
+cuadrado-azul = { texto = "Señala el centro del cuadrado azul.", audio = "cuadrado-azul.mp3" }
+triangulo-amarillo = { texto = "Señala el triángulo amarillo.", audio = "triangulo-amarillo.mp3" }
+suena-timbre = { texto = "¿Qué sonido está imitando la tele?", audio = "suena-timbre.mp3" }
+suena-sirena = { texto = "¿Qué sonido está imitando la tele?", audio = "suena-sirena.mp3" }
+suena-reloj = { texto = "¿Qué sonido está imitando la tele?", audio = "suena-reloj.mp3" }

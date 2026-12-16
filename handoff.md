@@ -33,7 +33,20 @@ Peticiones del usuario en `proximos pasos.txt`:
      ritmo familiar), revelación, intermedio, anulación, desempate y final.
    - Ajustes `presenter` y `presenterVoice` (anfitrión, en cualquier fase).
    - Servidor: carga `presentadora/` al arrancar y en «Recargar»; ruta `/voz/{id}` sirve
-     `presentadora/audio/<id>.mp3` si existe (para cuando se graben con IndexTTS).
+     la grabación de esa frase si existe. Cada frase de `frases.toml` es
+     `clave = { texto = "...", audio = "audio/<señal>/<clave>.mp3" }`: `audio` es un puntero; solo cuenta
+     si el archivo es audio real (`is_real_audio`: firma MP3/OGG/WAV/FLAC y ≥ 512 bytes). Frases con
+     huecos siempre con voz del navegador. `tools/voz.py` lista pendientes / exporta CSV para IndexTTS.
+     El archivo está agrupado por situaciones con comentarios; se regeneró con un script de un solo uso
+     (no hay generador en el repo: edítalo a mano). Audios en `presentadora/audio/<situación>/...`
+     (`default_audio` + `SITUATION_FOLDERS` en presenter.py; ahora hay archivos vacíos de marcador).
+   - Lecturas literales de preguntas: `presentadora/audio/preguntas/<categoria>/lecturas.toml` +
+     `<clave>.mp3` (clave = hash de `question_key`). `host/readings.py` (`load_readings`,
+     `sync_readings`); `Presenter.reading(key)`; el motor pone `question.reading` en la vista de la tele
+     (briefing/reading) y `tv.js` hace `voice.queue(q.reading || q.prompt)`. Id de audio
+     `pregunta:<cat>:<clave>` en `/voz/`. Sincronizar tras añadir preguntas: `tools/voz.py --sincronizar`.
+   - Ojo rendimiento: la carga lista cada carpeta una vez (7.608 lecturas en ~0,4 s); no hacer
+     `resolve()`/`stat` por entrada.
    - Tele: voz del navegador (`web/js/voice.js`), bocadillo, lee el enunciado literal tras la
      entradilla. Decisiones del usuario: voz del navegador silenciable; entradilla + enunciado literal
      (la reescritura por IA en vivo queda para el futuro); sin cuerpo ni animación por ahora.
@@ -85,7 +98,7 @@ claro; la presentadora solo habla del líder o del último si lo son sin empate.
 - Que el usuario escuche la voz del navegador en su tele y ajuste `rate`/`pitch` en `voice.js` si no le
   gusta; revisar el tono de las 348 frases (`presentadora/frases.toml`, escritas por un agente y
   repasadas).
-- Grabar con IndexTTS las frases sin huecos como `presentadora/audio/<id>.mp3` (ver doc).
+- Grabar con IndexTTS las frases sin huecos en la ruta de su campo `audio` (`tools/voz.py --csv`).
 - Más pantallas intermedias propuestas al usuario (sin hacer): predicción/apuesta de quién acierta,
   minijuego relámpago entre rondas, «dedicatoria» de quien elige categoría, resumen de la ronda con
   la mejor y la peor respuesta.

@@ -1,0 +1,21 @@
+# Lecturas de «🧩 Desafíos» (desafios.toml): lo que lee la presentadora en cada pregunta.
+# clave = { texto = "lo que lee", audio = "clave.mp3" }   (el audio va en esta misma carpeta)
+# Puedes retocar «texto» (p. ej. cómo se pronuncia algo); las claves no se cambian.
+# Se actualiza con: .venv\Scripts\python tools\voz.py --sincronizar
+
+5a24f34b1e3e = { texto = "¿Qué planeta tiene estas características?", audio = "5a24f34b1e3e.mp3" }
+04739db4e1d8 = { texto = "¿Qué versión de Windows es?", audio = "04739db4e1d8.mp3" }
+0ced0f92ae8d = { texto = "¿Qué elemento de la tabla periódica buscamos?", audio = "0ced0f92ae8d.mp3" }
+43cb9733f77b = { texto = "¿Qué ciudad albergó estos Juegos Olímpicos de verano?", audio = "43cb9733f77b.mp3" }
+7c429b2837a8 = { texto = "Ordena estas sedes de los Juegos Olímpicos de verano.", audio = "7c429b2837a8.mp3" }
+bff04a206f29 = { texto = "Ordena el lanzamiento de estos productos informáticos.", audio = "bff04a206f29.mp3" }
+c36aa9a16da3 = { texto = "Ordena estos hitos del programa Apolo.", audio = "c36aa9a16da3.mp3" }
+f25a0adb2d20 = { texto = "Ordena estas llegadas a la superficie de Marte.", audio = "f25a0adb2d20.mp3" }
+8298ece56b2c = { texto = "Empareja cada elemento con su símbolo químico.", audio = "8298ece56b2c.mp3" }
+0c63322e13df = { texto = "Empareja cada planeta con una de sus lunas.", audio = "0c63322e13df.mp3" }
+e68e86c64e63 = { texto = "Empareja cada sede olímpica de verano con su país.", audio = "e68e86c64e63.mp3" }
+708791b098b7 = { texto = "Empareja cada planeta con su posición desde el Sol.", audio = "708791b098b7.mp3" }
+eee42b5b87ef = { texto = "¿Son planetas rocosos o gigantes?", audio = "eee42b5b87ef.mp3" }
+a9c034bc7c8c = { texto = "¿Estas sedes albergaron unos Juegos de verano o de invierno en el año indicado?", audio = "a9c034bc7c8c.mp3" }
+a18d961ab896 = { texto = "¿Cada símbolo químico tiene una letra o dos?", audio = "a18d961ab896.mp3" }
+e9a1a114e53e = { texto = "¿Qué compañía lanzó cada producto?", audio = "e9a1a114e53e.mp3" }

@@ -1,0 +1,17 @@
+# Lecturas de «🧩 En familia» (en_familia.toml): lo que lee la presentadora en cada pregunta.
+# clave = { texto = "lo que lee", audio = "clave.mp3" }   (el audio va en esta misma carpeta)
+# Puedes retocar «texto» (p. ej. cómo se pronuncia algo); las claves no se cambian.
+# Se actualiza con: .venv\Scripts\python tools\voz.py --sincronizar
+
+49d3de4cba3d = { texto = "¿Quién es más probable que empiece a bailar al oír su canción favorita?", audio = "49d3de4cba3d.mp3" }
+ad5406e91079 = { texto = "¿Quién es más probable que aprenda un truco de magia para sorprender a todos?", audio = "ad5406e91079.mp3" }
+1ba3838abdef = { texto = "¿Quién es más probable que convierta una merienda en un pícnic improvisado?", audio = "1ba3838abdef.mp3" }
+78d83ded7ca6 = { texto = "¿De qué color se ve el resplandor alrededor del Sol al atardecer en Marte?", audio = "78d83ded7ca6.mp3" }
+c2850b920d1e = { texto = "¿Qué forma tienen normalmente los excrementos del wombat de nariz desnuda?", audio = "c2850b920d1e.mp3" }
+b3d9c22ce8d0 = { texto = "¿Cuántos corazones tiene un pulpo?", audio = "b3d9c22ce8d0.mp3" }
+66e0435174fb = { texto = "Elegid el mismo sabor de helado.", audio = "66e0435174fb.mp3" }
+8164d8eecf3e = { texto = "Elegid el mismo sitio para una excursión de un día.", audio = "8164d8eecf3e.mp3" }
+39a72ffd6f11 = { texto = "Elegid el mismo objeto para llevar a una isla desierta.", audio = "39a72ffd6f11.mp3" }
+e059c46398bc = { texto = "Una pista sobre algo que se come.", audio = "e059c46398bc.mp3" }
+97a93d816b95 = { texto = "Una pista sobre algo que te puedes encontrar en casa.", audio = "97a93d816b95.mp3" }
+06f6a762b8df = { texto = "Una pista sobre algo que podría haber en un parque.", audio = "06f6a762b8df.mp3" }

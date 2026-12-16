@@ -1,0 +1,903 @@
+# Lecturas de «⚽ Deportes» (deportes.toml): lo que lee la presentadora en cada pregunta.
+# clave = { texto = "lo que lee", audio = "clave.mp3" }   (el audio va en esta misma carpeta)
+# Puedes retocar «texto» (p. ej. cómo se pronuncia algo); las claves no se cambian.
+# Se actualiza con: .venv\Scripts\python tools\voz.py --sincronizar
+
+ee3b517969f3 = { texto = "¿Cuántos jugadores tiene un equipo de fútbol en el campo?", audio = "ee3b517969f3.mp3" }
+f2439755c4dd = { texto = "¿En qué año ganó España su primer Mundial de fútbol masculino?", audio = "f2439755c4dd.mp3" }
+4f5114995163 = { texto = "¿Cuántos Roland Garros ha ganado Rafa Nadal?", audio = "4f5114995163.mp3" }
+0e184ea7b6d3 = { texto = "¿Cada cuántos años se celebran los Juegos Olímpicos de verano?", audio = "0e184ea7b6d3.mp3" }
+e903b24cbb43 = { texto = "¿Cuántos puntos vale un triple en baloncesto?", audio = "e903b24cbb43.mp3" }
+8c1c82b9db23 = { texto = "¿Qué distancia tiene una maratón?", audio = "8c1c82b9db23.mp3" }
+090e47aad54f = { texto = "¿En qué deporte se usa un «tee»?", audio = "090e47aad54f.mp3" }
+ecccd3121a6f = { texto = "¿De qué país es el piloto Fernando Alonso?", audio = "ecccd3121a6f.mp3" }
+2006c866dd58 = { texto = "¿Cuántos sets hay que ganar en un partido de tenis masculino de Grand Slam?", audio = "2006c866dd58.mp3" }
+5b6cd77bc55f = { texto = "¿Qué ciudad organizó los Juegos Olímpicos de 1992?", audio = "5b6cd77bc55f.mp3" }
+b7320a28fcb4 = { texto = "¿Qué dorsal llevaba Andrés Iniesta en el FC Barcelona?", audio = "b7320a28fcb4.mp3" }
+ea445091f613 = { texto = "¿Cómo se apodaba a Bahamontes?", audio = "ea445091f613.mp3" }
+0b41ad42067f = { texto = "¿En qué deporte ganó Maialen Chourraut el oro olímpico en Río 2016?", audio = "0b41ad42067f.mp3" }
+a985f85629d6 = { texto = "¿Qué animal da apodo a los jugadores del Athletic Club?", audio = "a985f85629d6.mp3" }
+fdc248884074 = { texto = "¿Qué club español recibe el apodo de «Los Colchoneros»?", audio = "fdc248884074.mp3" }
+5ad47ba454e8 = { texto = "¿Qué prueba ganó Ruth Beitia en los JJOO de Río 2016?", audio = "5ad47ba454e8.mp3" }
+388a0efee420 = { texto = "¿Cómo termina la famosa frase de Ali «Flota como una mariposa, pica como...»?", audio = "388a0efee420.mp3" }
+5443e5e157b0 = { texto = "¿Contra qué selección ganó Argentina la final del Mundial 2022?", audio = "5443e5e157b0.mp3" }
+f2c96f037c57 = { texto = "¿Qué apodo tienen los jugadores de la Real Sociedad por sus colores?", audio = "f2c96f037c57.mp3" }
+5361aee50ae0 = { texto = "¿Qué entrenador argentino dirige al Atlético de Madrid desde 2011?", audio = "5361aee50ae0.mp3" }
+72b9aa1d1689 = { texto = "¿Cuántos Mundiales de fútbol ha ganado Brasil?", audio = "72b9aa1d1689.mp3" }
+e6c16b6ccdbe = { texto = "¿En qué ciudad española se disputó la Copa América de vela de 2007 y 2010?", audio = "e6c16b6ccdbe.mp3" }
+79f784021a5e = { texto = "¿En qué país se inventó el pádel en 1969?", audio = "79f784021a5e.mp3" }
+47f118c00b17 = { texto = "¿Contra qué equipo marcó Zidane su famosa volea en la final de la Champions de 2002?", audio = "47f118c00b17.mp3" }
+652850779020 = { texto = "¿En qué comunidad autónoma nació David Villa?", audio = "652850779020.mp3" }
+1b26e0199cfa = { texto = "¿Qué ciudad española organizó el Mundial de Atletismo de 1999?", audio = "1b26e0199cfa.mp3" }
+36194fc23b42 = { texto = "¿Qué revista francesa creó el Balón de Oro?", audio = "36194fc23b42.mp3" }
+747b6e94e1ed = { texto = "¿Cuántos jugadores de cada equipo hay a la vez en pista en voleibol?", audio = "747b6e94e1ed.mp3" }
+19faa6936fd1 = { texto = "¿A quién rinde homenaje el nombre del circuito de MotoGP de Jerez?", audio = "19faa6936fd1.mp3" }
+e8f184742c1e = { texto = "¿En qué provincia está la estación de esquí de Formigal?", audio = "e8f184742c1e.mp3" }
+eb4acb9ba889 = { texto = "¿En qué ciudad batió Usain Bolt el récord mundial de 100 metros con 9,58 segundos?", audio = "eb4acb9ba889.mp3" }
+262413ccd15c = { texto = "¿Cuántas medallas de oro ganó España en Barcelona 92?", audio = "262413ccd15c.mp3" }
+66eaaec81368 = { texto = "¿Cuántos jugadores tiene un equipo de rugby a quince en el campo?", audio = "66eaaec81368.mp3" }
+6262e3175859 = { texto = "¿En qué ciudad juega Osasuna?", audio = "6262e3175859.mp3" }
+4c02f0cebb81 = { texto = "¿A qué selección goleó España por 4-0 en la final de la Eurocopa 2012?", audio = "4c02f0cebb81.mp3" }
+8096e8c59edc = { texto = "¿En qué mes se disputó la final del Mundial de Catar 2022?", audio = "8096e8c59edc.mp3" }
+1ea6242ea8ac = { texto = "¿Cómo se llama el estadio del Valencia CF?", audio = "1ea6242ea8ac.mp3" }
+9ebf95dcedba = { texto = "¿Qué jugadora española ganó el Balón de Oro femenino en 2023?", audio = "9ebf95dcedba.mp3" }
+221939a4fd19 = { texto = "¿Contra qué selección perdió España las finales olímpicas de baloncesto de 2008 y 2012?", audio = "221939a4fd19.mp3" }
+3f49b704c16a = { texto = "¿Qué tres países organizaron el Mundial de 2026?", audio = "3f49b704c16a.mp3" }
+3f6f90d664c4 = { texto = "¿Qué portero capitaneó a España en el Mundial 2010?", audio = "3f6f90d664c4.mp3" }
+935dda7bd2dd = { texto = "¿A qué club se fue Cristiano Ronaldo en 2018 tras dejar el Real Madrid?", audio = "935dda7bd2dd.mp3" }
+90b3baf0371f = { texto = "¿Quién capitaneó a Europa en la remontada de Medinah 2012?", audio = "90b3baf0371f.mp3" }
+bb87127be43b = { texto = "¿Qué Grand Slam se juega sobre hierba?", audio = "bb87127be43b.mp3" }
+68b6208f0fe1 = { texto = "¿Con qué escudería ganó Fernando Alonso sus dos títulos mundiales de F1?", audio = "68b6208f0fe1.mp3" }
+896b0656c200 = { texto = "¿Qué prueba combinada masculina tiene diez pruebas?", audio = "896b0656c200.mp3" }
+98315616e84e = { texto = "¿Qué otra gran vuelta ganó Induráin en 1992 y 1993?", audio = "98315616e84e.mp3" }
+da0c09cef4f3 = { texto = "¿Cuántos puntos vale un ensayo en rugby?", audio = "da0c09cef4f3.mp3" }
+b176e3b2ee5d = { texto = "¿Cuántos goles encajó España en todo el Mundial 2010?", audio = "b176e3b2ee5d.mp3" }
+16304834d308 = { texto = "¿Qué jugador marcó desde el centro del campo la final de la Recopa de 1995 con el Zaragoza?", audio = "16304834d308.mp3" }
+eafa5a527b5d = { texto = "¿En qué país ganó Argentina el Mundial de 1986?", audio = "eafa5a527b5d.mp3" }
+e41811aa63b6 = { texto = "¿A quién derrotó Nadal en la mítica final de Wimbledon 2008?", audio = "e41811aa63b6.mp3" }
+28709d878d90 = { texto = "¿En qué ciudad ganó España la Copa Davis de 2000 ante Australia?", audio = "28709d878d90.mp3" }
+d6141f83b9fb = { texto = "¿Qué apodo recibía Emilio Butragueño?", audio = "d6141f83b9fb.mp3" }
+884201f1b57f = { texto = "¿Cuántos Mundiales de fútbol tenía Argentina tras ganar el de 2022?", audio = "884201f1b57f.mp3" }
+8f764cf35ed8 = { texto = "¿Cómo se llama el hermano de Marc Márquez, también piloto?", audio = "8f764cf35ed8.mp3" }
+b981bd6b4a9c = { texto = "¿Con qué marca ganó Marc Márquez su primer título de MotoGP en 2013?", audio = "b981bd6b4a9c.mp3" }
+a24564cc7caa = { texto = "¿Qué jugador español fue elegido mejor jugador joven de la Eurocopa 2024?", audio = "a24564cc7caa.mp3" }
+3f56b1c9fcb0 = { texto = "¿Qué apodo tiene el Villarreal CF?", audio = "3f56b1c9fcb0.mp3" }
+3c777b151319 = { texto = "¿Qué ciudad española acogió el GP de Europa de F1 entre 2008 y 2012 en un circuito urbano?", audio = "3c777b151319.mp3" }
+2929dbbd5a45 = { texto = "¿En qué estadio juega el Athletic Club?", audio = "2929dbbd5a45.mp3" }
+d89fc428b214 = { texto = "¿Cuántos Eurobaskets había ganado España hasta 2022?", audio = "d89fc428b214.mp3" }
+b7936b13fd5e = { texto = "¿Cuántos Balones de Oro había ganado Lionel Messi hasta 2023?", audio = "b7936b13fd5e.mp3" }
+a5179afaca9c = { texto = "¿Cuánto mide de largo una piscina olímpica?", audio = "a5179afaca9c.mp3" }
+cc35e4c6863f = { texto = "¿En qué prueba ganó Mireia Belmonte el oro olímpico en Río 2016?", audio = "cc35e4c6863f.mp3" }
+f8ee269affbf = { texto = "¿En qué ciudad juega el Unicaja en la ACB?", audio = "f8ee269affbf.mp3" }
+6698e782693a = { texto = "¿Qué extenista español entrena a Carlos Alcaraz?", audio = "6698e782693a.mp3" }
+0d295b3a3181 = { texto = "¿Cuántos goles marcó Mbappé en la final del Mundial 2022?", audio = "0d295b3a3181.mp3" }
+4d9cd95f149c = { texto = "¿De qué color es el maillot del líder del Tour de Francia?", audio = "4d9cd95f149c.mp3" }
+e1c8de5594f2 = { texto = "¿En qué provincia está la estación de esquí de Sierra Nevada?", audio = "e1c8de5594f2.mp3" }
+138f67dd0f1b = { texto = "¿Quién marcó el gol de la final del Mundial 2010?", audio = "138f67dd0f1b.mp3" }
+9ac4d74e4ed0 = { texto = "¿Cuántos goles marcó Messi en el año natural 2012, récord mundial?", audio = "9ac4d74e4ed0.mp3" }
+216fe5fbb9e5 = { texto = "¿Cuántas Copas de Europa seguidas ganó el Real Madrid entre 1956 y 1960?", audio = "216fe5fbb9e5.mp3" }
+eee23bd7675f = { texto = "¿Qué esquiador español ganó el oro en eslalon en Sapporo 1972?", audio = "eee23bd7675f.mp3" }
+cd437d682e46 = { texto = "¿Cuántos Tours de Francia seguidos ganó Miguel Induráin?", audio = "cd437d682e46.mp3" }
+c5d0eed0354d = { texto = "¿Quién marcó el gol que dio al Barça su primera Copa de Europa en 1992?", audio = "c5d0eed0354d.mp3" }
+529a5d020f81 = { texto = "¿Qué apodo tenía Induráin?", audio = "529a5d020f81.mp3" }
+aa6c8dde27ed = { texto = "¿Cuántos jugadores por equipo hay en pista en baloncesto?", audio = "aa6c8dde27ed.mp3" }
+a3af5681e7d0 = { texto = "¿Cuántos jugadores de cada equipo están a la vez en el agua en waterpolo?", audio = "a3af5681e7d0.mp3" }
+11a7e48a79ac = { texto = "¿Qué equipo juega en el Allianz Arena?", audio = "11a7e48a79ac.mp3" }
+0d5001945fb9 = { texto = "¿De qué país es el maratoniano Eliud Kipchoge?", audio = "0d5001945fb9.mp3" }
+27b624c21a7d = { texto = "¿Qué ciudad española organizó la Copa América de vela de 2024?", audio = "27b624c21a7d.mp3" }
+a24480bfdb10 = { texto = "¿Cuántos metros mide una vuelta a una pista de atletismo?", audio = "a24480bfdb10.mp3" }
+2f211d830ff9 = { texto = "¿En qué ciudad suiza tiene su sede la FIFA?", audio = "2f211d830ff9.mp3" }
+92a18bb7f64d = { texto = "¿Contra qué selección ganó España la final del Mundial femenino de 2023?", audio = "92a18bb7f64d.mp3" }
+6aeec565ea61 = { texto = "¿En qué país ganó España su primer Mundial de baloncesto, en 2006?", audio = "6aeec565ea61.mp3" }
+aea55824ccc9 = { texto = "¿En qué ciudad suiza tiene su sede el Comité Olímpico Internacional?", audio = "aea55824ccc9.mp3" }
+7b9176a35965 = { texto = "¿Cuántos puntos vale un touchdown en fútbol americano?", audio = "7b9176a35965.mp3" }
+9df075e66e4a = { texto = "¿A qué rival derrotó 4-0 el Barça femenino en la final de la Champions de 2021?", audio = "9df075e66e4a.mp3" }
+f4a581391e72 = { texto = "¿Por qué marcador ganó Alemania a Brasil en las semifinales del Mundial 2014?", audio = "f4a581391e72.mp3" }
+d5b918d49f82 = { texto = "¿De qué país era Ayrton Senna?", audio = "d5b918d49f82.mp3" }
+d572fe06d03e = { texto = "¿A qué selección derrotó España en la final del Mundial 2010?", audio = "d572fe06d03e.mp3" }
+a41bc6e572c3 = { texto = "¿Cómo se llama el estadio del Sevilla FC?", audio = "a41bc6e572c3.mp3" }
+c5e970446ac3 = { texto = "¿Cómo se apodaba el boxeador Mike Tyson?", audio = "c5e970446ac3.mp3" }
+3d78baf67b6f = { texto = "¿Cómo se llamaba la mascota del Mundial de fútbol de 1982 en España?", audio = "3d78baf67b6f.mp3" }
+256fb350f0c1 = { texto = "¿Cuántos torneos de Grand Slam hay cada año en tenis?", audio = "256fb350f0c1.mp3" }
+420caec035cc = { texto = "¿De qué país es Usain Bolt?", audio = "420caec035cc.mp3" }
+63c2758af453 = { texto = "¿Qué apodo tiene David Villa?", audio = "63c2758af453.mp3" }
+454d7c199e0e = { texto = "¿Contra qué equipo ganó el Barça su primera Copa de Europa en 1992?", audio = "454d7c199e0e.mp3" }
+b2581efdfd5d = { texto = "¿Quién fue el primer español campeón del mundo de 500 cc, en 1999?", audio = "b2581efdfd5d.mp3" }
+e9c0ddc6b6b1 = { texto = "¿Quién entrenaba al FC Barcelona del triplete de 2015?", audio = "e9c0ddc6b6b1.mp3" }
+c9a4b90e1aa0 = { texto = "¿De qué comunidad es Miguel Induráin?", audio = "c9a4b90e1aa0.mp3" }
+8f0e016eb585 = { texto = "¿Qué escudería de F1 tiene su sede en Maranello?", audio = "8f0e016eb585.mp3" }
+2600d24cabfe = { texto = "¿Quién es el máximo goleador histórico de La Liga hasta 2024?", audio = "2600d24cabfe.mp3" }
+de226e6ed564 = { texto = "¿Qué palabra inglesa se usa en tenis para el cero?", audio = "de226e6ed564.mp3" }
+1f0980761e50 = { texto = "¿Cuántos jugadores por equipo hay en pista en fútbol sala?", audio = "1f0980761e50.mp3" }
+fd01297402d7 = { texto = "¿Cuántos jugadores forman un equipo de voley playa?", audio = "fd01297402d7.mp3" }
+31b7c994e074 = { texto = "¿Qué deporte debutó en los Juegos Olímpicos en Tokio 2020?", audio = "31b7c994e074.mp3" }
+6745ec29c820 = { texto = "¿Cuántas entradas tiene un partido de béisbol?", audio = "6745ec29c820.mp3" }
+ce1158a807fa = { texto = "¿Contra qué selección marcó Maradona el gol de «la mano de Dios»?", audio = "ce1158a807fa.mp3" }
+62295ddeecc1 = { texto = "¿Qué deporte olímpico de invierno usa piedras de granito y escobas?", audio = "62295ddeecc1.mp3" }
+3f30ff4b7f2e = { texto = "¿En qué deporte fue campeón del mundo Javier Fernández en 2015 y 2016?", audio = "3f30ff4b7f2e.mp3" }
+140f45fd8bf1 = { texto = "¿Cuántos Grand Slams individuales ganó Rafa Nadal en total?", audio = "140f45fd8bf1.mp3" }
+a2418158a9e8 = { texto = "¿Qué dos equipos comparten el estadio San Siro?", audio = "a2418158a9e8.mp3" }
+685ed8d4ca15 = { texto = "¿De qué país era Johan Cruyff?", audio = "685ed8d4ca15.mp3" }
+7c3008fc88aa = { texto = "¿En qué ciudad se celebraron los primeros Juegos Olímpicos de la era moderna, en 1896?", audio = "7c3008fc88aa.mp3" }
+0a9e811814aa = { texto = "¿Por qué río desfilaron los atletas en la inauguración de París 2024?", audio = "0a9e811814aa.mp3" }
+1be01ea1173b = { texto = "¿Cuántos estilos hay en natación olímpica?", audio = "1be01ea1173b.mp3" }
+98ee2a4b8e0c = { texto = "¿Qué apodo tiene Osasuna?", audio = "98ee2a4b8e0c.mp3" }
+fe624dc13ad2 = { texto = "¿Con qué equipo ganó Pau Gasol dos anillos de la NBA?", audio = "fe624dc13ad2.mp3" }
+1b448635757f = { texto = "¿Quién fue elegida mejor jugadora joven del Mundial femenino de 2023?", audio = "1b448635757f.mp3" }
+2adc37c0a293 = { texto = "¿En qué ciudad asturiana nació Fernando Alonso?", audio = "2adc37c0a293.mp3" }
+c4788f100fd0 = { texto = "¿Qué apodo tiene Fernando Torres?", audio = "c4788f100fd0.mp3" }
+10f624b78975 = { texto = "¿Cómo se llamó al equipo de baloncesto de EEUU de Barcelona 92 con Jordan, Magic y Bird?", audio = "10f624b78975.mp3" }
+6dedb9015811 = { texto = "¿A qué jugadora derrotó Arantxa Sánchez Vicario en la final de Roland Garros 1989?", audio = "6dedb9015811.mp3" }
+5cc79b26ba54 = { texto = "¿En qué circuito catalán se disputa el GP de España de F1?", audio = "5cc79b26ba54.mp3" }
+a5da7253fa39 = { texto = "¿Qué dorsal lució Raúl González en el Real Madrid?", audio = "a5da7253fa39.mp3" }
+10eea230359c = { texto = "¿En qué campo ganó Europa la Ryder Cup de 1997 con Seve de capitán?", audio = "10eea230359c.mp3" }
+fcf2bf1a8c82 = { texto = "¿Quién marcó el gol de la final de la Eurocopa 2008 contra Alemania?", audio = "fcf2bf1a8c82.mp3" }
+d93ef954584e = { texto = "¿Cómo se llama a un jugador de pelota vasca?", audio = "d93ef954584e.mp3" }
+58181e3e9895 = { texto = "¿Qué ciudad organizó los Juegos Olímpicos de 2012?", audio = "58181e3e9895.mp3" }
+3e9a205960a0 = { texto = "¿Qué ciclista español ganó Tour, Giro y Vuelta?", audio = "3e9a205960a0.mp3" }
+b2ea15bf1726 = { texto = "¿Qué torneo ganó Jon Rahm en 2023 vistiendo la chaqueta verde?", audio = "b2ea15bf1726.mp3" }
+b0ce0bb4f46b = { texto = "¿Cuántos oros ganó Jesse Owens en los Juegos de Berlín 1936?", audio = "b0ce0bb4f46b.mp3" }
+89304f39787e = { texto = "¿De qué país es Roger Federer?", audio = "89304f39787e.mp3" }
+77f4670c866f = { texto = "¿Contra qué equipo marcó Sergio Ramos el gol del minuto 93 en la final de la Champions de 2014?", audio = "77f4670c866f.mp3" }
+c9b7ff0c229f = { texto = "¿En qué circuito logró Carlos Sainz júnior su primera victoria en F1, en 2022?", audio = "c9b7ff0c229f.mp3" }
+db35a0e22e04 = { texto = "¿Con qué se juega al hockey sobre hielo?", audio = "db35a0e22e04.mp3" }
+6c96d55ea2dc = { texto = "¿Cuál de estas NO es un arma de esgrima?", audio = "6c96d55ea2dc.mp3" }
+f60778b77661 = { texto = "¿Qué color de bandera marca el final de una carrera de F1?", audio = "f60778b77661.mp3" }
+19057a5465e7 = { texto = "¿En qué ciudad se celebraron los Juegos de 2016, los primeros en Sudamérica?", audio = "19057a5465e7.mp3" }
+3cb4a41b6237 = { texto = "¿De qué país es el pertiguista Armand Duplantis?", audio = "3cb4a41b6237.mp3" }
+d57f996c4e7e = { texto = "¿A qué selección ganó España la final del Mundial de balonmano de 2013?", audio = "d57f996c4e7e.mp3" }
+36304315aa7f = { texto = "¿Qué selección ganó el Mundial de Rusia 2018?", audio = "36304315aa7f.mp3" }
+9e29936ff948 = { texto = "¿En qué ciudad nació la nadadora Mireia Belmonte?", audio = "9e29936ff948.mp3" }
+541f575289a7 = { texto = "¿Quién era el seleccionador de España en la Eurocopa 2024?", audio = "541f575289a7.mp3" }
+b9926ace0f66 = { texto = "¿Qué regla sanciona a un atacante más cerca de la portería rival que el penúltimo defensor?", audio = "b9926ace0f66.mp3" }
+45b40ea22795 = { texto = "¿A quién ganó Nadal su primer Roland Garros en 2005?", audio = "45b40ea22795.mp3" }
+152cf76bc95f = { texto = "¿Cuántos títulos mundiales ganó Ángel Nieto?", audio = "152cf76bc95f.mp3" }
+c77075054ade = { texto = "¿Cuántos segundos tiene un equipo para tirar en baloncesto FIBA?", audio = "c77075054ade.mp3" }
+7e2d7f1b223d = { texto = "¿A qué selección ganó España la final de la Eurocopa 1964?", audio = "7e2d7f1b223d.mp3" }
+b6316101d399 = { texto = "¿Cómo se llamaba la mascota de los Juegos de Barcelona 92?", audio = "b6316101d399.mp3" }
+b1ae2892883e = { texto = "¿Cuántos Balones de Oro ganó Cristiano Ronaldo?", audio = "b1ae2892883e.mp3" }
+d59d5c674ae0 = { texto = "¿Con qué equipo ganó Marc Gasol el anillo de la NBA en 2019?", audio = "d59d5c674ae0.mp3" }
+41e9eb7eb5e2 = { texto = "¿Qué español ganó Roland Garros en 1998 derrotando a Corretja en la final?", audio = "41e9eb7eb5e2.mp3" }
+83105ed3708a = { texto = "¿Con qué club ganó Fernando Torres la Champions League en 2012?", audio = "83105ed3708a.mp3" }
+00940d886e80 = { texto = "¿De qué color debe ser la ropa de los tenistas en Wimbledon?", audio = "00940d886e80.mp3" }
+0a621b3d6e78 = { texto = "¿Qué nombre tenía Muhammad Ali antes de convertirse al islam?", audio = "0a621b3d6e78.mp3" }
+854469ec34c7 = { texto = "¿Por qué club español jugó Maradona en 1982?", audio = "854469ec34c7.mp3" }
+516a5a8300cb = { texto = "¿Con qué marca corrió Dani Pedrosa en MotoGP de 2006 a 2018?", audio = "516a5a8300cb.mp3" }
+3937b5937f0a = { texto = "¿Qué colores tiene el escudo del Real Betis?", audio = "3937b5937f0a.mp3" }
+de655ec4f33a = { texto = "¿Qué dorsal lleva Alexia Putellas en el FC Barcelona?", audio = "de655ec4f33a.mp3" }
+eaa198f7e069 = { texto = "¿En qué superficie se juega Roland Garros?", audio = "eaa198f7e069.mp3" }
+eda2471f602a = { texto = "¿Cuántos oros ganó Phelps en los Juegos de Pekín 2008?", audio = "eda2471f602a.mp3" }
+c095841e26f7 = { texto = "¿En qué isla juega la UD Las Palmas?", audio = "c095841e26f7.mp3" }
+80d9d1082678 = { texto = "¿Con qué club jugó toda su carrera profesional Carles Puyol?", audio = "80d9d1082678.mp3" }
+e17a57738a51 = { texto = "¿Cuántos jugadores, portero incluido, forman un equipo de balonmano en pista?", audio = "e17a57738a51.mp3" }
+4a1e6f2ce4f0 = { texto = "¿Cuántos equipos juegan en la Primera División española?", audio = "4a1e6f2ce4f0.mp3" }
+babd62d26cb2 = { texto = "¿Cómo se llama el estadio del Real Madrid?", audio = "babd62d26cb2.mp3" }
+690cd01ff6c4 = { texto = "¿Qué apodo reciben los aficionados del Real Madrid?", audio = "690cd01ff6c4.mp3" }
+763e352f47a4 = { texto = "¿De qué país es Hristo Stoichkov?", audio = "763e352f47a4.mp3" }
+6b79a73f3ba0 = { texto = "¿Cuántos Mundiales de fútbol ganó Pelé?", audio = "6b79a73f3ba0.mp3" }
+64b298614d6e = { texto = "¿Qué apodo tiene el Valencia CF?", audio = "64b298614d6e.mp3" }
+18c65de372ee = { texto = "¿Cómo se llama el estadio de Osasuna?", audio = "18c65de372ee.mp3" }
+57b4e1268708 = { texto = "¿En qué región nació Carlos Alcaraz?", audio = "57b4e1268708.mp3" }
+53c63ea316f8 = { texto = "¿Cuántos Mundiales de Rallies ganó Carlos Sainz padre?", audio = "53c63ea316f8.mp3" }
+7b3eec0bd72d = { texto = "¿En qué localidad cántabra nació Severiano Ballesteros?", audio = "7b3eec0bd72d.mp3" }
+96a9102ee836 = { texto = "¿Cuántas Copas de la UEFA o Europa League había ganado el Sevilla hasta 2023?", audio = "96a9102ee836.mp3" }
+ae7aa3b6bb24 = { texto = "¿De qué club llegó David Villa al FC Barcelona en 2010?", audio = "ae7aa3b6bb24.mp3" }
+41938a4281b6 = { texto = "¿Cómo se llama el estadio del Málaga CF?", audio = "41938a4281b6.mp3" }
+8e62870677f4 = { texto = "¿En qué ciudad nació Rafa Nadal?", audio = "8e62870677f4.mp3" }
+dbb05795b6ac = { texto = "¿Cuántos Mundiales de ruta ganó Óscar Freire?", audio = "dbb05795b6ac.mp3" }
+e0103a451998 = { texto = "¿Cuántos títulos mundiales de F1 ganó Michael Schumacher?", audio = "e0103a451998.mp3" }
+7f91970464a1 = { texto = "¿Qué ciudad acogerá los Juegos Olímpicos de verano de 2028?", audio = "7f91970464a1.mp3" }
+c2940b489f48 = { texto = "¿En qué club juega Aitana Bonmatí?", audio = "c2940b489f48.mp3" }
+ee8456bde508 = { texto = "¿Quién encendió el pebetero olímpico con una flecha en Barcelona 92?", audio = "ee8456bde508.mp3" }
+5699e03e2ae5 = { texto = "¿Con qué escudería ganó Carlos Sainz júnior el GP de Australia 2024?", audio = "5699e03e2ae5.mp3" }
+9b6604af6b1e = { texto = "¿Cuántos hoyos tiene un campo de golf estándar?", audio = "9b6604af6b1e.mp3" }
+6320e7ab4a7a = { texto = "¿En qué ciudad se juega el Open de Australia?", audio = "6320e7ab4a7a.mp3" }
+583e757ee765 = { texto = "¿Contra qué selección perdió España su primer partido del Mundial 2010?", audio = "583e757ee765.mp3" }
+2c9c13f2df8e = { texto = "¿En qué ciudad se jugó la final de la Eurocopa 2024?", audio = "2c9c13f2df8e.mp3" }
+532c8e1c7838 = { texto = "¿Cómo se llama el proyectil que se golpea en bádminton?", audio = "532c8e1c7838.mp3" }
+8b680344b8e3 = { texto = "¿Qué jugador acumula más partidos con la selección española hasta 2024?", audio = "8b680344b8e3.mp3" }
+85f4f2a4b1bc = { texto = "¿En qué año se celebraron realmente los Juegos de «Tokio 2020»?", audio = "85f4f2a4b1bc.mp3" }
+04e70841734e = { texto = "¿Qué tarjeta supone la expulsión directa de un jugador?", audio = "04e70841734e.mp3" }
+831e6058a15d = { texto = "¿En qué famosa avenida termina tradicionalmente el Tour de Francia?", audio = "831e6058a15d.mp3" }
+149ee191c3fa = { texto = "¿En qué deporte logró Queralt Castellet la plata olímpica en 2022?", audio = "149ee191c3fa.mp3" }
+82a1fc3d044e = { texto = "¿Con qué escudería corre Alonso desde 2023?", audio = "82a1fc3d044e.mp3" }
+78d2a823bef3 = { texto = "¿Qué colina de Barcelona acoge el Estadio Olímpico de 1992?", audio = "78d2a823bef3.mp3" }
+e91925508a6f = { texto = "¿Qué torneo ganó Seve Ballesteros en 1979, 1984 y 1988?", audio = "e91925508a6f.mp3" }
+ba316f543d08 = { texto = "¿Qué número de aros tiene el símbolo olímpico?", audio = "ba316f543d08.mp3" }
+95d1eeff37de = { texto = "¿Qué deporte se juega en la Super Bowl?", audio = "95d1eeff37de.mp3" }
+d7c91fa76d15 = { texto = "¿Qué dos disciplinas combina el biatlón?", audio = "d7c91fa76d15.mp3" }
+7e9b630f0831 = { texto = "¿Con qué compañero ganó Nadal el oro olímpico en dobles en Río 2016?", audio = "7e9b630f0831.mp3" }
+d84528c241d1 = { texto = "¿Cuántas medallas de oro olímpicas ganó Michael Phelps?", audio = "d84528c241d1.mp3" }
+c97b5cebc85a = { texto = "¿En qué país nació Alfredo Di Stéfano?", audio = "c97b5cebc85a.mp3" }
+e3b0aa63ff3a = { texto = "¿De qué color es el maillot del líder del Giro de Italia?", audio = "e3b0aa63ff3a.mp3" }
+85b3993c8944 = { texto = "¿Quién marcó de cabeza el gol de la semifinal del Mundial 2010 contra Alemania?", audio = "85b3993c8944.mp3" }
+d7b241441894 = { texto = "¿Qué piloto español ganó cinco Dakar en la categoría de motos?", audio = "d7b241441894.mp3" }
+1061a07a2219 = { texto = "¿En qué provincia nació Sergio García?", audio = "1061a07a2219.mp3" }
+ca18a66b55b4 = { texto = "¿Qué club inglés juega en Anfield?", audio = "ca18a66b55b4.mp3" }
+3257d84826f5 = { texto = "¿De qué color es la chaqueta que recibe el ganador del Masters?", audio = "3257d84826f5.mp3" }
+3c384c59ac95 = { texto = "¿De qué país procede el judo?", audio = "3c384c59ac95.mp3" }
+d8114c96fbc4 = { texto = "¿Cuántos minutos dura un partido de fútbol sin prórroga?", audio = "d8114c96fbc4.mp3" }
+87f4e43737bc = { texto = "¿En qué ciudad está el estadio Maracaná?", audio = "87f4e43737bc.mp3" }
+c4c18e96b741 = { texto = "¿En qué país jugó Iniesta tras dejar el Barcelona en 2018?", audio = "c4c18e96b741.mp3" }
+4ccebd1b92c7 = { texto = "¿Qué país organizó el Mundial de 2006?", audio = "4ccebd1b92c7.mp3" }
+c5775f58ac24 = { texto = "¿En qué ciudad africana peleó Ali contra Foreman en 1974?", audio = "c5775f58ac24.mp3" }
+42171b08aa75 = { texto = "¿Qué danza maorí realizan los All Blacks antes de los partidos?", audio = "42171b08aa75.mp3" }
+ebf020770862 = { texto = "¿Cómo se llama el estadio del Real Betis?", audio = "ebf020770862.mp3" }
+3f427f3d3625 = { texto = "¿Cuál es el récord mundial de 200 metros de Usain Bolt?", audio = "3f427f3d3625.mp3" }
+daff71b996b0 = { texto = "¿En qué Gran Premio logró Alonso su primera victoria en F1, en 2003?", audio = "daff71b996b0.mp3" }
+f87477a36caa = { texto = "¿Cómo se llama hacer un hoyo con un solo golpe?", audio = "f87477a36caa.mp3" }
+3397bfed7872 = { texto = "¿Contra qué selección ganó España la final del Mundial de baloncesto 2006?", audio = "3397bfed7872.mp3" }
+7f5004efd995 = { texto = "¿Cómo se llama el estadio de Boca Juniors?", audio = "7f5004efd995.mp3" }
+41f4101c7762 = { texto = "¿En qué ciudad se celebra la Bandera de La Concha de traineras?", audio = "41f4101c7762.mp3" }
+8b8003b3201b = { texto = "¿En qué país ganó Pelé su primer Mundial, con 17 años?", audio = "8b8003b3201b.mp3" }
+d9097e6de116 = { texto = "¿En qué estadio se jugó la final de la Eurocopa 1964 que ganó España?", audio = "d9097e6de116.mp3" }
+a943d93ccd41 = { texto = "¿En qué ciudad juega la Real Sociedad?", audio = "a943d93ccd41.mp3" }
+5c7529b166f6 = { texto = "¿En qué ciudad se jugó la final del Mundial 2010?", audio = "5c7529b166f6.mp3" }
+c79cc02c76c7 = { texto = "¿Qué selección de rugby es conocida como los All Blacks?", audio = "c79cc02c76c7.mp3" }
+ef519a22a5bc = { texto = "¿Qué gimnasta logró el primer 10 perfecto olímpico en 1976?", audio = "ef519a22a5bc.mp3" }
+7447cf7fc8b4 = { texto = "¿En qué temporada jugó Ronaldo Nazário en el FC Barcelona?", audio = "7447cf7fc8b4.mp3" }
+8d5021ef87c6 = { texto = "¿Qué club español ha ganado más Ligas hasta 2024?", audio = "8d5021ef87c6.mp3" }
+45ac2a442055 = { texto = "¿Cómo se llama el recinto del Mutua Madrid Open?", audio = "45ac2a442055.mp3" }
+01b86a5c6ae9 = { texto = "¿Qué ciclista belga fue apodado «El Caníbal»?", audio = "01b86a5c6ae9.mp3" }
+9664000e2b0f = { texto = "¿Con qué se lanza la pelota en la modalidad de cesta punta?", audio = "9664000e2b0f.mp3" }
+1fce4815cfac = { texto = "¿En qué país se celebraron los Juegos Olímpicos de invierno de 2026?", audio = "1fce4815cfac.mp3" }
+0787b49d18ff = { texto = "¿Cuántos Balones de Oro femeninos ganó Alexia Putellas en 2021 y 2022?", audio = "0787b49d18ff.mp3" }
+ebcf679aa5f9 = { texto = "¿En qué estadio juega el Manchester United?", audio = "ebcf679aa5f9.mp3" }
+be0d12139bc8 = { texto = "¿En qué comunidad nació Jon Rahm?", audio = "be0d12139bc8.mp3" }
+a9aca7c01b3f = { texto = "¿De qué club argentino salió Messi a los 13 años rumbo a Barcelona?", audio = "a9aca7c01b3f.mp3" }
+34ff3d7b44f1 = { texto = "¿Quién fundó los Juegos Olímpicos modernos?", audio = "34ff3d7b44f1.mp3" }
+595186906c16 = { texto = "¿A quién mordió la oreja Mike Tyson en 1997?", audio = "595186906c16.mp3" }
+d7d1a2f1d06a = { texto = "¿Quién anotó 100 puntos en un partido de la NBA en 1962?", audio = "d7d1a2f1d06a.mp3" }
+871fe890891c = { texto = "¿Qué equipo de la NBA tiene como símbolo un toro?", audio = "871fe890891c.mp3" }
+a3a0fceacfd8 = { texto = "¿A qué selección ganó España la final del Mundial de baloncesto 2019?", audio = "a3a0fceacfd8.mp3" }
+4611864a9aba = { texto = "¿Con qué marca ganó Joan Mir el título de MotoGP en 2020?", audio = "4611864a9aba.mp3" }
+a857885acabf = { texto = "¿En qué club brasileño brilló Pelé?", audio = "a857885acabf.mp3" }
+7d877f1dfe41 = { texto = "¿Qué español ganó Wimbledon en 1966?", audio = "7d877f1dfe41.mp3" }
+80a4ac90ee8b = { texto = "¿Cómo se llamaba el estadio del Atlético de Madrid hasta 2017?", audio = "80a4ac90ee8b.mp3" }
+12a8f23c6db8 = { texto = "¿En qué ciudad se jugó la final del Mundial femenino de 2023?", audio = "12a8f23c6db8.mp3" }
+4160fedfdb69 = { texto = "¿De qué color es el maillot del líder de la Vuelta a España?", audio = "4160fedfdb69.mp3" }
+b00e93688a51 = { texto = "¿Cuántos asaltos tiene un combate de boxeo profesional por un título mundial?", audio = "b00e93688a51.mp3" }
+b8c45aa52882 = { texto = "¿Qué significan las siglas VAR en el fútbol?", audio = "b8c45aa52882.mp3" }
+931cc93d94fd = { texto = "¿A qué distancia de la portería se lanza un penalti?", audio = "931cc93d94fd.mp3" }
+aa326d236026 = { texto = "¿De qué club se fue Luis Figo al Real Madrid en 2000?", audio = "aa326d236026.mp3" }
+e8907283a3b4 = { texto = "¿Quién diseñó a Cobi, la mascota de Barcelona 92?", audio = "e8907283a3b4.mp3" }
+36682ab8ceed = { texto = "¿En qué ciudad juega el Sporting en El Molinón?", audio = "36682ab8ceed.mp3" }
+b9e2234b1bd1 = { texto = "¿Cuántos títulos de F1 ganó Max Verstappen entre 2021 y 2024?", audio = "b9e2234b1bd1.mp3" }
+3cc31dff021a = { texto = "¿Quién entrenaba al FC Barcelona del triplete de 2009?", audio = "3cc31dff021a.mp3" }
+622e6b161ede = { texto = "¿Cuántos jugadores juegan un partido de pádel?", audio = "622e6b161ede.mp3" }
+3bca04ddc838 = { texto = "¿En qué año se proclamó Alonso campeón del mundo de F1 por primera vez?", audio = "3bca04ddc838.mp3" }
+fd2f4d716112 = { texto = "¿Quién es el tío y antiguo entrenador de Rafa Nadal?", audio = "fd2f4d716112.mp3" }
+558a3bd95503 = { texto = "¿Qué dos países organizaron el Mundial femenino de 2023?", audio = "558a3bd95503.mp3" }
+d63526ecc920 = { texto = "¿Qué apodo tiene el RCD Espanyol?", audio = "d63526ecc920.mp3" }
+57e9ba2acb7c = { texto = "¿A qué club se marchó Messi en 2021 al dejar el FC Barcelona?", audio = "57e9ba2acb7c.mp3" }
+34edee135c28 = { texto = "¿Quién era el seleccionador de España cuando ganó la Eurocopa 2008?", audio = "34edee135c28.mp3" }
+c835da6ea6f6 = { texto = "¿Cuántas pruebas tiene el heptatlón?", audio = "c835da6ea6f6.mp3" }
+9d43baa1a651 = { texto = "¿Cuántas Copas Davis había ganado España hasta 2024?", audio = "9d43baa1a651.mp3" }
+0455e63c12fa = { texto = "¿Cuántos anillos de la NBA ganó Michael Jordan?", audio = "0455e63c12fa.mp3" }
+46ba1a3aed13 = { texto = "¿Quién era el seleccionador de España campeona del mundo en 2010?", audio = "46ba1a3aed13.mp3" }
+78c99c94a479 = { texto = "¿Qué portero argentino fue clave en la tanda de penaltis de la final del Mundial 2022?", audio = "78c99c94a479.mp3" }
+88a752997fb4 = { texto = "¿Qué selección ganó el Mundial de 1982 celebrado en España?", audio = "88a752997fb4.mp3" }
+2283096c0a27 = { texto = "¿Quién es el máximo goleador histórico de la selección española de fútbol hasta 2024?", audio = "2283096c0a27.mp3" }
+53f6265b02d0 = { texto = "¿Quién marcó el gol de la final del Mundial femenino de 2023?", audio = "53f6265b02d0.mp3" }
+d8fced056019 = { texto = "¿Con qué deporte está asociado Tiger Woods?", audio = "d8fced056019.mp3" }
+ecf0904cd1c0 = { texto = "¿Cuál era el nombre de nacimiento de Muhammad Alí?", audio = "ecf0904cd1c0.mp3" }
+eef967d0670d = { texto = "¿Cuál es el término de tenis que denota que cada lado tiene una puntuación de 40 en un juego?", audio = "eef967d0670d.mp3" }
+a32b9fc7a121 = { texto = "¿Cuál es la distancia de una maratón?", audio = "a32b9fc7a121.mp3" }
+b6193015123d = { texto = "¿Cuál es la duración normal de un partido de rugby?", audio = "b6193015123d.mp3" }
+6c5791fd9eb4 = { texto = "¿Cuáles son las dimensiones de la cancha de baloncesto para los Juegos Olímpicos y los Torneos mundiales?", audio = "6c5791fd9eb4.mp3" }
+55a7d5ecd885 = { texto = "¿Cuándo tuvieron lugar los primeros Juegos Olímpicos en la ciudad de Olimpia en Grecia?", audio = "55a7d5ecd885.mp3" }
+f420ee4e1303 = { texto = "¿Cuándo y dónde se introdujo el atletismo en los Juegos Olímpicos?", audio = "f420ee4e1303.mp3" }
+ff1de0928a10 = { texto = "¿Cuántos equipos de fútbol participaron en la Copa Mundial de la FIFA 2010?", audio = "ff1de0928a10.mp3" }
+8c80bbdb0e48 = { texto = "¿Cuántos jugadores de cada equipo juegan al mismo tiempo en un partido de baloncesto?", audio = "8c80bbdb0e48.mp3" }
+a860561af78c = { texto = "¿Cuántos jugadores de cada equipo juegan al mismo tiempo en un partido de fútbol?", audio = "a860561af78c.mp3" }
+fac82d86e69d = { texto = "¿Dónde se celebraron los Juegos Olímpicos de 2012?", audio = "fac82d86e69d.mp3" }
+fdd1505b0abc = { texto = "¿Dónde se celebraron los primeros Juegos Olímpicos de Invierno?", audio = "fdd1505b0abc.mp3" }
+2af36257aa18 = { texto = "¿En qué año llegó Sir Edmund Hillary a la cima del Monte Everest?", audio = "2af36257aa18.mp3" }
+2093bf3def27 = { texto = "¿En qué carrera de atletismo podría uno mojarse?", audio = "2093bf3def27.mp3" }
+3e5cfaaa7834 = { texto = "¿En qué ciudad inglesa se ha celebrado el torneo de Wimbledon desde su fundación en 1877?", audio = "3e5cfaaa7834.mp3" }
+a91ee8c8230b = { texto = "¿En qué deporte se disputa la Copa Stanley?", audio = "a91ee8c8230b.mp3" }
+dd555e71b9f8 = { texto = "¿En qué deporte se les pide a las personas zurdas que jueguen con la mano derecha?", audio = "dd555e71b9f8.mp3" }
+bbd21727f406 = { texto = "¿En qué deporte un jinete a caballo golpea una pelota con un mazo?", audio = "bbd21727f406.mp3" }
+e83c31e40101 = { texto = "¿Qué ciudad albergó las primeras Olimpiadas modernas en 1896?", audio = "e83c31e40101.mp3" }
+03945d19cb2e = { texto = "¿Qué color de pista usan los esquiadores expertos?", audio = "03945d19cb2e.mp3" }
+86142f2a7d62 = { texto = "¿Qué deporte de raqueta se puede jugar con cuatro bolas de diferentes rebotes?", audio = "86142f2a7d62.mp3" }
+1208abd4ecd9 = { texto = "¿Qué deporte es el más similar al softbol?", audio = "1208abd4ecd9.mp3" }
+e22078840e2e = { texto = "¿Qué deporte se juega en el Campeonato de Wimbledon?", audio = "e22078840e2e.mp3" }
+29f50be70d74 = { texto = "¿Qué jugador fue el culpable del incidente conocido como «La mano de Dios»?", audio = "29f50be70d74.mp3" }
+11bbd1e05365 = { texto = "¿Qué otro color está presente en el símbolo de los Juegos Olímpicos aparte del azul, rojo, verde y amarillo?", audio = "11bbd1e05365.mp3" }
+9747bebabc02 = { texto = "¿Quién es el MVP en un equipo deportivo?", audio = "9747bebabc02.mp3" }
+707612c7335c = { texto = "¿Quién ganó la Copa Mundial de la FIFA 1998?", audio = "707612c7335c.mp3" }
+a86691dad2bc = { texto = "¿Quién ganó seis títulos consecutivos de Wimbledon femenino en la década de 1980?", audio = "a86691dad2bc.mp3" }
+5fe5e0213415 = { texto = "¿Qué organización tiene como lema «Citius, Altius, Fortius» («Más rápido, más alto, más fuerte»)?", audio = "5fe5e0213415.mp3" }
+982fdf677bff = { texto = "¿Cómo llegó supuestamente la Reina Isabel II a la Ceremonia de Apertura de los Juegos Olímpicos de Verano en 2012?", audio = "982fdf677bff.mp3" }
+0cac890b917a = { texto = "¿Qué deporte prefiere ver?", audio = "0cac890b917a.mp3" }
+48430282af2e = { texto = "¿Qué deporte prefiere practicar?", audio = "48430282af2e.mp3" }
+06269aaa69fe = { texto = "¿Qué prefiere hacer?", audio = "06269aaa69fe.mp3" }
+b5f6747d6b47 = { texto = "¿Dónde prefiere hacer ejercicio?", audio = "b5f6747d6b47.mp3" }
+8e96079e5c8b = { texto = "¿Qué deporte de equipo elegiría?", audio = "8e96079e5c8b.mp3" }
+d1fc28d15cd4 = { texto = "¿Qué deporte de invierno le gustaría probar?", audio = "d1fc28d15cd4.mp3" }
+e551be20d6d4 = { texto = "¿Cuándo prefiere hacer ejercicio?", audio = "e551be20d6d4.mp3" }
+841c59364fb0 = { texto = "¿Qué deporte de raqueta prefiere?", audio = "841c59364fb0.mp3" }
+db89c63612fc = { texto = "¿Qué haría antes en una tarde libre?", audio = "db89c63612fc.mp3" }
+3c0f24eb5617 = { texto = "¿Qué evento deportivo elegiría ver en directo?", audio = "3c0f24eb5617.mp3" }
+bdb3e73e6a6e = { texto = "¿Qué deporte acuático prefiere?", audio = "bdb3e73e6a6e.mp3" }
+8778ca65635d = { texto = "¿Con quién prefiere hacer deporte?", audio = "8778ca65635d.mp3" }
+bc74008b659d = { texto = "¿Qué le gustaría dominar?", audio = "bc74008b659d.mp3" }
+64d32092dc7f = { texto = "¿Qué prefiere después de un partido?", audio = "64d32092dc7f.mp3" }
+afe4c6967332 = { texto = "¿Qué deporte olímpico elegiría?", audio = "afe4c6967332.mp3" }
+27b034ce4514 = { texto = "¿Qué actividad suave prefiere?", audio = "27b034ce4514.mp3" }
+f8fbf43b405a = { texto = "¿Qué cree que le gustaría más ganar?", audio = "f8fbf43b405a.mp3" }
+9e15bde87fc5 = { texto = "¿Cómo prefiere seguir el fútbol?", audio = "9e15bde87fc5.mp3" }
+6160c3d4fd5d = { texto = "¿Qué reto deportivo elegiría?", audio = "6160c3d4fd5d.mp3" }
+733f0c2200df = { texto = "¿Qué deporte tradicional prefiere?", audio = "733f0c2200df.mp3" }
+e935a2d19541 = { texto = "¿En qué año se fundó el Real Madrid?", audio = "e935a2d19541.mp3" }
+3b2e1eba6786 = { texto = "¿En qué año se fundó el FC Barcelona?", audio = "3b2e1eba6786.mp3" }
+1d01a8a7fb84 = { texto = "¿En qué año se jugó el primer Mundial de fútbol?", audio = "1d01a8a7fb84.mp3" }
+2c3fce990869 = { texto = "¿En qué año se celebraron los primeros Juegos Olímpicos de la era moderna?", audio = "2c3fce990869.mp3" }
+3b201c0be61f = { texto = "¿En qué año ganó España la Eurocopa de Austria y Suiza?", audio = "3b201c0be61f.mp3" }
+e0bafc8c4c56 = { texto = "¿En qué año ganó Rafa Nadal su primer Roland Garros?", audio = "e0bafc8c4c56.mp3" }
+8f13f3a1cd63 = { texto = "¿En qué año ganó Fernando Alonso su primer título mundial de F1?", audio = "8f13f3a1cd63.mp3" }
+c14f4c2b2034 = { texto = "¿En qué año ganó Pau Gasol su primer anillo de la NBA?", audio = "c14f4c2b2034.mp3" }
+3c806448042c = { texto = "¿En qué año ganó España el Mundial de baloncesto en Japón?", audio = "3c806448042c.mp3" }
+a63daaa17e4d = { texto = "¿En qué año ganó el Real Madrid la primera Copa de Europa?", audio = "a63daaa17e4d.mp3" }
+4d41896f6fbd = { texto = "¿En qué año se inauguró el estadio Santiago Bernabéu?", audio = "4d41896f6fbd.mp3" }
+580b05d255fc = { texto = "¿En qué año se inauguró el Camp Nou?", audio = "580b05d255fc.mp3" }
+163f779e5df2 = { texto = "¿En qué año ganó Induráin su primer Tour de Francia?", audio = "163f779e5df2.mp3" }
+7ab334035ae3 = { texto = "¿En qué año ganó España su primer Mundial de fútbol, en Sudáfrica?", audio = "7ab334035ae3.mp3" }
+2e66d04e77b8 = { texto = "¿Cuántos goles marcó Messi en la Liga española con el Barça?", audio = "2e66d04e77b8.mp3" }
+1872718690da = { texto = "¿Cuántos goles ha marcado Cristiano Ronaldo en la Liga de Campeones?", audio = "1872718690da.mp3" }
+ee2be46aaacb = { texto = "¿A cuántos centímetros del suelo está el aro de una canasta de baloncesto?", audio = "ee2be46aaacb.mp3" }
+c7262741a99a = { texto = "¿Cuántos segundos tardó Usain Bolt en su récord mundial de 100 metros?", audio = "c7262741a99a.mp3" }
+c1f4ee66ae50 = { texto = "¿Cuántos Grand Slams ganó Rafa Nadal en su carrera?", audio = "c1f4ee66ae50.mp3" }
+91b09c48da64 = { texto = "¿Cuántos Roland Garros ganó Rafa Nadal?", audio = "91b09c48da64.mp3" }
+96b3c746bab9 = { texto = "¿Cuántas Copas de Europa o Champions League tenía el Real Madrid a finales de 2025?", audio = "96b3c746bab9.mp3" }
+f2844f3d1940 = { texto = "¿Cuántas Ligas había ganado el Real Madrid hasta 2024?", audio = "f2844f3d1940.mp3" }
+c3510bdd0758 = { texto = "¿Cuántos Balones de Oro ganó Lionel Messi hasta 2024?", audio = "c3510bdd0758.mp3" }
+4a9878830e64 = { texto = "¿Cuántos Balones de Oro ha ganado Cristiano Ronaldo?", audio = "4a9878830e64.mp3" }
+e19b0c7c661b = { texto = "¿Cuántos Tours de Francia ganó Miguel Induráin?", audio = "e19b0c7c661b.mp3" }
+b9ecfc884e31 = { texto = "¿Cuántas victorias consiguió Fernando Alonso en la Fórmula 1?", audio = "b9ecfc884e31.mp3" }
+cdaadf948944 = { texto = "¿Cuántos goles marcó España en la Eurocopa 2024, en total?", audio = "cdaadf948944.mp3" }
+fe553abc6c71 = { texto = "¿Cuántos goles marcó España en el Mundial de 2010, en total?", audio = "fe553abc6c71.mp3" }
+108461a6d4c8 = { texto = "¿Cuántos oros ganó España en los Juegos Olímpicos de Barcelona 92?", audio = "108461a6d4c8.mp3" }
+675795e9cf3c = { texto = "¿Cuántas medallas ganó España en total en los Juegos de París 2024?", audio = "675795e9cf3c.mp3" }
+981b47e7733c = { texto = "¿Cuántos jugadores componen un equipo de baloncesto en pista?", audio = "981b47e7733c.mp3" }
+3a97f314e4d0 = { texto = "¿Cuántos jugadores componen un equipo de balonmano en pista, con portero?", audio = "3a97f314e4d0.mp3" }
+079fd020a3bf = { texto = "¿Cuántos jugadores componen un equipo de rugby union en el campo?", audio = "079fd020a3bf.mp3" }
+944f945caf8f = { texto = "¿Con qué se juega al fútbol?", audio = "944f945caf8f.mp3" }
+6c23e3ea5e61 = { texto = "¿Cuántos jugadores hay por equipo en el campo de fútbol?", audio = "6c23e3ea5e61.mp3" }
+a7124630164e = { texto = "¿En qué deporte se usa raqueta y red?", audio = "a7124630164e.mp3" }
+896a03058fbc = { texto = "¿En qué deporte se mete el balón en una canasta?", audio = "896a03058fbc.mp3" }
+ded267ea04d8 = { texto = "¿Dónde se practica la natación?", audio = "ded267ea04d8.mp3" }
+fb81362719f7 = { texto = "¿Qué deporte se hace en bici?", audio = "fb81362719f7.mp3" }
+9e4ded64f649 = { texto = "¿Qué se grita cuando se marca en fútbol?", audio = "9e4ded64f649.mp3" }
+fec9f8008389 = { texto = "¿Cuántos jugadores juegan a la vez por equipo de baloncesto?", audio = "fec9f8008389.mp3" }
+1a6a3efab1bc = { texto = "¿Qué prefiere ver, fútbol o baloncesto?", audio = "1a6a3efab1bc.mp3" }
+2b0487049e35 = { texto = "¿Qué selección ganó el primer Mundial de fútbol femenino, en 1991?", audio = "2b0487049e35.mp3" }
+c3b9dfc7f68f = { texto = "¿Quién ganó el Mundial de MotoGP de 2010 con Yamaha?", audio = "c3b9dfc7f68f.mp3" }
+b8309e284911 = { texto = "¿Quién ganó el Tour de Francia de 2008?", audio = "b8309e284911.mp3" }
+c46c89ebb44f = { texto = "¿Qué selección ganó el Mundial de baloncesto de 2023?", audio = "c46c89ebb44f.mp3" }
+6b68acf051da = { texto = "¿Quién ganó el Open de Australia de 2024?", audio = "6b68acf051da.mp3" }
+adbeeab9a36f = { texto = "¿Quién ganó el Mundial de Fórmula 1 de 2021 en la última vuelta de la última carrera?", audio = "adbeeab9a36f.mp3" }
+42d925a7ed83 = { texto = "¿Cuál de estos clubes NO ha ganado nunca la Liga española de Primera División?", audio = "42d925a7ed83.mp3" }
+37e3277a3d67 = { texto = "¿Qué ciudad española fue sede de los Juegos Mediterráneos de 2018?", audio = "37e3277a3d67.mp3" }
+a937284afd89 = { texto = "¿Quién es el máximo anotador de la historia de la NBA hasta 2024?", audio = "a937284afd89.mp3" }
+72a6f8d5709c = { texto = "¿En qué deporte ganó el oro olímpico Gervasio Deferr en Sídney 2000?", audio = "72a6f8d5709c.mp3" }
+dca12aa68f45 = { texto = "¿En qué deporte es campeón del mundo Javier Gómez Noya?", audio = "dca12aa68f45.mp3" }
+3cba72e55daa = { texto = "¿Qué selección ganó la Eurocopa de 2016?", audio = "3cba72e55daa.mp3" }
+ff426ab7fc98 = { texto = "¿A quién derrotó España en la final de la Copa Davis de 2019 en Madrid?", audio = "ff426ab7fc98.mp3" }
+6ff46f5b17bf = { texto = "¿Qué torneo de Grand Slam ganó Carlos Alcaraz en 2022, su primer título grande?", audio = "6ff46f5b17bf.mp3" }
+92a442a97998 = { texto = "¿Quién ganó el primer Mundial de Fórmula 1, en 1950?", audio = "92a442a97998.mp3" }
+eeca16f490af = { texto = "¿Quién ganó Wimbledon en 2023 y 2024?", audio = "eeca16f490af.mp3" }
+826080e7fb16 = { texto = "¿Qué ciclista ganó La Vuelta a España de 2022?", audio = "826080e7fb16.mp3" }
+85005f7b1b62 = { texto = "¿Capital de los Juegos Olímpicos de 2024?", audio = "85005f7b1b62.mp3" }
+f967c687d2d6 = { texto = "¿De qué color es la camiseta de España en fútbol?", audio = "f967c687d2d6.mp3" }
+ace02872d906 = { texto = "¿De qué color es la camiseta de la selección de Brasil?", audio = "ace02872d906.mp3" }
+110b157ef977 = { texto = "¿De qué color es una pelota de tenis?", audio = "110b157ef977.mp3" }
+d95427bd2458 = { texto = "¿Cuántos puntos vale un tiro libre en baloncesto?", audio = "d95427bd2458.mp3" }
+68a5907799a6 = { texto = "¿Con qué se golpea la bola en golf?", audio = "68a5907799a6.mp3" }
+d214d01e916d = { texto = "¿En qué ciudad juega el FC Barcelona?", audio = "d214d01e916d.mp3" }
+f876f3a454e6 = { texto = "¿Qué deporte practica Rafa Nadal?", audio = "f876f3a454e6.mp3" }
+533cefadf2b6 = { texto = "¿Qué deporte practica Pau Gasol?", audio = "533cefadf2b6.mp3" }
+93468e00f828 = { texto = "¿Qué deporte practicaba Miguel Induráin?", audio = "93468e00f828.mp3" }
+a8c8915f88a4 = { texto = "¿Qué deporte practica Carlos Alcaraz?", audio = "a8c8915f88a4.mp3" }
+5f3a805ac4aa = { texto = "¿Qué deporte practica Fernando Alonso?", audio = "5f3a805ac4aa.mp3" }
+9f2ebcff1000 = { texto = "¿Qué deporte practica Marc Márquez?", audio = "9f2ebcff1000.mp3" }
+9a6c40ecc1c7 = { texto = "¿Qué deporte practica Jon Rahm?", audio = "9a6c40ecc1c7.mp3" }
+a1f8792beef1 = { texto = "¿Qué deporte practica Aitana Bonmatí?", audio = "a1f8792beef1.mp3" }
+4a15ed718e01 = { texto = "¿Qué deporte practica Mireia Belmonte?", audio = "4a15ed718e01.mp3" }
+dbe5420f7ca6 = { texto = "¿Qué deporte practica Lamine Yamal?", audio = "dbe5420f7ca6.mp3" }
+7cd7851eac6a = { texto = "¿Qué deporte practicaba Iker Casillas?", audio = "7cd7851eac6a.mp3" }
+12bb86701b4a = { texto = "¿Qué deporte practica Carolina Marín?", audio = "12bb86701b4a.mp3" }
+5bf86bb039e0 = { texto = "¿Qué deporte practicaba Michael Phelps?", audio = "5bf86bb039e0.mp3" }
+5f2cc784308d = { texto = "¿Qué color de tarjeta es una amonestación en fútbol?", audio = "5f2cc784308d.mp3" }
+295e26b956ac = { texto = "¿Cuántos minutos dura un partido de baloncesto FIBA?", audio = "295e26b956ac.mp3" }
+59010712947a = { texto = "¿Qué medalla se da al segundo clasificado?", audio = "59010712947a.mp3" }
+22754d3592fe = { texto = "¿Cuántas bases hay en un campo de béisbol?", audio = "22754d3592fe.mp3" }
+d22442c3d2e6 = { texto = "¿Cuántos jugadores tiene un equipo de rugby a siete?", audio = "d22442c3d2e6.mp3" }
+309417bd4930 = { texto = "En pádel se juega con…", audio = "309417bd4930.mp3" }
+98cb3971c21c = { texto = "¿En qué deporte se juega Roland Garros?", audio = "98cb3971c21c.mp3" }
+feef620d2058 = { texto = "¿En qué deporte hay un «caddie»?", audio = "feef620d2058.mp3" }
+7f0fd2b840a3 = { texto = "¿Cómo se llama el campeonato europeo de selecciones?", audio = "7f0fd2b840a3.mp3" }
+46407dd38173 = { texto = "¿Qué trofeo recibe el mejor futbolista del año?", audio = "46407dd38173.mp3" }
+43813b25ee45 = { texto = "¿En qué país se corre el Tour?", audio = "43813b25ee45.mp3" }
+9a3f5ff3476f = { texto = "¿Qué gran vuelta ciclista se corre en Italia?", audio = "9a3f5ff3476f.mp3" }
+278c8e07c61a = { texto = "¿Color del maillot del líder de La Vuelta desde 2010?", audio = "278c8e07c61a.mp3" }
+d40ca9e3acd4 = { texto = "¿De qué país es el sumo?", audio = "d40ca9e3acd4.mp3" }
+13fdae66939c = { texto = "¿De qué país procede el taekwondo?", audio = "13fdae66939c.mp3" }
+fb076e85a539 = { texto = "¿Cuántos jugadores hay en pista en hockey sobre hielo?", audio = "fb076e85a539.mp3" }
+ccf1a7ba4666 = { texto = "¿Qué deporte se juega con balón ovalado?", audio = "ccf1a7ba4666.mp3" }
+be9fe14945bc = { texto = "¿Qué deporte se juega con volante?", audio = "be9fe14945bc.mp3" }
+3be27cb63f09 = { texto = "¿Qué se lanza en el curling?", audio = "3be27cb63f09.mp3" }
+6667326df652 = { texto = "¿Cómo se llama el estadio del FC Barcelona?", audio = "6667326df652.mp3" }
+f2d1f0ee6e27 = { texto = "¿Qué equipo juega en el Wanda Metropolitano?", audio = "f2d1f0ee6e27.mp3" }
+b5308c0a54e7 = { texto = "¿Qué club juega en San Mamés?", audio = "b5308c0a54e7.mp3" }
+6f4c13d72e8e = { texto = "¿Qué club juega en Mestalla?", audio = "6f4c13d72e8e.mp3" }
+7437469535d7 = { texto = "¿Qué equipo es «el Submarino Amarillo»?", audio = "7437469535d7.mp3" }
+fb4875791f27 = { texto = "¿Qué selección es «la Roja»?", audio = "fb4875791f27.mp3" }
+a659a5f0c60b = { texto = "¿Qué selección es «la Albiceleste»?", audio = "a659a5f0c60b.mp3" }
+75738f6d2cb6 = { texto = "¿Cómo se llama el club de Messi desde 2023?", audio = "75738f6d2cb6.mp3" }
+37e2980de451 = { texto = "¿Cuántos jugadores juegan en un equipo de pádel?", audio = "37e2980de451.mp3" }
+c48a1684e983 = { texto = "¿Cuántas piezas tiene cada jugador en el ajedrez?", audio = "c48a1684e983.mp3" }
+c41daab6e6d9 = { texto = "¿Qué deporte practica Alexia Putellas?", audio = "c41daab6e6d9.mp3" }
+cec8e9862867 = { texto = "¿Qué deporte practica Rudy Fernández?", audio = "cec8e9862867.mp3" }
+8de9f8bd1bb5 = { texto = "¿Qué deporte practicaba Ángel Nieto?", audio = "8de9f8bd1bb5.mp3" }
+22ae647229d7 = { texto = "¿Qué deporte practica Sergio García?", audio = "22ae647229d7.mp3" }
+6cd0c58dd1e9 = { texto = "¿Qué deporte practica Pedri?", audio = "6cd0c58dd1e9.mp3" }
+770a05c76e6d = { texto = "Verdadero o falso: Brasil ha ganado más Mundiales que Alemania.", audio = "770a05c76e6d.mp3" }
+1c851ee3c37c = { texto = "Verdadero o falso: un partido de tenis puede acabar en empate.", audio = "1c851ee3c37c.mp3" }
+22cc7fb4c28c = { texto = "Verdadero o falso: en golf gana quien da menos golpes.", audio = "22cc7fb4c28c.mp3" }
+40abc5fa2b6f = { texto = "Verdadero o falso: la maratón mide más de 40 km.", audio = "40abc5fa2b6f.mp3" }
+a5e0e82f85f3 = { texto = "Verdadero o falso: en baloncesto se puede caminar con el balón.", audio = "a5e0e82f85f3.mp3" }
+df3c2989e1d0 = { texto = "Verdadero o falso: la Vuelta a España se corre en Portugal.", audio = "df3c2989e1d0.mp3" }
+141c13c6b0d2 = { texto = "Verdadero o falso: Rafa Nadal nació en Mallorca.", audio = "141c13c6b0d2.mp3" }
+491568e20fb2 = { texto = "Verdadero o falso: Fernando Alonso es asturiano.", audio = "491568e20fb2.mp3" }
+225a29bcb571 = { texto = "Verdadero o falso: el fútbol sala se juega con cinco por equipo.", audio = "225a29bcb571.mp3" }
+1de8be07f191 = { texto = "Verdadero o falso: los Juegos de Barcelona 92 fueron en verano.", audio = "1de8be07f191.mp3" }
+87f737ec4339 = { texto = "Verdadero o falso: Pelé era brasileño.", audio = "87f737ec4339.mp3" }
+98638d97ee91 = { texto = "Verdadero o falso: el hockey sobre hielo se juega con pelota.", audio = "98638d97ee91.mp3" }
+d943eeb07625 = { texto = "Verdadero o falso: Induráin ganó cinco Tours seguidos.", audio = "d943eeb07625.mp3" }
+daf06bb2c4aa = { texto = "Verdadero o falso: el Tour de Francia termina en Madrid.", audio = "daf06bb2c4aa.mp3" }
+08674809e595 = { texto = "Verdadero o falso: el balonmano se juega con las manos.", audio = "08674809e595.mp3" }
+cdb2c6af330d = { texto = "Verdadero o falso: la Eurocopa se celebra cada cuatro años.", audio = "cdb2c6af330d.mp3" }
+a5a120cbfd76 = { texto = "Verdadero o falso: el Mundial de fútbol se celebra cada dos años.", audio = "a5a120cbfd76.mp3" }
+fd841880ecdb = { texto = "Verdadero o falso: España ganó la Eurocopa de 2024.", audio = "fd841880ecdb.mp3" }
+137fa214c8fc = { texto = "Verdadero o falso: Sergio Busquets es portero.", audio = "137fa214c8fc.mp3" }
+3dd1011a3401 = { texto = "Verdadero o falso: Pau Gasol jugó en los Lakers.", audio = "3dd1011a3401.mp3" }
+29bd891e121b = { texto = "Verdadero o falso: el Camp Nou está en Madrid.", audio = "29bd891e121b.mp3" }
+0639a47f9631 = { texto = "Verdadero o falso: Messi ganó el Mundial de 2022.", audio = "0639a47f9631.mp3" }
+c1a03c3c6e5a = { texto = "Verdadero o falso: Cristiano Ronaldo es español.", audio = "c1a03c3c6e5a.mp3" }
+adbda77e2ec1 = { texto = "Verdadero o falso: el squash se juega con raqueta.", audio = "adbda77e2ec1.mp3" }
+6cc5cc86a7e3 = { texto = "Verdadero o falso: el waterpolo se juega en el agua.", audio = "6cc5cc86a7e3.mp3" }
+1a2e0014fdb3 = { texto = "Verdadero o falso: el portero puede usar las manos en todo el campo.", audio = "1a2e0014fdb3.mp3" }
+789af4f1307e = { texto = "Verdadero o falso: Wimbledon se juega sobre tierra batida.", audio = "789af4f1307e.mp3" }
+6099710d24e8 = { texto = "Verdadero o falso: Roland Garros se juega sobre tierra batida.", audio = "6099710d24e8.mp3" }
+7877c56ee0cf = { texto = "Verdadero o falso: el Real Madrid juega de blanco.", audio = "7877c56ee0cf.mp3" }
+a81dc9430f59 = { texto = "Verdadero o falso: un triple vale tres puntos.", audio = "a81dc9430f59.mp3" }
+d120e1804b9a = { texto = "Verdadero o falso: en natación hay estilo mariposa.", audio = "d120e1804b9a.mp3" }
+baa8e6c2c25a = { texto = "Verdadero o falso: el Mundial 2022 fue en Rusia.", audio = "baa8e6c2c25a.mp3" }
+1fa25d17f2a3 = { texto = "Verdadero o falso: el Athletic Club juega en Bilbao.", audio = "1fa25d17f2a3.mp3" }
+307753288c2b = { texto = "Verdadero o falso: Ruth Beitia es saltadora de altura.", audio = "307753288c2b.mp3" }
+1006a87f59ae = { texto = "¿Qué deporte practica Ruth Beitia?", audio = "1006a87f59ae.mp3" }
+47a977290bab = { texto = "¿Cómo se llama el estadio del Atlético de Madrid?", audio = "47a977290bab.mp3" }
+9367bdeecaba = { texto = "¿Qué se juega en la NBA?", audio = "9367bdeecaba.mp3" }
+16a7d9b8e99e = { texto = "¿Qué se juega en la NFL?", audio = "16a7d9b8e99e.mp3" }
+8e91554feb11 = { texto = "¿Cuántos jugadores tiene un equipo de fútbol americano en el campo?", audio = "8e91554feb11.mp3" }
+841f5c5eda88 = { texto = "¿Qué deporte se juega en La Concha con traineras?", audio = "841f5c5eda88.mp3" }
+866ba56074ad = { texto = "¿Qué instrumento se usa para golpear en béisbol?", audio = "866ba56074ad.mp3" }
+8fe2a7a1fd5e = { texto = "¿En qué mes se corre el Tour de Francia?", audio = "8fe2a7a1fd5e.mp3" }
+a33cbfe3d5ff = { texto = "¿Dónde se disputan las 24 Horas de Le Mans?", audio = "a33cbfe3d5ff.mp3" }
+7ca9f8f6979e = { texto = "¿Qué deporte se practica en el Dakar?", audio = "7ca9f8f6979e.mp3" }
+de553f76fbc5 = { texto = "¿Qué selección ganó la Eurocopa de 2012?", audio = "de553f76fbc5.mp3" }
+99588bc94f43 = { texto = "¿Qué club español tiene sede en el Camp Nou?", audio = "99588bc94f43.mp3" }
+ca593779dd9a = { texto = "¿En qué ciudad juega el Valencia Basket?", audio = "ca593779dd9a.mp3" }
+3fb3aeb00c6e = { texto = "¿Qué deporte practica Marc Gasol?", audio = "3fb3aeb00c6e.mp3" }
+12048a0ecffc = { texto = "¿Qué deporte practica Ona Carbonell?", audio = "12048a0ecffc.mp3" }
+e9b9b36a5bb7 = { texto = "¿Qué deporte practica Joan Mir?", audio = "e9b9b36a5bb7.mp3" }
+e126b8b63458 = { texto = "¿Qué deporte se juega en el Camp Nou?", audio = "e126b8b63458.mp3" }
+7854159e8f8e = { texto = "¿En qué año se disputó la primera Eurocopa de selecciones?", audio = "7854159e8f8e.mp3" }
+3019c72e01b8 = { texto = "¿En qué año se fundó el Atlético de Madrid?", audio = "3019c72e01b8.mp3" }
+e28d30c7e3d4 = { texto = "¿En qué año se fundó el Athletic Club?", audio = "e28d30c7e3d4.mp3" }
+a3dff033e31e = { texto = "¿En qué año se fundó el Sevilla FC?", audio = "a3dff033e31e.mp3" }
+7842bca1ec77 = { texto = "¿En qué año se fundó el Real Betis?", audio = "7842bca1ec77.mp3" }
+38e02e9437d7 = { texto = "¿En qué año se fundó el Valencia CF?", audio = "38e02e9437d7.mp3" }
+46a882c82f56 = { texto = "¿En qué año se fundó el Celta de Vigo?", audio = "46a882c82f56.mp3" }
+e1108cee084e = { texto = "¿En qué año se fundó la Real Sociedad?", audio = "e1108cee084e.mp3" }
+8c40d5895c5b = { texto = "¿En qué año se fundó el RCD Espanyol?", audio = "8c40d5895c5b.mp3" }
+70740bc42feb = { texto = "¿En qué año se fundó el Real Zaragoza?", audio = "70740bc42feb.mp3" }
+3791756b82c9 = { texto = "¿En qué año se disputó el primer Tour de Francia?", audio = "3791756b82c9.mp3" }
+b49a196fadf8 = { texto = "¿En qué año se disputó la primera Vuelta a España?", audio = "b49a196fadf8.mp3" }
+2e657de398a1 = { texto = "¿En qué año se celebraron los primeros Juegos Olímpicos de Invierno, en Chamonix?", audio = "2e657de398a1.mp3" }
+f11107684b30 = { texto = "¿En qué año ganó Miguel Induráin su último Tour de Francia?", audio = "f11107684b30.mp3" }
+a3df945b5310 = { texto = "¿En qué año ganó Fernando Alonso su segundo título mundial de Fórmula 1?", audio = "a3df945b5310.mp3" }
+2e2c427f60f7 = { texto = "¿En qué año ganó Rafa Nadal su primer Wimbledon?", audio = "2e2c427f60f7.mp3" }
+6d4b3d624f39 = { texto = "¿En qué año ganó Marc Márquez su primer título mundial de MotoGP?", audio = "6d4b3d624f39.mp3" }
+e702500cd907 = { texto = "¿En qué año ganó España su primera Eurocopa de selecciones?", audio = "e702500cd907.mp3" }
+0045b642d328 = { texto = "¿En qué año ganó España el Mundial de fútbol femenino?", audio = "0045b642d328.mp3" }
+202193991575 = { texto = "¿En qué año se jugó el Mundial de fútbol de España?", audio = "202193991575.mp3" }
+6962ee8e609b = { texto = "¿En qué año se celebraron los Juegos Olímpicos de Moscú?", audio = "6962ee8e609b.mp3" }
+749ea0f6ddd1 = { texto = "¿En qué año ganó Seve Ballesteros su primer Masters de Augusta?", audio = "749ea0f6ddd1.mp3" }
+3a66ff09f9c0 = { texto = "¿En qué año ganó José María Olazábal su primer Masters de Augusta?", audio = "3a66ff09f9c0.mp3" }
+e8c9ac1b49f8 = { texto = "¿En qué año ganó Sergio García el Masters de Augusta?", audio = "e8c9ac1b49f8.mp3" }
+5b1522bae4de = { texto = "¿En qué año ganó Jon Rahm el US Open?", audio = "5b1522bae4de.mp3" }
+9d81a5cded3b = { texto = "¿En qué año ganó Federico Bahamontes el Tour de Francia?", audio = "9d81a5cded3b.mp3" }
+89c9c0a1551b = { texto = "¿En qué año ganó Pedro Delgado el Tour de Francia?", audio = "89c9c0a1551b.mp3" }
+70f9158bdce0 = { texto = "¿En qué año ganó Arantxa Sánchez Vicario su primer Roland Garros?", audio = "70f9158bdce0.mp3" }
+f34100d95579 = { texto = "¿En qué año ganó Conchita Martínez Wimbledon?", audio = "f34100d95579.mp3" }
+f17cbce90a53 = { texto = "¿En qué año ganó Alberto Contador su primer Tour de Francia?", audio = "f17cbce90a53.mp3" }
+207946b99e85 = { texto = "¿En qué año ganó el Real Madrid la Décima Copa de Europa en Lisboa?", audio = "207946b99e85.mp3" }
+6791980b7e72 = { texto = "¿En qué año ganó el Real Madrid su decimocuarta Champions League?", audio = "6791980b7e72.mp3" }
+b0d9f8c49a2a = { texto = "¿En qué año debutó Lionel Messi con el primer equipo del FC Barcelona?", audio = "b0d9f8c49a2a.mp3" }
+0ab0303853a5 = { texto = "¿En qué año fue el cabezazo de Zidane a Materazzi en la final del Mundial?", audio = "0ab0303853a5.mp3" }
+212b8beba4d1 = { texto = "¿En qué año se jugó el Mundial en que Maradona marcó el «gol del siglo»?", audio = "212b8beba4d1.mp3" }
+81ca78be8712 = { texto = "¿En qué año se retiró por primera vez Michael Jordan?", audio = "81ca78be8712.mp3" }
+59153f22759e = { texto = "¿En qué año se jugó la primera Copa del Mundo de baloncesto, en Argentina?", audio = "59153f22759e.mp3" }
+dd0a96ee1d3b = { texto = "¿En qué año se celebró el primer Eurobasket masculino?", audio = "dd0a96ee1d3b.mp3" }
+9ca5c9201825 = { texto = "¿En qué año echó a andar la Liga ACB de baloncesto?", audio = "9ca5c9201825.mp3" }
+dc70ed01ad27 = { texto = "¿En qué año se disputó la primera Liga española de fútbol?", audio = "dc70ed01ad27.mp3" }
+f68b71134db0 = { texto = "¿En qué año ganó el Real Madrid su primera Liga?", audio = "f68b71134db0.mp3" }
+3fbc599e6a10 = { texto = "¿En qué año pasó la Copa de Europa a llamarse Champions League?", audio = "3fbc599e6a10.mp3" }
+25d0823d80e2 = { texto = "¿En qué año se jugó el primer torneo de Wimbledon?", audio = "25d0823d80e2.mp3" }
+0823f31b45dc = { texto = "¿En qué año se celebraron los primeros Juegos Paralímpicos, en Roma?", audio = "0823f31b45dc.mp3" }
+2b5f8c3ccd19 = { texto = "¿Cuántas medallas en total ganó España en los Juegos de Barcelona 92?", audio = "2b5f8c3ccd19.mp3" }
+5e32323254e1 = { texto = "¿Cuántos Grand Slams de tenis había ganado Novak Djokovic hasta 2024?", audio = "5e32323254e1.mp3" }
+2258f8341890 = { texto = "¿Cuántos Grand Slams ganó Roger Federer?", audio = "2258f8341890.mp3" }
+75f18e35cfce = { texto = "¿Cuántos metros de largo mide una pista de baloncesto FIBA?", audio = "75f18e35cfce.mp3" }
+2ea45e984b82 = { texto = "¿Cuántos metros de largo mide un campo de fútbol de competición internacional?", audio = "2ea45e984b82.mp3" }
+5a5d83907597 = { texto = "¿Cuántos metros de largo mide una pista de tenis?", audio = "5a5d83907597.mp3" }
+34170270d492 = { texto = "¿A cuántos metros del suelo está el borde de la red de voleibol masculino?", audio = "34170270d492.mp3" }
+f0a2cf1242cf = { texto = "¿Cuántos centímetros de diámetro tiene el aro de una canasta?", audio = "f0a2cf1242cf.mp3" }
+d38e74a64566 = { texto = "¿Cuántas etapas tiene normalmente el Tour de Francia?", audio = "d38e74a64566.mp3" }
+8ddcaf153a82 = { texto = "¿Cuántos minutos dura un partido de balonmano?", audio = "8ddcaf153a82.mp3" }
+ad9887f7a55c = { texto = "¿Cuántos minutos dura un partido de la NBA?", audio = "ad9887f7a55c.mp3" }
+eddb06ac0f36 = { texto = "¿Cuál es el par habitual de un campo de golf de 18 hoyos?", audio = "eddb06ac0f36.mp3" }
+a446357f9194 = { texto = "¿Cuánto mide Pau Gasol?", audio = "a446357f9194.mp3" }
+1ec68cf8f6bb = { texto = "¿Cuántos espectadores cabían en el Camp Nou antes de su reforma?", audio = "1ec68cf8f6bb.mp3" }
+31d0379800c0 = { texto = "¿Cuántos espectadores cabían en el Bernabéu antes de su reforma?", audio = "31d0379800c0.mp3" }
+1e7179827557 = { texto = "¿Cuántos espectadores caben en el estadio de Wembley, en Londres?", audio = "1e7179827557.mp3" }
+3e8a867f226e = { texto = "¿Cuántos goles se marcaron en total en el Mundial de Catar 2022?", audio = "3e8a867f226e.mp3" }
+b49fe99f9fed = { texto = "¿Cuántas medallas ganó España en total en los Juegos de Tokio 2020?", audio = "b49fe99f9fed.mp3" }
+085b03cb23f2 = { texto = "¿Cuántos metros mide el récord mundial de salto con pértiga de Duplantis en París 2024?", audio = "085b03cb23f2.mp3" }
+43da035c5c5c = { texto = "¿A cuántos metros está la línea de triple en baloncesto FIBA?", audio = "43da035c5c5c.mp3" }
+744402eca028 = { texto = "¿Cuántos metros de ancho mide una portería de fútbol?", audio = "744402eca028.mp3" }
+a96cd8dd05cb = { texto = "¿Cuántos metros de alto mide una portería de fútbol?", audio = "a96cd8dd05cb.mp3" }
+dfdc6d048342 = { texto = "¿A cuántos metros del gol está el punto de penalti?", audio = "dfdc6d048342.mp3" }
+b9923e98cf53 = { texto = "¿Cuántas selecciones jugarán el Mundial de fútbol de 2026?", audio = "b9923e98cf53.mp3" }
+d806da6d8e43 = { texto = "¿Cuántas selecciones juegan la Eurocopa?", audio = "d806da6d8e43.mp3" }
+fb5fef3ed05e = { texto = "¿Cuántos equipos tiene la NBA?", audio = "fb5fef3ed05e.mp3" }
+0568ff3a4393 = { texto = "¿Cuántos equipos juegan la Liga ACB en la temporada 2024-25?", audio = "0568ff3a4393.mp3" }
+e182cc33441b = { texto = "¿Cuántos equipos juegan la Liga F de fútbol femenino en la temporada 2024-25?", audio = "e182cc33441b.mp3" }
+2a7c31f22ece = { texto = "¿Cuál es el récord mundial de salto de altura masculino, de Javier Sotomayor?", audio = "2a7c31f22ece.mp3" }
+550566d4ba4d = { texto = "¿Cuántos Dakar en coches había ganado Carlos Sainz hasta 2024?", audio = "550566d4ba4d.mp3" }
+200263226082 = { texto = "¿Cuántos Mundiales de fútbol masculino ha ganado Italia?", audio = "200263226082.mp3" }
+0b2e2dbe195d = { texto = "¿Qué edad tenía Lamine Yamal cuando ganó la Eurocopa de 2024?", audio = "0b2e2dbe195d.mp3" }
+f74214545f7b = { texto = "¿En qué año ganó España el Mundial de baloncesto de China?", audio = "f74214545f7b.mp3" }
+9b9c9d828aef = { texto = "¿En qué año se jugó el Mundial de fútbol de Catar?", audio = "9b9c9d828aef.mp3" }
+c17d0bffed53 = { texto = "¿Qué edad tenía Rafa Nadal cuando ganó su primer Roland Garros?", audio = "c17d0bffed53.mp3" }
+a1be1e36f2b4 = { texto = "¿Entre qué años jugó Xavi Hernández en el primer equipo del FC Barcelona?", audio = "a1be1e36f2b4.mp3" }
+d1114b768b5c = { texto = "¿Entre qué años jugó Andrés Iniesta en el primer equipo del FC Barcelona?", audio = "d1114b768b5c.mp3" }
+7345a602ab7c = { texto = "¿Entre qué años jugó Carles Puyol en el primer equipo del Barça?", audio = "7345a602ab7c.mp3" }
+ae188bdf20a5 = { texto = "¿Entre qué años jugó Raúl González en el Real Madrid?", audio = "ae188bdf20a5.mp3" }
+2ad8d5fe700b = { texto = "¿Entre qué años fue Iker Casillas jugador del primer equipo del Real Madrid?", audio = "2ad8d5fe700b.mp3" }
+0c1981bde8c3 = { texto = "¿Entre qué años jugó Lionel Messi en el FC Barcelona?", audio = "0c1981bde8c3.mp3" }
+eb95af0a917c = { texto = "¿Entre qué años jugó Cristiano Ronaldo en el Real Madrid?", audio = "eb95af0a917c.mp3" }
+44e4b9c582ac = { texto = "¿Entre qué años jugó Zinedine Zidane en el Real Madrid?", audio = "44e4b9c582ac.mp3" }
+1b9c4b1bd5dd = { texto = "¿Entre qué años jugó Ronaldinho en el FC Barcelona?", audio = "1b9c4b1bd5dd.mp3" }
+fe707411b812 = { texto = "¿Entre qué años jugó Johan Cruyff en el FC Barcelona?", audio = "fe707411b812.mp3" }
+c19c0a1a6073 = { texto = "¿Entre qué años jugó Alfredo Di Stéfano en el Real Madrid?", audio = "c19c0a1a6073.mp3" }
+273faab9c15a = { texto = "¿Entre qué años jugó Fernando Torres en el Atlético de Madrid en su primera etapa?", audio = "273faab9c15a.mp3" }
+9ca9763c9eaa = { texto = "¿Entre qué años jugó Fernando Torres en el Liverpool?", audio = "9ca9763c9eaa.mp3" }
+8174c0e2e452 = { texto = "¿Entre qué años jugó Andrés Iniesta en el Vissel Kobe?", audio = "8174c0e2e452.mp3" }
+28c927bda683 = { texto = "¿Entre qué años jugó Sergio Ramos en el Real Madrid?", audio = "28c927bda683.mp3" }
+f2702d7fe84e = { texto = "¿Entre qué años jugó Gerard Piqué en el primer equipo del Barça, tras volver del United?", audio = "f2702d7fe84e.mp3" }
+c489e5479396 = { texto = "¿Entre qué años jugó Sergio Busquets en el primer equipo del Barça?", audio = "c489e5479396.mp3" }
+1f4a01c6e248 = { texto = "¿Entre qué años jugó David Villa en el FC Barcelona?", audio = "1f4a01c6e248.mp3" }
+6673e3bf107b = { texto = "¿Entre qué años entrenó Pep Guardiola al primer equipo del Barça?", audio = "6673e3bf107b.mp3" }
+db15d41c3558 = { texto = "¿Entre qué años entrenó Luis Enrique al primer equipo del Barça?", audio = "db15d41c3558.mp3" }
+2b48845cd157 = { texto = "¿Entre qué años fue Vicente del Bosque seleccionador de España?", audio = "2b48845cd157.mp3" }
+1f7200a5dc81 = { texto = "¿Entre qué años fue Luis Aragonés seleccionador de España?", audio = "1f7200a5dc81.mp3" }
+677e011399ac = { texto = "¿Entre qué años entrenó Zinedine Zidane al Real Madrid en su primera etapa?", audio = "677e011399ac.mp3" }
+2f74d51635a3 = { texto = "¿Entre qué años entrenó José Mourinho al Real Madrid?", audio = "2f74d51635a3.mp3" }
+5cb1a1daed85 = { texto = "¿Entre qué años entrenó Johan Cruyff al FC Barcelona?", audio = "5cb1a1daed85.mp3" }
+67d2a9087ce1 = { texto = "¿Entre qué años jugó Michael Laudrup en el FC Barcelona?", audio = "67d2a9087ce1.mp3" }
+c72fd169097d = { texto = "¿Entre qué años jugó Emilio Butragueño en el Real Madrid?", audio = "c72fd169097d.mp3" }
+bab1ea3acbff = { texto = "¿Entre qué años jugó Hugo Sánchez en el Real Madrid?", audio = "bab1ea3acbff.mp3" }
+a95a5c35f732 = { texto = "¿Entre qué años jugó Ronaldo Nazário en el Real Madrid?", audio = "a95a5c35f732.mp3" }
+018d52f47938 = { texto = "¿Entre qué años jugó David Beckham en el Real Madrid?", audio = "018d52f47938.mp3" }
+f85c8b303500 = { texto = "¿Entre qué años jugó Luis Figo en el Real Madrid?", audio = "f85c8b303500.mp3" }
+874012eb7fa4 = { texto = "¿Entre qué años jugó Luis Figo en el FC Barcelona?", audio = "874012eb7fa4.mp3" }
+a640f5b6ea67 = { texto = "¿Entre qué años jugó Samuel Eto'o en el FC Barcelona?", audio = "a640f5b6ea67.mp3" }
+b82bf3e1e513 = { texto = "¿Entre qué años jugó Neymar en el FC Barcelona?", audio = "b82bf3e1e513.mp3" }
+b7a7cdd346cc = { texto = "¿Entre qué años jugó Luis Suárez en el FC Barcelona?", audio = "b7a7cdd346cc.mp3" }
+6ea4ee8e41bf = { texto = "¿Entre qué años jugó Karim Benzema en el Real Madrid?", audio = "6ea4ee8e41bf.mp3" }
+3c27fe0813ad = { texto = "¿Entre qué años jugó Toni Kroos en el Real Madrid?", audio = "3c27fe0813ad.mp3" }
+609248e6fc4e = { texto = "¿Entre qué años jugó Gareth Bale en el Real Madrid?", audio = "609248e6fc4e.mp3" }
+5672b0eba3ad = { texto = "¿Entre qué años jugó Iker Casillas en el Oporto?", audio = "5672b0eba3ad.mp3" }
+1ea1782f9f91 = { texto = "¿Entre qué años jugó David Silva en el Manchester City?", audio = "1ea1782f9f91.mp3" }
+c78c4aca42de = { texto = "¿Entre qué años jugó Xabi Alonso en el Real Madrid?", audio = "c78c4aca42de.mp3" }
+3dfd19d7412c = { texto = "¿Entre qué años jugó Cesc Fàbregas en el Arsenal?", audio = "3dfd19d7412c.mp3" }
+db87504742f5 = { texto = "¿Entre qué años jugó Fernando Hierro en el Real Madrid?", audio = "db87504742f5.mp3" }
+745936b7944f = { texto = "¿Entre qué años entrenó Rafa Benítez al Valencia?", audio = "745936b7944f.mp3" }
+32524c3f3d7e = { texto = "¿Entre qué años entrenó Unai Emery al Sevilla?", audio = "32524c3f3d7e.mp3" }
+b4f2467a959f = { texto = "¿Entre qué años entrenó Carlo Ancelotti al Real Madrid en su segunda etapa?", audio = "b4f2467a959f.mp3" }
+5da052e6ec22 = { texto = "¿Entre qué años jugó Pau Gasol en los Lakers?", audio = "5da052e6ec22.mp3" }
+acbc8212eda0 = { texto = "¿Entre qué años jugó Pau Gasol en los Memphis Grizzlies?", audio = "acbc8212eda0.mp3" }
+1f200a53c78c = { texto = "¿Entre qué años jugó Marc Gasol en los Memphis Grizzlies?", audio = "1f200a53c78c.mp3" }
+d48b42b7bf4f = { texto = "¿Entre qué años jugó Pau Gasol en el FC Barcelona de baloncesto?", audio = "d48b42b7bf4f.mp3" }
+497d4ebc7c03 = { texto = "¿Entre qué años jugó Kobe Bryant en los Lakers?", audio = "497d4ebc7c03.mp3" }
+96501ed37534 = { texto = "¿Entre qué años jugó Larry Bird en los Boston Celtics?", audio = "96501ed37534.mp3" }
+90a441bcfb79 = { texto = "¿Entre qué años jugó Magic Johnson en los Lakers en su primera etapa?", audio = "90a441bcfb79.mp3" }
+09a38a037ccb = { texto = "¿Entre qué años jugó Felipe Reyes en el Real Madrid de baloncesto?", audio = "09a38a037ccb.mp3" }
+01e6a757e30f = { texto = "¿Entre qué años entrenó Pablo Laso al Real Madrid de baloncesto?", audio = "01e6a757e30f.mp3" }
+4e25de218458 = { texto = "¿Entre qué años fue profesional Rafa Nadal?", audio = "4e25de218458.mp3" }
+66fae728394b = { texto = "¿Entre qué años fue profesional Roger Federer?", audio = "66fae728394b.mp3" }
+e23452b40aab = { texto = "¿Entre qué años fue profesional Arantxa Sánchez Vicario?", audio = "e23452b40aab.mp3" }
+d72c013c109a = { texto = "¿Entre qué años fue profesional Conchita Martínez?", audio = "d72c013c109a.mp3" }
+4cb6250dd97c = { texto = "¿Entre qué años fue profesional Steffi Graf?", audio = "4cb6250dd97c.mp3" }
+087df58def67 = { texto = "¿Entre qué años fue profesional Serena Williams?", audio = "087df58def67.mp3" }
+a99d0e63fe6c = { texto = "¿Entre qué años fue profesional David Ferrer?", audio = "a99d0e63fe6c.mp3" }
+fa582e19f1df = { texto = "¿Entre qué años corrió Fernando Alonso en Ferrari?", audio = "fa582e19f1df.mp3" }
+f16be3c4ccbf = { texto = "¿Entre qué años corrió Fernando Alonso en Renault en su primera etapa?", audio = "f16be3c4ccbf.mp3" }
+8a05f3cf93ec = { texto = "¿Entre qué años corrió Michael Schumacher en Ferrari?", audio = "8a05f3cf93ec.mp3" }
+5c94b3e7b7d5 = { texto = "¿Entre qué años corrió Lewis Hamilton en McLaren?", audio = "5c94b3e7b7d5.mp3" }
+3e424f2870fc = { texto = "¿Entre qué años corrió Lewis Hamilton en Mercedes?", audio = "3e424f2870fc.mp3" }
+ff33f7a82d4e = { texto = "¿Entre qué años corrió Ayrton Senna en McLaren?", audio = "ff33f7a82d4e.mp3" }
+73bf7fc14e42 = { texto = "¿Entre qué años corrió Carlos Sainz júnior en Ferrari?", audio = "73bf7fc14e42.mp3" }
+e2424d3cf9a3 = { texto = "¿Entre qué años corrió Carlos Sainz júnior en Toro Rosso?", audio = "e2424d3cf9a3.mp3" }
+20d40fb9af08 = { texto = "¿Entre qué años ganó Ángel Nieto sus 13 títulos mundiales?", audio = "20d40fb9af08.mp3" }
+9757b68bfde3 = { texto = "¿Entre qué años compitió Valentino Rossi en el Mundial de motociclismo?", audio = "9757b68bfde3.mp3" }
+a7dfe34f8b94 = { texto = "¿Entre qué años corrió Marc Márquez en el equipo oficial Honda de MotoGP?", audio = "a7dfe34f8b94.mp3" }
+00a50a51e6be = { texto = "¿Entre qué años corrió Dani Pedrosa en MotoGP?", audio = "00a50a51e6be.mp3" }
+856663a33528 = { texto = "¿Entre qué años corrió Jorge Lorenzo en Yamaha?", audio = "856663a33528.mp3" }
+628f252846c3 = { texto = "¿Entre qué años corrió Nico Rosberg en la Fórmula 1?", audio = "628f252846c3.mp3" }
+f729ed9bb6da = { texto = "¿Entre qué años corrió Sebastian Vettel en la Fórmula 1?", audio = "f729ed9bb6da.mp3" }
+a80a17a044f4 = { texto = "¿Entre qué años corrió Ayrton Senna en la Fórmula 1?", audio = "a80a17a044f4.mp3" }
+b2bd16e53af9 = { texto = "¿Entre qué años fue profesional Miguel Induráin?", audio = "b2bd16e53af9.mp3" }
+7d70b9401e2f = { texto = "¿Entre qué años ganó Miguel Induráin sus cinco Tours seguidos?", audio = "7d70b9401e2f.mp3" }
+9698e95e3e38 = { texto = "¿Entre qué años fue profesional Alberto Contador?", audio = "9698e95e3e38.mp3" }
+530db64cc6d6 = { texto = "¿Entre qué años ganó Eddy Merckx sus cinco Tours de Francia?", audio = "530db64cc6d6.mp3" }
+4674652493b6 = { texto = "¿Entre qué años fue profesional Alejandro Valverde?", audio = "4674652493b6.mp3" }
+56fb65763c67 = { texto = "¿Entre qué años fue profesional Severiano Ballesteros?", audio = "56fb65763c67.mp3" }
+32d08c0fef58 = { texto = "¿Entre qué años participó Michael Phelps en los Juegos Olímpicos?", audio = "32d08c0fef58.mp3" }
+4efdc194f633 = { texto = "¿Entre qué años ganó Carl Lewis medallas de oro en Juegos Olímpicos?", audio = "4efdc194f633.mp3" }
+de567fd9d6fe = { texto = "¿Entre qué años jugó Pelé en el Santos?", audio = "de567fd9d6fe.mp3" }
+5a972fcf2c43 = { texto = "¿Entre qué años jugó Pelé en el New York Cosmos?", audio = "5a972fcf2c43.mp3" }
+9287bf2deb27 = { texto = "¿Entre qué años jugó Diego Maradona en el Nápoles?", audio = "9287bf2deb27.mp3" }
+0939e1b5dcce = { texto = "¿Entre qué años jugó Diego Maradona en el FC Barcelona?", audio = "0939e1b5dcce.mp3" }
+f38661127e90 = { texto = "¿Entre qué años jugó Johan Cruyff en el Ajax?", audio = "f38661127e90.mp3" }
+1eb54dfeacd0 = { texto = "¿Entre qué años fue profesional Muhammad Ali en el boxeo?", audio = "1eb54dfeacd0.mp3" }
+b36e34089417 = { texto = "¿Entre qué años ganó el Real Madrid sus cinco primeras Copas de Europa?", audio = "b36e34089417.mp3" }
+99b0f6342925 = { texto = "¿Entre qué años ganó el Barça de Cruyff cuatro Ligas seguidas?", audio = "99b0f6342925.mp3" }
+118ecc1fbd13 = { texto = "¿Entre qué años ganó España la Eurocopa 2008, el Mundial 2010 y la Eurocopa 2012?", audio = "118ecc1fbd13.mp3" }
+aa55d49200a9 = { texto = "¿Entre qué años ganó el Real Madrid tres Champions seguidas con Zidane?", audio = "aa55d49200a9.mp3" }
+268adaf56c63 = { texto = "¿Entre qué años ganó Brasil sus cinco Mundiales de fútbol?", audio = "268adaf56c63.mp3" }
+9f16e222fc0f = { texto = "¿Entre qué años ganó Italia sus cuatro Mundiales de fútbol?", audio = "9f16e222fc0f.mp3" }
+56f883244bac = { texto = "¿Entre qué años ganó Alemania sus cuatro Mundiales de fútbol?", audio = "56f883244bac.mp3" }
+b0d56a9ea44a = { texto = "¿Entre qué años ganó Argentina sus tres Mundiales de fútbol?", audio = "b0d56a9ea44a.mp3" }
+11bc2e407a03 = { texto = "¿Entre qué años ganó Francia sus dos Mundiales de fútbol hasta 2022?", audio = "11bc2e407a03.mp3" }
+fbfa10429763 = { texto = "¿Entre qué años ganó España sus Eurocopas, de la primera a la última hasta 2024?", audio = "fbfa10429763.mp3" }
+5f4c7f94bce1 = { texto = "¿Entre qué años ganó el Sevilla sus seis Europa League o Copa UEFA?", audio = "5f4c7f94bce1.mp3" }
+9f6c1bc18744 = { texto = "¿Entre qué años ganó Rafa Nadal sus 14 Roland Garros?", audio = "9f6c1bc18744.mp3" }
+0e7f2c7f2edd = { texto = "¿Entre qué años ganó Roger Federer sus ocho Wimbledon?", audio = "0e7f2c7f2edd.mp3" }
+b93a19c27c82 = { texto = "¿Entre qué años ganó Serena Williams sus 23 Grand Slams?", audio = "b93a19c27c82.mp3" }
+44d3c65f2220 = { texto = "¿Entre qué años ganó Steffi Graf sus 22 Grand Slams?", audio = "44d3c65f2220.mp3" }
+fdbc57b2a33b = { texto = "¿Entre qué años ganó Michael Schumacher sus siete títulos de Fórmula 1?", audio = "fdbc57b2a33b.mp3" }
+a34b8f01ed92 = { texto = "¿Entre qué años ganó Lewis Hamilton sus siete títulos de Fórmula 1?", audio = "a34b8f01ed92.mp3" }
+da73d3aedf23 = { texto = "¿Entre qué años ganó Sebastian Vettel sus cuatro títulos de Fórmula 1?", audio = "da73d3aedf23.mp3" }
+b180927990a2 = { texto = "¿Entre qué años ganó Fernando Alonso sus dos títulos de Fórmula 1?", audio = "b180927990a2.mp3" }
+c925190e2be1 = { texto = "¿Entre qué años ganó Juan Manuel Fangio sus cinco títulos de Fórmula 1?", audio = "c925190e2be1.mp3" }
+0d470fd0e0d7 = { texto = "¿Entre qué años ganó Ayrton Senna sus tres títulos de Fórmula 1?", audio = "0d470fd0e0d7.mp3" }
+65968af8b32a = { texto = "¿Entre qué años ganó Marc Márquez sus títulos de MotoGP hasta 2019?", audio = "65968af8b32a.mp3" }
+50f0c430eb29 = { texto = "¿Entre qué años ganó Valentino Rossi sus títulos de la categoría reina?", audio = "50f0c430eb29.mp3" }
+5ed95f764fdc = { texto = "¿Entre qué años ganó Jorge Lorenzo sus tres títulos de MotoGP?", audio = "5ed95f764fdc.mp3" }
+b4de65a5f6f9 = { texto = "¿Entre qué años ganó España sus seis Copas Davis hasta 2019?", audio = "b4de65a5f6f9.mp3" }
+380f353a3d92 = { texto = "¿Entre qué años ganó Brasil de Pelé sus tres Mundiales?", audio = "380f353a3d92.mp3" }
+e4d9085b57b4 = { texto = "¿Entre qué años ganó Usain Bolt títulos olímpicos?", audio = "e4d9085b57b4.mp3" }
+09e013a2dfc9 = { texto = "¿Con qué equipo de fútbol simpatiza?", audio = "09e013a2dfc9.mp3" }
+1fa733c32d78 = { texto = "¿Qué futbolista de todos los tiempos elegiría?", audio = "1fa733c32d78.mp3" }
+dbfe2d8f54ac = { texto = "¿Qué selección le hace más ilusión en un Mundial?", audio = "dbfe2d8f54ac.mp3" }
+0f92931f14a0 = { texto = "¿Qué ha hecho más veces?", audio = "0f92931f14a0.mp3" }
+e8b9bea5fadf = { texto = "¿Qué tipo de partido de fútbol prefiere?", audio = "e8b9bea5fadf.mp3" }
+53c0043e20ac = { texto = "¿Qué bebe después de hacer deporte?", audio = "53c0043e20ac.mp3" }
+76f9f87285a8 = { texto = "¿Qué ropa deportiva prefiere?", audio = "76f9f87285a8.mp3" }
+395c4ae39a97 = { texto = "¿Qué piloto de Fórmula 1 le cae mejor?", audio = "395c4ae39a97.mp3" }
+736f089e1613 = { texto = "¿Qué piloto de motos admira más?", audio = "736f089e1613.mp3" }
+ce60db871bad = { texto = "¿Qué tenista le gusta más?", audio = "ce60db871bad.mp3" }
+f313a1c66e28 = { texto = "¿Qué ciclista admira más?", audio = "f313a1c66e28.mp3" }
+54f385773ce3 = { texto = "¿Qué gran vuelta ciclista prefiere?", audio = "54f385773ce3.mp3" }
+64e2b0f3c228 = { texto = "¿Qué prueba de atletismo prefiere ver?", audio = "64e2b0f3c228.mp3" }
+902d84b396f8 = { texto = "¿Qué Juegos Olímpicos le gustan más?", audio = "902d84b396f8.mp3" }
+33c4b024aca8 = { texto = "¿Qué torneo de selecciones prefiere?", audio = "33c4b024aca8.mp3" }
+0a9e32504576 = { texto = "¿Dónde prefiere ver un partido?", audio = "0a9e32504576.mp3" }
+362d193b897a = { texto = "¿Qué deporte de aventura probaría?", audio = "362d193b897a.mp3" }
+a5195bc44703 = { texto = "¿Qué plan de montaña prefiere?", audio = "a5195bc44703.mp3" }
+dd75d25bb47c = { texto = "¿Qué prefiere hacer en la playa?", audio = "dd75d25bb47c.mp3" }
+2d136b16670a = { texto = "¿Qué entrenamiento prefiere?", audio = "2d136b16670a.mp3" }
+cb70ddc3844b = { texto = "¿Dónde saldría a correr?", audio = "cb70ddc3844b.mp3" }
+5e409a018831 = { texto = "¿Qué distancia correría?", audio = "5e409a018831.mp3" }
+61a364bd4516 = { texto = "¿Qué clase de gimnasio elegiría?", audio = "61a364bd4516.mp3" }
+c6d24939ffd7 = { texto = "¿Qué videojuego deportivo prefiere?", audio = "c6d24939ffd7.mp3" }
+53ffc61ede06 = { texto = "¿Qué deporte de pelota le gusta más?", audio = "53ffc61ede06.mp3" }
+2ac56b5ae74e = { texto = "¿Qué se pondría como camiseta de apoyo?", audio = "2ac56b5ae74e.mp3" }
+97e4b534ade4 = { texto = "¿Qué es lo mejor de ir al estadio?", audio = "97e4b534ade4.mp3" }
+a3695a1220b0 = { texto = "¿Qué picaría viendo un partido?", audio = "a3695a1220b0.mp3" }
+9418e416b681 = { texto = "¿Cómo se toma una derrota de su equipo?", audio = "9418e416b681.mp3" }
+7f676333ff3b = { texto = "¿Cómo celebra un gol?", audio = "7f676333ff3b.mp3" }
+9ce71a55e506 = { texto = "¿Qué papel tendría en un equipo?", audio = "9ce71a55e506.mp3" }
+643410a1196a = { texto = "¿En qué posición jugaría al fútbol?", audio = "643410a1196a.mp3" }
+734e35f9ae87 = { texto = "¿Qué se le daría mejor en baloncesto?", audio = "734e35f9ae87.mp3" }
+84822d1b7c5b = { texto = "¿Cómo prefiere usar la bici?", audio = "84822d1b7c5b.mp3" }
+bfc48b1b9aea = { texto = "¿Dónde nadaría?", audio = "bfc48b1b9aea.mp3" }
+238b77d182b4 = { texto = "¿Qué deporte de combate prefiere?", audio = "238b77d182b4.mp3" }
+5c90a327dd53 = { texto = "¿Qué deporte de precisión elegiría?", audio = "5c90a327dd53.mp3" }
+ed5d10c050bb = { texto = "¿Qué deporte con ruedas probaría?", audio = "ed5d10c050bb.mp3" }
+1f664c7fc12c = { texto = "¿Qué deporte de invierno vería en la tele?", audio = "1f664c7fc12c.mp3" }
+d08432cf49fd = { texto = "¿Qué competición de fútbol prefiere?", audio = "d08432cf49fd.mp3" }
+38af6d892bbe = { texto = "¿Qué gesta del deporte español le emociona más?", audio = "38af6d892bbe.mp3" }
+9429ea13bd20 = { texto = "¿Qué entrenador de fútbol prefiere?", audio = "9429ea13bd20.mp3" }
+de57189d1899 = { texto = "¿Qué portero admira más?", audio = "de57189d1899.mp3" }
+df14f8eb786b = { texto = "¿Qué estadio le gustaría visitar?", audio = "df14f8eb786b.mp3" }
+f318b7b30981 = { texto = "¿Qué deporte jugaría en familia?", audio = "f318b7b30981.mp3" }
+ce21f15e5f44 = { texto = "¿Qué haría en vacaciones?", audio = "ce21f15e5f44.mp3" }
+a673fb30d260 = { texto = "¿Qué actividad de verano elegiría?", audio = "a673fb30d260.mp3" }
+73fba9afe4da = { texto = "¿Qué le importa más al competir?", audio = "73fba9afe4da.mp3" }
+1508f5c7a9d5 = { texto = "¿Cómo es de competitivo?", audio = "1508f5c7a9d5.mp3" }
+0ce1d95110ec = { texto = "¿Qué hace cuando pierde a un juego?", audio = "0ce1d95110ec.mp3" }
+037e06200b69 = { texto = "¿Con qué frecuencia hace deporte?", audio = "037e06200b69.mp3" }
+79cc63e0257b = { texto = "¿Qué le motiva a hacer deporte?", audio = "79cc63e0257b.mp3" }
+b9342c7fd7b6 = { texto = "¿Qué es lo que más le frena?", audio = "b9342c7fd7b6.mp3" }
+95747577c688 = { texto = "¿Qué música elige para entrenar?", audio = "95747577c688.mp3" }
+34d98efca712 = { texto = "¿Cómo mide su ejercicio?", audio = "34d98efca712.mp3" }
+2d7bad573eaa = { texto = "¿Qué deporte practicó más de niño?", audio = "2d7bad573eaa.mp3" }
+e9c29e2ebd63 = { texto = "¿Qué se le da peor?", audio = "e9c29e2ebd63.mp3" }
+530453c5f586 = { texto = "¿Con qué deportista quedaría a entrenar?", audio = "530453c5f586.mp3" }
+755e6ec1a6c0 = { texto = "¿Qué recuerdo deportivo guarda?", audio = "755e6ec1a6c0.mp3" }
+388357881763 = { texto = "¿Cómo se informa del deporte?", audio = "388357881763.mp3" }
+8bd0847bcfd6 = { texto = "¿Qué tipo de aficionado es?", audio = "8bd0847bcfd6.mp3" }
+780c199eb317 = { texto = "¿Qué liga seguiría?", audio = "780c199eb317.mp3" }
+1760431cb3f2 = { texto = "¿Qué deporte femenino le gusta ver?", audio = "1760431cb3f2.mp3" }
+8f16a69338c0 = { texto = "¿Cómo iría al trabajo o a clase?", audio = "8f16a69338c0.mp3" }
+2a58284a05bf = { texto = "¿Cómo correría una carrera popular?", audio = "2a58284a05bf.mp3" }
+25e9e736fd12 = { texto = "¿Qué reto de superación elegiría?", audio = "25e9e736fd12.mp3" }
+3d2bcfef7a39 = { texto = "¿Qué haría tras ganar un título?", audio = "3d2bcfef7a39.mp3" }
+0f34e6d35998 = { texto = "¿Qué hace en el descanso de un partido?", audio = "0f34e6d35998.mp3" }
+befb4bb03396 = { texto = "¿Qué entrada compraría?", audio = "befb4bb03396.mp3" }
+4af3f38c00be = { texto = "¿Cuándo prefiere ver deporte?", audio = "4af3f38c00be.mp3" }
+f6c308c50f7f = { texto = "¿Qué balón preferiría tener en casa?", audio = "f6c308c50f7f.mp3" }
+cacd45281680 = { texto = "¿Qué deporte nunca probaría?", audio = "cacd45281680.mp3" }
+918d9d515326 = { texto = "¿Qué liga de baloncesto prefiere?", audio = "918d9d515326.mp3" }
+4e77b124cfa3 = { texto = "¿Qué trofeo le haría más ilusión alzar?", audio = "4e77b124cfa3.mp3" }
+0234e46390e9 = { texto = "¿Cómo prefiere hacer pausas en un partido de pádel?", audio = "0234e46390e9.mp3" }
+b54b6122884c = { texto = "¿Qué haría con un día entero de deporte?", audio = "b54b6122884c.mp3" }
+b1f3b4da3450 = { texto = "¿Qué equipaje deportivo lleva siempre?", audio = "b1f3b4da3450.mp3" }
+5d108b561f0e = { texto = "¿Dónde le gustaría entrenar?", audio = "5d108b561f0e.mp3" }
+96d77cb4dec2 = { texto = "¿Qué comida prefiere antes de competir?", audio = "96d77cb4dec2.mp3" }
+ecf14d1eb99c = { texto = "¿Qué se le daría mejor en un equipo de relevos?", audio = "ecf14d1eb99c.mp3" }
+9d3b14db8d2a = { texto = "¿Qué haría en una final olímpica?", audio = "9d3b14db8d2a.mp3" }
+7760b4aa8557 = { texto = "¿Qué instalación deportiva visitaría?", audio = "7760b4aa8557.mp3" }
+a0751202ffd0 = { texto = "¿Qué juego de mesa deportivo prefiere?", audio = "a0751202ffd0.mp3" }
+691bde4f10b2 = { texto = "¿Cómo prefiere recibir una lesión leve?", audio = "691bde4f10b2.mp3" }
+fb1964c86a24 = { texto = "¿Qué le gusta más de los Juegos Olímpicos?", audio = "fb1964c86a24.mp3" }
+8e26e2027414 = { texto = "¿Qué disciplina del motor le atrae más?", audio = "8e26e2027414.mp3" }
+a72c2384b829 = { texto = "¿Cuál sería su mascota deportiva?", audio = "a72c2384b829.mp3" }
+9bc9e83678e2 = { texto = "¿Cuándo prefiere jugar un partido amistoso?", audio = "9bc9e83678e2.mp3" }
+d70cf38caf54 = { texto = "¿Qué premio le gustaría recibir?", audio = "d70cf38caf54.mp3" }
+57b694faab11 = { texto = "¿Qué haría un domingo de Vuelta o Tour?", audio = "57b694faab11.mp3" }
+21b96f1aae08 = { texto = "¿Qué haría si le regalaran entradas?", audio = "21b96f1aae08.mp3" }
+de6e47bbfefe = { texto = "¿Qué pondría en la tele un domingo de deporte?", audio = "de6e47bbfefe.mp3" }
+89e851b00d9a = { texto = "Señala el estadio Santiago Bernabéu, casa del Real Madrid.", audio = "89e851b00d9a.mp3" }
+9ff6a5d18a30 = { texto = "Señala el estadio Camp Nou, casa del FC Barcelona.", audio = "9ff6a5d18a30.mp3" }
+7704e136eed3 = { texto = "Señala el estadio de San Mamés, casa del Athletic Club.", audio = "7704e136eed3.mp3" }
+a121852d346b = { texto = "Señala dónde juega el Sevilla FC, en el estadio Ramón Sánchez-Pizjuán.", audio = "a121852d346b.mp3" }
+12f9f94f74a9 = { texto = "Señala el estadio Benito Villamarín, del Real Betis.", audio = "12f9f94f74a9.mp3" }
+cb736d7f5549 = { texto = "Señala el estadio de El Sadar, de Osasuna.", audio = "cb736d7f5549.mp3" }
+ea90b56afbd0 = { texto = "Señala el estadio de la Cerámica, casa del Villarreal.", audio = "ea90b56afbd0.mp3" }
+294370ff3de4 = { texto = "Señala el estadio Carlos Tartiere, del Real Oviedo.", audio = "294370ff3de4.mp3" }
+2574ea2df7e2 = { texto = "Señala el estadio de Gran Canaria, de la UD Las Palmas.", audio = "2574ea2df7e2.mp3" }
+35c4d1d15d9b = { texto = "Señala el estadio de La Rosaleda, del Málaga CF.", audio = "35c4d1d15d9b.mp3" }
+50f805f681a7 = { texto = "Señala dónde juega el Cádiz CF, en el estadio Nuevo Mirandilla.", audio = "50f805f681a7.mp3" }
+bad6ca952b68 = { texto = "Señala el Coliseum, estadio del Getafe CF.", audio = "bad6ca952b68.mp3" }
+78e34d75520f = { texto = "Señala el estadio José Zorrilla, del Real Valladolid.", audio = "78e34d75520f.mp3" }
+5d716c2ebbaa = { texto = "Señala el estadio de El Sardinero, del Racing de Santander.", audio = "5d716c2ebbaa.mp3" }
+f06cb4a34b68 = { texto = "Señala el estadio de La Romareda, del Real Zaragoza.", audio = "f06cb4a34b68.mp3" }
+0aeaff997c07 = { texto = "Señala el estadio de La Cartuja, sede de finales de Copa del Rey.", audio = "0aeaff997c07.mp3" }
+e0f7165ee08d = { texto = "Señala el estadio olímpico de Montjuïc, sede de Barcelona 92.", audio = "e0f7165ee08d.mp3" }
+87f2889fc4d8 = { texto = "Señala el Palau Sant Jordi, construido para los Juegos de 1992.", audio = "87f2889fc4d8.mp3" }
+e7ef1510d20a = { texto = "Señala el pabellón Fernando Buesa Arena, de baloncesto.", audio = "e7ef1510d20a.mp3" }
+5b2f22551180 = { texto = "Señala el circuito de Barcelona-Catalunya, donde se corre el GP de España de F1.", audio = "5b2f22551180.mp3" }
+c92ed79d1f03 = { texto = "Señala el circuito Ricardo Tormo, en Cheste.", audio = "c92ed79d1f03.mp3" }
+293011604034 = { texto = "Señala el circuito del Jarama, en el norte de Madrid.", audio = "293011604034.mp3" }
+8586ad235d00 = { texto = "Señala el circuito de Navarra, en Los Arcos.", audio = "8586ad235d00.mp3" }
+e7988724365f = { texto = "Señala MotorLand Aragón, circuito de Alcañiz.", audio = "e7988724365f.mp3" }
+0208e6312053 = { texto = "Señala el velódromo de Horta, sede del ciclismo en pista de Barcelona 92.", audio = "0208e6312053.mp3" }
+ad2bacf1a5f1 = { texto = "Señala el lago de Bañolas, sede del remo en Barcelona 92.", audio = "ad2bacf1a5f1.mp3" }
+bbb45aab6453 = { texto = "Señala el Canal Olímpico de Castelldefels, usado en Barcelona 92.", audio = "bbb45aab6453.mp3" }
+292a7bd9528c = { texto = "Señala La Seu d'Urgell, sede del piragüismo en aguas bravas en 1992.", audio = "292a7bd9528c.mp3" }
+adfdcd420ef7 = { texto = "Señala el pabellón de Badalona, sede del baloncesto en Barcelona 92.", audio = "adfdcd420ef7.mp3" }
+0031d6cf722e = { texto = "Señala la estación de esquí de Sierra Nevada, sede del Mundial de esquí de 1996.", audio = "0031d6cf722e.mp3" }
+7b5d2ef01482 = { texto = "Señala la ciudad donde se celebró el Mundial de atletismo de 1999.", audio = "7b5d2ef01482.mp3" }
+1257cbf38e84 = { texto = "Señala los Lagos de Covadonga, final de etapa de La Vuelta.", audio = "1257cbf38e84.mp3" }
+17b0ea888e65 = { texto = "Señala el Pico Veleta, final de etapa de La Vuelta en Sierra Nevada.", audio = "17b0ea888e65.mp3" }
+8aa1471540d2 = { texto = "Señala Formigal, estación pirenaica y final de etapa de La Vuelta.", audio = "8aa1471540d2.mp3" }
+eea4f60d552c = { texto = "Señala Peña Cabarga, famosa subida de La Vuelta en Cantabria.", audio = "eea4f60d552c.mp3" }
+de1007315b35 = { texto = "Señala Manacor, localidad mallorquina donde nació Rafa Nadal.", audio = "de1007315b35.mp3" }
+10e49de1efad = { texto = "Señala la ciudad asturiana donde nació Fernando Alonso.", audio = "10e49de1efad.mp3" }
+9b64510926a1 = { texto = "Señala Villava, localidad navarra donde nació Miguel Induráin.", audio = "9b64510926a1.mp3" }
+8f15c0b67cca = { texto = "Señala Pedreña, el pueblo cántabro de Severiano Ballesteros.", audio = "8f15c0b67cca.mp3" }
+13002fced498 = { texto = "Señala Barrika, la localidad vizcaína de Jon Rahm.", audio = "13002fced498.mp3" }
+5ce0b19bc1a8 = { texto = "Señala Cervera, la localidad leridana donde nació Marc Márquez.", audio = "5ce0b19bc1a8.mp3" }
+1c8154f47238 = { texto = "Señala la ciudad donde nació Ángel Nieto, 13 veces campeón del mundo.", audio = "1c8154f47238.mp3" }
+871245ee819d = { texto = "Señala Fuentealbilla, el pueblo albaceteño de Andrés Iniesta.", audio = "871245ee819d.mp3" }
+cc68e1343440 = { texto = "Señala Terrassa, la ciudad catalana donde nació Xavi Hernández.", audio = "cc68e1343440.mp3" }
+ad87f073d337 = { texto = "Señala Móstoles, localidad madrileña donde nació Iker Casillas.", audio = "ad87f073d337.mp3" }
+e7da423a743f = { texto = "Señala Fuenlabrada, la ciudad madrileña donde nació Fernando Torres.", audio = "e7da423a743f.mp3" }
+dd6c0643d7be = { texto = "Señala Tuilla, el pueblo asturiano donde nació David Villa.", audio = "dd6c0643d7be.mp3" }
+0f67a444e88d = { texto = "Señala Camas, la localidad sevillana donde nació Sergio Ramos.", audio = "0f67a444e88d.mp3" }
+8816d9dadc49 = { texto = "Señala La Pobla de Segur, el pueblo leridano de Carles Puyol.", audio = "8816d9dadc49.mp3" }
+177d46eef561 = { texto = "Señala Mollet del Vallès, donde nació Alexia Putellas.", audio = "177d46eef561.mp3" }
+cba2620745cf = { texto = "Señala Sant Pere de Ribes, la localidad catalana de Aitana Bonmatí.", audio = "cba2620745cf.mp3" }
+896ffe040912 = { texto = "Señala Esplugues de Llobregat, donde nació Lamine Yamal.", audio = "896ffe040912.mp3" }
+4428bef47b04 = { texto = "Señala Tegueste, el municipio de Tenerife donde nació Pedri.", audio = "4428bef47b04.mp3" }
+525f11de93cd = { texto = "Señala la ciudad onubense donde nació Carolina Marín, campeona olímpica de bádminton.", audio = "525f11de93cd.mp3" }
+63cba4b4f58a = { texto = "Señala El Masnou, localidad catalana donde nació el baloncestista Ricky Rubio.", audio = "63cba4b4f58a.mp3" }
+d728aba946b1 = { texto = "Señala Monzón, la ciudad oscense de la tenista Conchita Martínez.", audio = "d728aba946b1.mp3" }
+154c48f559af = { texto = "Señala Pinto, el pueblo madrileño del ciclista Alberto Contador.", audio = "154c48f559af.mp3" }
+0096ef5b595e = { texto = "Señala Sant Boi de Llobregat, donde se crió Pau Gasol.", audio = "0096ef5b595e.mp3" }
+0c9f4259d01d = { texto = "Señala la ciudad mallorquina donde nació el motociclista Jorge Lorenzo.", audio = "0c9f4259d01d.mp3" }
+e1b52215eee2 = { texto = "Señala la ciudad gallega donde juega el Celta.", audio = "e1b52215eee2.mp3" }
+838c7f48e716 = { texto = "Señala la ciudad donde juega la Real Sociedad.", audio = "838c7f48e716.mp3" }
+5a216aa389f6 = { texto = "Señala Vitoria, la ciudad del Deportivo Alavés y el Baskonia.", audio = "5a216aa389f6.mp3" }
+31c2ee6a77ae = { texto = "Señala Eibar, la pequeña ciudad guipuzcoana con equipo en Primera División.", audio = "31c2ee6a77ae.mp3" }
+5798dc2e4bc5 = { texto = "Señala Villarreal, localidad castellonense campeona de la Europa League 2021.", audio = "5798dc2e4bc5.mp3" }
+be49d06b381b = { texto = "Señala la ciudad donde juega la UD Almería.", audio = "be49d06b381b.mp3" }
+06af61b37050 = { texto = "Señala la ciudad donde juega el Elche CF.", audio = "06af61b37050.mp3" }
+1acb8dca6919 = { texto = "Señala Getafe, ciudad madrileña con equipo en Primera.", audio = "1acb8dca6919.mp3" }
+6cf570338b00 = { texto = "Señala la ciudad castellana donde jugó en Primera el Numancia.", audio = "6cf570338b00.mp3" }
+da6d2e1e9cb8 = { texto = "Señala la ciudad que subió a Primera con la SD Huesca en 2018.", audio = "da6d2e1e9cb8.mp3" }
+6813dc741bfb = { texto = "Señala la capital tinerfeña, ciudad del CD Tenerife.", audio = "6813dc741bfb.mp3" }
+effc0e3058df = { texto = "Señala la ciudad asturiana donde juega el Sporting.", audio = "effc0e3058df.mp3" }
+c108d8471fe1 = { texto = "Señala Badalona, ciudad del Joventut, la Penya.", audio = "c108d8471fe1.mp3" }
+98b6d0c36a7f = { texto = "Señala Alpe d'Huez, una de las subidas más míticas del Tour de Francia.", audio = "98b6d0c36a7f.mp3" }
+4ae6c0996ab7 = { texto = "Señala el Mont Ventoux, el temido «gigante de Provenza» del Tour.", audio = "4ae6c0996ab7.mp3" }
+156e9dbf6865 = { texto = "Señala el Col du Tourmalet, puerto pirenaico del Tour.", audio = "156e9dbf6865.mp3" }
+7dd595d1d1c8 = { texto = "Señala el circuito de Spa-Francorchamps, sede del GP de Bélgica de F1.", audio = "7dd595d1d1c8.mp3" }
+8cdcb02d3c88 = { texto = "Señala dónde se corre el GP de Mónaco de F1.", audio = "8cdcb02d3c88.mp3" }
+0be23b25e7bd = { texto = "Señala el circuito de Silverstone, sede del GP de Gran Bretaña.", audio = "0be23b25e7bd.mp3" }
+4e2fba605646 = { texto = "Señala el circuito de Nürburgring, en Alemania.", audio = "4e2fba605646.mp3" }
+aab04317d632 = { texto = "Señala el circuito de Imola, en Italia.", audio = "aab04317d632.mp3" }
+88779cea204c = { texto = "Señala el estadio de Wembley, en Londres.", audio = "88779cea204c.mp3" }
+7336918ecea8 = { texto = "Señala el estadio Old Trafford, del Manchester United.", audio = "7336918ecea8.mp3" }
+c0db8188a8dd = { texto = "Señala el estadio de Anfield, del Liverpool.", audio = "c0db8188a8dd.mp3" }
+7ac9c94e9d4c = { texto = "Señala el Allianz Arena, del Bayern de Múnich.", audio = "7ac9c94e9d4c.mp3" }
+2263cc46dda0 = { texto = "Señala el Stade de France, sede de la final del Mundial 1998.", audio = "2263cc46dda0.mp3" }
+9235e2ef780a = { texto = "Señala el Parc des Princes, estadio del París Saint-Germain.", audio = "9235e2ef780a.mp3" }
+df60aeb5f4b6 = { texto = "Señala el Signal Iduna Park, estadio del Borussia Dortmund.", audio = "df60aeb5f4b6.mp3" }
+a0fb06a69e64 = { texto = "Señala Stamford Bridge, estadio del Chelsea.", audio = "a0fb06a69e64.mp3" }
+7f448c334d9b = { texto = "Señala el estadio donde juega el Ajax.", audio = "7f448c334d9b.mp3" }
+f3ded3dbb742 = { texto = "Señala el Estádio da Luz, del Benfica.", audio = "f3ded3dbb742.mp3" }
+771ba63bfeaa = { texto = "Señala La Bombonera, estadio de Boca Juniors.", audio = "771ba63bfeaa.mp3" }
+42d81cc4e3a5 = { texto = "Señala el estadio Azteca, sede de las finales de México 70 y 86.", audio = "42d81cc4e3a5.mp3" }
+6f4334db8268 = { texto = "Señala el estadio Centenario, sede de la final del primer Mundial en 1930.", audio = "6f4334db8268.mp3" }
+90187e35cf9a = { texto = "Señala el estadio de Lusail, sede de la final de Catar 2022.", audio = "90187e35cf9a.mp3" }
+ac6d28709a96 = { texto = "Señala el Rose Bowl, sede de la final del Mundial de 1994.", audio = "ac6d28709a96.mp3" }
+261785c5ea59 = { texto = "Señala el All England Club, sede del torneo de Wimbledon.", audio = "261785c5ea59.mp3" }
+0d1fcea523ae = { texto = "Señala Augusta National, sede del Masters de golf.", audio = "0d1fcea523ae.mp3" }
+d803616841fc = { texto = "Señala St Andrews, la cuna del golf.", audio = "d803616841fc.mp3" }
+5b9136515b65 = { texto = "Señala el Madison Square Garden, en Nueva York.", audio = "5b9136515b65.mp3" }
+5783c852d42a = { texto = "Señala el circuito de Indianápolis, sede de las 500 Millas.", audio = "5783c852d42a.mp3" }
+c4fbd10ab4d4 = { texto = "Señala el circuito de Interlagos, en São Paulo.", audio = "c4fbd10ab4d4.mp3" }
+b0b117058595 = { texto = "Señala Olimpia, donde nacieron los Juegos Olímpicos de la Antigüedad.", audio = "b0b117058595.mp3" }
+12267b50e7f4 = { texto = "Señala el Nido de Pájaro, estadio de los Juegos de Pekín 2008.", audio = "12267b50e7f4.mp3" }
+99ce19d6f634 = { texto = "Señala el Estadio Olímpico de Tokio, usado en los Juegos de 2021.", audio = "99ce19d6f634.mp3" }
+2e4b97df04cb = { texto = "Señala la ciudad suiza que es sede del Comité Olímpico Internacional.", audio = "2e4b97df04cb.mp3" }
+1c79d0caac82 = { texto = "Señala la ciudad donde Ali ganó a Foreman en 1974.", audio = "1c79d0caac82.mp3" }
+11222458be2e = { texto = "Señala el Melbourne Cricket Ground, en Australia.", audio = "11222458be2e.mp3" }
+9567b314ea9d = { texto = "Señala Twickenham, el templo del rugby inglés.", audio = "9567b314ea9d.mp3" }
+3edaeab4f545 = { texto = "Señala la ciudad que organizó los Juegos Olímpicos de 2016.", audio = "3edaeab4f545.mp3" }
+f780bc6d7b97 = { texto = "Señala la ciudad que organizó los Juegos Olímpicos del año 2000.", audio = "f780bc6d7b97.mp3" }
+c061a19e9359 = { texto = "Señala la ciudad que organizó los Juegos Olímpicos de 1996.", audio = "c061a19e9359.mp3" }
+d3ab03c7e7e4 = { texto = "Señala la ciudad que acogerá los Juegos Olímpicos de 2028.", audio = "d3ab03c7e7e4.mp3" }
+ebbf13e89048 = { texto = "Señala la zona de Corea del Sur que acogió los Juegos de Invierno de 2018.", audio = "ebbf13e89048.mp3" }
+035131679b86 = { texto = "Señala la ciudad rusa que acogió los Juegos de Invierno de 2014.", audio = "035131679b86.mp3" }
+0dc831cedcea = { texto = "Señala la ciudad austríaca que acogió los Juegos de Invierno de 1964 y 1976.", audio = "0dc831cedcea.mp3" }
+dccaf57aeadb = { texto = "Señala Albertville, ciudad que acogió los Juegos de Invierno de 1992.", audio = "dccaf57aeadb.mp3" }
+d3a4d653407b = { texto = "Señala Chamonix, sede de los primeros Juegos de Invierno en 1924.", audio = "d3a4d653407b.mp3" }

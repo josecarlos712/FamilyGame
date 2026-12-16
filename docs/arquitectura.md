@@ -121,7 +121,8 @@ Comenta la partida por la tele (bocadillo + voz del navegador, o audio grabado).
 huecos y el formato de `presentadora/frases.toml` están en `docs/presentadora.md`. El motor solo
 describe lo que ha pasado (`host/director.py` elige la señal) y deja la frase en la vista como
 `host`; la tele habla cuando cambia `seq`. Para las frases fijas con audio, la tele pide
-`/voz/{id}` (solo archivos de `presentadora/audio/`). Los ajustes `presenter` (frases) y
+`/voz/{id}`: sirve el archivo al que apunta el campo `audio` de esa frase, solo si es una
+grabación real (`is_real_audio`); si no, la frase es un puntero y se usa la voz del navegador. Los ajustes `presenter` (frases) y
 `presenterVoice` (voz) los cambia el anfitrión en cualquier fase. «Recargar» también relee las frases.
 Con `frases.toml` ausente o vacío, la partida va igual y ella se calla.
 

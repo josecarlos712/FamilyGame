@@ -1,0 +1,204 @@
+# Lecturas de «📼 Años 80 y 90» (anos_80_90.toml): lo que lee la presentadora en cada pregunta.
+# clave = { texto = "lo que lee", audio = "clave.mp3" }   (el audio va en esta misma carpeta)
+# Puedes retocar «texto» (p. ej. cómo se pronuncia algo); las claves no se cambian.
+# Se actualiza con: .venv\Scripts\python tools\voz.py --sincronizar
+
+995d64f26baa = { texto = "¿En qué año se celebraron los Juegos Olímpicos en Barcelona?", audio = "995d64f26baa.mp3" }
+3bb4fc69553f = { texto = "¿En qué año se inauguró el AVE Madrid-Sevilla?", audio = "3bb4fc69553f.mp3" }
+2328dad381be = { texto = "¿En qué año salió el Windows del menú Inicio y la barra de tareas?", audio = "2328dad381be.mp3" }
+a9190c8bac27 = { texto = "¿En qué año se estrenó «Titanic»?", audio = "a9190c8bac27.mp3" }
+c7880a8fe921 = { texto = "¿En qué año llegó «Matrix» a los cines?", audio = "c7880a8fe921.mp3" }
+3a390b9ab0f4 = { texto = "¿En qué año empezó «Friends»?", audio = "3a390b9ab0f4.mp3" }
+5a773263b1d0 = { texto = "¿En qué año llegó la primera PlayStation a Europa?", audio = "5a773263b1d0.mp3" }
+3a0ec51d4e51 = { texto = "¿En qué año llegó la Game Boy a España, más o menos?", audio = "3a0ec51d4e51.mp3" }
+ffbdfa3f4128 = { texto = "¿Cuántas pesetas costaba, aprox., un día completo de adulto en la Expo de Sevilla?", audio = "ffbdfa3f4128.mp3" }
+092c3895e392 = { texto = "¿Cuántos Tours consecutivos encadenó Induráin en los 90?", audio = "092c3895e392.mp3" }
+a697f028b92d = { texto = "¿En qué año se adhirió España a la CEE?", audio = "a697f028b92d.mp3" }
+d8e0096c5fa4 = { texto = "¿En qué año fue el Mundial de fútbol de España?", audio = "d8e0096c5fa4.mp3" }
+8f370dc30826 = { texto = "¿En qué año pegó «Macarena» en todo el mundo?", audio = "8f370dc30826.mp3" }
+658c94bb9387 = { texto = "¿En qué año se estrenó «Parque Jurásico»?", audio = "658c94bb9387.mp3" }
+7c0d29c22e02 = { texto = "¿Aproximadamente cuántas pesetas eran 1 euro?", audio = "7c0d29c22e02.mp3" }
+088dab883baa = { texto = "¿Entre qué años se suelen situar «los años 80»?", audio = "088dab883baa.mp3" }
+0badf36c9097 = { texto = "¿Entre qué años, más o menos, Induráin ganó sus cinco Tours?", audio = "0badf36c9097.mp3" }
+12c902e0b53e = { texto = "¿Entre qué años estuvo Felipe González como presidente?", audio = "12c902e0b53e.mp3" }
+ec3fcc4a9df0 = { texto = "¿Qué trío formaban Ana Torroja, Nacho Cano y José María Cano?", audio = "ec3fcc4a9df0.mp3" }
+ffba8253a559 = { texto = "¿Qué canción de Mecano habla de un torero y la Luna?", audio = "ffba8253a559.mp3" }
+74c702371005 = { texto = "¿Quién cantaba «A quién le importa»?", audio = "74c702371005.mp3" }
+7cac91e4f8f4 = { texto = "¿Qué grupo cantaba «Devuélveme a mi chica»?", audio = "7cac91e4f8f4.mp3" }
+9c9365a3125e = { texto = "¿Qué dúo cantaba «En algún lugar»?", audio = "9c9365a3125e.mp3" }
+ea1b500bcbbc = { texto = "¿Qué canción de Nacha Pop se convirtió en himno de los 80?", audio = "ea1b500bcbbc.mp3" }
+c8b6ec5f11c7 = { texto = "¿Qué grupo cantaba «Lucha de gigantes»?", audio = "c8b6ec5f11c7.mp3" }
+7f90b26ec793 = { texto = "¿Qué canción de Jarabe de Palo pegó en 1996?", audio = "7f90b26ec793.mp3" }
+4ae7032bab4c = { texto = "¿Quiénes cantaban «La puerta de Alcalá»?", audio = "4ae7032bab4c.mp3" }
+7f7708713d43 = { texto = "¿Qué canción de Alejandro Sanz pegó a mediados/finales de los 90?", audio = "7f7708713d43.mp3" }
+e42047f83cee = { texto = "¿Qué canción de Los del Río se hizo hit mundial en 1996?", audio = "e42047f83cee.mp3" }
+a3781082cc96 = { texto = "¿Qué dúo electrónico cantaba «Oculta realidad»?", audio = "a3781082cc96.mp3" }
+9624c4e645fc = { texto = "¿Qué grupo cantaba «Me colé en una fiesta»?", audio = "9624c4e645fc.mp3" }
+97014df15541 = { texto = "¿Qué grupo cantaba «20 de abril»?", audio = "97014df15541.mp3" }
+800ed6b7b658 = { texto = "¿Qué dúo de Cornellà debutó a finales de los 90 con «La raja de tu falda»?", audio = "800ed6b7b658.mp3" }
+5af39626cfc5 = { texto = "¿Qué canción de Ricky Martin fue himno mundial en 1999?", audio = "5af39626cfc5.mp3" }
+f0d607016b89 = { texto = "¿Qué grupo cantaba «Voy a pasármelo bien»?", audio = "f0d607016b89.mp3" }
+8c18c28c711b = { texto = "¿Qué cantante sacó «Morena mía»?", audio = "8c18c28c711b.mp3" }
+b3be4ac4d912 = { texto = "¿Qué canción de Whitney Houston pegó con «El guardaespaldas» (1992)?", audio = "b3be4ac4d912.mp3" }
+3b63f0dbfcc2 = { texto = "¿Qué grupo cantaba «Smells Like Teen Spirit»?", audio = "3b63f0dbfcc2.mp3" }
+31cc108e786e = { texto = "¿Qué grupo cantaba «Wannabe»?", audio = "31cc108e786e.mp3" }
+9bdeaaccdb7b = { texto = "¿Cuántas eran las Spice Girls?", audio = "9bdeaaccdb7b.mp3" }
+5341591adcc1 = { texto = "¿Qué boy band cantaba «Bye Bye Bye»?", audio = "5341591adcc1.mp3" }
+b1403c8a533b = { texto = "¿Qué canción de Madonna habla de una oración?", audio = "b1403c8a533b.mp3" }
+25aff8286579 = { texto = "¿Qué canción-baile de Madonna pegó a principios de los 90?", audio = "25aff8286579.mp3" }
+ca9123f3247c = { texto = "¿Qué canción de Survivor fue el tema de «Rocky III»?", audio = "ca9123f3247c.mp3" }
+9ec326d7f6a2 = { texto = "¿Qué dúo noruego cantaba «Take On Me»?", audio = "9ec326d7f6a2.mp3" }
+6651f0cd49fc = { texto = "¿Qué dúo sueco cantaba «The Look»?", audio = "6651f0cd49fc.mp3" }
+e3ed45ce89d7 = { texto = "¿Qué canción de Guns N' Roses da la bienvenida a la jungla?", audio = "e3ed45ce89d7.mp3" }
+0684814f58c3 = { texto = "¿Qué banda británica rivalizaba con Blur en los 90?", audio = "0684814f58c3.mp3" }
+b0bdec858a52 = { texto = "¿Qué canción de Oasis habla de una «Wonderwall»?", audio = "b0bdec858a52.mp3" }
+8efd9a93c881 = { texto = "¿Qué canción de Cher usó Auto-Tune de forma icónica en 1998?", audio = "8efd9a93c881.mp3" }
+2f2846996eee = { texto = "¿Qué grupo cantaba «Cotton Eye Joe»?", audio = "2f2846996eee.mp3" }
+a168f6004c71 = { texto = "¿Qué grupo cantaba «Barbie Girl»?", audio = "a168f6004c71.mp3" }
+4c75bc24baf6 = { texto = "¿Qué grupo cantaba «Zombie»?", audio = "4c75bc24baf6.mp3" }
+2080dab2b242 = { texto = "¿Qué grupo cantaba «Mmmbop»?", audio = "2080dab2b242.mp3" }
+4ecbaf940cd2 = { texto = "¿Quién presentaba «El precio justo»?", audio = "4ecbaf940cd2.mp3" }
+d6c1b2792f97 = { texto = "¿Quién presenta «Saber y ganar» desde 1997?", audio = "d6c1b2792f97.mp3" }
+5ec12acc845c = { texto = "¿Qué dúo cómico formaban José Mota y Juan Muñoz?", audio = "5ec12acc845c.mp3" }
+1511d11ffed9 = { texto = "¿Qué serie de TVE contaba veranos con Chanquete?", audio = "1511d11ffed9.mp3" }
+8751873c7ffd = { texto = "¿Qué serie de Antena 3 se ambientaba en una farmacia de barrio?", audio = "8751873c7ffd.mp3" }
+f7d1492d1526 = { texto = "¿Cómo se llamaba el médico de «Médico de familia»?", audio = "f7d1492d1526.mp3" }
+84d7bd0c99a8 = { texto = "¿Qué serie de instituto emitió Antena 3 a finales de los 90?", audio = "84d7bd0c99a8.mp3" }
+e7b33a3e659c = { texto = "¿Qué programa matinal presentaba María Teresa Campos en Telecinco?", audio = "e7b33a3e659c.mp3" }
+ddb64c00e716 = { texto = "¿Qué late night presentaba Pepe Navarro?", audio = "ddb64c00e716.mp3" }
+a53db33a71d7 = { texto = "¿Qué late night presentaba Javier Sardá a finales de los 90?", audio = "a53db33a71d7.mp3" }
+2ae1da6ca0c6 = { texto = "¿Qué reality llegó a España en 2000, cerrando la era 90?", audio = "2ae1da6ca0c6.mp3" }
+d3a9b3d3ac92 = { texto = "¿Qué serie de un príncipe de Bel-Air pegó en los 90?", audio = "d3a9b3d3ac92.mp3" }
+abe536ca692f = { texto = "¿Cómo se llamaba el primo pijo de Will en «El príncipe de Bel-Air»?", audio = "abe536ca692f.mp3" }
+913a2d7ac21a = { texto = "¿Cómo se llama la cafetería de «Friends»?", audio = "913a2d7ac21a.mp3" }
+1f89e7c093f7 = { texto = "¿Qué dibujos del erizo azul eran la mascota de Sega?", audio = "1f89e7c093f7.mp3" }
+8449a913da2e = { texto = "¿Qué anime de un niño saiyajin sonaba en los 90 en España?", audio = "8449a913da2e.mp3" }
+346ab44b4596 = { texto = "¿Qué canal musical estadounidense llenó de videoclips los 80 y 90?", audio = "346ab44b4596.mp3" }
+25a231c3b917 = { texto = "¿Qué presentadora era «la reina de las mañanas» en los 90?", audio = "25a231c3b917.mp3" }
+fc2b3120b909 = { texto = "¿Qué película de 1997 hundió un barco y llenó los cines?", audio = "fc2b3120b909.mp3" }
+5c4d92f547e5 = { texto = "¿Qué película de 1999 preguntaba si tomabas la pastilla roja o la azul?", audio = "5c4d92f547e5.mp3" }
+5cdf54ee2276 = { texto = "¿Qué película de Spielberg de 1993 llenó la pantalla de dinosaurios?", audio = "5cdf54ee2276.mp3" }
+73b77c98345d = { texto = "¿Qué película de Disney de 1994 es de leones en la sabana?", audio = "73b77c98345d.mp3" }
+8f3308898d5e = { texto = "¿Qué película de 1990 mezclaba gángsters y Joe Pesci?", audio = "8f3308898d5e.mp3" }
+890ddf0458f8 = { texto = "¿Qué frase repite Forrest Gump sobre la vida?", audio = "890ddf0458f8.mp3" }
+c375bbb3e713 = { texto = "¿Qué película de Tarantino de 1994 salta en el tiempo con maletín misterioso?", audio = "c375bbb3e713.mp3" }
+1208f6e6883b = { texto = "¿Qué película de 1991 reinventó a la Belleza y la Bestia en animación Disney?", audio = "1208f6e6883b.mp3" }
+943991644e1d = { texto = "¿Qué película de 1996 tenía alienígenas destruyendo la Casa Blanca?", audio = "943991644e1d.mp3" }
+662d411d868d = { texto = "¿Qué película de 1997 salvaba la Tierra de un asteroide con Bruce Willis?", audio = "662d411d868d.mp3" }
+3ca9e541c802 = { texto = "¿Qué película de 1990 convertía a Julia Roberts en Cinderella de lujo?", audio = "3ca9e541c802.mp3" }
+b2cdcace6e5b = { texto = "¿Cómo se llama el niño de «Solo en casa»?", audio = "b2cdcace6e5b.mp3" }
+ee5152283722 = { texto = "¿Qué película de 1995 mezclaba tablero y jungla con Robin Williams?", audio = "ee5152283722.mp3" }
+265f4140d580 = { texto = "¿Qué película de Almodóvar de 1988 es de mujeres al borde?", audio = "265f4140d580.mp3" }
+899dc337b19d = { texto = "¿Qué película de 1992 enfrentaba a Batman con el Pingüino?", audio = "899dc337b19d.mp3" }
+300baf2724e1 = { texto = "¿Qué película de 1989 estrenó a Tim Burton con Batman?", audio = "300baf2724e1.mp3" }
+434851f37653 = { texto = "¿Qué película de 1994 encerraba a Morgan Freeman y Tim Robbins en la cárcel?", audio = "434851f37653.mp3" }
+54eec31fbea0 = { texto = "¿Qué mascota digital de Bandai había que cuidar en los 90?", audio = "54eec31fbea0.mp3" }
+fa7c02efd733 = { texto = "¿Qué muñeco peludo de Hasbro hablaba y fue fiebre a finales de los 90?", audio = "fa7c02efd733.mp3" }
+f60dfbb297ad = { texto = "¿Qué muñecas diminutas de Famosa cabían en la mano?", audio = "f60dfbb297ad.mp3" }
+cba7cdc72c79 = { texto = "¿Qué muñeca española de Feber rivalizaba con Barbie en los 80?", audio = "cba7cdc72c79.mp3" }
+da9a743ccb9d = { texto = "¿Qué muñeca clásica española es anterior, pero seguía en los 80?", audio = "da9a743ccb9d.mp3" }
+36bf0e5dd620 = { texto = "¿Qué proyector de películas infantiles era de Exin?", audio = "36bf0e5dd620.mp3" }
+772ea86f2474 = { texto = "¿Qué coches de slot corrían en pistas eléctricas?", audio = "772ea86f2474.mp3" }
+dbc3aa47feee = { texto = "¿Qué coches diminutos de Galoob fueron fiebre en los 90?", audio = "dbc3aa47feee.mp3" }
+ec3bd1aae281 = { texto = "¿Qué marca de muñecas anunciaba «se dirigen al Portal» en Navidad?", audio = "ec3bd1aae281.mp3" }
+fe644165a8f6 = { texto = "¿Qué magdalena escondía una muñeca olorosa?", audio = "fe644165a8f6.mp3" }
+448e8296f958 = { texto = "¿Qué figuras verdes de soldados y far west eran de Comansi?", audio = "448e8296f958.mp3" }
+12c29283179e = { texto = "¿De qué color era la pantalla original de la Game Boy?", audio = "12c29283179e.mp3" }
+2c032cdfe0c2 = { texto = "¿Qué consola de 16 bits de Nintendo rivalizaba con Mega Drive?", audio = "2c032cdfe0c2.mp3" }
+b81fac431c51 = { texto = "¿Qué consola de 16 bits era de Sega?", audio = "b81fac431c51.mp3" }
+761eb999ea75 = { texto = "¿Qué consola de Nintendo usaba cartuchos en 3D a finales de los 90?", audio = "761eb999ea75.mp3" }
+6480017eee70 = { texto = "¿Qué juego de Game Boy te hacía cazar criaturas en 1996-99?", audio = "6480017eee70.mp3" }
+14232f8df549 = { texto = "¿Qué dos versiones iniciales de Pokémon había que intercambiar?", audio = "14232f8df549.mp3" }
+61e1a144be3c = { texto = "¿Qué juego de lucha de Capcom enfrentaba a Ryu y Ken?", audio = "61e1a144be3c.mp3" }
+447e6d4cef4b = { texto = "¿Qué juego de Nintendo 64 te hacía recoger estrellas en un castillo?", audio = "447e6d4cef4b.mp3" }
+9ed0644e4acd = { texto = "¿Qué Zelda de Nintendo 64 se considera de las mejores de la historia?", audio = "9ed0644e4acd.mp3" }
+73251994d09c = { texto = "¿Qué juego de PlayStation era de un marsupial que rompía cajas?", audio = "73251994d09c.mp3" }
+4ec2eeafc8d1 = { texto = "¿Qué aventurera británica de PlayStation exploraba tumbas?", audio = "4ec2eeafc8d1.mp3" }
+7ca7fca0ee78 = { texto = "¿Qué juego de PC era un shooter en laberintos de demonios?", audio = "7ca7fca0ee78.mp3" }
+de472cbdcdbd = { texto = "¿Qué aparato de Sony permitía oír cintas por la calle?", audio = "de472cbdcdbd.mp3" }
+fc16862d3e86 = { texto = "¿Qué formato de cinta grababa películas en casa?", audio = "fc16862d3e86.mp3" }
+d5639d4e594f = { texto = "¿Qué rival de VHS perdió la guerra de formatos?", audio = "d5639d4e594f.mp3" }
+4ebce23b46ce = { texto = "¿Qué había que hacer a veces con la cinta de VHS al acabar?", audio = "4ebce23b46ce.mp3" }
+a27d76de0ca8 = { texto = "¿Qué capacidad típica tenía un disquete de 3,5''?", audio = "a27d76de0ca8.mp3" }
+acfbb3da32a5 = { texto = "¿Qué tono de Nokia era el más famoso del mundo?", audio = "acfbb3da32a5.mp3" }
+791d56c3cbf8 = { texto = "¿Qué marca de ordenadores caseros pegó fuerte con CPC e Indescomp en España?", audio = "791d56c3cbf8.mp3" }
+f74c3c8c06fa = { texto = "¿Qué cámara instantánea sacaba la foto al momento?", audio = "f74c3c8c06fa.mp3" }
+b2ad6f4558c5 = { texto = "¿Qué red de mensajería por módem usaban muchos en los 90?", audio = "b2ad6f4558c5.mp3" }
+45c10eb03d52 = { texto = "¿Qué sonido acompañaba al arranque de Windows 95?", audio = "45c10eb03d52.mp3" }
+7b8fb5d8a06c = { texto = "¿Qué turrón pedía «vuelve a casa por Navidad»?", audio = "7b8fb5d8a06c.mp3" }
+70993d0bb8c5 = { texto = "¿Qué yogur decía «debajo de esta camiseta hay un cuerpo Danone»?", audio = "70993d0bb8c5.mp3" }
+6a08a651a5dc = { texto = "¿Quién decía esa frase del Ariel?", audio = "6a08a651a5dc.mp3" }
+d9eec374928c = { texto = "¿Qué merienda de pan y chocolate era de Bimbo?", audio = "d9eec374928c.mp3" }
+bfcdd082e985 = { texto = "¿Qué bollito rosa era de Bimbo?", audio = "bfcdd082e985.mp3" }
+568bf01532f1 = { texto = "¿Qué cacahuetes con chocolate eran Conguitos?", audio = "568bf01532f1.mp3" }
+89923cc6b98b = { texto = "¿Qué marca de cacao rivalizaba con Cola Cao?", audio = "89923cc6b98b.mp3" }
+7284c9dd76c3 = { texto = "¿Qué chicle venía en caja amarilla y hacía anillos?", audio = "7284c9dd76c3.mp3" }
+3d631422dde6 = { texto = "¿Qué Renfe vendía «días azules»?", audio = "3d631422dde6.mp3" }
+c8c700548417 = { texto = "¿En qué ciudad fueron los Juegos Olímpicos de 1992?", audio = "c8c700548417.mp3" }
+28eef25eb9d5 = { texto = "¿Cómo se llamaba la mascota de los Juegos Olímpicos de Barcelona?", audio = "28eef25eb9d5.mp3" }
+c5ae383880f8 = { texto = "¿Qué exposición universal se celebró en Sevilla en 1992?", audio = "c5ae383880f8.mp3" }
+b230b4dbc107 = { texto = "¿Qué tren de alta velocidad se inauguró en 1992 entre Madrid y Sevilla?", audio = "b230b4dbc107.mp3" }
+59e0407009a8 = { texto = "¿Qué centenario se celebraba en 1992 además de la Expo?", audio = "59e0407009a8.mp3" }
+d43de2e28fd3 = { texto = "¿Quién era presidente del Gobierno durante gran parte de los 80 y principios de los 90?", audio = "d43de2e28fd3.mp3" }
+03ad0e217cca = { texto = "¿En qué año entró España en la CEE (hoy UE)?", audio = "03ad0e217cca.mp3" }
+cf04fd4449f1 = { texto = "¿Qué moneda se usaba en España en los 80 y 90?", audio = "cf04fd4449f1.mp3" }
+35c31ab16fc0 = { texto = "¿Qué Mundial de fútbol se celebró en España en 1982?", audio = "35c31ab16fc0.mp3" }
+d72e0a5bb891 = { texto = "¿Quién ganó el Mundial de 1982?", audio = "d72e0a5bb891.mp3" }
+7f57882369eb = { texto = "¿Qué ciclista navarro ganó cinco Tours en los 90?", audio = "7f57882369eb.mp3" }
+bd65272aa1ef = { texto = "¿Qué selección ganó el Mundial de 1998?", audio = "bd65272aa1ef.mp3" }
+6e58c6313487 = { texto = "¿Qué equipo de baloncesto español ganó la Copa de Europa en 1994?", audio = "6e58c6313487.mp3" }
+84aca70c2657 = { texto = "¿Qué piloto brasileño murió en Imola en 1994?", audio = "84aca70c2657.mp3" }
+b5ce2a58d058 = { texto = "¿Qué prenda de hombros marcó la moda de los 80?", audio = "b5ce2a58d058.mp3" }
+ec5de5f7fb36 = { texto = "¿Qué película de 1986 de pilotos de combate lanzó esa moda?", audio = "ec5de5f7fb36.mp3" }
+55cc1ea4aa0b = { texto = "¿Cómo se llamaban los patines con una sola fila de ruedas, fiebre en los 90?", audio = "55cc1ea4aa0b.mp3" }
+c306a391341d = { texto = "¿Qué cadena de hamburguesas abrió masivamente en España en los 80-90?", audio = "c306a391341d.mp3" }
+a932aa0c544c = { texto = "¿Qué chicles esféricos azules eran típicos del kiosko?", audio = "a932aa0c544c.mp3" }
+4ac3d5029298 = { texto = "¿Qué espacio infantil de los 80 presentaba Alaska y a Electroduende?", audio = "4ac3d5029298.mp3" }
+140d8a014199 = { texto = "¿Qué payasos de la tele eran Gaby, Fofó y Miliki?", audio = "140d8a014199.mp3" }
+413b84b41af8 = { texto = "¿Qué cassette grababas de la radio con el dedo en «pause»?", audio = "413b84b41af8.mp3" }
+8ba5c4f2c1b4 = { texto = "¿Qué había que hacer para no grabar la publicidad en la mixtape?", audio = "8ba5c4f2c1b4.mp3" }
+4d249d631de1 = { texto = "¿Qué película de 1985 manda a Marty McFly al pasado?", audio = "4d249d631de1.mp3" }
+2b49094e5270 = { texto = "¿Qué coche es la máquina del tiempo en «Regreso al futuro»?", audio = "2b49094e5270.mp3" }
+1abb37f5c996 = { texto = "¿Qué película de 1985 es de un grupo de niños buscando un tesoro?", audio = "1abb37f5c996.mp3" }
+3d45a363ab4a = { texto = "¿Cómo se llama el maestro de «Karate Kid»?", audio = "3d45a363ab4a.mp3" }
+a4cea6f7f1f8 = { texto = "¿Qué película de 1988 es de un policía de L.A. en Navidad?", audio = "a4cea6f7f1f8.mp3" }
+58b881dae179 = { texto = "¿Qué actor protagoniza «Jungla de cristal»?", audio = "58b881dae179.mp3" }
+6f690f5d731c = { texto = "¿Cómo se titula la secuela de Terminator con el T-1000 de metal líquido?", audio = "6f690f5d731c.mp3" }
+cb9ac26b6c0e = { texto = "¿Qué película de 1987 es de un policía robot en Detroit?", audio = "cb9ac26b6c0e.mp3" }
+b449d67197e1 = { texto = "¿Quién protagoniza «Big» (1988), el niño en cuerpo de adulto?", audio = "b449d67197e1.mp3" }
+4e538038b802 = { texto = "¿Quién pone la voz en inglés al Genio de «Aladdín» (1992)?", audio = "4e538038b802.mp3" }
+8c273b0f0778 = { texto = "¿Qué película de 1996 enfrenta a Michael Jordan y dibujos de Warner?", audio = "8c273b0f0778.mp3" }
+9de83beff9a5 = { texto = "¿Qué canción de House of Pain invita a saltar?", audio = "9de83beff9a5.mp3" }
+0e082ebe623d = { texto = "¿Quién cantaba «Gangsta's Paradise»?", audio = "0e082ebe623d.mp3" }
+3a65a2eb9204 = { texto = "¿Qué grupo cantaba «Enjoy the Silence»?", audio = "3a65a2eb9204.mp3" }
+014590e267a5 = { texto = "¿Qué cantante sacó «Black or White» en 1991?", audio = "014590e267a5.mp3" }
+0aaf6f807435 = { texto = "¿Qué canción de Los Rembrandts era la sintonía de Friends?", audio = "0aaf6f807435.mp3" }
+8e4a7e20645f = { texto = "¿Quién cantaba «Ironic»?", audio = "8e4a7e20645f.mp3" }
+5ec232b7be77 = { texto = "¿Quién cantaba «Mambo No. 5»?", audio = "5ec232b7be77.mp3" }
+99dc2c2d21e7 = { texto = "¿Qué película de 1999 tiene a un padre de bolsa que se revela?", audio = "99dc2c2d21e7.mp3" }
+8a6f9e7cbb9d = { texto = "¿Qué película de 1990 es de Kevin Costner y lobos?", audio = "8a6f9e7cbb9d.mp3" }
+0bd8e988a8f6 = { texto = "¿Qué película de 1995 es de Brad Pitt, Morgan Freeman y pecados capitales?", audio = "0bd8e988a8f6.mp3" }
+c31d2ffa1d0b = { texto = "¿Quién cantaba «Ice Ice Baby»?", audio = "c31d2ffa1d0b.mp3" }
+452d086e4b30 = { texto = "¿Qué canción era la sintonía de «Friends»?", audio = "452d086e4b30.mp3" }
+d414c2fac787 = { texto = "¿Quién cantaba «La bomba» a finales de los 90?", audio = "d414c2fac787.mp3" }
+07f934ae09d6 = { texto = "¿Qué película de 1999 ganó el Óscar con Kevin Spacey de padre en crisis?", audio = "07f934ae09d6.mp3" }
+5b7d749a02c2 = { texto = "¿Qué película de 1998 narra el Desembarco de Normandía con Spielberg?", audio = "5b7d749a02c2.mp3" }
+64abc1c5c8a0 = { texto = "¿Qué thriller de 1992 protagonizan Michael Douglas y Sharon Stone?", audio = "64abc1c5c8a0.mp3" }
+ad8a20b00c5c = { texto = "¿Qué película de 1984 es de cazafantasmas en Nueva York?", audio = "ad8a20b00c5c.mp3" }
+d6c165690531 = { texto = "¿Cómo se llama el científico loco de «Regreso al futuro»?", audio = "d6c165690531.mp3" }
+d295a10fb9fc = { texto = "¿Qué película de 1984 es de un adolescente que aprende kárate?", audio = "d295a10fb9fc.mp3" }
+7c21bf66f783 = { texto = "¿Qué película de 1988 es de un policía en un rascacielos en Navidad?", audio = "7c21bf66f783.mp3" }
+2ddc4347ebc4 = { texto = "¿Quién interpreta al Terminator?", audio = "2ddc4347ebc4.mp3" }
+b5952620ed9e = { texto = "¿Qué película de 1995 es el primer largometraje de Pixar?", audio = "b5952620ed9e.mp3" }
+52e366a93a34 = { texto = "¿Cómo se llaman el vaquero y el astronauta de «Toy Story»?", audio = "52e366a93a34.mp3" }
+d81ebbbdf57b = { texto = "¿Qué grupo cantaba «I Don't Want to Miss a Thing»?", audio = "d81ebbbdf57b.mp3" }
+06803a00decb = { texto = "¿Qué programa infantil de la Movida presentaba Alaska?", audio = "06803a00decb.mp3" }
+8a7e61254391 = { texto = "¿Qué payasos eran Gaby, Fofó y Miliki?", audio = "8a7e61254391.mp3" }
+1195f48ee1d1 = { texto = "¿Qué había que hacer al acabar de ver un VHS de alquiler?", audio = "1195f48ee1d1.mp3" }
+a126ae3f2130 = { texto = "¿Verdadero o falso? En los videoclubs te cobraban si no rebobinabas.", audio = "a126ae3f2130.mp3" }
+9238bcb9bf9e = { texto = "¿Verdadero o falso? La peseta dejó de circular en los años 80.", audio = "9238bcb9bf9e.mp3" }
+6aa32859cd58 = { texto = "¿Verdadero o falso? Cobi fue la mascota de la Expo de Sevilla.", audio = "6aa32859cd58.mp3" }
+68309b555285 = { texto = "¿Qué móvil de Nokia se hizo famoso a finales de los 90?", audio = "68309b555285.mp3" }
+f7168a0e14e2 = { texto = "¿Qué refresco de naranja español rivalizaba con Fanta?", audio = "f7168a0e14e2.mp3" }
+8f0389f2ccaf = { texto = "¿Qué presentaba Bertín Osborne en los 90, de encuentros familiares?", audio = "8f0389f2ccaf.mp3" }
+38b2868ea50a = { texto = "¿Qué sobres de cromos de fútbol se coleccionaban en el recreo?", audio = "38b2868ea50a.mp3" }

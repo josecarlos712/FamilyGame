@@ -1,0 +1,504 @@
+# Lecturas de «🌿 Animales y naturaleza» (animales_y_naturaleza.toml): lo que lee la presentadora en cada pregunta.
+# clave = { texto = "lo que lee", audio = "clave.mp3" }   (el audio va en esta misma carpeta)
+# Puedes retocar «texto» (p. ej. cómo se pronuncia algo); las claves no se cambian.
+# Se actualiza con: .venv\Scripts\python tools\voz.py --sincronizar
+
+09e4f61fe14c = { texto = "¿Cuál es el felino salvaje más grande que vive en libertad en la península ibérica?", audio = "09e4f61fe14c.mp3" }
+89e460525e7b = { texto = "¿Qué mamífero marino es el más grande del planeta?", audio = "89e460525e7b.mp3" }
+1f1aedbddc8f = { texto = "¿Los murciélagos son…?", audio = "1f1aedbddc8f.mp3" }
+6d78014dc448 = { texto = "¿Qué animal australiano lleva a sus crías en una bolsa abdominal?", audio = "6d78014dc448.mp3" }
+0aae4bf38f5b = { texto = "¿Cuántas jorobas tiene un dromedario?", audio = "0aae4bf38f5b.mp3" }
+85ad9bc8d021 = { texto = "¿Qué sentido usan principalmente los delfines para orientarse bajo el agua?", audio = "85ad9bc8d021.mp3" }
+38962e743762 = { texto = "¿El panda gigante se alimenta casi exclusivamente de…?", audio = "38962e743762.mp3" }
+a99536e0b6af = { texto = "¿Qué primate es el más cercano genéticamente al ser humano?", audio = "a99536e0b6af.mp3" }
+3a21de60bb3e = { texto = "¿Cómo se llama la cría del caballo?", audio = "3a21de60bb3e.mp3" }
+4989fd349ed3 = { texto = "¿Qué mamífero terrestre africano es el más pesado?", audio = "4989fd349ed3.mp3" }
+2fc0676bc25f = { texto = "¿Los osos polares viven de forma natural en…?", audio = "2fc0676bc25f.mp3" }
+5ea3842364e3 = { texto = "¿Qué animal es un mustélido típico de ríos españoles?", audio = "5ea3842364e3.mp3" }
+2433befd8846 = { texto = "¿El lobo ibérico pertenece a la misma especie que el lobo gris?", audio = "2433befd8846.mp3" }
+178a577d8298 = { texto = "¿Qué mamífero vuela de verdad (no planea)?", audio = "178a577d8298.mp3" }
+d10c327dc50a = { texto = "¿Cómo se llama el macho adulto de la cabra montés?", audio = "d10c327dc50a.mp3" }
+31af397f47f2 = { texto = "¿Qué animal tiene el corazón más grande del reino animal?", audio = "31af397f47f2.mp3" }
+e965dee89be3 = { texto = "¿Los koalas son osos?", audio = "e965dee89be3.mp3" }
+2575dc59d7f5 = { texto = "¿Qué cetáceo es famoso por sus cantos complejos?", audio = "2575dc59d7f5.mp3" }
+38b176b9b7a5 = { texto = "¿El jabalí es pariente cercano del…?", audio = "38b176b9b7a5.mp3" }
+cf5600bb635d = { texto = "¿Qué animal ibérico se extinguió en estado salvaje y luego se reintrodujo en los Pirineos?", audio = "cf5600bb635d.mp3" }
+c86712bf4990 = { texto = "¿Cuál es el ave voladora más grande del mundo por envergadura?", audio = "c86712bf4990.mp3" }
+cf5d8214b50e = { texto = "¿Los pingüinos viven de forma natural en el Ártico?", audio = "cf5d8214b50e.mp3" }
+7da2e63deb35 = { texto = "¿Qué ave no puede volar y es nativa de Nueva Zelanda?", audio = "7da2e63deb35.mp3" }
+50dafcbee879 = { texto = "¿Cómo se llama el canto típico del gallo al amanecer, en onomatopeya española?", audio = "50dafcbee879.mp3" }
+62501bbce596 = { texto = "¿Qué ave marina suele anidar en acantilados del Cantábrico?", audio = "62501bbce596.mp3" }
+d16a328cc603 = { texto = "¿El flamenco rosa debe su color principalmente a…?", audio = "d16a328cc603.mp3" }
+2808b0fe368e = { texto = "¿Qué rapaz diurna es símbolo frecuente de la monarquía y aparece en escudos?", audio = "2808b0fe368e.mp3" }
+0e495243db54 = { texto = "¿Los búhos y lechuzas cazan sobre todo…?", audio = "0e495243db54.mp3" }
+16bc04b2fbc7 = { texto = "¿Qué ave migratoria llega a España en primavera y se asocia a las cigüeñas?", audio = "16bc04b2fbc7.mp3" }
+e5d000bdfda0 = { texto = "¿Cuál es el ave nacional de España según tradición popular (aunque no oficial única)?", audio = "e5d000bdfda0.mp3" }
+3d7476dc55fa = { texto = "¿Qué pájaro es famoso por imitar sonidos y voces?", audio = "3d7476dc55fa.mp3" }
+5e8af8a7968a = { texto = "¿El avestruz pone el huevo más grande entre las aves actuales?", audio = "5e8af8a7968a.mp3" }
+de45e31ee74b = { texto = "¿Qué ave carroñera es frecuente en Monfragüe?", audio = "de45e31ee74b.mp3" }
+eed22999cbf7 = { texto = "¿Los colibríes pueden…?", audio = "eed22999cbf7.mp3" }
+d8dd28ce7c34 = { texto = "¿Qué ave marina española casi se extinguió y se recupera en islas del Mediterráneo?", audio = "d8dd28ce7c34.mp3" }
+37ba9aff8af9 = { texto = "¿Los cocodrilos son…?", audio = "37ba9aff8af9.mp3" }
+ceaf44d95dc5 = { texto = "¿Qué reptil cambia de color según el entorno (aunque no como en los dibujos)?", audio = "ceaf44d95dc5.mp3" }
+2e4e9e19e589 = { texto = "¿Las serpientes son animales de sangre…?", audio = "2e4e9e19e589.mp3" }
+d1397988f3c0 = { texto = "¿Qué anfibio español está muy amenazado por un hongo?", audio = "d1397988f3c0.mp3" }
+6812717802c0 = { texto = "¿Las tortugas marinas regresan a poner huevos…?", audio = "6812717802c0.mp3" }
+98460abb83d5 = { texto = "¿El dragón de Komodo es…?", audio = "98460abb83d5.mp3" }
+e9900aee9f74 = { texto = "¿Qué tiene veneno entre estos reptiles ibéricos?", audio = "e9900aee9f74.mp3" }
+8a5bbc9dbc0a = { texto = "¿Los anfibios suelen necesitar agua para…?", audio = "8a5bbc9dbc0a.mp3" }
+440fe666d092 = { texto = "¿La salamanquesa común se alimenta sobre todo de…?", audio = "440fe666d092.mp3" }
+45b9d1d49182 = { texto = "¿Cuántas patas tiene un lagarto típico adulto?", audio = "45b9d1d49182.mp3" }
+4beafacea158 = { texto = "¿Los tiburones son…?", audio = "4beafacea158.mp3" }
+89530d6506b5 = { texto = "¿Qué pez migratorio remonta ríos para desovar?", audio = "89530d6506b5.mp3" }
+e6ca24e8655f = { texto = "¿El pez payaso vive en simbiosis con…?", audio = "e6ca24e8655f.mp3" }
+d602201b329e = { texto = "¿Qué animal marino tiene tres corazones?", audio = "d602201b329e.mp3" }
+e17e2b98b7b4 = { texto = "¿Las medusas pertenecen al grupo de…?", audio = "e17e2b98b7b4.mp3" }
+a9c68856f555 = { texto = "¿Qué pez óseo es uno de los más rápidos del océano?", audio = "a9c68856f555.mp3" }
+074862e5f169 = { texto = "¿El coral es…?", audio = "074862e5f169.mp3" }
+862957df3dd2 = { texto = "¿Qué mamífero marino usa bigotes muy sensibles para cazar?", audio = "862957df3dd2.mp3" }
+6625e44ec204 = { texto = "¿La anguila europea nace en…?", audio = "6625e44ec204.mp3" }
+716992191655 = { texto = "¿Qué crustáceo camina de lado?", audio = "716992191655.mp3" }
+28d61c88420c = { texto = "¿Cuántas patas tiene un insecto adulto típico?", audio = "28d61c88420c.mp3" }
+7a654c991272 = { texto = "¿Las arañas son insectos?", audio = "7a654c991272.mp3" }
+d33823f5536a = { texto = "¿Qué insecto transforma el néctar en miel?", audio = "d33823f5536a.mp3" }
+1e90fd11067a = { texto = "¿Cómo se llama la metamorfosis completa de una mariposa (huevo-larva-pupa-adulto)?", audio = "1e90fd11067a.mp3" }
+7655e778bdfd = { texto = "¿Qué produce el gusano de seda?", audio = "7655e778bdfd.mp3" }
+04f2c89bda4f = { texto = "¿Las luciérnagas brillan gracias a…?", audio = "04f2c89bda4f.mp3" }
+9548c35e8c50 = { texto = "¿Qué insecto es esencial para polinizar muchos cultivos?", audio = "9548c35e8c50.mp3" }
+b2ebc482ba74 = { texto = "¿El escarabajo pelotero se alimenta de…?", audio = "b2ebc482ba74.mp3" }
+a86352bc23c0 = { texto = "¿Cuántas alas tiene una mosca doméstica?", audio = "a86352bc23c0.mp3" }
+42fd61e75b00 = { texto = "¿Qué artrópodo tiene un aguijón venenoso en la cola?", audio = "42fd61e75b00.mp3" }
+c8aa4b5445cf = { texto = "¿Qué gas liberan las plantas durante la fotosíntesis?", audio = "c8aa4b5445cf.mp3" }
+0f20a7dce7f5 = { texto = "¿El olivo es un árbol típico de…?", audio = "0f20a7dce7f5.mp3" }
+12f02f780116 = { texto = "¿Qué parte de la planta absorbe agua y nutrientes del suelo?", audio = "12f02f780116.mp3" }
+3f2f331594f3 = { texto = "¿Los cactus almacenan agua principalmente en…?", audio = "3f2f331594f3.mp3" }
+b0582f3f0c9f = { texto = "¿Qué árbol es el más alto del mundo en especies vivas?", audio = "b0582f3f0c9f.mp3" }
+4c2ca62eb6a4 = { texto = "¿Qué pigmento hace verdes a la mayoría de las hojas?", audio = "4c2ca62eb6a4.mp3" }
+8e98f8976eac = { texto = "¿El roble produce…?", audio = "8e98f8976eac.mp3" }
+d992b7e9acdb = { texto = "¿Qué planta trepadora se usa mucho en jardinería y puede asfixiar muros?", audio = "d992b7e9acdb.mp3" }
+ca8be81afb14 = { texto = "¿Los hongos son plantas?", audio = "ca8be81afb14.mp3" }
+b3038c7c6476 = { texto = "¿Qué cereal es base del pan en gran parte de Europa?", audio = "b3038c7c6476.mp3" }
+db8141e31352 = { texto = "¿La encina es un árbol típico de…?", audio = "db8141e31352.mp3" }
+1a177d40ab18 = { texto = "¿Qué flor sigue el movimiento del sol durante el día?", audio = "1a177d40ab18.mp3" }
+9b9321911a56 = { texto = "¿Qué árbol da el corcho de las tapas de vino?", audio = "9b9321911a56.mp3" }
+ae8dbca508e2 = { texto = "¿Las plantas carnívoras capturan insectos para obtener…?", audio = "ae8dbca508e2.mp3" }
+78f64515a177 = { texto = "¿Qué fruto da el castaño?", audio = "78f64515a177.mp3" }
+17cbd78ec56b = { texto = "¿Qué bioma se caracteriza por lluvias escasas y vegetación xerófila?", audio = "17cbd78ec56b.mp3" }
+9cb9a4b06a9b = { texto = "¿La tundra se encuentra sobre todo cerca de…?", audio = "9cb9a4b06a9b.mp3" }
+31fe81c1f54b = { texto = "¿Qué ecosistema forestal pierde las hojas en otoño?", audio = "31fe81c1f54b.mp3" }
+4bf2820be99d = { texto = "¿El efecto invernadero es, en su base natural…?", audio = "4bf2820be99d.mp3" }
+16244cdf20d4 = { texto = "¿Qué capa de la atmósfera filtra gran parte de la radiación ultravioleta?", audio = "16244cdf20d4.mp3" }
+84a9d7708499 = { texto = "¿Un huracán en el Atlántico se llama tifón en…?", audio = "84a9d7708499.mp3" }
+807bbc0b2fc1 = { texto = "¿Qué corriente oceánica cálida influye en el clima de Europa occidental?", audio = "807bbc0b2fc1.mp3" }
+8155e87dddff = { texto = "¿La biodiversidad mide…?", audio = "8155e87dddff.mp3" }
+0ab4e9796a03 = { texto = "¿Qué es un depredador apex (cima de la cadena)?", audio = "0ab4e9796a03.mp3" }
+f02c75e8faf2 = { texto = "¿El mar Mediterráneo es un…?", audio = "f02c75e8faf2.mp3" }
+f14f05fd0a3f = { texto = "¿Qué fenómeno hace subir el nivel del mar a escala global?", audio = "f14f05fd0a3f.mp3" }
+7c1710844f21 = { texto = "¿Un ecosistema de transición entre río y mar se llama…?", audio = "7c1710844f21.mp3" }
+862bd5d8b69d = { texto = "¿Las mareas se deben principalmente a…?", audio = "862bd5d8b69d.mp3" }
+cd499921742e = { texto = "¿Qué es la savana (sabana)?", audio = "cd499921742e.mp3" }
+3cb788b96bb1 = { texto = "¿El permafrost es…?", audio = "3cb788b96bb1.mp3" }
+9149def88a9c = { texto = "¿Cuál es el animal más rápido en tierra firme en sprint?", audio = "9149def88a9c.mp3" }
+013569214283 = { texto = "¿Qué animal tiene la mordida más potente entre los vivientes (aprox.)?", audio = "013569214283.mp3" }
+b33f29de80c3 = { texto = "¿El animal con más longevidad conocida entre vertebrados suele ser una…?", audio = "b33f29de80c3.mp3" }
+b4fea2e1521e = { texto = "¿Qué insecto puede levantar muchas veces su propio peso?", audio = "b4fea2e1521e.mp3" }
+58b1937a0bdc = { texto = "¿El pez más pequeño del mundo mide milímetros y es un…?", audio = "58b1937a0bdc.mp3" }
+d7ea56606f41 = { texto = "¿Qué mamífero pone huevos además del ornitorrinco?", audio = "d7ea56606f41.mp3" }
+b537d345ff68 = { texto = "¿La jirafa duerme…?", audio = "b537d345ff68.mp3" }
+e0850f4a3417 = { texto = "¿Qué animal tiene la lengua más larga en proporción a su cuerpo?", audio = "e0850f4a3417.mp3" }
+722541846a33 = { texto = "¿El elefante africano tiene…?", audio = "722541846a33.mp3" }
+a35566048f20 = { texto = "¿Qué ave puede volar hacia atrás?", audio = "a35566048f20.mp3" }
+67e5e1f244f7 = { texto = "¿En qué parque nacional andaluz destacan las marismas y el lince?", audio = "67e5e1f244f7.mp3" }
+77d2441b1912 = { texto = "¿El oso pardo cantábrico vive sobre todo en…?", audio = "77d2441b1912.mp3" }
+e202dc2d2fc2 = { texto = "¿Qué ungulado salvaje es típico de la dehesa y la sierra?", audio = "e202dc2d2fc2.mp3" }
+a801ea8d9313 = { texto = "¿El quebrantahuesos es un…?", audio = "a801ea8d9313.mp3" }
+38f96fbb4984 = { texto = "¿Qué mamífero marino aparece a veces frente a las costas españolas y es un delfín grande?", audio = "38f96fbb4984.mp3" }
+755d85763494 = { texto = "¿La foca monje del Mediterráneo está…?", audio = "755d85763494.mp3" }
+36cd36445967 = { texto = "¿Qué parque nacional catalán protege lagos de alta montaña?", audio = "36cd36445967.mp3" }
+e0a2d51e4f84 = { texto = "¿El lince ibérico se alimenta sobre todo de…?", audio = "e0a2d51e4f84.mp3" }
+8ab6c0921872 = { texto = "¿Qué árbol endémico de La Gomera da nombre a un parque nacional?", audio = "8ab6c0921872.mp3" }
+ce5e0ab9d220 = { texto = "¿Cabañeros es famoso por su paisaje de…?", audio = "ce5e0ab9d220.mp3" }
+82c5e7c3bab6 = { texto = "¿Qué pez fluvial amenazado remonta el Guadalquivir históricamente?", audio = "82c5e7c3bab6.mp3" }
+14ba415670c6 = { texto = "¿El muflón es un…?", audio = "14ba415670c6.mp3" }
+736319c23ae8 = { texto = "¿Qué isla española alberga el Teide?", audio = "736319c23ae8.mp3" }
+e0ebfdf26598 = { texto = "¿Ordesa y Monte Perdido están en…?", audio = "e0ebfdf26598.mp3" }
+213567228e3f = { texto = "¿Qué ave esteparia grande corre más que vuela a menudo en la Meseta?", audio = "213567228e3f.mp3" }
+f760d473d612 = { texto = "¿Qué significa que una especie esté «en peligro de extinción»?", audio = "f760d473d612.mp3" }
+afd77f7b0999 = { texto = "¿La Lista Roja de especies amenazadas la publica…?", audio = "afd77f7b0999.mp3" }
+42f6084f1e29 = { texto = "¿Qué práctica ayuda a recuperar el lince ibérico?", audio = "42f6084f1e29.mp3" }
+188370731835 = { texto = "¿Una especie invasora en España es…?", audio = "188370731835.mp3" }
+49ae0a9d8e67 = { texto = "¿Qué gas de efecto invernadero es el más citado en el cambio climático?", audio = "49ae0a9d8e67.mp3" }
+efb638398559 = { texto = "¿Reciclar papel contribuye a…?", audio = "efb638398559.mp3" }
+d14f85f549cf = { texto = "¿Los microplásticos afectan sobre todo a…?", audio = "d14f85f549cf.mp3" }
+23d15a088029 = { texto = "¿Qué es un corredor ecológico?", audio = "23d15a088029.mp3" }
+60ac6bd59cf7 = { texto = "¿La pesca sostenible busca…?", audio = "60ac6bd59cf7.mp3" }
+8e164209b1c1 = { texto = "¿Qué animal símbolo de WWF aparece en su logo?", audio = "8e164209b1c1.mp3" }
+83447e4cb4d5 = { texto = "¿El comercio ilegal de marfil amenaza a…?", audio = "83447e4cb4d5.mp3" }
+7d141f133996 = { texto = "¿Qué día se celebra el Día de la Tierra (aprox. fecha conocida)?", audio = "7d141f133996.mp3" }
+3b19d799bfa2 = { texto = "¿Una reserva de la biosfera es…?", audio = "3b19d799bfa2.mp3" }
+8f3148ecf3fd = { texto = "¿Qué amenaza principal sufren los arrecifes de coral?", audio = "8f3148ecf3fd.mp3" }
+84b0a03cf6f7 = { texto = "¿Adoptar un perro de protectora es un ejemplo de…?", audio = "84b0a03cf6f7.mp3" }
+06257eddd767 = { texto = "¿Qué clase de animal es un delfín?", audio = "06257eddd767.mp3" }
+8345a5cb487b = { texto = "¿Los anfibios adultos suelen respirar por…?", audio = "8345a5cb487b.mp3" }
+c159a151924d = { texto = "¿Qué árbol pierde la hoja en otoño?", audio = "c159a151924d.mp3" }
+96c4fd7628ba = { texto = "¿El kiwi (fruta) recibe el nombre de un…?", audio = "96c4fd7628ba.mp3" }
+cf26f88236e4 = { texto = "¿Qué animal usa ecolocalización además del murciélago?", audio = "cf26f88236e4.mp3" }
+9141c01e0239 = { texto = "¿Las ballenas azules se alimentan sobre todo de…?", audio = "9141c01e0239.mp3" }
+dd67c9e00e84 = { texto = "¿Qué es un herbívoro?", audio = "dd67c9e00e84.mp3" }
+97f40d79eeed = { texto = "¿Qué es un carnívoro?", audio = "97f40d79eeed.mp3" }
+ae3addbabe3c = { texto = "¿Un omnívoro come…?", audio = "ae3addbabe3c.mp3" }
+4905cecf0caf = { texto = "¿La cadena trófica describe…?", audio = "4905cecf0caf.mp3" }
+cb5553c63f64 = { texto = "¿Qué animal doméstico desciende del lobo?", audio = "cb5553c63f64.mp3" }
+68bead656432 = { texto = "¿El gato doméstico desciende sobre todo del…?", audio = "68bead656432.mp3" }
+fa9fe308bca7 = { texto = "¿Qué insecto transmite la malaria?", audio = "fa9fe308bca7.mp3" }
+61416a6b6ec1 = { texto = "¿Las termitas comen sobre todo…?", audio = "61416a6b6ec1.mp3" }
+176e86de24cb = { texto = "¿Qué mamífero africano tiene cuerno (queratina) en el hocico?", audio = "176e86de24cb.mp3" }
+74c4ee576fb9 = { texto = "¿El hipopótamo pasa mucho tiempo…?", audio = "74c4ee576fb9.mp3" }
+b86be64194ac = { texto = "¿Qué pez infla su cuerpo como defensa?", audio = "b86be64194ac.mp3" }
+201540f8be5e = { texto = "¿Los erizos de mar son…?", audio = "201540f8be5e.mp3" }
+ec930e5d1edc = { texto = "¿Qué ave no vuela y vive en la Antártida?", audio = "ec930e5d1edc.mp3" }
+e62b02df0b1d = { texto = "¿La migraña de las aves (migración) se orienta a menudo con…?", audio = "e62b02df0b1d.mp3" }
+1a1c911e14b0 = { texto = "¿Qué planta aromática mediterránea se usa en cocina y monte bajo?", audio = "1a1c911e14b0.mp3" }
+acfcf239142f = { texto = "¿El pino produce…?", audio = "acfcf239142f.mp3" }
+5bba2cf5a706 = { texto = "¿Qué es la clorofila esencial para…?", audio = "5bba2cf5a706.mp3" }
+6c89696dbf6d = { texto = "¿Un glaciar es…?", audio = "6c89696dbf6d.mp3" }
+ecf91a38519e = { texto = "¿Qué animal es símbolo de Australia junto al canguro?", audio = "ecf91a38519e.mp3" }
+2ea6c3dcc9aa = { texto = "¿Las orcas son…?", audio = "2ea6c3dcc9aa.mp3" }
+5413e14293b7 = { texto = "¿Qué sentido está muy desarrollado en los tiburones (ampollas de Lorenzini)?", audio = "5413e14293b7.mp3" }
+eacee364cc98 = { texto = "¿El baobab es típico de…?", audio = "eacee364cc98.mp3" }
+e322b6255f0b = { texto = "¿Qué animal construye diques en ríos de América del Norte?", audio = "e322b6255f0b.mp3" }
+b17dc00eca97 = { texto = "¿Los hongos micorrícicos ayudan a los árboles a…?", audio = "b17dc00eca97.mp3" }
+06027eb68ae0 = { texto = "¿Qué fenómeno atmosférico es un tornado?", audio = "06027eb68ae0.mp3" }
+18b252d02ee3 = { texto = "¿La selva amazónica destaca por su…?", audio = "18b252d02ee3.mp3" }
+d9541d92e182 = { texto = "¿Qué mamífero vuela de noche y come insectos en España?", audio = "d9541d92e182.mp3" }
+7960d4728263 = { texto = "¿El trigo, el maíz y el arroz son…?", audio = "7960d4728263.mp3" }
+f1f906dfb14e = { texto = "¿Qué legumbre fija nitrógeno en el suelo con bacterias?", audio = "f1f906dfb14e.mp3" }
+155c3d881d69 = { texto = "¿Un fósil es…?", audio = "155c3d881d69.mp3" }
+bed816349847 = { texto = "¿Los dinosaurios no avianos se extinguieron hace unos…?", audio = "bed816349847.mp3" }
+30b4be4ae2a1 = { texto = "¿Qué ave rapaz nocturna traga enteras a sus presas y regurgita egagrópilas?", audio = "30b4be4ae2a1.mp3" }
+5842b283d445 = { texto = "¿El coral se reproduce y forma arrecifes sobre todo en aguas…?", audio = "5842b283d445.mp3" }
+478c1cb721e6 = { texto = "¿Qué animal tiene tentáculos urticantes?", audio = "478c1cb721e6.mp3" }
+b39f8b32047d = { texto = "¿La trufa se asocia a…?", audio = "b39f8b32047d.mp3" }
+d74ace21fad3 = { texto = "¿Qué parque nacional canario es volcánico con «Montañas del Fuego»?", audio = "d74ace21fad3.mp3" }
+6991ae2c2ed4 = { texto = "¿Los Picos de Europa destacan por…?", audio = "6991ae2c2ed4.mp3" }
+27eb148064dd = { texto = "¿Qué animal pone los huevos más grandes en proporción entre aves no voladoras?", audio = "27eb148064dd.mp3" }
+7ead10d20a8f = { texto = "¿El krill es alimento clave de…?", audio = "7ead10d20a8f.mp3" }
+e556cf44f441 = { texto = "¿Qué sentido usan muchas serpientes con la lengua bífida?", audio = "e556cf44f441.mp3" }
+2422af14dd1e = { texto = "¿Un animal ectotermo…?", audio = "2422af14dd1e.mp3" }
+85581d9a96de = { texto = "¿Qué planta acuática flota y puede cubrir lagunas?", audio = "85581d9a96de.mp3" }
+05972d85f76d = { texto = "¿El lobo aúlla principalmente para…?", audio = "05972d85f76d.mp3" }
+0595c529e319 = { texto = "¿Qué cetáceo tiene un diente espiral (en realidad un colmillo)?", audio = "0595c529e319.mp3" }
+563916ae4454 = { texto = "¿La dehesa combina…?", audio = "563916ae4454.mp3" }
+9dde23596a01 = { texto = "¿Qué gas exhalamos los animales y usan las plantas?", audio = "9dde23596a01.mp3" }
+b29e19afb483 = { texto = "¿Un parque nacional en España implica…?", audio = "b29e19afb483.mp3" }
+b54f4c068aa3 = { texto = "¿Qué animal marino tiene ocho brazos?", audio = "b54f4c068aa3.mp3" }
+ba1767f888db = { texto = "¿Las estrellas de mar suelen regenerar…?", audio = "ba1767f888db.mp3" }
+af1cee9a53a2 = { texto = "¿Qué ave migratoria famosa forma una V en el cielo?", audio = "af1cee9a53a2.mp3" }
+c742f0a1a6a2 = { texto = "¿El clima mediterráneo se caracteriza por…?", audio = "c742f0a1a6a2.mp3" }
+745bff4c9660 = { texto = "¿Qué mamífero hiberna en España en invierno?", audio = "745bff4c9660.mp3" }
+c341f8835356 = { texto = "¿La abeja reina se diferencia de las obreras por…?", audio = "c341f8835356.mp3" }
+1f305d6614c0 = { texto = "¿Qué árbol canario da nombre a un paisaje de «bosque de niebla»?", audio = "1f305d6614c0.mp3" }
+1eb6cf064b34 = { texto = "¿Un animal endémico es…?", audio = "1eb6cf064b34.mp3" }
+e988259ac162 = { texto = "¿Qué pez óseo es típico de ríos limpios de montaña en España?", audio = "e988259ac162.mp3" }
+7b2dee02f6bf = { texto = "¿Los flamingos (flamencos) suelen vivir en…?", audio = "7b2dee02f6bf.mp3" }
+42eb63e1dfac = { texto = "¿Qué es compostar?", audio = "42eb63e1dfac.mp3" }
+9f22034e20ba = { texto = "¿El águila imperial ibérica está…?", audio = "9f22034e20ba.mp3" }
+6fcd69dd354b = { texto = "¿Qué animal tiene quillas en las aletas y es pez cartilaginoso?", audio = "6fcd69dd354b.mp3" }
+d7df223314f1 = { texto = "¿Las hojas caídas en otoño se descomponen gracias a…?", audio = "d7df223314f1.mp3" }
+81de8381f712 = { texto = "¿Qué mamífero africano tiene cuello muy largo para alcanzar hojas altas?", audio = "81de8381f712.mp3" }
+07f743a173f4 = { texto = "¿Un humedal como Doñana es importante porque…?", audio = "07f743a173f4.mp3" }
+6791d26b162c = { texto = "¿Qué insecto social vive en un hormiguero?", audio = "6791d26b162c.mp3" }
+b81d8830c89d = { texto = "¿La libélula es un depredador de…?", audio = "b81d8830c89d.mp3" }
+fd4ab19b63e3 = { texto = "¿Qué parte de la flor atrae a polinizadores con color y néctar?", audio = "fd4ab19b63e3.mp3" }
+f9de1cd1a6a0 = { texto = "¿El cambio climático puede alterar…?", audio = "f9de1cd1a6a0.mp3" }
+b1e8957e9ef2 = { texto = "¿Qué animal usa tinta como defensa?", audio = "b1e8957e9ef2.mp3" }
+a2496aa58a7f = { texto = "¿Los líquenes son…?", audio = "a2496aa58a7f.mp3" }
+b72429e37d41 = { texto = "¿Qué ave carroñera tiene cabeza desplumada para higiene al comer?", audio = "b72429e37d41.mp3" }
+7bf7b97741bc = { texto = "¿El siluro es un pez…?", audio = "7bf7b97741bc.mp3" }
+9089647fea41 = { texto = "¿Qué árbol mediterráneo da aceitunas?", audio = "9089647fea41.mp3" }
+4ba4e88aa0ef = { texto = "¿Una especie clave (keystone) es…?", audio = "4ba4e88aa0ef.mp3" }
+6f4afaff833b = { texto = "¿Qué mamífero marino canta y tiene aletas pectorales muy largas?", audio = "6f4afaff833b.mp3" }
+69715abc1ed6 = { texto = "¿Los erizos terrestres europeos se enrollan en…?", audio = "69715abc1ed6.mp3" }
+bffefcdeff45 = { texto = "¿Qué práctica agrícola reduce pesticidas usando depredadores naturales?", audio = "bffefcdeff45.mp3" }
+a348795e3853 = { texto = "¿El lince boreal (eurasiático) se diferencia del ibérico por…?", audio = "a348795e3853.mp3" }
+4e2ca47032cc = { texto = "¿Qué gas es esencial para la respiración animal?", audio = "4e2ca47032cc.mp3" }
+abf13f453b50 = { texto = "¿Las dunas costeras protegen el interior de…?", audio = "abf13f453b50.mp3" }
+7fd8b8adf26e = { texto = "¿Qué animal africano migra en manadas enormes en el Serengeti?", audio = "7fd8b8adf26e.mp3" }
+8da92dcf6f1c = { texto = "¿Un anillo de crecimiento en un tronco indica…?", audio = "8da92dcf6f1c.mp3" }
+f4bd3af1140c = { texto = "¿Qué ave marina bucea persiguiendo peces?", audio = "f4bd3af1140c.mp3" }
+b0464a595124 = { texto = "¿La capa de ozono se dañó históricamente por…?", audio = "b0464a595124.mp3" }
+b973b221a7ab = { texto = "¿Qué planta trepadora mediterránea da uvas?", audio = "b973b221a7ab.mp3" }
+d934f552bb83 = { texto = "¿Los primates incluyen a…?", audio = "d934f552bb83.mp3" }
+795873e3e994 = { texto = "¿Qué es la desertificación?", audio = "795873e3e994.mp3" }
+b7d649778751 = { texto = "¿El cernícalo es un…?", audio = "b7d649778751.mp3" }
+b794c273f8cc = { texto = "¿Qué animal produce seda natural además del gusano de seda?", audio = "b794c273f8cc.mp3" }
+f7c0c076c669 = { texto = "¿Un río de agua dulce desemboca en el mar formando a menudo un…?", audio = "f7c0c076c669.mp3" }
+d9d9bc25802f = { texto = "¿Qué felino africano vive en manadas (coaliciones/manadas)?", audio = "d9d9bc25802f.mp3" }
+8afb288e2ba1 = { texto = "¿La biodiversidad marina incluye…?", audio = "8afb288e2ba1.mp3" }
+6f731e7e52bc = { texto = "¿Qué árbol típico de ribera necesita humedad cerca del agua?", audio = "6f731e7e52bc.mp3" }
+6ef0f8ad3b3c = { texto = "¿Un animal nocturno está activo…?", audio = "6ef0f8ad3b3c.mp3" }
+4a69e4e6298a = { texto = "¿Qué amenaza a las tortugas marinas en playas?", audio = "4a69e4e6298a.mp3" }
+814812c7f27e = { texto = "¿El visón europeo está…?", audio = "814812c7f27e.mp3" }
+85c9e93a361d = { texto = "¿Qué significan las siglas ZEPA en conservación española?", audio = "85c9e93a361d.mp3" }
+340a52c4cf91 = { texto = "¿Un depredador y su presa ilustran una relación de…?", audio = "340a52c4cf91.mp3" }
+88af18d15af1 = { texto = "¿Qué mamífero usa ecolocalización en cuevas españolas?", audio = "88af18d15af1.mp3" }
+c0beb64b8b91 = { texto = "¿La lluvia ácida se relaciona históricamente con…?", audio = "c0beb64b8b91.mp3" }
+228f1c9a6f40 = { texto = "¿Qué ave esteparia española está amenazada y «corre» por campos abiertos?", audio = "228f1c9a6f40.mp3" }
+52cef36f7fae = { texto = "¿El ciclo del agua incluye…?", audio = "52cef36f7fae.mp3" }
+0f590d0e8d8a = { texto = "¿Qué animal es un anélido famoso en jardinería?", audio = "0f590d0e8d8a.mp3" }
+f00f12558581 = { texto = "¿Los caracoles son…?", audio = "f00f12558581.mp3" }
+88af16fd4ae9 = { texto = "¿Qué parque nacional protege el volcán más alto de España?", audio = "88af16fd4ae9.mp3" }
+6e4ccc018290 = { texto = "¿Una especie migratoria…?", audio = "6e4ccc018290.mp3" }
+f8a726a80671 = { texto = "¿Qué mamífero acuático de río usa bigotes y come peces?", audio = "f8a726a80671.mp3" }
+988fa9774e60 = { texto = "¿El bambú es…?", audio = "988fa9774e60.mp3" }
+5661d4fd8759 = { texto = "¿Qué protege un LIC (Lugar de Importancia Comunitaria) en la Red Natura 2000?", audio = "5661d4fd8759.mp3" }
+b5db33486975 = { texto = "¿Los peces óseos tienen esqueleto de…?", audio = "b5db33486975.mp3" }
+7655f854a040 = { texto = "¿Qué animal africano tiene rayas blancas y negras?", audio = "7655f854a040.mp3" }
+acc3f76664ea = { texto = "¿Un incendio forestal puede…?", audio = "acc3f76664ea.mp3" }
+f53144df2040 = { texto = "¿Qué ave rapaz cernícala se queda «parada» aleteando en el aire?", audio = "f53144df2040.mp3" }
+776c1526d533 = { texto = "¿La simbiosis mutualista beneficia a…?", audio = "776c1526d533.mp3" }
+fc6036c8fa02 = { texto = "¿Qué fruto seco da el almendro?", audio = "fc6036c8fa02.mp3" }
+e37e67e467f6 = { texto = "¿El manatí es un…?", audio = "e37e67e467f6.mp3" }
+c1908b3379b4 = { texto = "¿Qué fenómeno lunar provoca mareas vivas más fuertes?", audio = "c1908b3379b4.mp3" }
+fd7a38f5df24 = { texto = "¿Un animal en hibernación…?", audio = "fd7a38f5df24.mp3" }
+a5b275f5485e = { texto = "¿Qué parque nacional manchego protege tablas fluviales?", audio = "a5b275f5485e.mp3" }
+150ddccc2877 = { texto = "¿Los tiburones blancos son…?", audio = "150ddccc2877.mp3" }
+780e07572c18 = { texto = "¿Qué planta se usa históricamente para hacer papel además de la madera?", audio = "780e07572c18.mp3" }
+2c4d707b8aa0 = { texto = "¿La eutrofización de un lago suele deberse a…?", audio = "2c4d707b8aa0.mp3" }
+e6f9461763a7 = { texto = "¿Qué animal es un marsupial americano famoso por hacerse el muerto?", audio = "e6f9461763a7.mp3" }
+9aa25ca990e3 = { texto = "¿El águila real caza…?", audio = "9aa25ca990e3.mp3" }
+62418aa0270f = { texto = "¿Qué es un endemismo ibérico?", audio = "62418aa0270f.mp3" }
+9ba8d8502e97 = { texto = "¿Los helechos se reproducen con…?", audio = "9ba8d8502e97.mp3" }
+352eb1218fc4 = { texto = "¿Qué corriente fría baña la costa de Perú y Chile?", audio = "352eb1218fc4.mp3" }
+acf8d1710040 = { texto = "¿Un animal diurno está activo…?", audio = "acf8d1710040.mp3" }
+ab859f46d506 = { texto = "¿Qué mamífero pone huevos en Australia además del equidna?", audio = "ab859f46d506.mp3" }
+ee8e2aefaec7 = { texto = "¿La sobrepesca puede provocar…?", audio = "ee8e2aefaec7.mp3" }
+ffddaa05d30c = { texto = "¿Qué árbol de ribera tiembla con el viento (hojas)?", audio = "ffddaa05d30c.mp3" }
+58c5313928ca = { texto = "¿El lobo es un…?", audio = "58c5313928ca.mp3" }
+111987dceb19 = { texto = "¿Qué ave no vuela y vive en África?", audio = "111987dceb19.mp3" }
+6fabc57985f9 = { texto = "¿Un hábitat es…?", audio = "6fabc57985f9.mp3" }
+4a7bb325b057 = { texto = "¿Qué insecto es famoso por su danza para indicar flores?", audio = "4a7bb325b057.mp3" }
+61abda3ad184 = { texto = "¿Los glaciares al derretirse contribuyen a…?", audio = "61abda3ad184.mp3" }
+7fb56481ded0 = { texto = "¿Qué reptil ibérico es inofensivo y come insectos en las paredes?", audio = "7fb56481ded0.mp3" }
+adcfbe18da1b = { texto = "¿La Red Natura 2000 es una red europea de…?", audio = "adcfbe18da1b.mp3" }
+f70b3b337349 = { texto = "¿Qué animal tiene el cerebro más grande en proporción entre cetáceos famosos por inteligencia?", audio = "f70b3b337349.mp3" }
+0a83a7567533 = { texto = "¿Un volcán en erupción puede enfriar temporalmente el clima por…?", audio = "0a83a7567533.mp3" }
+0dcc8bcec9fc = { texto = "¿Qué planta trepadora da kiwis (fruta)?", audio = "0dcc8bcec9fc.mp3" }
+acb1007bb208 = { texto = "¿El jabalí es…?", audio = "acb1007bb208.mp3" }
+b5181c93205d = { texto = "¿Qué significa «fauna»?", audio = "b5181c93205d.mp3" }
+4ff230fd2c61 = { texto = "¿Qué significa «flora»?", audio = "4ff230fd2c61.mp3" }
+6a8a8715fd62 = { texto = "¿Un animal en peligro crítico…?", audio = "6a8a8715fd62.mp3" }
+31e739d30750 = { texto = "¿Qué ave marina española anida en colonias en islas?", audio = "31e739d30750.mp3" }
+e0b0da21d25b = { texto = "¿Los manglares crecen en…?", audio = "e0b0da21d25b.mp3" }
+b9f7519b7730 = { texto = "¿Qué mamífero africano «ríe» con sonidos y es carroñero/cazador?", audio = "b9f7519b7730.mp3" }
+798c7907a726 = { texto = "¿La polinización es…?", audio = "798c7907a726.mp3" }
+42b9cae7fd71 = { texto = "¿Qué pez plano camufla en el fondo marino?", audio = "42b9cae7fd71.mp3" }
+a568f034e947 = { texto = "¿Un corredor migratorio de aves une…?", audio = "a568f034e947.mp3" }
+05b4bd6c9e8c = { texto = "¿Qué animal usa un caparazón óseo cubierto de placas?", audio = "05b4bd6c9e8c.mp3" }
+2185e14160bc = { texto = "¿El cambio de uso del suelo (urbanización, agricultura) afecta a…?", audio = "2185e14160bc.mp3" }
+ebb0459a2347 = { texto = "¿Qué insecto tiene élitros (alas duras) que cubren el segundo par?", audio = "ebb0459a2347.mp3" }
+0e539f285d90 = { texto = "¿La Antártida es un continente cubierto de…?", audio = "0e539f285d90.mp3" }
+e509cff2e912 = { texto = "¿Qué animal doméstico da lana?", audio = "e509cff2e912.mp3" }
+acb4d17a45ed = { texto = "¿Un depredador tope en el mar Mediterráneo histórico incluye al…?", audio = "acb4d17a45ed.mp3" }
+fb4237b29d51 = { texto = "¿Qué árbol produce bellotas y acoge a muchas especies en la dehesa?", audio = "fb4237b29d51.mp3" }
+7b6ec70b4a35 = { texto = "¿Los anfibios indican a menudo la salud de…?", audio = "7b6ec70b4a35.mp3" }
+0b8825dd95b3 = { texto = "¿Qué mamífero tiene trompa y es el más grande terrestre?", audio = "0b8825dd95b3.mp3" }
+211899585c51 = { texto = "¿Una especie invasora puede…?", audio = "211899585c51.mp3" }
+3feb0047bb82 = { texto = "¿Qué ave rapaz diurna caza al acecho desde posaderos?", audio = "3feb0047bb82.mp3" }
+9f05e1ea4749 = { texto = "¿El ciclo del carbono conecta…?", audio = "9f05e1ea4749.mp3" }
+0355f1e5d756 = { texto = "¿Qué crustáceo se come en España y vive en el mar (no en ríos)?", audio = "0355f1e5d756.mp3" }
+4955f329978e = { texto = "¿Un animal en extinción local…?", audio = "4955f329978e.mp3" }
+3a6b70af63db = { texto = "¿Qué planta acuática oxigena estanques y es refugio de alevines?", audio = "3a6b70af63db.mp3" }
+6c36b62138ff = { texto = "¿Los felinos retraen las uñas…?", audio = "6c36b62138ff.mp3" }
+dc7ca08e9a8e = { texto = "¿Qué parque nacional gallego-asturiano-leonés protege un macizo atlántico?", audio = "dc7ca08e9a8e.mp3" }
+cb64ebea022a = { texto = "¿La biomasa es…?", audio = "cb64ebea022a.mp3" }
+9924e8287469 = { texto = "¿Qué animal usa un radar biológico llamado ecolocalización?", audio = "9924e8287469.mp3" }
+e756cc12b3d6 = { texto = "¿Un bosque primario es…?", audio = "e756cc12b3d6.mp3" }
+50c75a87c228 = { texto = "¿Qué pez migrador histórico del Guadalquivir está casi extinguido en España?", audio = "50c75a87c228.mp3" }
+ea0f720f1f64 = { texto = "¿Las abejas obreras son…?", audio = "ea0f720f1f64.mp3" }
+2e92890e2870 = { texto = "¿Qué fenómeno hace que el cielo se vea rojo al atardecer?", audio = "2e92890e2870.mp3" }
+454b9fe2d39b = { texto = "¿Un animal ovíparo…?", audio = "454b9fe2d39b.mp3" }
+332deab8859c = { texto = "¿Un animal vivíparo…?", audio = "332deab8859c.mp3" }
+909a7909b6d9 = { texto = "¿Qué parque nacional extremeño es famoso por buitres y peñas?", audio = "909a7909b6d9.mp3" }
+d451e1e20a08 = { texto = "¿La capa freática es…?", audio = "d451e1e20a08.mp3" }
+f4e3291fd869 = { texto = "¿Qué animal africano tiene cuernos anillados y salta en manada?", audio = "f4e3291fd869.mp3" }
+1b98681db45b = { texto = "¿Los líquenes son bioindicadores de…?", audio = "1b98681db45b.mp3" }
+14428acde8ec = { texto = "¿Qué significa que un animal sea carroñero?", audio = "14428acde8ec.mp3" }
+a490c9ed9a2d = { texto = "¿El puma / león de montaña vive en…?", audio = "a490c9ed9a2d.mp3" }
+d32259a5cd43 = { texto = "¿Qué gas liberan las vacas en la digestión que es potente invernadero?", audio = "d32259a5cd43.mp3" }
+41b858efb3d0 = { texto = "¿Un jardín con plantas autóctonas ayuda a…?", audio = "41b858efb3d0.mp3" }
+bdcc595f4bb2 = { texto = "¿Qué ave no vuela y pone un único huevo grande en proporción (Nueva Zelanda)?", audio = "bdcc595f4bb2.mp3" }
+482134177ad7 = { texto = "¿La salinidad del mar se mide en…?", audio = "482134177ad7.mp3" }
+fcac724c9e3c = { texto = "¿Qué mustélido europeo es alargado y caza conejos en madrigueras?", audio = "fcac724c9e3c.mp3" }
+803ac8f8ff63 = { texto = "¿Un tsunami lo provoca a menudo un…?", audio = "803ac8f8ff63.mp3" }
+1472253d60dd = { texto = "¿Qué planta mediterránea aromática se usa en pizzas y salsas?", audio = "1472253d60dd.mp3" }
+47da8d8a551d = { texto = "¿Los delfines respiran por…?", audio = "47da8d8a551d.mp3" }
+44b0211f6ae1 = { texto = "¿Qué es un parque natural frente a un parque nacional (en general en España)?", audio = "44b0211f6ae1.mp3" }
+0b1b800408ac = { texto = "¿El albatros pasa gran parte de su vida…?", audio = "0b1b800408ac.mp3" }
+efcdee051e29 = { texto = "¿Qué animal tiene quetas y segmentación y es anélido?", audio = "efcdee051e29.mp3" }
+91617df7f349 = { texto = "¿La deforestación reduce…?", audio = "91617df7f349.mp3" }
+1f0313ebfcdc = { texto = "¿Qué felino es el más rápido en carrera?", audio = "1f0313ebfcdc.mp3" }
+66b68eb37427 = { texto = "¿Un animal ectoparásito vive…?", audio = "66b68eb37427.mp3" }
+8694c74611f5 = { texto = "¿En qué isla canaria está el parque nacional de las Montañas del Fuego?", audio = "8694c74611f5.mp3" }
+243468dc6908 = { texto = "¿Los salmones del Pacífico mueren a menudo tras…?", audio = "243468dc6908.mp3" }
+4e11ee4bc976 = { texto = "¿Qué ave rapaz tiene visión excepcional diurna?", audio = "4e11ee4bc976.mp3" }
+168702fdee2a = { texto = "¿La compostera doméstica reduce…?", audio = "168702fdee2a.mp3" }
+6c9457e0c71f = { texto = "¿Qué mamífero marino del Ártico tiene colmillos largos?", audio = "6c9457e0c71f.mp3" }
+b84de5ec6cf9 = { texto = "¿Un bioma es…?", audio = "b84de5ec6cf9.mp3" }
+b74520701e33 = { texto = "¿Qué árbol da castañas en otoño en muchas sierras españolas?", audio = "b74520701e33.mp3" }
+83743d7b3c13 = { texto = "¿Los corales blandos y duros son animales del filo…?", audio = "83743d7b3c13.mp3" }
+d6c4d13d7b1e = { texto = "¿Qué práctica ayuda a las aves urbanas?", audio = "d6c4d13d7b1e.mp3" }
+da7b20ba7291 = { texto = "¿El reno / caribú es típico de…?", audio = "da7b20ba7291.mp3" }
+ba711c6c8f64 = { texto = "¿Qué pez eléctrico famoso vive en ríos de América del Sur?", audio = "ba711c6c8f64.mp3" }
+4c3fa4aa9acf = { texto = "¿Una especie paraguas al protegerla…?", audio = "4c3fa4aa9acf.mp3" }
+1cdaf487aa6c = { texto = "¿Qué sentido usa el topo principalmente bajo tierra?", audio = "1cdaf487aa6c.mp3" }
+8365952467e3 = { texto = "¿El clima atlántico en España se asocia a…?", audio = "8365952467e3.mp3" }
+17af3084a67f = { texto = "¿Qué animal construye termiteros en África y Australia?", audio = "17af3084a67f.mp3" }
+fc6e947af18b = { texto = "¿Los hongos descomponedores cierran el ciclo de…?", audio = "fc6e947af18b.mp3" }
+c7d5aa66e4da = { texto = "¿Qué ave marina tiene pico con bolsa para pescar?", audio = "c7d5aa66e4da.mp3" }
+9468e6acfd5b = { texto = "¿Un animal en celo…?", audio = "9468e6acfd5b.mp3" }
+cc32213ef9bc = { texto = "¿Qué parque nacional de Castilla-La Mancha protege bosque mediterráneo?", audio = "cc32213ef9bc.mp3" }
+d31e8b351ac9 = { texto = "¿La ballena azul pertenece al grupo de…?", audio = "d31e8b351ac9.mp3" }
+12d4d51f31d7 = { texto = "¿Qué ayuda a reducir la huella ecológica personal?", audio = "12d4d51f31d7.mp3" }
+c3d3489f4681 = { texto = "¿El guepardo no es un «gran felino» que ruge como el león; en su lugar…?", audio = "c3d3489f4681.mp3" }
+a9a3b3bd16a9 = { texto = "¿Qué planta acuática grande flota y florece en estanques?", audio = "a9a3b3bd16a9.mp3" }
+acc7609e7982 = { texto = "¿Los osos polares dependen del hielo marino para…?", audio = "acc7609e7982.mp3" }
+88cf53532425 = { texto = "¿Qué es un afluente?", audio = "88cf53532425.mp3" }
+bdb56025fdd8 = { texto = "¿El canguro se desplaza principalmente…?", audio = "bdb56025fdd8.mp3" }
+053da09ca902 = { texto = "¿Una especie amenazada por caza furtiva del cuerno es el…?", audio = "053da09ca902.mp3" }
+0ad77ac8c8c9 = { texto = "¿Qué ave urbana anida en tejados y come migas?", audio = "0ad77ac8c8c9.mp3" }
+7126e1a672de = { texto = "¿El suelo fértil contiene…?", audio = "7126e1a672de.mp3" }
+72248a89db66 = { texto = "¿Qué mamífero australiano come eucalipto?", audio = "72248a89db66.mp3" }
+f8228df896b0 = { texto = "¿Un eclipse solar ocurre cuando…?", audio = "f8228df896b0.mp3" }
+e3c2505a92a6 = { texto = "¿Qué pez es símbolo de acuarios marinos y vive entre anémonas?", audio = "e3c2505a92a6.mp3" }
+8073ed73cacb = { texto = "¿La agricultura ecológica busca…?", audio = "8073ed73cacb.mp3" }
+240c64644659 = { texto = "¿Qué animal tiene quillas y es pez, pero no tiene huesos verdaderos?", audio = "240c64644659.mp3" }
+1ca79184c151 = { texto = "¿Los humedales Ramsar son…?", audio = "1ca79184c151.mp3" }
+746a9b148417 = { texto = "¿Qué felino asiático tiene rayas?", audio = "746a9b148417.mp3" }
+ff84de7bb4e0 = { texto = "¿Un animal filtrador se alimenta…?", audio = "ff84de7bb4e0.mp3" }
+17000abdf4c2 = { texto = "¿Qué árbol da piñones comestibles en España?", audio = "17000abdf4c2.mp3" }
+f0bafbfa20fc = { texto = "¿La capa de ozono está sobre todo en la…?", audio = "f0bafbfa20fc.mp3" }
+d1531fb3b834 = { texto = "¿Qué animal usa ultrasonidos para cazar insectos de noche?", audio = "d1531fb3b834.mp3" }
+a54ff8d2964d = { texto = "¿Un incendio prescrito controlado puede…?", audio = "a54ff8d2964d.mp3" }
+547ca98d64d4 = { texto = "¿Qué cetáceo tiene el diente más grande del reino animal (colmillo)?", audio = "547ca98d64d4.mp3" }
+d148edff0eea = { texto = "¿La fotosíntesis ocurre principalmente en…?", audio = "d148edff0eea.mp3" }
+4a570a65e0b2 = { texto = "¿Qué ave carpintera golpea troncos buscando insectos?", audio = "4a570a65e0b2.mp3" }
+42c8e6590bcb = { texto = "¿Un animal territorial…?", audio = "42c8e6590bcb.mp3" }
+c61842ea07d1 = { texto = "¿Qué gas usamos al respirar y producen las plantas?", audio = "c61842ea07d1.mp3" }
+558a5a3913dd = { texto = "¿El lince ibérico casi se extinguió por…?", audio = "558a5a3913dd.mp3" }
+64212ccf66f9 = { texto = "¿Qué molusco produce perlas en el mar?", audio = "64212ccf66f9.mp3" }
+96192dd63514 = { texto = "¿Una tormenta eléctrica se asocia a…?", audio = "96192dd63514.mp3" }
+1dabaa1ac353 = { texto = "¿Qué primate vive en Asia y tiene brazos muy largos?", audio = "1dabaa1ac353.mp3" }
+c32f00f50aa3 = { texto = "¿El compost maduro sirve como…?", audio = "c32f00f50aa3.mp3" }
+ba43c971021a = { texto = "¿Qué animal marino tiene cinco brazos típicos?", audio = "ba43c971021a.mp3" }
+b90c56889cc0 = { texto = "¿Un microhábitat es…?", audio = "b90c56889cc0.mp3" }
+e4496428a67d = { texto = "¿Qué ave migratoria famosa «trae» la primavera en chimeneas?", audio = "e4496428a67d.mp3" }
+7b37643b4ca0 = { texto = "¿La acidificación oceánica amenaza a…?", audio = "7b37643b4ca0.mp3" }
+bd77de2f1dc5 = { texto = "¿Qué insecto social cultiva hongos en algunos trópicos?", audio = "bd77de2f1dc5.mp3" }
+8754232fed53 = { texto = "¿Un animal endotermo…?", audio = "8754232fed53.mp3" }
+b14a974128ac = { texto = "¿Qué árbol da higos?", audio = "b14a974128ac.mp3" }
+4ee6e67a027e = { texto = "¿Los Picos de Europa albergan…?", audio = "4ee6e67a027e.mp3" }
+94b8c28de14a = { texto = "¿Qué es plancton?", audio = "94b8c28de14a.mp3" }
+454ce0d90617 = { texto = "¿Un animal críptico…?", audio = "454ce0d90617.mp3" }
+8d6633db9fed = { texto = "¿Qué parque nacional protege las Marismas del Guadalquivir?", audio = "8d6633db9fed.mp3" }
+45609575c997 = { texto = "¿La lombriz mejora el suelo porque…?", audio = "45609575c997.mp3" }
+69a4ccff5bb0 = { texto = "¿Qué felino americano moteado es excelente trepador?", audio = "69a4ccff5bb0.mp3" }
+35e09530692d = { texto = "¿Qué ungulado de montaña española tiene cuernos en forma de lyra en las hembras y machos?", audio = "35e09530692d.mp3" }
+e89f7352bf0f = { texto = "¿Qué gas de efecto invernadero emiten arrozales y ganadería?", audio = "e89f7352bf0f.mp3" }
+f415fcec9e36 = { texto = "¿El caballito de mar es un…?", audio = "f415fcec9e36.mp3" }
+8c6995fc4dd6 = { texto = "¿Una especie reintroducida…?", audio = "8c6995fc4dd6.mp3" }
+fdc264aff404 = { texto = "¿Qué ave acuática «remonta» con cuello en S y pesca?", audio = "fdc264aff404.mp3" }
+d740e95d9f20 = { texto = "¿El suelo se erosiona más cuando…?", audio = "d740e95d9f20.mp3" }
+c795a6c5848e = { texto = "¿Qué mamífero pone huevos y tiene pico de pato?", audio = "c795a6c5848e.mp3" }
+55dd934c4d26 = { texto = "¿Los CFC dañaron el ozono; hoy están…?", audio = "55dd934c4d26.mp3" }
+7067754a603f = { texto = "¿Qué árbol de hoja perenne es típico de jardines y setos?", audio = "7067754a603f.mp3" }
+15e56ec9ca43 = { texto = "¿Un animal filtrador bivalvo es…?", audio = "15e56ec9ca43.mp3" }
+91193fd223f4 = { texto = "¿La migración vertical del plancton ocurre…?", audio = "91193fd223f4.mp3" }
+21c7a091b94c = { texto = "¿Qué ave rapaz nocturna tiene disco facial característico?", audio = "21c7a091b94c.mp3" }
+f0dfdfb688c2 = { texto = "¿El bienestar animal en granjas busca…?", audio = "f0dfdfb688c2.mp3" }
+07abc3020127 = { texto = "¿Qué continente tiene la mayor selva tropical continua?", audio = "07abc3020127.mp3" }
+40911b454093 = { texto = "¿Un animal necrófago…?", audio = "40911b454093.mp3" }
+5fbd4c6dab2a = { texto = "¿Qué pez óseo es típico de escabeche y bancos en el Atlántico?", audio = "5fbd4c6dab2a.mp3" }
+bfe9e0cb4a25 = { texto = "¿La huella hídrica mide…?", audio = "bfe9e0cb4a25.mp3" }
+93de77fc3c13 = { texto = "¿Qué mustélido americano es famoso por su spray defensivo?", audio = "93de77fc3c13.mp3" }
+278222a54c85 = { texto = "¿El rebeco es un ungulado típico de…?", audio = "278222a54c85.mp3" }
+b512ec9f6497 = { texto = "¿Qué ave marina bucea «volando» bajo el agua con alas?", audio = "b512ec9f6497.mp3" }
+ee71b61b92de = { texto = "¿La certificación FSC en madera indica…?", audio = "ee71b61b92de.mp3" }
+a8c03f75976e = { texto = "¿Qué animal tiene quitasol de orejas y trompa?", audio = "a8c03f75976e.mp3" }
+3c58a076cab2 = { texto = "¿Un depredador generalista…?", audio = "3c58a076cab2.mp3" }
+ffb296a33f4d = { texto = "¿Qué planta trepadora da uvas para vino?", audio = "ffb296a33f4d.mp3" }
+0a7da05051a1 = { texto = "¿Los humedales actúan como…?", audio = "0a7da05051a1.mp3" }
+f3e03d7671a3 = { texto = "¿Qué cetáceo es el más grande con dientes?", audio = "f3e03d7671a3.mp3" }
+10e1c92d969f = { texto = "¿Una especie bandera se usa para…?", audio = "10e1c92d969f.mp3" }
+04dc4405f21c = { texto = "¿Aproximadamente a cuántos km/h puede sprintar un guepardo adulto?", audio = "04dc4405f21c.mp3" }
+f00fada78b45 = { texto = "¿Cuántos metros mide de largo, aprox., una ballena azul adulta?", audio = "f00fada78b45.mp3" }
+9d8ae92fc614 = { texto = "¿Cuántos kg puede pesar un elefante africano macho adulto, aprox.?", audio = "9d8ae92fc614.mp3" }
+c93aa67eac60 = { texto = "¿Aproximadamente cuántos °C puede alcanzar el desierto del Sáhara de día?", audio = "c93aa67eac60.mp3" }
+1f76b210fb26 = { texto = "¿Cuántos días dura, aprox., la gestación de un elefante africano?", audio = "1f76b210fb26.mp3" }
+408dc2554f87 = { texto = "¿A cuántos km/h puede nadar un pez vela en rachas máximas, aprox.?", audio = "408dc2554f87.mp3" }
+1f090c1ede9b = { texto = "¿Cuántas vértebras cervicales tiene una jirafa (como casi todos los mamíferos)?", audio = "1f090c1ede9b.mp3" }
+d0ef3e24bb89 = { texto = "¿Aproximadamente cuántos metros de envergadura puede tener un albatros viajero?", audio = "d0ef3e24bb89.mp3" }
+342402ca7965 = { texto = "¿Cuántos latidos por minuto puede tener un colibrí en reposo, aprox.?", audio = "342402ca7965.mp3" }
+981f36292b38 = { texto = "¿A qué temperatura media aprox. está el agua en la superficie del Ártico en verano?", audio = "981f36292b38.mp3" }
+16823a8f8fbd = { texto = "¿Cuántos años puede vivir una tortuga gigante de Galápagos, aprox.?", audio = "16823a8f8fbd.mp3" }
+950431b9b25e = { texto = "¿Cuántas especies de aves se estima que hay en el mundo, aprox. (orden de magnitud)?", audio = "950431b9b25e.mp3" }
+5eb3a28bb60d = { texto = "¿A cuántos metros puede bucear un cachalote, aprox. en inmersiones profundas?", audio = "5eb3a28bb60d.mp3" }
+a9a2c16e5cf9 = { texto = "¿Cuántos kg de bambú puede comer un panda al día, aprox.?", audio = "a9a2c16e5cf9.mp3" }
+0d7c07ea54de = { texto = "¿Aproximadamente cuántos °C bajo cero puede soportar un pingüino emperador en colonia?", audio = "0d7c07ea54de.mp3" }
+646b8b65505d = { texto = "¿Cuántos metros mide el Teide, aprox. (altura oficial)?", audio = "646b8b65505d.mp3" }
+70caa26768bf = { texto = "¿Aproximadamente cuántos litros de agua puede beber un camello de una vez?", audio = "70caa26768bf.mp3" }
+d0f1877d6f51 = { texto = "¿Cuántos km² tiene, aprox., el Parque Nacional de Doñana?", audio = "d0f1877d6f51.mp3" }
+f584b0cb6eaa = { texto = "¿A qué velocidad aprox. puede volar un vencejo común en picado o vuelo rápido?", audio = "f584b0cb6eaa.mp3" }
+e92cef5b0752 = { texto = "¿Aproximadamente cuántos km puede recorrer un lobo en una noche buscando comida?", audio = "e92cef5b0752.mp3" }
+72ccbade168a = { texto = "¿Aproximadamente cuántos millones de años tienen los fósiles de dinosaurios no avianos más recientes (extinción)?", audio = "72ccbade168a.mp3" }
+d8f5c9f5d222 = { texto = "¿Cuántas horas al día puede dormir un koala, aprox.?", audio = "d8f5c9f5d222.mp3" }
+bffa2b751551 = { texto = "¿A cuántos km/h corre un avestruz a máxima velocidad, aprox.?", audio = "bffa2b751551.mp3" }
+2c6aab46eebd = { texto = "¿Cuántos metros puede saltar en longitud un canguro rojo, aprox.?", audio = "2c6aab46eebd.mp3" }
+ff9ea8205bd7 = { texto = "¿Aproximadamente a cuántos °C puede llegar la temperatura corporal de un colibrí en vuelo?", audio = "ff9ea8205bd7.mp3" }
+a2093b8aa708 = { texto = "¿Cuántas especies de mamíferos hay en España peninsular e islas, orden de magnitud?", audio = "a2093b8aa708.mp3" }
+3478e77b6889 = { texto = "¿A cuántos metros de profundidad está, aprox., el punto más profundo oceánico (Marianas)?", audio = "3478e77b6889.mp3" }
+00c180d44d2a = { texto = "¿Entre qué temperaturas (°C) suele estar cómoda la mayoría de plantas de interior?", audio = "00c180d44d2a.mp3" }
+e006510738fd = { texto = "¿En qué intervalo de años se sitúa la extinción de los dinosaurios no avianos?", audio = "e006510738fd.mp3" }
+e843892d95b1 = { texto = "¿Entre qué meses migran muchas aves a España para invernar (hemisferio norte)?", audio = "e843892d95b1.mp3" }
+9fef30ff80c9 = { texto = "¿En qué rango de pH se considera «neutra» el agua aprox.?", audio = "9fef30ff80c9.mp3" }
+e6155b20605f = { texto = "¿Entre qué velocidades (km/h) se mueve normalmente un elefante al caminar?", audio = "e6155b20605f.mp3" }
+a54d30b84059 = { texto = "¿En qué intervalo de longitud (m) está un delfín mular adulto típico?", audio = "a54d30b84059.mp3" }
+c18d278933fe = { texto = "¿Entre qué temperaturas (°C) hiberna cómodamente un oso en su osera (aprox. corporal baja)?", audio = "c18d278933fe.mp3" }
+a60bf3ebd5ca = { texto = "¿En qué rango de años se recuperó notablemente el lince ibérico (aprox. población al alza)?", audio = "a60bf3ebd5ca.mp3" }
+addfd097641a = { texto = "¿Entre qué profundidades (m) viven muchos corales de arrecife típicos?", audio = "addfd097641a.mp3" }
+f3183286891b = { texto = "¿En qué intervalo de peso (kg) está un lobo ibérico adulto típico?", audio = "f3183286891b.mp3" }
+cc88b9d6acee = { texto = "¿Entre qué horas de luz diarias florecen muchas plantas de día largo (primavera)?", audio = "cc88b9d6acee.mp3" }
+f9717794e7bc = { texto = "¿En qué rango de temperatura (°C) está el cuerpo de un reptil al sol en un día cálido (aprox.)?", audio = "f9717794e7bc.mp3" }
+9b7d1ed889cd = { texto = "¿Entre qué meses suele ser la temporada de cría de muchas aves en España?", audio = "9b7d1ed889cd.mp3" }
+37f332711b35 = { texto = "¿Qué paisaje natural disfrutaría más?", audio = "37f332711b35.mp3" }
+4dd4245a30c4 = { texto = "¿Qué actividad al aire libre elegiría?", audio = "4dd4245a30c4.mp3" }
+083b1ed57ef9 = { texto = "¿Qué documental de naturaleza vería?", audio = "083b1ed57ef9.mp3" }
+23719424a9d2 = { texto = "¿Qué mascota le gustaría más si pudiera?", audio = "23719424a9d2.mp3" }
+95437ac102c2 = { texto = "¿Qué estación del año prefiere para salir al campo?", audio = "95437ac102c2.mp3" }
+a1f8389a8c68 = { texto = "¿Qué le da más respeto en la naturaleza?", audio = "a1f8389a8c68.mp3" }
+918d78bc6372 = { texto = "¿Dónde preferiría dormir en un viaje de naturaleza?", audio = "918d78bc6372.mp3" }
+d0aa7c7effb6 = { texto = "¿Qué árbol le parece más bonito?", audio = "d0aa7c7effb6.mp3" }
+a43d7058684b = { texto = "¿Qué haría si viera un animal herido en la carretera?", audio = "a43d7058684b.mp3" }
+2c0837e272e0 = { texto = "¿Qué prefiere en un zoo o reserva?", audio = "2c0837e272e0.mp3" }
+70d2807afdcf = { texto = "¿Qué clima le sienta mejor?", audio = "70d2807afdcf.mp3" }
+6214bf8726b2 = { texto = "¿Qué aroma de campo le gusta más?", audio = "6214bf8726b2.mp3" }
+abc7e01b25b6 = { texto = "¿Qué haría un domingo perfecto al aire libre?", audio = "abc7e01b25b6.mp3" }
+2a0b7ac43e9c = { texto = "¿Qué animal salvaje le haría más ilusión ver en libertad?", audio = "2a0b7ac43e9c.mp3" }
+8f3d87d4072a = { texto = "Señala la región del Ártico donde viven osos polares (norte de Groenlandia)", audio = "8f3d87d4072a.mp3" }
+9cf48fc9d02e = { texto = "Señala el corazón de la selva amazónica en Brasil", audio = "9cf48fc9d02e.mp3" }
+5bbcaa7383ec = { texto = "Señala las islas Galápagos, famosas por su fauna única", audio = "5bbcaa7383ec.mp3" }
+4942ed574a96 = { texto = "Señala el Serengeti, escenario de grandes migraciones de ñus", audio = "4942ed574a96.mp3" }
+a9ab616a4636 = { texto = "Señala Madagascar, isla de lémures y baobabs", audio = "a9ab616a4636.mp3" }
+3713c882be95 = { texto = "Señala la Gran Barrera de Coral (costa de Queensland)", audio = "3713c882be95.mp3" }
+02b2f5d63795 = { texto = "Señala la Patagonia argentina, tierra de glaciares y guanacos", audio = "02b2f5d63795.mp3" }
+af49d7c1db17 = { texto = "Señala el desierto del Sáhara (interior del Magreb)", audio = "af49d7c1db17.mp3" }
+c077894cc136 = { texto = "Señala el delta del Okavango en Botsuana", audio = "c077894cc136.mp3" }
+970afc1a99cf = { texto = "Señala Borneo, isla de orangutanes", audio = "970afc1a99cf.mp3" }
+de2f143d8619 = { texto = "Señala la península del Yucatán, cuna de cenotes y selva", audio = "de2f143d8619.mp3" }
+545d425a4e5d = { texto = "Señala Nueva Zelanda, hogar del kiwi", audio = "545d425a4e5d.mp3" }
+7dcec0a3d2ed = { texto = "Señala el lago Baikal, el más profundo de agua dulce", audio = "7dcec0a3d2ed.mp3" }
+73613c684ecc = { texto = "Señala Costa Rica, país con enorme biodiversidad relativa", audio = "73613c684ecc.mp3" }
+5578dbf54cee = { texto = "Toca dentro de la isla de Tenerife (Teide y fauna canaria)", audio = "5578dbf54cee.mp3" }
+6cec85d8e740 = { texto = "Señala el Parque Nacional de Yellowstone (Wyoming)", audio = "6cec85d8e740.mp3" }
+fdd08e7f44d3 = { texto = "Señala las islas Svalbard, cerca del Ártico europeo", audio = "fdd08e7f44d3.mp3" }
+2de29ebff9bf = { texto = "Señala el Pantanal, uno de los mayores humedales del mundo", audio = "2de29ebff9bf.mp3" }

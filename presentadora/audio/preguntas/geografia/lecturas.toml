@@ -1,0 +1,1054 @@
+# Lecturas de «🌍 Geografía» (geografia.toml): lo que lee la presentadora en cada pregunta.
+# clave = { texto = "lo que lee", audio = "clave.mp3" }   (el audio va en esta misma carpeta)
+# Puedes retocar «texto» (p. ej. cómo se pronuncia algo); las claves no se cambian.
+# Se actualiza con: .venv\Scripts\python tools\voz.py --sincronizar
+
+90e96390766a = { texto = "¿Cuál es la capital de Australia?", audio = "90e96390766a.mp3" }
+6a5415744170 = { texto = "¿Cuál es el río más largo de España?", audio = "6a5415744170.mp3" }
+f3f9abab9013 = { texto = "¿Cuál es el país más grande del mundo por superficie?", audio = "f3f9abab9013.mp3" }
+72110544f9b3 = { texto = "¿En qué continente está Egipto?", audio = "72110544f9b3.mp3" }
+71c4f3488f04 = { texto = "¿Cuál es el pico más alto de España?", audio = "71c4f3488f04.mp3" }
+bfd9052c6c60 = { texto = "¿Qué océano baña las costas de Japón por el este?", audio = "bfd9052c6c60.mp3" }
+6d0a94807c26 = { texto = "¿Cuál de estas ciudades NO es una capital europea?", audio = "6d0a94807c26.mp3" }
+6f0749932a5f = { texto = "¿Cuántas comunidades autónomas tiene España?", audio = "6f0749932a5f.mp3" }
+ec47658359d6 = { texto = "¿Cuál es el desierto cálido más grande del mundo?", audio = "ec47658359d6.mp3" }
+a52b6e5ed1de = { texto = "¿Qué país tiene forma de bota?", audio = "a52b6e5ed1de.mp3" }
+13169434d77a = { texto = "¿Cuál es la capital de Francia?", audio = "13169434d77a.mp3" }
+00c12ac360a2 = { texto = "¿Cuál es la capital de Alemania?", audio = "00c12ac360a2.mp3" }
+b7cbdd630f33 = { texto = "¿Cuál es la capital de Italia?", audio = "b7cbdd630f33.mp3" }
+d967649f6736 = { texto = "¿Cuál es la capital de Reino Unido?", audio = "d967649f6736.mp3" }
+ba6e72dcf62a = { texto = "¿Cuál es la capital de Portugal?", audio = "ba6e72dcf62a.mp3" }
+1103379dfd9a = { texto = "¿Cuál es la capital de Grecia?", audio = "1103379dfd9a.mp3" }
+7ea38677306a = { texto = "¿Cuál es la capital de Bélgica?", audio = "7ea38677306a.mp3" }
+7b2d4d335941 = { texto = "¿Cuál es la capital de Suiza?", audio = "7b2d4d335941.mp3" }
+06d1e4fa84db = { texto = "¿Cuál es la capital de Austria?", audio = "06d1e4fa84db.mp3" }
+e3499ba6f5b2 = { texto = "¿Cuál es la capital de Suecia?", audio = "e3499ba6f5b2.mp3" }
+a9ce05c13a37 = { texto = "¿Cuál es la capital de Noruega?", audio = "a9ce05c13a37.mp3" }
+f2db1720047e = { texto = "¿Cuál es la capital de Dinamarca?", audio = "f2db1720047e.mp3" }
+e0829bc575a9 = { texto = "¿Cuál es la capital de Finlandia?", audio = "e0829bc575a9.mp3" }
+6d35d0788167 = { texto = "¿Cuál es la capital de Irlanda?", audio = "6d35d0788167.mp3" }
+e13cc2b8e6a7 = { texto = "¿Cuál es la capital de Polonia?", audio = "e13cc2b8e6a7.mp3" }
+2afce344a5d7 = { texto = "¿Cuál es la capital de Hungría?", audio = "2afce344a5d7.mp3" }
+5aa74b7b3060 = { texto = "¿Cuál es la capital de República Checa?", audio = "5aa74b7b3060.mp3" }
+cd0a15d93b7b = { texto = "¿Cuál es la capital de Rusia?", audio = "cd0a15d93b7b.mp3" }
+7d3d7f3320be = { texto = "¿Cuál es la capital de Ucrania?", audio = "7d3d7f3320be.mp3" }
+5297b7a0c46c = { texto = "¿Cuál es la capital de Turquía?", audio = "5297b7a0c46c.mp3" }
+b3fce3b141c4 = { texto = "¿Cuál es la capital de Croacia?", audio = "b3fce3b141c4.mp3" }
+b0b533944fa9 = { texto = "¿Cuál es la capital de Serbia?", audio = "b0b533944fa9.mp3" }
+f593041c9ea4 = { texto = "¿Cuál es la capital de Bulgaria?", audio = "f593041c9ea4.mp3" }
+f175541651e6 = { texto = "¿Cuál es la capital de Islandia?", audio = "f175541651e6.mp3" }
+1802a4f9f9b8 = { texto = "¿Cuál es la capital de Eslovaquia?", audio = "1802a4f9f9b8.mp3" }
+e31fa4a6f787 = { texto = "¿Cuál es la capital de Lituania?", audio = "e31fa4a6f787.mp3" }
+253a63cf819b = { texto = "¿Cuál es la capital de Letonia?", audio = "253a63cf819b.mp3" }
+a07a8a9547a8 = { texto = "¿Cuál es la capital de Estonia?", audio = "a07a8a9547a8.mp3" }
+2609a7df8411 = { texto = "¿Cuál es la capital de Estados Unidos?", audio = "2609a7df8411.mp3" }
+c7ee009007df = { texto = "¿Cuál es la capital de Canadá?", audio = "c7ee009007df.mp3" }
+aa08ce982338 = { texto = "¿Cuál es la capital de México?", audio = "aa08ce982338.mp3" }
+bfd790edb81d = { texto = "¿Cuál es la capital de Cuba?", audio = "bfd790edb81d.mp3" }
+ede556efef1e = { texto = "¿Cuál es la capital de Brasil?", audio = "ede556efef1e.mp3" }
+b5ca2ab493eb = { texto = "¿Cuál es la capital de Argentina?", audio = "b5ca2ab493eb.mp3" }
+01daaa5e43bb = { texto = "¿Cuál es la capital de Chile?", audio = "01daaa5e43bb.mp3" }
+bca687a974f1 = { texto = "¿Cuál es la capital de Perú?", audio = "bca687a974f1.mp3" }
+600a16da320c = { texto = "¿Cuál es la capital de Colombia?", audio = "600a16da320c.mp3" }
+6a4d2e86124c = { texto = "¿Cuál es la capital de Venezuela?", audio = "6a4d2e86124c.mp3" }
+f3ef3b069858 = { texto = "¿Cuál es la capital de Ecuador?", audio = "f3ef3b069858.mp3" }
+21b1cdebe6fa = { texto = "¿Cuál es la capital de Bolivia?", audio = "21b1cdebe6fa.mp3" }
+4b1f458fae49 = { texto = "¿Cuál es la capital de Uruguay?", audio = "4b1f458fae49.mp3" }
+af2cf701c808 = { texto = "¿Cuál es la capital de Paraguay?", audio = "af2cf701c808.mp3" }
+87052e3e26ee = { texto = "¿Cuál es la capital de Costa Rica?", audio = "87052e3e26ee.mp3" }
+37f4b2493179 = { texto = "¿Cuál es la capital de Panamá?", audio = "37f4b2493179.mp3" }
+851a956b06a6 = { texto = "¿Cuál es la capital de Guatemala?", audio = "851a956b06a6.mp3" }
+afb837795b21 = { texto = "¿Cuál es la capital de República Dominicana?", audio = "afb837795b21.mp3" }
+8e1ed412c17d = { texto = "¿Cuál es la capital de China?", audio = "8e1ed412c17d.mp3" }
+b2247a63982e = { texto = "¿Cuál es la capital de Japón?", audio = "b2247a63982e.mp3" }
+978df833d20d = { texto = "¿Cuál es la capital de India?", audio = "978df833d20d.mp3" }
+a36e64a8d348 = { texto = "¿Cuál es la capital de Corea del Sur?", audio = "a36e64a8d348.mp3" }
+a9b643448f91 = { texto = "¿Cuál es la capital de Tailandia?", audio = "a9b643448f91.mp3" }
+2d12aba7ff5e = { texto = "¿Cuál es la capital de Vietnam?", audio = "2d12aba7ff5e.mp3" }
+757e1e71ac7f = { texto = "¿Cuál es la capital de Indonesia?", audio = "757e1e71ac7f.mp3" }
+9aad79b851bb = { texto = "¿Cuál es la capital de Filipinas?", audio = "9aad79b851bb.mp3" }
+7177dadc088a = { texto = "¿Cuál es la capital de Malasia?", audio = "7177dadc088a.mp3" }
+8970b3803595 = { texto = "¿Cuál es la capital de Arabia Saudí?", audio = "8970b3803595.mp3" }
+95bb46f6a8ab = { texto = "¿Cuál es la capital de Irán?", audio = "95bb46f6a8ab.mp3" }
+7aacac0e8b6a = { texto = "¿Cuál es la capital de Irak?", audio = "7aacac0e8b6a.mp3" }
+56eb5ad70923 = { texto = "¿Cuál es la capital de Pakistán?", audio = "56eb5ad70923.mp3" }
+f1b300b5486e = { texto = "¿Cuál es la capital de Afganistán?", audio = "f1b300b5486e.mp3" }
+7380ba0d3fb3 = { texto = "¿Cuál es la capital de Siria?", audio = "7380ba0d3fb3.mp3" }
+ad1e16750efd = { texto = "¿Cuál es la capital de Líbano?", audio = "ad1e16750efd.mp3" }
+bf6180fa0724 = { texto = "¿Cuál es la capital de Catar?", audio = "bf6180fa0724.mp3" }
+2159eff5c686 = { texto = "¿Cuál es la capital de Nepal?", audio = "2159eff5c686.mp3" }
+a7e748a76246 = { texto = "¿Cuál es la capital de Mongolia?", audio = "a7e748a76246.mp3" }
+94f0ec4857eb = { texto = "¿Cuál es la capital de Kazajistán?", audio = "94f0ec4857eb.mp3" }
+4779d0bee374 = { texto = "¿Cuál es la capital de Egipto?", audio = "4779d0bee374.mp3" }
+de6e9158a597 = { texto = "¿Cuál es la capital de Marruecos?", audio = "de6e9158a597.mp3" }
+3c11ca6d2445 = { texto = "¿Cuál es la capital de Argelia?", audio = "3c11ca6d2445.mp3" }
+ba9c203fa659 = { texto = "¿Cuál es la capital de Túnez?", audio = "ba9c203fa659.mp3" }
+7ba405cebff9 = { texto = "¿Cuál es la capital de Nigeria?", audio = "7ba405cebff9.mp3" }
+5b5ae20f43c9 = { texto = "¿Cuál es la capital de Kenia?", audio = "5b5ae20f43c9.mp3" }
+f72c86a19588 = { texto = "¿Cuál es la capital de Etiopía?", audio = "f72c86a19588.mp3" }
+f7a08733774e = { texto = "¿Cuál es la capital de Sudáfrica?", audio = "f7a08733774e.mp3" }
+f5989f6b12c1 = { texto = "¿Cuál es la capital de Ghana?", audio = "f5989f6b12c1.mp3" }
+cba7546b3850 = { texto = "¿Cuál es la capital de Senegal?", audio = "cba7546b3850.mp3" }
+106919811b91 = { texto = "¿Cuál es la capital de Tanzania?", audio = "106919811b91.mp3" }
+4f0bc9508f50 = { texto = "¿Cuál es la capital de Angola?", audio = "4f0bc9508f50.mp3" }
+f0d5b01c20d4 = { texto = "¿Cuál es la capital de Libia?", audio = "f0d5b01c20d4.mp3" }
+0b85c21ffe25 = { texto = "¿Cuál es la capital de Nueva Zelanda?", audio = "0b85c21ffe25.mp3" }
+510952c69bdb = { texto = "¿Cuál es la capital de Asturias?", audio = "510952c69bdb.mp3" }
+3c9a3ba7c477 = { texto = "¿Cuál es la capital de Cantabria?", audio = "3c9a3ba7c477.mp3" }
+d495eb805491 = { texto = "¿Cuál es la capital de La Rioja?", audio = "d495eb805491.mp3" }
+a2a981f79392 = { texto = "¿Cuál es la capital de Navarra?", audio = "a2a981f79392.mp3" }
+bb30a3e89f63 = { texto = "¿Cuál es la capital de Galicia?", audio = "bb30a3e89f63.mp3" }
+00c05286ed9d = { texto = "¿Cuál es la capital de Extremadura?", audio = "00c05286ed9d.mp3" }
+9f21182b034e = { texto = "¿Cuál es la capital de Castilla-La Mancha?", audio = "9f21182b034e.mp3" }
+afb1d4f4a474 = { texto = "¿Cuál es la capital de Castilla y León?", audio = "afb1d4f4a474.mp3" }
+72c16724a477 = { texto = "¿Cuál es la capital de Aragón?", audio = "72c16724a477.mp3" }
+690b37199aca = { texto = "¿Cuál es la capital de Andalucía?", audio = "690b37199aca.mp3" }
+60ef219ddd47 = { texto = "¿Cuál es la capital de la Región de Murcia?", audio = "60ef219ddd47.mp3" }
+2fcbfd76c229 = { texto = "¿Cuál es la capital de las Islas Baleares?", audio = "2fcbfd76c229.mp3" }
+c53182091349 = { texto = "¿Cuál es la capital del País Vasco?", audio = "c53182091349.mp3" }
+dae556f67d59 = { texto = "¿Cuál es la capital de la provincia de Guipúzcoa?", audio = "dae556f67d59.mp3" }
+78948f478147 = { texto = "¿Cuál es la capital de la provincia de Vizcaya?", audio = "78948f478147.mp3" }
+c0bd915363f8 = { texto = "¿Cuál es la capital de la provincia de Álava?", audio = "c0bd915363f8.mp3" }
+d0e7e8893da1 = { texto = "¿Cuál es la capital de la provincia de Castellón?", audio = "d0e7e8893da1.mp3" }
+f914d1050161 = { texto = "¿Cuál es la capital de la provincia de Las Palmas?", audio = "f914d1050161.mp3" }
+851aa51792de = { texto = "¿Cuál es la capital de la provincia de Santa Cruz de Tenerife?", audio = "851aa51792de.mp3" }
+ad8122ca6347 = { texto = "¿Cuál es la capital de la provincia de Ourense?", audio = "ad8122ca6347.mp3" }
+5522b181601c = { texto = "¿Cuál es la capital de la provincia de Girona?", audio = "5522b181601c.mp3" }
+ad3b06fde335 = { texto = "¿Cuál es la capital de la provincia de Lleida?", audio = "ad3b06fde335.mp3" }
+2aaf20e9b7bd = { texto = "¿Cuál es la capital de la provincia de Jaén?", audio = "2aaf20e9b7bd.mp3" }
+6c9a002b417a = { texto = "¿En qué comunidad autónoma está Salamanca?", audio = "6c9a002b417a.mp3" }
+5c196750288d = { texto = "¿En qué comunidad autónoma está Cuenca?", audio = "5c196750288d.mp3" }
+36231ff25cd1 = { texto = "¿En qué comunidad autónoma está Cáceres?", audio = "36231ff25cd1.mp3" }
+24d989fe9b84 = { texto = "¿En qué comunidad autónoma está Almería?", audio = "24d989fe9b84.mp3" }
+0f1e3e8046fd = { texto = "¿En qué comunidad autónoma está Alicante?", audio = "0f1e3e8046fd.mp3" }
+dd672f8d3a40 = { texto = "¿En qué comunidad autónoma está Huesca?", audio = "dd672f8d3a40.mp3" }
+7e5eba8b971f = { texto = "¿En qué comunidad autónoma está Lugo?", audio = "7e5eba8b971f.mp3" }
+6e4af8693d7d = { texto = "¿En qué comunidad autónoma está Burgos?", audio = "6e4af8693d7d.mp3" }
+19210f80d380 = { texto = "¿En qué comunidad autónoma está Girona?", audio = "19210f80d380.mp3" }
+2a59c1db5407 = { texto = "¿En qué comunidad autónoma está Albacete?", audio = "2a59c1db5407.mp3" }
+3c0a6111cd58 = { texto = "¿En qué comunidad autónoma está Teruel?", audio = "3c0a6111cd58.mp3" }
+ac4d4c44008c = { texto = "¿En qué comunidad autónoma está Cartagena?", audio = "ac4d4c44008c.mp3" }
+bfb0c793f7cf = { texto = "¿En qué comunidad autónoma está Gijón?", audio = "bfb0c793f7cf.mp3" }
+9d103d607e83 = { texto = "¿En qué comunidad autónoma está Vigo?", audio = "9d103d607e83.mp3" }
+ca201901d6ee = { texto = "¿En qué comunidad autónoma está Elche?", audio = "ca201901d6ee.mp3" }
+013418494e6d = { texto = "¿En qué comunidad autónoma está Mérida?", audio = "013418494e6d.mp3" }
+f8f876185dc0 = { texto = "¿En qué comunidad autónoma está Jerez de la Frontera?", audio = "f8f876185dc0.mp3" }
+efbbf2e60af3 = { texto = "¿En qué comunidad autónoma está Ibiza?", audio = "efbbf2e60af3.mp3" }
+1f1a64061f95 = { texto = "¿En qué comunidad autónoma está Lanzarote?", audio = "1f1a64061f95.mp3" }
+fde5931e8b75 = { texto = "¿En qué comunidad autónoma está Soria?", audio = "fde5931e8b75.mp3" }
+41a77413b46c = { texto = "¿Cuál de estas ciudades españolas es una ciudad autónoma en el norte de África?", audio = "41a77413b46c.mp3" }
+64391c80a009 = { texto = "¿Cuál es la isla más grande de las Islas Canarias?", audio = "64391c80a009.mp3" }
+464b1b75d49e = { texto = "¿Cuál es la más pequeña de las siete islas principales de Canarias?", audio = "464b1b75d49e.mp3" }
+db22c21aec34 = { texto = "¿A qué archipiélago pertenece Formentera?", audio = "db22c21aec34.mp3" }
+53d165f5249e = { texto = "¿Cuál es la isla más grande de las Islas Baleares?", audio = "53d165f5249e.mp3" }
+ef82255711a4 = { texto = "¿Qué isla balear es famosa por su capital, Mahón?", audio = "ef82255711a4.mp3" }
+56a9da4b8506 = { texto = "¿A qué archipiélago pertenece La Palma?", audio = "56a9da4b8506.mp3" }
+70d58d276405 = { texto = "¿En qué mar desemboca el río Ebro?", audio = "70d58d276405.mp3" }
+b8d31bf87bdf = { texto = "¿En qué país desemboca el río Duero en el océano Atlántico?", audio = "b8d31bf87bdf.mp3" }
+83327ce241f8 = { texto = "¿Qué río pasa por Sevilla?", audio = "83327ce241f8.mp3" }
+81b0bb366ac8 = { texto = "¿Qué río pasa por Zaragoza?", audio = "81b0bb366ac8.mp3" }
+a80b601cb02d = { texto = "¿Qué río pasa por Toledo?", audio = "a80b601cb02d.mp3" }
+643f758ac610 = { texto = "¿Qué río pasa por Valladolid?", audio = "643f758ac610.mp3" }
+28e7fedd3c61 = { texto = "¿Qué río pasa por Madrid?", audio = "28e7fedd3c61.mp3" }
+29ee4746f747 = { texto = "¿Qué río pasa por la ciudad de Valencia, ahora desviado de su cauce antiguo?", audio = "29ee4746f747.mp3" }
+610cdb01c946 = { texto = "¿Qué río pasa por la ciudad de Murcia?", audio = "610cdb01c946.mp3" }
+3a1ba255a5c8 = { texto = "¿Qué cordillera separa España de Francia?", audio = "3a1ba255a5c8.mp3" }
+be6e333d2dc7 = { texto = "¿En qué cordillera está el Mulhacén?", audio = "be6e333d2dc7.mp3" }
+db2fd81cf0f4 = { texto = "¿Qué cordillera española se encuentra en la costa norte, entre Asturias, Cantabria y León?", audio = "db2fd81cf0f4.mp3" }
+64fda3961166 = { texto = "¿Qué sierra se encuentra al norte de Madrid?", audio = "64fda3961166.mp3" }
+2fac138646ce = { texto = "¿Qué mar baña la costa norte de España?", audio = "2fac138646ce.mp3" }
+d2eca710da82 = { texto = "¿Qué mar baña las costas de Valencia y Cataluña?", audio = "d2eca710da82.mp3" }
+5abb1cd387a1 = { texto = "¿Qué océano baña las costas de las Islas Canarias?", audio = "5abb1cd387a1.mp3" }
+1f7fb4fd0515 = { texto = "¿Con qué país limita España por el oeste?", audio = "1f7fb4fd0515.mp3" }
+aa2202bd5171 = { texto = "¿Qué pequeño país está entre España y Francia, en los Pirineos?", audio = "aa2202bd5171.mp3" }
+0eedc477af14 = { texto = "¿Qué estrecho separa España de Marruecos?", audio = "0eedc477af14.mp3" }
+7e72c03c3e04 = { texto = "¿A qué país pertenece el Peñón de Gibraltar?", audio = "7e72c03c3e04.mp3" }
+d80bb2f333e4 = { texto = "¿Cuál es la segunda ciudad más poblada de España?", audio = "d80bb2f333e4.mp3" }
+46bce0170e49 = { texto = "¿En qué ciudad española está la Alhambra?", audio = "46bce0170e49.mp3" }
+b3d2fca14b5d = { texto = "¿En qué ciudad española está el Museo Guggenheim?", audio = "b3d2fca14b5d.mp3" }
+7e027fe9c4c3 = { texto = "¿En qué ciudad está la Mezquita-Catedral?", audio = "7e027fe9c4c3.mp3" }
+de385cde8dc3 = { texto = "¿En qué ciudad está la catedral donde termina el Camino de Santiago?", audio = "de385cde8dc3.mp3" }
+599d781c0ff4 = { texto = "¿Qué ciudad española tiene un famoso acueducto romano?", audio = "599d781c0ff4.mp3" }
+dff53775dc33 = { texto = "¿Qué ciudad española es famosa por sus murallas medievales completas?", audio = "dff53775dc33.mp3" }
+870bbeeab0b6 = { texto = "¿En qué comunidad se encuentra la Sagrada Familia?", audio = "870bbeeab0b6.mp3" }
+facf04b0e16c = { texto = "¿Cuál es la provincia española más pequeña?", audio = "facf04b0e16c.mp3" }
+9f47071673c0 = { texto = "¿Cuál es el río más caudaloso del mundo?", audio = "9f47071673c0.mp3" }
+1419f416a673 = { texto = "¿Qué río atraviesa Londres?", audio = "1419f416a673.mp3" }
+e3558ac33224 = { texto = "¿Qué río atraviesa París?", audio = "e3558ac33224.mp3" }
+eba91ce93f87 = { texto = "¿Qué río atraviesa Roma?", audio = "eba91ce93f87.mp3" }
+fd0f85c7b6ea = { texto = "¿Qué río atraviesa Budapest y Viena?", audio = "fd0f85c7b6ea.mp3" }
+157d7ca576ca = { texto = "¿Qué río atraviesa Bagdad?", audio = "157d7ca576ca.mp3" }
+3e73c79e6b57 = { texto = "¿Por qué país discurre la mayor parte del Ganges, el río más sagrado para los hindúes?", audio = "3e73c79e6b57.mp3" }
+d53ed53bd273 = { texto = "¿En qué mar desemboca el Nilo?", audio = "d53ed53bd273.mp3" }
+797c13a00d6d = { texto = "¿En qué mar desemboca el Danubio?", audio = "797c13a00d6d.mp3" }
+f38f306868f2 = { texto = "¿Cuál es el río más largo de Europa?", audio = "f38f306868f2.mp3" }
+4c564699b30c = { texto = "¿Qué río atraviesa la ciudad de Nueva Orleans y desemboca en el golfo de México?", audio = "4c564699b30c.mp3" }
+d9cd510be5ce = { texto = "¿Qué río atraviesa la ciudad de El Cairo?", audio = "d9cd510be5ce.mp3" }
+d6ff581ffc9c = { texto = "¿Qué río es el más largo de China?", audio = "d6ff581ffc9c.mp3" }
+0a1eab908942 = { texto = "¿Qué río atraviesa Colonia y Düsseldorf y desemboca en los Países Bajos?", audio = "0a1eab908942.mp3" }
+ec035c202afe = { texto = "¿Cuál es la montaña más alta del mundo?", audio = "ec035c202afe.mp3" }
+2b0b9b1c8357 = { texto = "¿En qué cordillera está el Everest?", audio = "2b0b9b1c8357.mp3" }
+9036b65dce7f = { texto = "¿Cuál es la montaña más alta de África?", audio = "9036b65dce7f.mp3" }
+36fa20111764 = { texto = "¿Cuál es la montaña más alta de Sudamérica?", audio = "36fa20111764.mp3" }
+12b9f0b5dcfb = { texto = "¿En qué país está el Aconcagua?", audio = "12b9f0b5dcfb.mp3" }
+c89375d11d8e = { texto = "¿Cuál es la montaña más alta de los Alpes?", audio = "c89375d11d8e.mp3" }
+927a5b6debb9 = { texto = "¿Cuál es la segunda montaña más alta del mundo?", audio = "927a5b6debb9.mp3" }
+b531282dc4b0 = { texto = "¿En qué país está el monte Fuji?", audio = "b531282dc4b0.mp3" }
+2ce732bdf693 = { texto = "¿Qué cordillera recorre toda la costa oeste de Sudamérica?", audio = "2ce732bdf693.mp3" }
+bb2a12d799cd = { texto = "¿Qué cordillera separa Europa de Asia?", audio = "bb2a12d799cd.mp3" }
+258906cfe1d2 = { texto = "¿Qué volcán sepultó Pompeya en el año 79?", audio = "258906cfe1d2.mp3" }
+b1f7f7121b1a = { texto = "¿Qué volcán de Sicilia es el más activo de Europa?", audio = "b1f7f7121b1a.mp3" }
+3ab7534ca766 = { texto = "¿Cuál es la montaña más alta de Norteamérica?", audio = "3ab7534ca766.mp3" }
+3b859341d916 = { texto = "¿En qué continente está el desierto del Sahara?", audio = "3b859341d916.mp3" }
+5774eed53bf2 = { texto = "¿En qué país de Sudamérica está el desierto de Atacama?", audio = "5774eed53bf2.mp3" }
+0c5634c9ecab = { texto = "¿Entre qué países se extiende el desierto de Gobi?", audio = "0c5634c9ecab.mp3" }
+1b278972be4b = { texto = "¿Qué desierto ocupa gran parte de la península arábiga?", audio = "1b278972be4b.mp3" }
+2c34b3a0ae54 = { texto = "¿Cuál es el océano más grande del mundo?", audio = "2c34b3a0ae54.mp3" }
+e183e2fa2b98 = { texto = "¿Cuál es el océano más pequeño del mundo?", audio = "e183e2fa2b98.mp3" }
+50c1d36c0880 = { texto = "¿Qué mar es famoso por su alta salinidad, que permite flotar sin esfuerzo?", audio = "50c1d36c0880.mp3" }
+52b41c565ba6 = { texto = "¿Qué mar separa Europa de África?", audio = "52b41c565ba6.mp3" }
+5808e2412481 = { texto = "¿Cuál es el lago más grande del mundo por superficie?", audio = "5808e2412481.mp3" }
+95fb9e31703d = { texto = "¿Cuál es el lago más profundo del mundo?", audio = "95fb9e31703d.mp3" }
+cb0791061b62 = { texto = "¿Cuál es el lago más grande de África?", audio = "cb0791061b62.mp3" }
+c872414746c6 = { texto = "¿Entre qué dos países está el lago Titicaca?", audio = "c872414746c6.mp3" }
+6ec418aab16f = { texto = "¿Qué mar baña Turquía por el norte?", audio = "6ec418aab16f.mp3" }
+262700f0b61e = { texto = "¿Qué mar está entre Italia y los Balcanes?", audio = "262700f0b61e.mp3" }
+fc8f006120bf = { texto = "¿Qué canal une el Atlántico y el Pacífico a través de Centroamérica?", audio = "fc8f006120bf.mp3" }
+a0eb038036c6 = { texto = "¿Qué canal une el Mediterráneo con el mar Rojo?", audio = "a0eb038036c6.mp3" }
+6b4a8f9c07cd = { texto = "¿Qué estrecho separa Alaska de Rusia?", audio = "6b4a8f9c07cd.mp3" }
+8adfe35d6ebe = { texto = "¿Qué mar separa Arabia de África?", audio = "8adfe35d6ebe.mp3" }
+d78837f81dd3 = { texto = "¿Cuál es el país más pequeño del mundo?", audio = "d78837f81dd3.mp3" }
+e80485cd7c64 = { texto = "¿Cuál es el país más grande de Sudamérica?", audio = "e80485cd7c64.mp3" }
+b04595d720ec = { texto = "¿Cuál es el segundo país más grande del mundo por superficie?", audio = "b04595d720ec.mp3" }
+624ef6d7c245 = { texto = "¿Cuál es el país más grande de África por superficie?", audio = "624ef6d7c245.mp3" }
+a5bf3e2dfe61 = { texto = "¿Cuál es el continente más pequeño?", audio = "a5bf3e2dfe61.mp3" }
+c3808c4d0827 = { texto = "¿Cuál es el continente más grande?", audio = "c3808c4d0827.mp3" }
+51af7a30cb53 = { texto = "¿Cuál es la isla más grande del mundo?", audio = "51af7a30cb53.mp3" }
+e3fe66776a55 = { texto = "¿Qué país tiene más islas del mundo, con más de 17.000?", audio = "e3fe66776a55.mp3" }
+a1faeda92dc2 = { texto = "¿Qué país tiene la mayor población del mundo (año 2023)?", audio = "a1faeda92dc2.mp3" }
+e026c774cfc8 = { texto = "¿Cuál es el único país del mundo que ocupa todo un continente?", audio = "e026c774cfc8.mp3" }
+b2573efb1411 = { texto = "¿Qué dos países comparten la isla de La Española?", audio = "b2573efb1411.mp3" }
+93926565a2a0 = { texto = "¿Qué país comparte frontera con Portugal?", audio = "93926565a2a0.mp3" }
+5d8ef5a5d482 = { texto = "¿Qué país NO tiene salida al mar?", audio = "5d8ef5a5d482.mp3" }
+1c6b5f410f54 = { texto = "¿Qué país sudamericano no tiene salida al mar?", audio = "1c6b5f410f54.mp3" }
+7942ca5363ef = { texto = "¿En qué país está la ciudad de Marrakech?", audio = "7942ca5363ef.mp3" }
+e08f120031c7 = { texto = "¿En qué país está la ciudad de Estambul?", audio = "e08f120031c7.mp3" }
+4c374e3ce1ee = { texto = "¿En qué país está la ciudad de Venecia?", audio = "4c374e3ce1ee.mp3" }
+14c6d653e50d = { texto = "¿En qué país está la ciudad de Praga?", audio = "14c6d653e50d.mp3" }
+979b6bc00285 = { texto = "¿En qué país está la ciudad de Dubái?", audio = "979b6bc00285.mp3" }
+65b42d6bec90 = { texto = "¿En qué país está la ciudad de Sídney?", audio = "65b42d6bec90.mp3" }
+b07a267652a4 = { texto = "¿En qué país está la ciudad de Bombay?", audio = "b07a267652a4.mp3" }
+655cad9b030d = { texto = "¿En qué país está Río de Janeiro?", audio = "655cad9b030d.mp3" }
+2b8b6dc5dd4d = { texto = "¿En qué país está Cuzco?", audio = "2b8b6dc5dd4d.mp3" }
+d6cb6493bb07 = { texto = "¿En qué país está la ciudad de Casablanca?", audio = "d6cb6493bb07.mp3" }
+1c223b330503 = { texto = "¿En qué país está la ciudad de Tombuctú?", audio = "1c223b330503.mp3" }
+380f6d302ee8 = { texto = "¿En qué país está la ciudad de San Petersburgo?", audio = "380f6d302ee8.mp3" }
+835c8650f1c5 = { texto = "¿En qué continente está Tailandia?", audio = "835c8650f1c5.mp3" }
+acf946db9b05 = { texto = "¿En qué continente está Perú?", audio = "acf946db9b05.mp3" }
+c21fc2ae3123 = { texto = "¿En qué continente está Nueva Zelanda?", audio = "c21fc2ae3123.mp3" }
+4810d99445c5 = { texto = "¿En qué continente está Kenia?", audio = "4810d99445c5.mp3" }
+fd2a870dd9ad = { texto = "¿En qué continente está Madagascar?", audio = "fd2a870dd9ad.mp3" }
+aa5bd9aa2816 = { texto = "¿En qué continente está Islandia?", audio = "aa5bd9aa2816.mp3" }
+d2c1b0e3633a = { texto = "¿En qué continente está Groenlandia desde el punto de vista geográfico?", audio = "d2c1b0e3633a.mp3" }
+1f3f4db82d89 = { texto = "¿En qué ciudad está el Coliseo?", audio = "1f3f4db82d89.mp3" }
+6aeea4519bf8 = { texto = "¿En qué país está la Torre de Pisa?", audio = "6aeea4519bf8.mp3" }
+e7b1c25354dd = { texto = "¿En qué ciudad está el Big Ben?", audio = "e7b1c25354dd.mp3" }
+9afdcd167fa9 = { texto = "¿En qué ciudad está la Estatua de la Libertad?", audio = "9afdcd167fa9.mp3" }
+21e656b05a37 = { texto = "¿En qué país está el Taj Mahal?", audio = "21e656b05a37.mp3" }
+b86f1b547527 = { texto = "¿En qué país está Machu Picchu?", audio = "b86f1b547527.mp3" }
+b1a68be9af14 = { texto = "¿En qué ciudad está la estatua del Cristo Redentor?", audio = "b1a68be9af14.mp3" }
+8fc6cccee0e9 = { texto = "¿En qué ciudad está la Acrópolis con el Partenón?", audio = "8fc6cccee0e9.mp3" }
+dd0f480c24b3 = { texto = "¿En qué país está el templo de Angkor Wat?", audio = "dd0f480c24b3.mp3" }
+715e83b40411 = { texto = "¿En qué país está la antigua ciudad de Petra?", audio = "715e83b40411.mp3" }
+8d3c1e95bbbf = { texto = "¿En qué país está el monumento de Stonehenge?", audio = "8d3c1e95bbbf.mp3" }
+7fd240fa8454 = { texto = "¿En qué ciudad está el Burj Khalifa, el edificio más alto del mundo?", audio = "7fd240fa8454.mp3" }
+7d38dd25a4e6 = { texto = "¿En qué ciudad está la Ópera con forma de velas?", audio = "7d38dd25a4e6.mp3" }
+612c0d98077b = { texto = "¿En qué ciudad está la Puerta de Brandeburgo?", audio = "612c0d98077b.mp3" }
+73e9aa0e2ed7 = { texto = "¿En qué ciudad está el Kremlin?", audio = "73e9aa0e2ed7.mp3" }
+4d9040006b79 = { texto = "¿En qué país están las pirámides de Guiza?", audio = "4d9040006b79.mp3" }
+8e6607505bb0 = { texto = "¿En qué país está la pirámide de Chichén Itzá?", audio = "8e6607505bb0.mp3" }
+baaf70dd4590 = { texto = "¿En qué ciudad está la Torre CN?", audio = "baaf70dd4590.mp3" }
+145d80d8a689 = { texto = "¿En qué ciudad está la Casa Blanca?", audio = "145d80d8a689.mp3" }
+99f3622469b0 = { texto = "¿En qué ciudad está la mezquita de Santa Sofía?", audio = "99f3622469b0.mp3" }
+dfaf4117cf90 = { texto = "¿En qué país está el Palacio de Versalles?", audio = "dfaf4117cf90.mp3" }
+ed85072c5e47 = { texto = "¿En qué país está la roca de Uluru?", audio = "ed85072c5e47.mp3" }
+e4f7ca80ce75 = { texto = "¿En qué ciudad está la estatua de La Sirenita?", audio = "e4f7ca80ce75.mp3" }
+9380f09a67c8 = { texto = "¿En qué ciudad está el Atomium?", audio = "9380f09a67c8.mp3" }
+f28eee6fa0a9 = { texto = "¿En qué ciudad está el Museo del Louvre?", audio = "f28eee6fa0a9.mp3" }
+c5e26980b6f4 = { texto = "¿En qué ciudad está la Ciudad Prohibida?", audio = "c5e26980b6f4.mp3" }
+448c69f52b48 = { texto = "¿En qué país están las cataratas del Iguazú, junto a Argentina?", audio = "448c69f52b48.mp3" }
+10a95d6faa26 = { texto = "¿Qué dos países separan las cataratas del Niágara?", audio = "10a95d6faa26.mp3" }
+0124bfb68c30 = { texto = "¿En qué ciudad está la Torre de Belém?", audio = "0124bfb68c30.mp3" }
+f90819e27bc0 = { texto = "¿En qué ciudad está el Empire State Building?", audio = "f90819e27bc0.mp3" }
+1661133499ff = { texto = "¿En qué ciudad está el puente Golden Gate?", audio = "1661133499ff.mp3" }
+8b18ff72c1b5 = { texto = "¿Cuál es la moneda de Japón?", audio = "8b18ff72c1b5.mp3" }
+38fc6a9a08da = { texto = "¿Cuál es la moneda del Reino Unido?", audio = "38fc6a9a08da.mp3" }
+40ee7a5f7c47 = { texto = "¿Cuál es la moneda de Suiza?", audio = "40ee7a5f7c47.mp3" }
+3e56c21509c9 = { texto = "¿Cuál es la moneda de Rusia?", audio = "3e56c21509c9.mp3" }
+532c941a77e8 = { texto = "¿Cuál es la moneda de la India?", audio = "532c941a77e8.mp3" }
+0516e622d91f = { texto = "¿Cuál es la moneda de China?", audio = "0516e622d91f.mp3" }
+9f73ce4c362d = { texto = "¿Cuál es la moneda de Brasil?", audio = "9f73ce4c362d.mp3" }
+41d3b53716a4 = { texto = "¿Cuál es la moneda de México?", audio = "41d3b53716a4.mp3" }
+9fcba74fd44d = { texto = "¿Cuál es la moneda de Suecia?", audio = "9fcba74fd44d.mp3" }
+ff434a15b272 = { texto = "¿Cuál es la moneda de Polonia?", audio = "ff434a15b272.mp3" }
+f1ba3d0c9817 = { texto = "¿Cuál es la moneda de Turquía?", audio = "f1ba3d0c9817.mp3" }
+05f95dbc428f = { texto = "¿Cuál es la moneda de Corea del Sur?", audio = "05f95dbc428f.mp3" }
+c51cc7fe9eeb = { texto = "¿Cuál es la moneda de Sudáfrica?", audio = "c51cc7fe9eeb.mp3" }
+040a4aa45111 = { texto = "¿Cuál es la moneda de Canadá?", audio = "040a4aa45111.mp3" }
+9d7a64cb69f8 = { texto = "¿Cuál es la moneda de Tailandia?", audio = "9d7a64cb69f8.mp3" }
+e02e1e7587fe = { texto = "¿Cuál es la moneda de Hungría?", audio = "e02e1e7587fe.mp3" }
+5ddbbac5d492 = { texto = "¿Cuál es la moneda de Dinamarca?", audio = "5ddbbac5d492.mp3" }
+71ebc994feff = { texto = "¿Cuál es la moneda de Egipto?", audio = "71ebc994feff.mp3" }
+ef16bea0774f = { texto = "¿Qué país tiene la mayor extensión de costa del mundo?", audio = "ef16bea0774f.mp3" }
+c1fda1851283 = { texto = "¿Cuál es la sede de gobierno más alta del mundo, a unos 3.600 m de altitud?", audio = "c1fda1851283.mp3" }
+e8b50aef42e7 = { texto = "¿Cuál es la cascada más alta del mundo, en Venezuela?", audio = "e8b50aef42e7.mp3" }
+2a379431a3b4 = { texto = "¿Qué arrecife es la mayor estructura viva del mundo, frente a Australia?", audio = "2a379431a3b4.mp3" }
+7c658cdff874 = { texto = "¿Qué línea imaginaria divide la Tierra en hemisferio norte y sur?", audio = "7c658cdff874.mp3" }
+73947d74dd94 = { texto = "¿Qué meridiano pasa por Londres y marca la longitud cero?", audio = "73947d74dd94.mp3" }
+4227bfe8b575 = { texto = "¿Qué país sudamericano toma su nombre de la línea imaginaria que lo atraviesa?", audio = "4227bfe8b575.mp3" }
+d80a1f6e7b25 = { texto = "¿Cuál es la ciudad más poblada de Estados Unidos?", audio = "d80a1f6e7b25.mp3" }
+e54356b50f89 = { texto = "¿Qué ciudad es la capital de Cataluña?", audio = "e54356b50f89.mp3" }
+783761501b65 = { texto = "¿Cuál es la ciudad más grande de Canadá por población?", audio = "783761501b65.mp3" }
+0b8141b6018e = { texto = "¿Qué ciudad de Turquía está en dos continentes, Europa y Asia?", audio = "0b8141b6018e.mp3" }
+04139994f831 = { texto = "¿Qué estrecho separa Europa de Asia en Estambul?", audio = "04139994f831.mp3" }
+84ff9f17dc81 = { texto = "¿Qué país es famoso por sus fiordos?", audio = "84ff9f17dc81.mp3" }
+febe35f4b2c8 = { texto = "¿Qué país es conocido como «el país de los mil lagos»?", audio = "febe35f4b2c8.mp3" }
+8b7dfdeb120c = { texto = "¿Qué país tiene forma alargada y estrecha en el oeste de Sudamérica?", audio = "8b7dfdeb120c.mp3" }
+093e65f7dab2 = { texto = "¿A qué país pertenece Groenlandia?", audio = "093e65f7dab2.mp3" }
+077c9476c164 = { texto = "¿Cómo se llama la ciudad de Italia situada en un grupo de 118 pequeñas islas?", audio = "077c9476c164.mp3" }
+13ddb73c8061 = { texto = "¿Cuál de estas ciudades está más al norte?", audio = "13ddb73c8061.mp3" }
+b8dab26c4dbb = { texto = "¿Cuál es el golfo que separa Finlandia de Suecia?", audio = "b8dab26c4dbb.mp3" }
+08f58ce3022b = { texto = "¿Cuál es el país de la Unión Europea con la mayor densidad de población?", audio = "08f58ce3022b.mp3" }
+98d6ff58e673 = { texto = "¿Cuál es el río más largo de Francia?", audio = "98d6ff58e673.mp3" }
+c0bff524b80b = { texto = "¿Cuál es el río más largo de Italia?", audio = "c0bff524b80b.mp3" }
+cc44916bbe39 = { texto = "¿Cuál es el volcán activo más alto de Europa?", audio = "cc44916bbe39.mp3" }
+dc5ed5b55cf0 = { texto = "¿Cuál es la capital de Albania?", audio = "dc5ed5b55cf0.mp3" }
+c17d393579c9 = { texto = "¿Cuál es la capital de Bielorrusia?", audio = "c17d393579c9.mp3" }
+34f5669cb22a = { texto = "¿Cuál es la ciudad más poblada de Suiza?", audio = "34f5669cb22a.mp3" }
+4b10232ee289 = { texto = "¿Cuáles son las cordilleras más prominentes de Europa?", audio = "4b10232ee289.mp3" }
+d878244b5843 = { texto = "¿De qué país es Budapest la capital?", audio = "d878244b5843.mp3" }
+42e8dbc17d5b = { texto = "¿Dónde se encuentra Hellas?", audio = "42e8dbc17d5b.mp3" }
+6f4c03ddf635 = { texto = "¿Dónde se halla la cuenca hidrográfica del Río Rin?", audio = "6f4c03ddf635.mp3" }
+e7c0d5a45fb8 = { texto = "¿En qué grupo insular se halla la isla de Formentera?", audio = "e7c0d5a45fb8.mp3" }
+002311b55e24 = { texto = "¿En qué mar desemboca el rio Ródano?", audio = "002311b55e24.mp3" }
+0a5b5d9c6665 = { texto = "¿A orillas de qué río está situada la ciudad de Londres?", audio = "0a5b5d9c6665.mp3" }
+00adc44959c5 = { texto = "¿Qué capital está caldeada por aguas termales volcánicas?", audio = "00adc44959c5.mp3" }
+8b110c4be125 = { texto = "¿Qué ciudad es la capital de Liechtenstein?", audio = "8b110c4be125.mp3" }
+5546f00148e0 = { texto = "¿Qué país tiene Tallin como su capital?", audio = "5546f00148e0.mp3" }
+e024b26b385e = { texto = "¿Qué río europeo pasa por 10 países y 4 capitales?", audio = "e024b26b385e.mp3" }
+dc5c9a1cd297 = { texto = "¿Cómo es el diámetro polar de la Tierra comparado con el diámetro ecuatorial?", audio = "dc5c9a1cd297.mp3" }
+c59b197e131a = { texto = "¿Cómo se le llama a una colina de arena suelta construida por el viento o el flujo del agua?", audio = "c59b197e131a.mp3" }
+5e413fd5a0a6 = { texto = "¿Cómo se llama el meridiano que pasa por Londres?", audio = "5e413fd5a0a6.mp3" }
+f25acc60e185 = { texto = "¿Cómo se llama el océano que se encuentra entre África y Australia?", audio = "f25acc60e185.mp3" }
+91a303ec6879 = { texto = "¿Cómo se llama la parte de la Tierra compuesta por toda la vida?", audio = "91a303ec6879.mp3" }
+457db00c32ac = { texto = "¿Cómo se llamaba el super-continente que existió hace aproximadamente 335-175 millones de años?", audio = "457db00c32ac.mp3" }
+b0394d2c70aa = { texto = "¿Cuál de estos es un herbazal tropical?", audio = "b0394d2c70aa.mp3" }
+fb926b4b082a = { texto = "¿Cuál es el punto más al sur de África?", audio = "fb926b4b082a.mp3" }
+ca6c000c8e63 = { texto = "¿Cuál es el término habitual en geografía para la altura angular de un objeto sobre el horizonte?", audio = "ca6c000c8e63.mp3" }
+1430b39f61d2 = { texto = "¿Cuál es la isla más grande del océano Pacífico?", audio = "1430b39f61d2.mp3" }
+7e7049f05fd3 = { texto = "¿Cuál es la mayor porción de nuestra hidrosfera, representando hasta un 46% de la misma?", audio = "7e7049f05fd3.mp3" }
+e1725dff5c10 = { texto = "¿Cuál es la noche más corta en el hemisferio sur?", audio = "e1725dff5c10.mp3" }
+6fc1f91d669c = { texto = "¿Cuál es la principal vegetación de las zonas estepáricas?", audio = "6fc1f91d669c.mp3" }
+8b3776c35889 = { texto = "¿Cuál es la proporción de tierra a océano en el hemisferio sur?", audio = "8b3776c35889.mp3" }
+ddf22be577f0 = { texto = "¿Cuánta área terrestre en el mundo está ocupada por desiertos cálidos y fríos?", audio = "ddf22be577f0.mp3" }
+1a2fd67c60a0 = { texto = "¿En qué meses tienen lugar los dos equinoccios respectivamente?", audio = "1a2fd67c60a0.mp3" }
+a4a4d38cc8c8 = { texto = "¿En qué océano se encuentra la Corriente del Golfo?", audio = "a4a4d38cc8c8.mp3" }
+1b0554528c2e = { texto = "¿En qué región del Océano Atlántico se dice que han desaparecido aviones y barcos misteriosamente?", audio = "1b0554528c2e.mp3" }
+01fca9e3f14f = { texto = "¿En qué se divide la litosfera terrestre?", audio = "01fca9e3f14f.mp3" }
+53a3e1ac8d77 = { texto = "¿Qué áreas geográficas componen el Nuevo Mundo?", audio = "53a3e1ac8d77.mp3" }
+efc214bc27c4 = { texto = "¿Qué áreas geográficas componen el Viejo Mundo?", audio = "efc214bc27c4.mp3" }
+894a6a336d77 = { texto = "¿Qué causa la crecida y bajada de los niveles marinos?", audio = "894a6a336d77.mp3" }
+59ff02c57fc2 = { texto = "¿Qué continente tiene la cordillera más larga del mundo?", audio = "59ff02c57fc2.mp3" }
+959cdc523d54 = { texto = "¿Qué continente tiene más países?", audio = "959cdc523d54.mp3" }
+fecb9d6b6828 = { texto = "¿Qué mar no tiene playas?", audio = "fecb9d6b6828.mp3" }
+b19b39c86eeb = { texto = "¿Qué otra escala se usa para medir la intensidad de los terremotos, además de la de Richter?", audio = "b19b39c86eeb.mp3" }
+b971d53c4f6d = { texto = "¿Qué rama de conocimiento estudia las rocas y los procesos que las hacen cambiar a lo largo del tiempo?", audio = "b971d53c4f6d.mp3" }
+300236b297c9 = { texto = "¿Qué rama de la geografía estudia la distribución de especies y ecosistemas a lo largo del tiempo?", audio = "300236b297c9.mp3" }
+43e7629fc2df = { texto = "¿Qué representan los isohelios?", audio = "43e7629fc2df.mp3" }
+e9b48083618f = { texto = "¿Qué representan los isonefos?", audio = "e9b48083618f.mp3" }
+b6baa154efe2 = { texto = "¿Qué son siroco, mistral y levante?", audio = "b6baa154efe2.mp3" }
+287c47fea5f7 = { texto = "¿Cómo se llama el río situado a lo largo de la frontera entre Estados Unidos y México?", audio = "287c47fea5f7.mp3" }
+bad806811f5a = { texto = "¿Cuál era el antiguo nombre de la isla de Sri Lanka?", audio = "bad806811f5a.mp3" }
+eb205addeb71 = { texto = "¿Cuál es el estado más grande en área en los Estados Unidos de América?", audio = "eb205addeb71.mp3" }
+ef07ef77256c = { texto = "¿Cuál es el lago de agua dulce más grande de África?", audio = "ef07ef77256c.mp3" }
+2e443cc76b46 = { texto = "¿Cuál es el río más largo de América del Sur?", audio = "2e443cc76b46.mp3" }
+d3a4e60cec58 = { texto = "¿Cuál es el río más largo de Asia?", audio = "d3a4e60cec58.mp3" }
+94d7db392bf0 = { texto = "¿Cuál es el único país centroamericano sin costa en el Caribe?", audio = "94d7db392bf0.mp3" }
+026917c45a60 = { texto = "¿Cuál es la capital de Jamaica?", audio = "026917c45a60.mp3" }
+faae9b81c043 = { texto = "¿Cuál fue el primer parque nacional de Estados Unidos?", audio = "faae9b81c043.mp3" }
+ebfcd39ed02a = { texto = "¿Cuántos estados componen los Estados Unidos de América?", audio = "ebfcd39ed02a.mp3" }
+00337ff74ac8 = { texto = "¿De qué país es Bagdad la capital?", audio = "00337ff74ac8.mp3" }
+b83d5ecd0ec4 = { texto = "¿De qué país es Nairobi la capital?", audio = "b83d5ecd0ec4.mp3" }
+f4ab2a3c8dcf = { texto = "¿De qué país es Sucre la capital?", audio = "f4ab2a3c8dcf.mp3" }
+b3f916d96cf6 = { texto = "¿En qué ciudad se encuentra la famosa playa de Copacabana?", audio = "b3f916d96cf6.mp3" }
+64a422ce53af = { texto = "¿En qué continente está Eritrea?", audio = "64a422ce53af.mp3" }
+cd43b1f54b46 = { texto = "¿En qué continente se encuentra Guyana?", audio = "cd43b1f54b46.mp3" }
+3771616fd31e = { texto = "¿En qué continente se encuentran las montañas más altas del mundo?", audio = "3771616fd31e.mp3" }
+0b2313aef6b1 = { texto = "¿En qué océano están las Seychelles?", audio = "0b2313aef6b1.mp3" }
+7dfc67044350 = { texto = "¿En qué país está la ciudad de Brisbane?", audio = "7dfc67044350.mp3" }
+425d8e23c3d7 = { texto = "¿En qué país se encuentra el punto más septentrional de África?", audio = "425d8e23c3d7.mp3" }
+a99210f84470 = { texto = "¿En qué país se puede encontrar la cima del monte Kilimanjaro?", audio = "a99210f84470.mp3" }
+76e2241f069a = { texto = "¿Qué conecta el canal de Suez?", audio = "76e2241f069a.mp3" }
+dc9ac3baaa6d = { texto = "¿Qué desierto tienen en común Botswana, Namibia y Sudáfrica?", audio = "dc9ac3baaa6d.mp3" }
+b240a5262da8 = { texto = "¿Qué dos países rodean el Mar Muerto?", audio = "b240a5262da8.mp3" }
+b858d6eb4a24 = { texto = "¿Qué país se conoce a veces como el «Reino Medio»?", audio = "b858d6eb4a24.mp3" }
+b119b591b9d4 = { texto = "¿Qué país tiene a Puerto Príncipe como capital?", audio = "b119b591b9d4.mp3" }
+b33f8080b790 = { texto = "¿Dónde está la sede de las Naciones Unidas?", audio = "b33f8080b790.mp3" }
+2918aa704202 = { texto = "¿Dónde están las oficinas centrales de la INTERPOL?", audio = "2918aa704202.mp3" }
+2e562bcadadb = { texto = "¿Dónde están las oficinas centrales de la Organización Mundial de la Salud?", audio = "2e562bcadadb.mp3" }
+d55103043db6 = { texto = "¿Dónde están las oficinas centrales del Comité Internacional de la Cruz Roja?", audio = "d55103043db6.mp3" }
+1b862bf511af = { texto = "¿Dónde tiene la Comisión Europea su sede?", audio = "1b862bf511af.mp3" }
+e867511f5c3b = { texto = "¿Quiénes son los estados miembros de la Benelux?", audio = "e867511f5c3b.mp3" }
+0a6c8605d8ef = { texto = "¿Cómo se llama el palacio de Londres en el que reside el monarca de Inglaterra?", audio = "0a6c8605d8ef.mp3" }
+11d2e1d7b24b = { texto = "¿Cuál es el área de la superfície terrestre a menor altura?", audio = "11d2e1d7b24b.mp3" }
+1a9080a6d0c2 = { texto = "¿Cuál es el continente más grande y poblado del mundo?", audio = "1a9080a6d0c2.mp3" }
+c60e8d04642d = { texto = "¿Cuál es el desierto cálido más seco de la Tierra?", audio = "c60e8d04642d.mp3" }
+cb8bccc39e6b = { texto = "¿Cuál es el país más pequeño por área y población del mundo?", audio = "cb8bccc39e6b.mp3" }
+64c2dd92e33b = { texto = "¿Cuál es el punto más profundo de la Tierra?", audio = "64c2dd92e33b.mp3" }
+6b77c687ec74 = { texto = "¿Cuál es el río más largo de África?", audio = "6b77c687ec74.mp3" }
+e76a6cc56611 = { texto = "¿Cuál es el río más profundo de la Tierra, alcanzando los 220 m?", audio = "e76a6cc56611.mp3" }
+c537fccc09a5 = { texto = "¿Cuál es la cordillera continental más larga del mundo?", audio = "c537fccc09a5.mp3" }
+2db85be50f91 = { texto = "¿En qué país se encuentra la ciudad con el sistema de metro más largo del mundo?", audio = "2db85be50f91.mp3" }
+28869af0184e = { texto = "¿Qué dos países hacen frontera con el mayor número de países?", audio = "28869af0184e.mp3" }
+d3d838445dc9 = { texto = "¿A cuál de los siguientes países pertenecía la aerolínea Olympic Airways?", audio = "d3d838445dc9.mp3" }
+7d42bfb3fecb = { texto = "¿A qué país representa la matrícula internacional de automóviles «CH»?", audio = "7d42bfb3fecb.mp3" }
+dd0089f1718a = { texto = "¿De qué país es KLM la aerolínea nacional?", audio = "dd0089f1718a.mp3" }
+a965d5837871 = { texto = "¿De qué país es la aerolínea nacional «TAP»?", audio = "a965d5837871.mp3" }
+0486f0a4fcdc = { texto = "¿A qué gran ciudad sirve principalmente el aeropuerto de Narita?", audio = "0486f0a4fcdc.mp3" }
+c93d104b1422 = { texto = "¿En qué lado de la carretera se debe conducir en Japón?", audio = "c93d104b1422.mp3" }
+980a47ec41c0 = { texto = "¿Qué país es el creador del «tren bala» de alta velocidad?", audio = "980a47ec41c0.mp3" }
+696fc358977a = { texto = "¿Qué país tiene «E» como placa de matrícula internacional?", audio = "696fc358977a.mp3" }
+f3a462d5f57e = { texto = "¿Qué país tiene «IS» como matrícula de coche?", audio = "f3a462d5f57e.mp3" }
+051022b24192 = { texto = "¿Qué país tiene Aer Lingus como aerolínea nacional?", audio = "051022b24192.mp3" }
+247f6e363874 = { texto = "¿A qué país pertenecía la aeolínea internacional Trans World Airlines?", audio = "247f6e363874.mp3" }
+e0aa01c34eb3 = { texto = "¿Dónde le gustaría pasar las vacaciones de verano?", audio = "e0aa01c34eb3.mp3" }
+965491ff3700 = { texto = "¿Qué destino español elegiría?", audio = "965491ff3700.mp3" }
+aea3be0f774c = { texto = "¿Qué clima prefiere?", audio = "aea3be0f774c.mp3" }
+0ce5d4e8dcbc = { texto = "¿Qué viaje prefiere?", audio = "0ce5d4e8dcbc.mp3" }
+a6d8525afba4 = { texto = "¿A qué ciudad europea le gustaría ir?", audio = "a6d8525afba4.mp3" }
+ec3f1051ad2b = { texto = "¿Qué paisaje prefiere?", audio = "ec3f1051ad2b.mp3" }
+6761792e10b7 = { texto = "¿Dónde le gustaría vivir?", audio = "6761792e10b7.mp3" }
+97a4abb54b82 = { texto = "¿Qué continente elegiría explorar?", audio = "97a4abb54b82.mp3" }
+a303df586f8f = { texto = "¿Cuál elegiría como isla de vacaciones?", audio = "a303df586f8f.mp3" }
+16410f303133 = { texto = "¿Qué estación del año prefiere?", audio = "16410f303133.mp3" }
+f44e82bdf4e6 = { texto = "¿Cómo prefiere viajar?", audio = "f44e82bdf4e6.mp3" }
+ad65bf7dbabc = { texto = "¿Qué alojamiento elegiría?", audio = "ad65bf7dbabc.mp3" }
+30583a54a26e = { texto = "¿Qué haría antes en la playa?", audio = "30583a54a26e.mp3" }
+d8f1b4085005 = { texto = "¿Dónde le gustaría ir de escapada de fin de semana?", audio = "d8f1b4085005.mp3" }
+1e79438881d6 = { texto = "¿Qué país le gustaría visitar?", audio = "1e79438881d6.mp3" }
+db86161c2d88 = { texto = "¿Qué prefiere hacer de vacaciones?", audio = "db86161c2d88.mp3" }
+f0bfb8b61725 = { texto = "¿Qué ciudad española elegiría para vivir?", audio = "f0bfb8b61725.mp3" }
+b20e45a6c873 = { texto = "¿Cuál elegiría como lugar para una luna de miel?", audio = "b20e45a6c873.mp3" }
+b4774fc45dd4 = { texto = "¿Qué entorno prefiere para desconectar?", audio = "b4774fc45dd4.mp3" }
+d9dbc2ed3f3e = { texto = "¿Qué temperatura del mar prefiere para bañarse?", audio = "d9dbc2ed3f3e.mp3" }
+1055be228151 = { texto = "¿Cuándo prefiere ir de vacaciones?", audio = "1055be228151.mp3" }
+8a4bd69d3ee7 = { texto = "¿Qué le gustaría ver de cerca?", audio = "8a4bd69d3ee7.mp3" }
+72b049ea89a5 = { texto = "¿Qué ruta de senderismo elegiría?", audio = "72b049ea89a5.mp3" }
+b9dbb514d30b = { texto = "¿Dónde le gustaría pasar la Nochevieja?", audio = "b9dbb514d30b.mp3" }
+f5b3af117d3d = { texto = "¿Qué haría antes en una ciudad nueva?", audio = "f5b3af117d3d.mp3" }
+d3c417a80c32 = { texto = "¿Cuántos metros mide la Torre Eiffel (con antenas)?", audio = "d3c417a80c32.mp3" }
+93600bb7629f = { texto = "Marca un rango que contenga la población de España (millones)", audio = "93600bb7629f.mp3" }
+34623997ff54 = { texto = "¿Cuántos metros mide el Teide, el pico más alto de España?", audio = "34623997ff54.mp3" }
+09d5f90989a3 = { texto = "¿Cuántos metros mide el Mulhacén, el pico más alto de la península?", audio = "09d5f90989a3.mp3" }
+02f62827f724 = { texto = "¿Cuántos metros mide el Aneto, el pico más alto de los Pirineos?", audio = "02f62827f724.mp3" }
+d067cc7be2d0 = { texto = "¿Cuántos metros mide el Almanzor, el pico más alto de la sierra de Gredos?", audio = "d067cc7be2d0.mp3" }
+39f65c19d8a2 = { texto = "¿Cuántos metros mide el Everest, la montaña más alta del mundo?", audio = "39f65c19d8a2.mp3" }
+894530a5f147 = { texto = "¿Cuántos metros mide el Kilimanjaro?", audio = "894530a5f147.mp3" }
+066cb9230023 = { texto = "¿Cuántos kilómetros tiene el río Tajo, el más largo de la península?", audio = "066cb9230023.mp3" }
+439e71f3583c = { texto = "¿Cuántos kilómetros mide el río Ebro?", audio = "439e71f3583c.mp3" }
+95949ddb5df0 = { texto = "¿Cuántos kilómetros mide el Guadalquivir?", audio = "95949ddb5df0.mp3" }
+b10988c30648 = { texto = "¿Cuántos kilómetros mide el río Nilo?", audio = "b10988c30648.mp3" }
+fdb3d43c39d0 = { texto = "¿Cuántos kilómetros mide el Camino de Santiago Francés, de Saint-Jean-Pied-de-Port a Santiago?", audio = "fdb3d43c39d0.mp3" }
+4bc9a89575a4 = { texto = "¿Cuántos kilómetros hay en línea recta entre Madrid y Barcelona?", audio = "4bc9a89575a4.mp3" }
+4ee0d103efc6 = { texto = "¿Cuántos kilómetros hay en línea recta entre Madrid y Sevilla?", audio = "4ee0d103efc6.mp3" }
+284b61c894ec = { texto = "¿Cuántos kilómetros hay en línea recta entre Madrid y Valencia?", audio = "284b61c894ec.mp3" }
+4541a896b68d = { texto = "¿Cuántos kilómetros hay en línea recta entre Madrid y París?", audio = "4541a896b68d.mp3" }
+9d582d993afa = { texto = "¿Cuántos kilómetros hay en línea recta entre Madrid y Nueva York?", audio = "9d582d993afa.mp3" }
+185bc3545a35 = { texto = "¿Cuántos kilómetros cuadrados tiene España, islas incluidas?", audio = "185bc3545a35.mp3" }
+71650f3f2d42 = { texto = "¿Cuántos kilómetros cuadrados tiene Mallorca, aproximadamente?", audio = "71650f3f2d42.mp3" }
+7d6c8518f6c2 = { texto = "¿Cuántos habitantes tenía España a 1 de enero de 2024, según el INE?", audio = "7d6c8518f6c2.mp3" }
+c46ae04757c3 = { texto = "¿Cuántos habitantes tenía la ciudad de Madrid en 2024, según el INE?", audio = "c46ae04757c3.mp3" }
+7ce89b1b86e0 = { texto = "¿Cuántos habitantes tenía la ciudad de Barcelona en 2024, según el INE?", audio = "7ce89b1b86e0.mp3" }
+df3523d4ab4a = { texto = "¿Cuántos habitantes tenía la ciudad de Valencia en 2024, según el INE?", audio = "df3523d4ab4a.mp3" }
+3b34b0aeb71b = { texto = "¿Cuántas personas vivían en el mundo en 2024, según la ONU?", audio = "3b34b0aeb71b.mp3" }
+c4eed3d91550 = { texto = "¿Cuántos habitantes tenía India en 2024, según la ONU?", audio = "c4eed3d91550.mp3" }
+889e40211e56 = { texto = "¿Cuántos habitantes tenía Alemania en 2024?", audio = "889e40211e56.mp3" }
+e5a0aef97b9d = { texto = "¿Cuántos metros mide la altura del Burj Khalifa, el edificio más alto del mundo?", audio = "e5a0aef97b9d.mp3" }
+2f0600ed4917 = { texto = "¿Cuántos metros mide la altura original de la Gran Pirámide de Guiza?", audio = "2f0600ed4917.mp3" }
+229bce0eb118 = { texto = "¿Cuántos metros mide el Salto Ángel, la cascada más alta del mundo?", audio = "229bce0eb118.mp3" }
+252596326cce = { texto = "¿Cuántos metros de profundidad tiene la Fosa de las Marianas?", audio = "252596326cce.mp3" }
+f73822212a4a = { texto = "¿Cuántos kilómetros tiene el Estrecho de Gibraltar en su punto más estrecho?", audio = "f73822212a4a.mp3" }
+9e54dcbbe21c = { texto = "¿Cuántos países forman la ONU?", audio = "9e54dcbbe21c.mp3" }
+089d3ae976f9 = { texto = "¿Cuántas provincias tiene España?", audio = "089d3ae976f9.mp3" }
+a4804397786e = { texto = "¿Cuántas comunidades autónomas tiene España, sin contar las dos ciudades autónomas?", audio = "a4804397786e.mp3" }
+48a56126df35 = { texto = "¿Cuántas islas principales tiene el archipiélago canario?", audio = "48a56126df35.mp3" }
+fe9c71eef175 = { texto = "¿Cuántos países forman la Unión Europea desde la salida del Reino Unido?", audio = "fe9c71eef175.mp3" }
+2cf59b7df984 = { texto = "¿Cuál es la capital de España?", audio = "2cf59b7df984.mp3" }
+e4ff45ccbd3f = { texto = "¿De qué colores es la bandera de España?", audio = "e4ff45ccbd3f.mp3" }
+d3f479e36c7c = { texto = "¿En qué ciudad está la Sagrada Familia?", audio = "d3f479e36c7c.mp3" }
+1cc89fd2c311 = { texto = "Madrid es la capital de España.", audio = "1cc89fd2c311.mp3" }
+af7ee40414f5 = { texto = "¿Capital de los Países Bajos?", audio = "af7ee40414f5.mp3" }
+b0d2248b87ad = { texto = "¿Capital de Rumanía?", audio = "b0d2248b87ad.mp3" }
+64550f1f36f8 = { texto = "¿Capital de Eslovenia?", audio = "64550f1f36f8.mp3" }
+379e41cdb605 = { texto = "¿Capital de los Emiratos Árabes Unidos?", audio = "379e41cdb605.mp3" }
+336787d86c5d = { texto = "¿Capital de Jordania?", audio = "336787d86c5d.mp3" }
+6a9c62bd7403 = { texto = "¿Capital de Honduras?", audio = "6a9c62bd7403.mp3" }
+27e1f9953081 = { texto = "¿Capital de Nicaragua?", audio = "27e1f9953081.mp3" }
+13a75458b4d9 = { texto = "¿Capital de El Salvador?", audio = "13a75458b4d9.mp3" }
+f18a2639519a = { texto = "¿Capital de Puerto Rico?", audio = "f18a2639519a.mp3" }
+8ff65bf0ca41 = { texto = "¿Capital de Bangladés?", audio = "8ff65bf0ca41.mp3" }
+ec6e09994285 = { texto = "¿Capital de Camboya?", audio = "ec6e09994285.mp3" }
+25544e948213 = { texto = "¿Capital de Singapur?", audio = "25544e948213.mp3" }
+18f075734e5d = { texto = "¿Capital de Uganda?", audio = "18f075734e5d.mp3" }
+08e2519f8abf = { texto = "¿Capital de Madagascar?", audio = "08e2519f8abf.mp3" }
+e3090f50768b = { texto = "¿Capital de Taiwán?", audio = "e3090f50768b.mp3" }
+87e3cae0db2e = { texto = "¿Capital de Corea del Norte?", audio = "87e3cae0db2e.mp3" }
+8f2bbc01b407 = { texto = "¿Capital de Armenia?", audio = "8f2bbc01b407.mp3" }
+01b926592c70 = { texto = "¿Capital de Azerbaiyán?", audio = "01b926592c70.mp3" }
+6d2c2419ddff = { texto = "¿Capital de Luxemburgo?", audio = "6d2c2419ddff.mp3" }
+1e5ddee7f78f = { texto = "¿Capital de Malta?", audio = "1e5ddee7f78f.mp3" }
+d2b9fdb3b089 = { texto = "¿Capital de Chipre?", audio = "d2b9fdb3b089.mp3" }
+85d931db6642 = { texto = "¿Capital de Montenegro?", audio = "85d931db6642.mp3" }
+ea16ebbc1a68 = { texto = "¿Capital de Moldavia?", audio = "ea16ebbc1a68.mp3" }
+2b1b2122aaab = { texto = "¿Capital de Georgia?", audio = "2b1b2122aaab.mp3" }
+08a5197c07e2 = { texto = "¿Capital de Uzbekistán?", audio = "08a5197c07e2.mp3" }
+5ff4c44a84ad = { texto = "¿Qué forma tiene la bandera de Suiza?", audio = "5ff4c44a84ad.mp3" }
+db9cac127b61 = { texto = "¿Qué dibujo hay en el centro de la bandera de Japón?", audio = "db9cac127b61.mp3" }
+547a80afec85 = { texto = "¿Qué hoja aparece en la bandera de Canadá?", audio = "547a80afec85.mp3" }
+cba60c2b6c1c = { texto = "¿Qué colores tiene la bandera de Alemania?", audio = "cba60c2b6c1c.mp3" }
+2d3799bc4d88 = { texto = "¿Qué colores tiene la bandera de Italia?", audio = "2d3799bc4d88.mp3" }
+7804cedbf933 = { texto = "¿Qué colores tiene la bandera de Irlanda?", audio = "7804cedbf933.mp3" }
+2895b6f31a21 = { texto = "¿Cuántas estrellas tiene la bandera de Estados Unidos?", audio = "2895b6f31a21.mp3" }
+71b96dc3af08 = { texto = "¿Qué símbolo hay en la bandera de Turquía?", audio = "71b96dc3af08.mp3" }
+f8767d75d0a4 = { texto = "¿Qué colores tiene la bandera de Brasil?", audio = "f8767d75d0a4.mp3" }
+4bfd3ce9537e = { texto = "¿Qué tiene la bandera del Reino Unido?", audio = "4bfd3ce9537e.mp3" }
+ccbf7734edc7 = { texto = "¿Qué colores tiene la bandera de Francia?", audio = "ccbf7734edc7.mp3" }
+8dc05d4eb9d6 = { texto = "¿Qué se ve en la bandera de México?", audio = "8dc05d4eb9d6.mp3" }
+16dafe9d4208 = { texto = "El Sáhara está en África", audio = "16dafe9d4208.mp3" }
+985e16e5dd47 = { texto = "El Nilo desemboca en el mar Mediterráneo", audio = "985e16e5dd47.mp3" }
+aef9dd24a1ac = { texto = "El Amazonas es un río africano", audio = "aef9dd24a1ac.mp3" }
+4c6d3a0031d3 = { texto = "El Everest está en los Alpes", audio = "4c6d3a0031d3.mp3" }
+c9a63de5b38b = { texto = "El Danubio pasa por Viena", audio = "c9a63de5b38b.mp3" }
+781dfd28d212 = { texto = "El océano Pacífico es el más grande", audio = "781dfd28d212.mp3" }
+c3557875b8c0 = { texto = "Mónaco es más grande que el Vaticano", audio = "c3557875b8c0.mp3" }
+10198d334a80 = { texto = "Portugal tiene frontera con Francia", audio = "10198d334a80.mp3" }
+65dc034a2445 = { texto = "Tenerife es una isla balear", audio = "65dc034a2445.mp3" }
+c89b2a3c6afa = { texto = "El Teide está en la isla de Tenerife", audio = "c89b2a3c6afa.mp3" }
+0a1f838da771 = { texto = "Ceuta está en el continente africano", audio = "0a1f838da771.mp3" }
+c89d9a4a8ba4 = { texto = "Suiza tiene salida al mar", audio = "c89d9a4a8ba4.mp3" }
+49caeb1a59ef = { texto = "Rusia es el país más grande del mundo", audio = "49caeb1a59ef.mp3" }
+8d68a343b3f1 = { texto = "En Brasil se habla español", audio = "8d68a343b3f1.mp3" }
+1d1d50ecef12 = { texto = "La Antártida es un desierto", audio = "1d1d50ecef12.mp3" }
+d16a3bdec7c4 = { texto = "España y Marruecos tienen frontera terrestre", audio = "d16a3bdec7c4.mp3" }
+2c882cc97579 = { texto = "El mar Muerto está bajo el nivel del mar", audio = "2c882cc97579.mp3" }
+8a519e28f687 = { texto = "Nueva Zelanda forma parte de Australia", audio = "8a519e28f687.mp3" }
+5fec9c340c11 = { texto = "El Ebro desemboca en el Mediterráneo", audio = "5fec9c340c11.mp3" }
+8c82b9d54655 = { texto = "El Mediterráneo es un océano", audio = "8c82b9d54655.mp3" }
+18f367f1ab2c = { texto = "Lisboa está más al oeste que Madrid", audio = "18f367f1ab2c.mp3" }
+2ca9df6309cf = { texto = "Finlandia tiene frontera con Rusia", audio = "2ca9df6309cf.mp3" }
+c7867b34129d = { texto = "Estambul es la capital de Turquía", audio = "c7867b34129d.mp3" }
+e1ecf5b457a5 = { texto = "Sídney es la capital de Australia", audio = "e1ecf5b457a5.mp3" }
+ead7a90a64e3 = { texto = "Nueva York es la capital de Estados Unidos", audio = "ead7a90a64e3.mp3" }
+75a89a38e834 = { texto = "Barcelona es la capital de Cataluña", audio = "75a89a38e834.mp3" }
+4d931958c65e = { texto = "Bilbao está en Cantabria", audio = "4d931958c65e.mp3" }
+1b30df937f35 = { texto = "El Kilimanjaro está en Kenia", audio = "1b30df937f35.mp3" }
+f69f20cfc5ae = { texto = "Los Alpes cruzan Suiza", audio = "f69f20cfc5ae.mp3" }
+d27c274822eb = { texto = "Cuba es una isla", audio = "d27c274822eb.mp3" }
+dd8d9ddd1f33 = { texto = "Galicia está en el noroeste de España", audio = "dd8d9ddd1f33.mp3" }
+2c3b35bbbc24 = { texto = "El Tajo desemboca en Lisboa", audio = "2c3b35bbbc24.mp3" }
+0b785b3ed0af = { texto = "Sudáfrica tiene tres capitales", audio = "0b785b3ed0af.mp3" }
+0994ad7ae1d8 = { texto = "El Polo Norte está sobre un continente", audio = "0994ad7ae1d8.mp3" }
+79a6be89b8c1 = { texto = "Groenlandia es un país independiente", audio = "79a6be89b8c1.mp3" }
+931c12f8912c = { texto = "Andorra tiene salida al mar", audio = "931c12f8912c.mp3" }
+fee9a65e9209 = { texto = "¿Qué océano es el más grande?", audio = "fee9a65e9209.mp3" }
+bdf422ab112a = { texto = "¿Qué país es famoso por los canguros?", audio = "bdf422ab112a.mp3" }
+5f21b15b742f = { texto = "¿Qué ciudad es la «Ciudad Eterna»?", audio = "5f21b15b742f.mp3" }
+5b8a1cbe5778 = { texto = "¿Qué ciudad es la «Gran Manzana»?", audio = "5b8a1cbe5778.mp3" }
+4df1eb0530e6 = { texto = "¿Qué ciudad es famosa por sus canales y góndolas?", audio = "4df1eb0530e6.mp3" }
+927f066bd025 = { texto = "¿Dónde está el Parque Nacional de Doñana?", audio = "927f066bd025.mp3" }
+800d59ba82d4 = { texto = "¿En qué comunidad está Santiago de Compostela?", audio = "800d59ba82d4.mp3" }
+bcb221ef7710 = { texto = "¿En qué cordillera está el valle de Ordesa?", audio = "bcb221ef7710.mp3" }
+6d9fedf48d20 = { texto = "¿Qué continente tiene más habitantes?", audio = "6d9fedf48d20.mp3" }
+523803d48582 = { texto = "¿En qué hemisferio está España?", audio = "523803d48582.mp3" }
+d31408db1593 = { texto = "¿En qué hemisferio está Argentina?", audio = "d31408db1593.mp3" }
+f9aacb762ecf = { texto = "¿Qué país es famoso por tulipanes y molinos?", audio = "f9aacb762ecf.mp3" }
+32b08dd77805 = { texto = "¿Qué isla canaria es la «Isla Bonita»?", audio = "32b08dd77805.mp3" }
+8d241d949fc3 = { texto = "¿Qué isla es famosa por sus moáis?", audio = "8d241d949fc3.mp3" }
+dfb74a167eb9 = { texto = "¿Qué país africano está al sur de España?", audio = "dfb74a167eb9.mp3" }
+ea9b23314569 = { texto = "¿Qué país está al norte de los Pirineos?", audio = "ea9b23314569.mp3" }
+f5e1db5f36e9 = { texto = "¿Qué país está al sur de Estados Unidos?", audio = "f5e1db5f36e9.mp3" }
+aafd42adc3fc = { texto = "¿Qué país está al norte de Estados Unidos?", audio = "aafd42adc3fc.mp3" }
+f7b78eee3cfa = { texto = "¿Qué mar está entre España e Italia?", audio = "f7b78eee3cfa.mp3" }
+ff9b4ec3f953 = { texto = "¿Qué océano separa América de Europa?", audio = "ff9b4ec3f953.mp3" }
+5bdd8e26da77 = { texto = "¿Qué océano baña la costa este de EE. UU.?", audio = "5bdd8e26da77.mp3" }
+7195994f400e = { texto = "¿Qué idioma se habla en Argentina?", audio = "7195994f400e.mp3" }
+8bd3c9750a05 = { texto = "¿Qué idioma se habla en Austria?", audio = "8bd3c9750a05.mp3" }
+e5d417aa7906 = { texto = "¿Qué idioma se habla en Egipto?", audio = "e5d417aa7906.mp3" }
+bc5761a91246 = { texto = "¿Dónde viven los pingüinos emperador?", audio = "bc5761a91246.mp3" }
+1dbb5f1da2cd = { texto = "¿Dónde viven los osos polares?", audio = "1dbb5f1da2cd.mp3" }
+1f0009aba35b = { texto = "¿Qué polo está en la Antártida?", audio = "1f0009aba35b.mp3" }
+4141afb92db1 = { texto = "¿Qué punto cardinal es opuesto al norte?", audio = "4141afb92db1.mp3" }
+aea369bef1fd = { texto = "¿Por qué punto cardinal sale el sol?", audio = "aea369bef1fd.mp3" }
+41c3ecd13b55 = { texto = "¿Qué comunidad tiene las Rías Baixas?", audio = "41c3ecd13b55.mp3" }
+064a054fbabe = { texto = "¿En qué ciudad está La Pedrera de Gaudí?", audio = "064a054fbabe.mp3" }
+c2479fde4bc2 = { texto = "¿Qué río pasa por Lisboa?", audio = "c2479fde4bc2.mp3" }
+8629d295fa0a = { texto = "¿Qué río pasa por Oporto?", audio = "8629d295fa0a.mp3" }
+0bd51205916e = { texto = "¿Qué río pasa por Bilbao?", audio = "0bd51205916e.mp3" }
+54dd20981975 = { texto = "¿Qué río pasa por Salamanca?", audio = "54dd20981975.mp3" }
+ad452b937f93 = { texto = "¿Qué río pasa por Berlín?", audio = "ad452b937f93.mp3" }
+7eebc79d097d = { texto = "¿Qué país es el del sol naciente?", audio = "7eebc79d097d.mp3" }
+91dc52f9460d = { texto = "¿De qué país es típico el Oktoberfest?", audio = "91dc52f9460d.mp3" }
+6a2f8b46185c = { texto = "¿En qué ciudad es famoso el Carnaval de Brasil?", audio = "6a2f8b46185c.mp3" }
+c063ca02c812 = { texto = "¿Cuántos metros mide el Mont Blanc, el pico más alto de los Alpes?", audio = "c063ca02c812.mp3" }
+0905a2d602aa = { texto = "¿Cuántos metros mide el Aconcagua, el pico más alto de América?", audio = "0905a2d602aa.mp3" }
+996482bce092 = { texto = "¿Cuántos metros mide el K2, la segunda montaña más alta del mundo?", audio = "996482bce092.mp3" }
+b3233e67f2d1 = { texto = "¿Cuántos metros mide el monte Fuji?", audio = "b3233e67f2d1.mp3" }
+eb12e3be4722 = { texto = "¿Cuántos kilómetros mide el río Danubio?", audio = "eb12e3be4722.mp3" }
+73237b64759d = { texto = "¿Cuántos kilómetros mide el río Rin?", audio = "73237b64759d.mp3" }
+ec4a1297a5d3 = { texto = "¿Cuántos kilómetros mide el río Sena?", audio = "ec4a1297a5d3.mp3" }
+6d8aae84c8e6 = { texto = "¿Cuántos kilómetros mide el río Duero, contando su tramo en Portugal?", audio = "6d8aae84c8e6.mp3" }
+f9c4309d7d17 = { texto = "¿Cuántos kilómetros mide el río Támesis?", audio = "f9c4309d7d17.mp3" }
+1c47a91a5fbd = { texto = "¿Cuántos kilómetros mide el río Loira, el más largo de Francia?", audio = "1c47a91a5fbd.mp3" }
+dad4a5723316 = { texto = "¿Cuántos kilómetros mide el río Volga, el más largo de Europa?", audio = "dad4a5723316.mp3" }
+48c0f69ca6c9 = { texto = "¿Cuántos kilómetros mide el río Yangtsé?", audio = "48c0f69ca6c9.mp3" }
+b6411cc0a423 = { texto = "¿Cuántos km² tiene Islandia?", audio = "b6411cc0a423.mp3" }
+50d43bdbf7a0 = { texto = "¿Cuántos km² tiene Italia?", audio = "50d43bdbf7a0.mp3" }
+a784fa561c56 = { texto = "¿Cuántos km² tiene el Reino Unido?", audio = "a784fa561c56.mp3" }
+19db63748af0 = { texto = "¿Cuántos km² tiene Portugal, contando sus islas?", audio = "19db63748af0.mp3" }
+6ee0941caa0a = { texto = "¿Cuántos km² tiene la isla de Cerdeña?", audio = "6ee0941caa0a.mp3" }
+2b8b131a76af = { texto = "¿Cuántos km² tiene la isla de Sicilia?", audio = "2b8b131a76af.mp3" }
+1917ccfc991b = { texto = "¿Cuántos km² tiene Menorca?", audio = "1917ccfc991b.mp3" }
+5981bb15effd = { texto = "¿Cuántos km² tiene Tenerife, la mayor isla de Canarias?", audio = "5981bb15effd.mp3" }
+cb7ae36ff4ae = { texto = "¿Cuántos km² tiene Gran Canaria?", audio = "cb7ae36ff4ae.mp3" }
+2c582e98baff = { texto = "¿Cuántos km² tiene Ibiza?", audio = "2c582e98baff.mp3" }
+f212eceddcc0 = { texto = "¿Cuántos km² tiene Lanzarote?", audio = "f212eceddcc0.mp3" }
+cbaa54c264de = { texto = "¿Cuántos kilómetros hay en línea recta entre Madrid y Lisboa?", audio = "cbaa54c264de.mp3" }
+3a91715d197f = { texto = "¿Cuántos kilómetros hay en línea recta entre Madrid y Roma?", audio = "3a91715d197f.mp3" }
+3c36f8bc5cd6 = { texto = "¿Cuántos kilómetros hay en línea recta entre Madrid y Londres?", audio = "3c36f8bc5cd6.mp3" }
+af23fcdb8817 = { texto = "¿Cuántos kilómetros hay en línea recta entre Madrid y Berlín?", audio = "af23fcdb8817.mp3" }
+d3bf4107dc0c = { texto = "¿Cuántos kilómetros hay en línea recta entre Barcelona y Sevilla?", audio = "d3bf4107dc0c.mp3" }
+0435190645f2 = { texto = "¿Cuántos kilómetros hay en línea recta entre Madrid y Tokio?", audio = "0435190645f2.mp3" }
+fef1bd1e094a = { texto = "¿Cuántos kilómetros hay en línea recta entre Madrid y Buenos Aires?", audio = "fef1bd1e094a.mp3" }
+812741cd7637 = { texto = "¿Cuántos kilómetros hay en línea recta entre Madrid y Ciudad de México?", audio = "812741cd7637.mp3" }
+7247a7dde8da = { texto = "¿Cuántos kilómetros hay en línea recta entre Madrid y El Cairo?", audio = "7247a7dde8da.mp3" }
+6986fea1b279 = { texto = "¿Cuántos kilómetros mide el canal de Suez?", audio = "6986fea1b279.mp3" }
+910a24995601 = { texto = "¿Cuántos kilómetros mide el estrecho de Gibraltar en su punto más estrecho?", audio = "910a24995601.mp3" }
+e10c68f07ac5 = { texto = "¿Cuántos kilómetros hay en el punto más estrecho del canal de la Mancha, entre Dover y Calais?", audio = "e10c68f07ac5.mp3" }
+56ff38f80d36 = { texto = "¿Cuántos metros de profundidad tiene la fosa de las Marianas, la más profunda del mundo?", audio = "56ff38f80d36.mp3" }
+4802f5df49d1 = { texto = "¿Qué temperatura máxima se ha registrado en el planeta, en el Valle de la Muerte en 1913?", audio = "4802f5df49d1.mp3" }
+b876b486ad23 = { texto = "¿Qué temperatura mínima se ha registrado en la Tierra, en la base Vostok de la Antártida en 1983?", audio = "b876b486ad23.mp3" }
+3395c964fe79 = { texto = "¿Cuántos millones de habitantes tenía Francia en 2024?", audio = "3395c964fe79.mp3" }
+21d4198fe076 = { texto = "¿Cuántos millones de habitantes tenía Italia en 2024?", audio = "21d4198fe076.mp3" }
+02809e9a6c7e = { texto = "¿Cuántos millones de habitantes tenía el Reino Unido en 2024?", audio = "02809e9a6c7e.mp3" }
+cc43bfc73912 = { texto = "¿Cuántos millones de habitantes tenía Portugal en 2024?", audio = "cc43bfc73912.mp3" }
+2c2e5a51f126 = { texto = "¿Cuántos millones de habitantes tenía China en 2024?", audio = "2c2e5a51f126.mp3" }
+a65a0a910e22 = { texto = "¿Cuántos millones de habitantes tenía Estados Unidos en 2024?", audio = "a65a0a910e22.mp3" }
+434151071405 = { texto = "¿Cuántos millones de habitantes tenía Brasil en 2024?", audio = "434151071405.mp3" }
+f794343683da = { texto = "¿Cuántos millones de habitantes tenía Japón en 2024?", audio = "f794343683da.mp3" }
+fca53e17c2b4 = { texto = "¿Cuántos millones de habitantes tenía México en 2024?", audio = "fca53e17c2b4.mp3" }
+6bedbd3dca0f = { texto = "¿Cuántos millones de habitantes tenía Egipto en 2024?", audio = "6bedbd3dca0f.mp3" }
+2a61a0bbe8ac = { texto = "¿Cuántos millones de habitantes tenía Nigeria en 2024?", audio = "2a61a0bbe8ac.mp3" }
+1e3a1b184bfb = { texto = "¿Cuántos millones de habitantes tenía Indonesia en 2024?", audio = "1e3a1b184bfb.mp3" }
+9de89f46bb6c = { texto = "¿En qué año se alcanzó por primera vez la cima del Everest?", audio = "9de89f46bb6c.mp3" }
+943e512b12ad = { texto = "¿En qué año llegó Amundsen al Polo Sur?", audio = "943e512b12ad.mp3" }
+6c09f036a228 = { texto = "¿En qué año se inauguró el túnel del Canal de la Mancha?", audio = "6c09f036a228.mp3" }
+7350138efd1e = { texto = "¿En qué año entró España en la Comunidad Económica Europea?", audio = "7350138efd1e.mp3" }
+ac865a97a7b0 = { texto = "¿En qué año empezaron a circular los billetes y monedas de euro?", audio = "ac865a97a7b0.mp3" }
+f3647457dcba = { texto = "¿En qué año se aprobó la Constitución española?", audio = "f3647457dcba.mp3" }
+a48b5ff1fa9a = { texto = "¿En qué año se inauguró el primer AVE, entre Madrid y Sevilla?", audio = "a48b5ff1fa9a.mp3" }
+12ddfbba5b81 = { texto = "¿En qué año se convirtieron Alaska y Hawái en estados de EE. UU.?", audio = "12ddfbba5b81.mp3" }
+513e00158fda = { texto = "¿En qué año se independizó Guinea Ecuatorial de España?", audio = "513e00158fda.mp3" }
+6ca0d7c705eb = { texto = "¿En qué año acabó el protectorado español en Marruecos?", audio = "6ca0d7c705eb.mp3" }
+c5495a30f0ee = { texto = "¿En qué año abandonó España el Sáhara Occidental?", audio = "c5495a30f0ee.mp3" }
+27f6ba7ce75d = { texto = "¿En qué año se cedió Gibraltar a Gran Bretaña en el Tratado de Utrecht?", audio = "27f6ba7ce75d.mp3" }
+3f2a6af23e04 = { texto = "¿En qué año se completó la primera vuelta al mundo de Magallanes y Elcano?", audio = "3f2a6af23e04.mp3" }
+4e20ae130847 = { texto = "¿En qué año se inauguró Brasilia como capital de Brasil?", audio = "4e20ae130847.mp3" }
+0b1ca6bee524 = { texto = "¿Cuántos países forman la Unión Europea en 2024?", audio = "0b1ca6bee524.mp3" }
+2c77b8cd8de9 = { texto = "¿Cuántos países tiene África?", audio = "2c77b8cd8de9.mp3" }
+3db95185cf8c = { texto = "¿Cuántos municipios tiene España, aproximadamente?", audio = "3db95185cf8c.mp3" }
+0e6ccb3c5185 = { texto = "¿En qué meses hay sol de medianoche en Tromsø, Noruega? (1 = enero, 12 = diciembre)", audio = "0e6ccb3c5185.mp3" }
+b78ef38290c7 = { texto = "¿Entre qué altitudes está el territorio de Eslovenia, del punto más bajo al más alto?", audio = "b78ef38290c7.mp3" }
+5a49c2982ab0 = { texto = "¿Entre qué años existió Al-Ándalus?", audio = "5a49c2982ab0.mp3" }
+09f4003d8417 = { texto = "¿Entre qué años vivió el naturalista Charles Darwin?", audio = "09f4003d8417.mp3" }
+2dbd935bf4c3 = { texto = "¿Entre qué años tuvo lugar la expedición Balmis para llevar la vacuna de la viruela a América?", audio = "2dbd935bf4c3.mp3" }
+434e8907538d = { texto = "¿Entre qué longitudes se extiende la España peninsular, del cabo de Fisterra al cabo de Creus? (negativo = oeste)", audio = "434e8907538d.mp3" }
+40435735c5d4 = { texto = "¿Entre qué años tuvo lugar el viaje de Humboldt y Bonpland por América?", audio = "40435735c5d4.mp3" }
+e90d41580c50 = { texto = "¿Entre qué altitudes está el territorio de Chequia, del punto más bajo al más alto?", audio = "e90d41580c50.mp3" }
+17e5e5129e91 = { texto = "¿Entre qué años se construyó el edificio Empire State?", audio = "17e5e5129e91.mp3" }
+1e384b6dafd4 = { texto = "¿Entre qué años vivió el explorador Marco Polo?", audio = "1e384b6dafd4.mp3" }
+7b958461e3b5 = { texto = "¿Entre qué años existió el Imperio otomano?", audio = "7b958461e3b5.mp3" }
+13cbb7774c98 = { texto = "¿Entre qué años se construyó el Taj Mahal?", audio = "13cbb7774c98.mp3" }
+a5a2efe2b89a = { texto = "¿Entre qué altitudes está el territorio de Portugal, del punto más bajo al más alto?", audio = "a5a2efe2b89a.mp3" }
+4f87e2375c04 = { texto = "¿Entre qué años existió Checoslovaquia?", audio = "4f87e2375c04.mp3" }
+577e477b3aa5 = { texto = "¿Entre qué altitudes está el territorio de Suiza, del punto más bajo al más alto?", audio = "577e477b3aa5.mp3" }
+15fea41a919e = { texto = "¿Entre qué latitudes norte se extiende Francia metropolitana?", audio = "15fea41a919e.mp3" }
+bed1e07af745 = { texto = "¿Entre qué altitudes está el territorio de Grecia, del punto más bajo al más alto?", audio = "bed1e07af745.mp3" }
+02494c3fce51 = { texto = "¿Entre qué años vivió el explorador Ibn Battuta?", audio = "02494c3fce51.mp3" }
+a98d37cc8085 = { texto = "¿Entre qué altitudes está el territorio de Dinamarca, del punto más bajo al más alto?", audio = "a98d37cc8085.mp3" }
+bc3f91cc1897 = { texto = "¿Entre qué años tuvo lugar la expedición de Amundsen al Polo Sur?", audio = "bc3f91cc1897.mp3" }
+ca45c217ed0a = { texto = "¿Entre qué años vivió el explorador Vasco da Gama?", audio = "ca45c217ed0a.mp3" }
+06274cde36a5 = { texto = "¿Entre qué años tuvo lugar el primer viaje de Vasco da Gama a la India?", audio = "06274cde36a5.mp3" }
+7d625012f514 = { texto = "¿Entre qué años vivió el explorador Alexander von Humboldt?", audio = "7d625012f514.mp3" }
+a688fa06b1fc = { texto = "¿Entre qué años existió el Imperio inca?", audio = "a688fa06b1fc.mp3" }
+0a8194ab3c50 = { texto = "¿Entre qué años vivió el explorador David Livingstone?", audio = "0a8194ab3c50.mp3" }
+ee550c811cd6 = { texto = "¿Entre qué latitudes norte se extiende la España peninsular?", audio = "ee550c811cd6.mp3" }
+8cfbacce191b = { texto = "¿Entre qué meses llueve el monzón de verano en la India? (1 = enero, 12 = diciembre)", audio = "8cfbacce191b.mp3" }
+86473d4d63da = { texto = "¿Entre qué meses rige el horario de verano en la Unión Europea? (1 = enero, 12 = diciembre)", audio = "86473d4d63da.mp3" }
+6cdf9beb5ecc = { texto = "¿Entre qué altitudes está el territorio de Turquía, del punto más bajo al más alto?", audio = "6cdf9beb5ecc.mp3" }
+3e0455d887f4 = { texto = "¿Entre qué altitudes está el territorio de Eslovaquia, del punto más bajo al más alto?", audio = "3e0455d887f4.mp3" }
+cc58f29dbfbc = { texto = "¿Entre qué años se construyó la presa de Asuán?", audio = "cc58f29dbfbc.mp3" }
+cfcb3636ceae = { texto = "¿Entre qué altitudes está el territorio de Kenia, del punto más bajo al más alto?", audio = "cfcb3636ceae.mp3" }
+da1d737f83b3 = { texto = "¿Entre qué latitudes norte se extiende la zona polar ártica?", audio = "da1d737f83b3.mp3" }
+dedede8f39e6 = { texto = "¿Qué husos horarios (UTC, hora estándar) abarca el territorio de Rusia, del más occidental al más oriental?", audio = "dedede8f39e6.mp3" }
+6d92378504f7 = { texto = "¿Entre qué años existió el reino nazarí de Granada?", audio = "6d92378504f7.mp3" }
+9c30bc35ad66 = { texto = "¿Entre qué altitudes está el territorio de los Países Bajos, del punto más bajo al más alto?", audio = "9c30bc35ad66.mp3" }
+b26dbdc8bdd1 = { texto = "¿Entre qué temperaturas medias va el año en Roma, del mes más frío al más cálido?", audio = "b26dbdc8bdd1.mp3" }
+9ce287dcad04 = { texto = "¿Entre qué años tuvo lugar el primer viaje de James Cook por el Pacífico?", audio = "9ce287dcad04.mp3" }
+6e6babd58db9 = { texto = "¿Entre qué años tuvo lugar el primer viaje de Colón a América?", audio = "6e6babd58db9.mp3" }
+ea9b53692981 = { texto = "¿Qué husos horarios (UTC, hora estándar) abarca el territorio de Australia continental, del más occidental al más oriental?", audio = "ea9b53692981.mp3" }
+eb41a5362dfc = { texto = "¿Entre qué años se construyó el puente de Brooklyn?", audio = "eb41a5362dfc.mp3" }
+91acf6f250f8 = { texto = "¿Qué husos horarios (UTC, hora estándar) abarca el territorio de Indonesia, del más occidental al más oriental?", audio = "91acf6f250f8.mp3" }
+f57359308032 = { texto = "¿Entre qué años se construyó la catedral de Santiago de Compostela?", audio = "f57359308032.mp3" }
+6eacf3b61511 = { texto = "¿Entre qué altitudes está el territorio de Croacia, del punto más bajo al más alto?", audio = "6eacf3b61511.mp3" }
+96ef8a9fb456 = { texto = "¿Entre qué temperaturas medias va el año en Dubái, del mes más frío al más cálido?", audio = "96ef8a9fb456.mp3" }
+c05713fe116d = { texto = "¿Entre qué altitudes está el territorio de Luxemburgo, del punto más bajo al más alto?", audio = "c05713fe116d.mp3" }
+e2d323ed291c = { texto = "¿Entre qué años vivió el explorador Cristóbal Colón?", audio = "e2d323ed291c.mp3" }
+6e2e88e10069 = { texto = "¿Entre qué años existió la República Democrática Alemana?", audio = "6e2e88e10069.mp3" }
+9d9a6310e92b = { texto = "¿Qué husos horarios (UTC, hora estándar) abarca el territorio del mundo entero, del más occidental al más oriental?", audio = "9d9a6310e92b.mp3" }
+b55d29e59923 = { texto = "¿Entre qué años se construyó el canal de Suez?", audio = "b55d29e59923.mp3" }
+03ec7784b475 = { texto = "¿Entre qué temperaturas medias va el año en El Cairo, del mes más frío al más cálido?", audio = "03ec7784b475.mp3" }
+d7b91199239a = { texto = "¿Entre qué años existió el virreinato del Perú?", audio = "d7b91199239a.mp3" }
+743186ed2faf = { texto = "¿Entre qué altitudes está el territorio de Chile, del punto más bajo al más alto?", audio = "743186ed2faf.mp3" }
+360ac8451376 = { texto = "¿Entre qué años vivió el explorador Hernán Cortés?", audio = "360ac8451376.mp3" }
+c44505f1a37a = { texto = "¿Qué husos horarios (UTC, hora estándar) abarca el territorio de Francia, con sus territorios de ultramar, del más occidental al más oriental?", audio = "c44505f1a37a.mp3" }
+433f7c886f21 = { texto = "¿Entre qué años vivió el explorador Juan Sebastián Elcano?", audio = "433f7c886f21.mp3" }
+62914db94502 = { texto = "¿Entre qué altitudes está el territorio de Noruega, del punto más bajo al más alto?", audio = "62914db94502.mp3" }
+5ea950be7b3a = { texto = "¿Qué husos horarios (UTC, hora estándar) abarca el territorio de España, con Canarias, del más occidental al más oriental?", audio = "5ea950be7b3a.mp3" }
+429e1ce8b0f1 = { texto = "¿Qué meses forman el verano meteorológico en el hemisferio norte? (1 = enero, 12 = diciembre)", audio = "429e1ce8b0f1.mp3" }
+320857e56202 = { texto = "¿Entre qué altitudes está el territorio de Rumanía, del punto más bajo al más alto?", audio = "320857e56202.mp3" }
+8c6a0d827d56 = { texto = "¿Entre qué años tuvo lugar la expedición Endurance de Shackleton?", audio = "8c6a0d827d56.mp3" }
+8cbb2849e71a = { texto = "¿Entre qué años vivió el explorador Roald Amundsen?", audio = "8cbb2849e71a.mp3" }
+09bcc2ed5135 = { texto = "¿Entre qué altitudes está el territorio de Ecuador, del punto más bajo al más alto?", audio = "09bcc2ed5135.mp3" }
+2a7db1e163c2 = { texto = "¿Entre qué temperaturas medias va el año en Sevilla, del mes más frío al más cálido?", audio = "2a7db1e163c2.mp3" }
+0c90da1c363a = { texto = "¿Entre qué años vivió el explorador Fernando de Magallanes?", audio = "0c90da1c363a.mp3" }
+a2cc751309f1 = { texto = "¿Entre qué años existió el virreinato de Nueva España?", audio = "a2cc751309f1.mp3" }
+9cd054f0ecfa = { texto = "¿Qué meses forman la primavera meteorológica en el hemisferio norte? (1 = enero, 12 = diciembre)", audio = "9cd054f0ecfa.mp3" }
+640ac2ca530f = { texto = "¿Entre qué altitudes está el territorio de Japón, del punto más bajo al más alto?", audio = "640ac2ca530f.mp3" }
+d597f004fe56 = { texto = "¿Entre qué latitudes norte se extiende Portugal continental?", audio = "d597f004fe56.mp3" }
+7e000efa320c = { texto = "¿Entre qué años tuvo lugar el viaje del Beagle con Darwin a bordo?", audio = "7e000efa320c.mp3" }
+c14b6b8a5d4f = { texto = "¿Entre qué años se construyó la Ópera de Sídney?", audio = "c14b6b8a5d4f.mp3" }
+a4c3e89ac406 = { texto = "¿Entre qué altitudes está el territorio de Hungría, del punto más bajo al más alto?", audio = "a4c3e89ac406.mp3" }
+9c3f33643933 = { texto = "¿Entre qué meses rige el horario de verano en Estados Unidos? (1 = enero, 12 = diciembre)", audio = "9c3f33643933.mp3" }
+cb51b7a794ed = { texto = "¿Entre qué años tuvo lugar la expedición Malaspina alrededor del mundo?", audio = "cb51b7a794ed.mp3" }
+aa8928ee8a7d = { texto = "¿Entre qué temperaturas medias va el año en Moscú, del mes más frío al más cálido?", audio = "aa8928ee8a7d.mp3" }
+5eca507ad59b = { texto = "¿Entre qué temperaturas medias va el año en Tokio, del mes más frío al más cálido?", audio = "5eca507ad59b.mp3" }
+dba46944f197 = { texto = "¿Qué husos horarios (UTC, hora estándar) abarca el territorio de México, del más occidental al más oriental?", audio = "dba46944f197.mp3" }
+6bd4a2b2064c = { texto = "¿Entre qué años vivió el explorador Ernest Shackleton?", audio = "6bd4a2b2064c.mp3" }
+472d4b2d1ae9 = { texto = "¿Entre qué altitudes está el territorio de Andorra, del punto más bajo al más alto?", audio = "472d4b2d1ae9.mp3" }
+3de08867c2fd = { texto = "¿Entre qué meses dura la temporada de huracanes del Pacífico oriental? (1 = enero, 12 = diciembre)", audio = "3de08867c2fd.mp3" }
+43b33d9038f1 = { texto = "¿Entre qué años se construyó el museo Guggenheim de Bilbao?", audio = "43b33d9038f1.mp3" }
+bc2de38e759d = { texto = "¿Entre qué años vivió el explorador James Cook?", audio = "bc2de38e759d.mp3" }
+b18bbd8f8838 = { texto = "¿Entre qué altitudes está el territorio de Islandia, del punto más bajo al más alto?", audio = "b18bbd8f8838.mp3" }
+cdb5f922b0d8 = { texto = "¿Entre qué altitudes está el territorio de Nepal, del punto más bajo al más alto?", audio = "cdb5f922b0d8.mp3" }
+86146848ba6a = { texto = "¿Entre qué años existió el Imperio austrohúngaro?", audio = "86146848ba6a.mp3" }
+bfa3e30bbe87 = { texto = "¿Entre qué temperaturas medias va el año en Reikiavik, del mes más frío al más cálido?", audio = "bfa3e30bbe87.mp3" }
+152053678e73 = { texto = "¿Entre qué años existió el protectorado español de Marruecos?", audio = "152053678e73.mp3" }
+bc7998bd56fd = { texto = "¿Entre qué años tuvo lugar la expedición de Lewis y Clark por el oeste de EE. UU.?", audio = "bc7998bd56fd.mp3" }
+d2f5eb8ecba6 = { texto = "¿Qué meses forman el otoño meteorológico en el hemisferio norte? (1 = enero, 12 = diciembre)", audio = "d2f5eb8ecba6.mp3" }
+a70250315fd9 = { texto = "¿Entre qué latitudes norte se extiende la España peninsular y Canarias?", audio = "a70250315fd9.mp3" }
+e7854a74dc78 = { texto = "¿Entre qué años vivió el explorador Robert Falcon Scott?", audio = "e7854a74dc78.mp3" }
+0dc4ef189041 = { texto = "¿Entre qué temperaturas medias va el año en París, del mes más frío al más cálido?", audio = "0dc4ef189041.mp3" }
+dc18f8e4e0ab = { texto = "¿Entre qué años existió la Unión Soviética?", audio = "dc18f8e4e0ab.mp3" }
+918091c91b48 = { texto = "¿Entre qué temperaturas medias va el año en Madrid, del mes más frío al más cálido?", audio = "918091c91b48.mp3" }
+6d989eea47c1 = { texto = "¿Entre qué meses dura la temporada oficial de huracanes en el Atlántico? (1 = enero, 12 = diciembre)", audio = "6d989eea47c1.mp3" }
+b5e90f76444a = { texto = "¿Entre qué altitudes está el territorio de Austria, del punto más bajo al más alto?", audio = "b5e90f76444a.mp3" }
+c80a835ac9e8 = { texto = "¿Entre qué latitudes norte se extiende la zona templada del hemisferio norte, entre los trópicos y el círculo polar?", audio = "c80a835ac9e8.mp3" }
+3f9c89ea4ca2 = { texto = "¿Entre qué años se construyó la torre de Pisa?", audio = "3f9c89ea4ca2.mp3" }
+30a753b24de8 = { texto = "¿Entre qué altitudes está el territorio de España, del punto más bajo al más alto?", audio = "30a753b24de8.mp3" }
+0a1112c98d52 = { texto = "¿Entre qué temperaturas medias va el año en Nueva York, del mes más frío al más cálido?", audio = "0a1112c98d52.mp3" }
+4b6f10f5378e = { texto = "¿Qué husos horarios (UTC, hora estándar) abarca el territorio de Brasil, del más occidental al más oriental?", audio = "4b6f10f5378e.mp3" }
+9d3cdf8b358e = { texto = "¿Entre qué altitudes está el territorio de Finlandia, del punto más bajo al más alto?", audio = "9d3cdf8b358e.mp3" }
+4f3abdad9b4e = { texto = "¿Entre qué años se construyó el canal de Panamá estadounidense?", audio = "4f3abdad9b4e.mp3" }
+4e34bb240fdc = { texto = "¿Entre qué años se construyó el Palacio Real de Madrid?", audio = "4e34bb240fdc.mp3" }
+57d9fae24e16 = { texto = "¿Entre qué altitudes está el territorio de Perú, del punto más bajo al más alto?", audio = "57d9fae24e16.mp3" }
+959e3b2b646e = { texto = "¿Entre qué altitudes está el territorio de Irlanda, del punto más bajo al más alto?", audio = "959e3b2b646e.mp3" }
+0fcc8b8adf99 = { texto = "¿Entre qué años existió el Imperio azteca?", audio = "0fcc8b8adf99.mp3" }
+6b428907c3cf = { texto = "¿Entre qué años vivió el explorador Vasco Núñez de Balboa?", audio = "6b428907c3cf.mp3" }
+5fcd0ac31745 = { texto = "¿Entre qué años se construyó el túnel del Canal de la Mancha?", audio = "5fcd0ac31745.mp3" }
+f970ae44abce = { texto = "¿Qué husos horarios (UTC, hora estándar) abarca el territorio de Estados Unidos continental, del más occidental al más oriental?", audio = "f970ae44abce.mp3" }
+98156f08c779 = { texto = "¿Entre qué años tuvo lugar la primera vuelta al mundo de Magallanes y Elcano?", audio = "98156f08c779.mp3" }
+76d301a7b00c = { texto = "¿Entre qué temperaturas medias va el año en Londres, del mes más frío al más cálido?", audio = "76d301a7b00c.mp3" }
+25293a20e1c7 = { texto = "¿Entre qué años se construyó la catedral de Sevilla?", audio = "25293a20e1c7.mp3" }
+39a04c33a7d6 = { texto = "¿Entre qué años se construyó la ciudad de Brasilia?", audio = "39a04c33a7d6.mp3" }
+4c8896516706 = { texto = "¿Entre qué años vivió el explorador Américo Vespucio?", audio = "4c8896516706.mp3" }
+6bf9785d5c34 = { texto = "¿Entre qué años existió el Muro de Berlín?", audio = "6bf9785d5c34.mp3" }
+7b3bfe848b92 = { texto = "¿Cuál es su medio de transporte favorito para viajar?", audio = "7b3bfe848b92.mp3" }
+3dc1d80ca5a7 = { texto = "¿Prefiere viajar con maleta grande o con mochila?", audio = "3dc1d80ca5a7.mp3" }
+702a7ead2b25 = { texto = "¿Qué suele olvidarse al hacer la maleta?", audio = "702a7ead2b25.mp3" }
+9463544247a2 = { texto = "¿Cómo prefiere organizar un viaje?", audio = "9463544247a2.mp3" }
+3906be7a2645 = { texto = "¿Qué es lo que más le gusta de viajar?", audio = "3906be7a2645.mp3" }
+c8984b0384e9 = { texto = "¿Qué foto haría primero en un viaje?", audio = "c8984b0384e9.mp3" }
+50a3927765f2 = { texto = "¿Qué recuerdo suele traer de un viaje?", audio = "50a3927765f2.mp3" }
+b4b67fa06ccc = { texto = "¿Cuánto debería durar su viaje ideal?", audio = "b4b67fa06ccc.mp3" }
+d7104a9fcbea = { texto = "¿Prefiere un viaje de aventura o de relax?", audio = "d7104a9fcbea.mp3" }
+f4791dd4669b = { texto = "¿Con quién preferiría hacer un gran viaje?", audio = "f4791dd4669b.mp3" }
+d481cd4884b2 = { texto = "¿Qué ciudad del mundo le gustaría visitar?", audio = "d481cd4884b2.mp3" }
+484b430add04 = { texto = "¿Qué parte de España le gustaría conocer mejor?", audio = "484b430add04.mp3" }
+8799e3338248 = { texto = "¿Qué comunidad autónoma le parece más bonita?", audio = "8799e3338248.mp3" }
+e536fe02271e = { texto = "¿Dónde prefiere pasar la Semana Santa?", audio = "e536fe02271e.mp3" }
+4732c5fc5a01 = { texto = "¿Qué clima soporta peor?", audio = "4732c5fc5a01.mp3" }
+e99f699fd61a = { texto = "¿Qué hace cuando llueve en vacaciones?", audio = "e99f699fd61a.mp3" }
+0e95f790a071 = { texto = "¿Con qué tiempo le gusta más pasear?", audio = "0e95f790a071.mp3" }
+4c7b6aba4af7 = { texto = "¿Qué lugar de la naturaleza le gusta más?", audio = "4c7b6aba4af7.mp3" }
+d17f3a9ed74a = { texto = "¿Qué prefiere ver frente al mar?", audio = "d17f3a9ed74a.mp3" }
+bf8d15f25d64 = { texto = "¿Qué tipo de playa prefiere?", audio = "bf8d15f25d64.mp3" }
+d168227d4d5c = { texto = "¿A qué hora le gusta ir a la playa?", audio = "d168227d4d5c.mp3" }
+7b96457574ff = { texto = "¿Prefiere bañarse en piscina o en el mar?", audio = "7b96457574ff.mp3" }
+08352ecdd835 = { texto = "¿Qué isla canaria visitaría?", audio = "08352ecdd835.mp3" }
+4d6eb9b82023 = { texto = "¿Qué isla balear elegiría?", audio = "4d6eb9b82023.mp3" }
+f1795c1ea937 = { texto = "¿Qué ciudad andaluza le gusta más?", audio = "f1795c1ea937.mp3" }
+5ef72a9eb074 = { texto = "¿Qué ciudad del norte de España prefiere?", audio = "5ef72a9eb074.mp3" }
+89c0ea9d00e6 = { texto = "¿Qué ciudad italiana le gustaría conocer?", audio = "89c0ea9d00e6.mp3" }
+86795cb73233 = { texto = "¿A qué ciudad de América le gustaría ir?", audio = "86795cb73233.mp3" }
+affe802f4c6d = { texto = "¿Qué ciudad asiática le llama más la atención?", audio = "affe802f4c6d.mp3" }
+140da9af75ca = { texto = "¿Qué país nórdico le gustaría visitar?", audio = "140da9af75ca.mp3" }
+2b310c4fd91c = { texto = "¿Qué país latinoamericano le gustaría visitar?", audio = "2b310c4fd91c.mp3" }
+bd77fcd8f83d = { texto = "¿Qué monumento le gustaría ver en persona?", audio = "bd77fcd8f83d.mp3" }
+4eeb3196f6fe = { texto = "¿Qué maravilla natural elegiría ver?", audio = "4eeb3196f6fe.mp3" }
+9d615201cb67 = { texto = "¿Dónde preferiría ir a ver nieve?", audio = "9d615201cb67.mp3" }
+1cf10980fd7d = { texto = "¿Qué actividad prefiere en la nieve?", audio = "1cf10980fd7d.mp3" }
+7a4293655c6d = { texto = "¿Qué actividad acuática prefiere?", audio = "7a4293655c6d.mp3" }
+9ed2d354d105 = { texto = "¿Cómo le gusta recorrer una ciudad?", audio = "9ed2d354d105.mp3" }
+dcc812faa233 = { texto = "¿Qué comería primero en un país nuevo?", audio = "dcc812faa233.mp3" }
+2289e413758e = { texto = "¿Qué haría si se perdiera en una ciudad desconocida?", audio = "2289e413758e.mp3" }
+dbe378b5b2da = { texto = "¿Qué no puede faltar en su equipaje?", audio = "dbe378b5b2da.mp3" }
+b223ee103706 = { texto = "¿Qué es lo que más le atrae de un hotel?", audio = "b223ee103706.mp3" }
+fbf84689b572 = { texto = "¿Prefiere repetir destino o descubrir uno nuevo?", audio = "fbf84689b572.mp3" }
+3a097dbf6bac = { texto = "¿Cuánto aguanta en un viaje largo en coche?", audio = "3a097dbf6bac.mp3" }
+749849bee0ed = { texto = "¿Qué asiento prefiere en el avión?", audio = "749849bee0ed.mp3" }
+cea8b0183a77 = { texto = "¿Qué hace en un viaje largo en tren o autobús?", audio = "cea8b0183a77.mp3" }
+ef39db357f78 = { texto = "¿Qué es lo que peor lleva de un viaje?", audio = "ef39db357f78.mp3" }
+1dd9cc44f8e9 = { texto = "¿Qué tipo de pueblo visitaría?", audio = "1dd9cc44f8e9.mp3" }
+5b9cfae718e6 = { texto = "¿Qué río le gustaría navegar?", audio = "5b9cfae718e6.mp3" }
+be66a176580c = { texto = "¿Qué mar le gustaría explorar?", audio = "be66a176580c.mp3" }
+3db2b26d08b6 = { texto = "¿Qué entorno elegiría para una aventura?", audio = "3db2b26d08b6.mp3" }
+90520d207cd2 = { texto = "¿Qué animal le gustaría ver en un safari?", audio = "90520d207cd2.mp3" }
+8adf2c5cb366 = { texto = "¿Qué isla exótica le atrae más?", audio = "8adf2c5cb366.mp3" }
+6f1c05c8479b = { texto = "¿Qué hace primero al llegar al hotel?", audio = "6f1c05c8479b.mp3" }
+71a95b66166c = { texto = "¿Qué le da más pereza de las vacaciones?", audio = "71a95b66166c.mp3" }
+9a8be7b82bb1 = { texto = "¿Qué parte del viaje disfruta más?", audio = "9a8be7b82bb1.mp3" }
+942d17b90641 = { texto = "¿Qué prefiere para una escapada?", audio = "942d17b90641.mp3" }
+84a0f081e446 = { texto = "¿Cómo aguantaría mejor el calor?", audio = "84a0f081e446.mp3" }
+019701a1b9a3 = { texto = "¿Qué tipo de montaña prefiere?", audio = "019701a1b9a3.mp3" }
+9fce4091ec53 = { texto = "¿Desde dónde le gustaría ver el mundo?", audio = "9fce4091ec53.mp3" }
+1a2ae81bd8b4 = { texto = "¿En qué país viviría un año?", audio = "1a2ae81bd8b4.mp3" }
+894167362bc6 = { texto = "¿Qué lengua le gustaría aprender para viajar?", audio = "894167362bc6.mp3" }
+e23df7087553 = { texto = "¿Qué le gustaría descubrir de un lugar?", audio = "e23df7087553.mp3" }
+22a7f8876545 = { texto = "¿Qué prefiere llevar para un día de campo?", audio = "22a7f8876545.mp3" }
+b52ffbf6c077 = { texto = "¿Dónde preferiría dormir?", audio = "b52ffbf6c077.mp3" }
+f1d4acc1f8fe = { texto = "¿Qué lago le gustaría visitar?", audio = "f1d4acc1f8fe.mp3" }
+b3bf1de6897e = { texto = "¿A qué lugar frío iría?", audio = "b3bf1de6897e.mp3" }
+ba8ca0303a18 = { texto = "¿A qué lugar caluroso iría?", audio = "ba8ca0303a18.mp3" }
+9eb21fbdc015 = { texto = "¿Qué le gusta más de un pueblo costero?", audio = "9eb21fbdc015.mp3" }
+5019a569d6e5 = { texto = "¿Qué tipo de turismo practica más?", audio = "5019a569d6e5.mp3" }
+1b43f3d358a2 = { texto = "¿Qué le gustaría ver por la ventana?", audio = "1b43f3d358a2.mp3" }
+f13338b02870 = { texto = "¿Cómo se orienta mejor?", audio = "f13338b02870.mp3" }
+561071a6e698 = { texto = "¿Qué haría en un día libre en Madrid?", audio = "561071a6e698.mp3" }
+12b010f9a748 = { texto = "¿Qué haría en un día libre en Barcelona?", audio = "12b010f9a748.mp3" }
+e5f6f2968ce8 = { texto = "¿Qué zona de costa elegiría?", audio = "e5f6f2968ce8.mp3" }
+0db56937a04a = { texto = "¿Qué ruta en coche haría?", audio = "0db56937a04a.mp3" }
+e13f1b9dae24 = { texto = "¿Qué le emociona más ver?", audio = "e13f1b9dae24.mp3" }
+6c8d708800bf = { texto = "¿Qué probaría en un mercado local?", audio = "6c8d708800bf.mp3" }
+108cbc174f47 = { texto = "¿En qué gasta mejor el dinero de un viaje?", audio = "108cbc174f47.mp3" }
+625739e52bb5 = { texto = "¿Qué hace con las fotos del viaje?", audio = "625739e52bb5.mp3" }
+b891c8d47396 = { texto = "¿Qué desierto le gustaría cruzar?", audio = "b891c8d47396.mp3" }
+a7f0ee27f613 = { texto = "¿Qué cordillera le gustaría recorrer?", audio = "a7f0ee27f613.mp3" }
+9d5074467859 = { texto = "¿Qué paisaje español le gusta más?", audio = "9d5074467859.mp3" }
+7b11b4b017ec = { texto = "¿Qué prefiere de una ciudad nueva?", audio = "7b11b4b017ec.mp3" }
+a48713b24084 = { texto = "¿Cuándo le gusta viajar?", audio = "a48713b24084.mp3" }
+aab1918141ee = { texto = "¿Qué le gustaría encontrarse en la playa?", audio = "aab1918141ee.mp3" }
+dad06866a2e3 = { texto = "¿Qué línea imaginaria le gustaría cruzar?", audio = "dad06866a2e3.mp3" }
+1b153ed56264 = { texto = "Señala dónde está la Torre Eiffel", audio = "1b153ed56264.mp3" }
+70c17746c7eb = { texto = "Señala Madrid", audio = "70c17746c7eb.mp3" }
+8da2fc7a0cd8 = { texto = "Señala Nueva York", audio = "8da2fc7a0cd8.mp3" }
+2fc33d3b587c = { texto = "Toca dentro de la isla de Mallorca", audio = "2fc33d3b587c.mp3" }
+3a9a04aca696 = { texto = "Señala A Coruña", audio = "3a9a04aca696.mp3" }
+ad266a9c3c7c = { texto = "Señala Vitoria", audio = "ad266a9c3c7c.mp3" }
+e49bc1807aeb = { texto = "Señala Albacete", audio = "e49bc1807aeb.mp3" }
+6454cb0bae7d = { texto = "Señala Alicante", audio = "6454cb0bae7d.mp3" }
+a08331b5d43a = { texto = "Señala Ávila", audio = "a08331b5d43a.mp3" }
+d767a9c19650 = { texto = "Señala Badajoz", audio = "d767a9c19650.mp3" }
+b8be0e487cca = { texto = "Señala Palma de Mallorca", audio = "b8be0e487cca.mp3" }
+6ef437704d6c = { texto = "Señala Barcelona", audio = "6ef437704d6c.mp3" }
+b350bb3cac96 = { texto = "Señala Burgos", audio = "b350bb3cac96.mp3" }
+9fcf1cdcb954 = { texto = "Señala Cáceres", audio = "9fcf1cdcb954.mp3" }
+f6706918655e = { texto = "Señala Cádiz", audio = "f6706918655e.mp3" }
+57fc773e493d = { texto = "Señala Castellón de la Plana", audio = "57fc773e493d.mp3" }
+c7eae2b427a5 = { texto = "Señala Ciudad Real", audio = "c7eae2b427a5.mp3" }
+27ad06130b44 = { texto = "Señala Córdoba", audio = "27ad06130b44.mp3" }
+ee48c84119d9 = { texto = "Señala Cuenca", audio = "ee48c84119d9.mp3" }
+05967df2e066 = { texto = "Señala Girona", audio = "05967df2e066.mp3" }
+9ce7c0a0a0ba = { texto = "Señala Granada", audio = "9ce7c0a0a0ba.mp3" }
+c636bb941795 = { texto = "Señala Guadalajara", audio = "c636bb941795.mp3" }
+70454b4f5383 = { texto = "Señala Huelva", audio = "70454b4f5383.mp3" }
+3bb6e0cbc9e3 = { texto = "Señala Huesca", audio = "3bb6e0cbc9e3.mp3" }
+9e12b4d10769 = { texto = "Señala Jaén", audio = "9e12b4d10769.mp3" }
+1401c3265901 = { texto = "Señala Las Palmas de Gran Canaria", audio = "1401c3265901.mp3" }
+964f2a87e6b1 = { texto = "Señala León", audio = "964f2a87e6b1.mp3" }
+9ededd1a6cf9 = { texto = "Señala Lleida", audio = "9ededd1a6cf9.mp3" }
+e70ddfb8430e = { texto = "Señala Logroño", audio = "e70ddfb8430e.mp3" }
+6e543614e360 = { texto = "Señala Lugo", audio = "6e543614e360.mp3" }
+1be1bcabddd8 = { texto = "Toca la ciudad de Madrid", audio = "1be1bcabddd8.mp3" }
+ff80c85afeb1 = { texto = "Señala Málaga", audio = "ff80c85afeb1.mp3" }
+bdd1678020fd = { texto = "Señala Murcia", audio = "bdd1678020fd.mp3" }
+1e302a1d72b8 = { texto = "Señala Ourense", audio = "1e302a1d72b8.mp3" }
+dc4ba282bd46 = { texto = "Señala Oviedo", audio = "dc4ba282bd46.mp3" }
+d934470b7327 = { texto = "Señala Palencia", audio = "d934470b7327.mp3" }
+03064c003293 = { texto = "Señala Pamplona", audio = "03064c003293.mp3" }
+31749867ae10 = { texto = "Señala Pontevedra", audio = "31749867ae10.mp3" }
+32db76fe1c03 = { texto = "Señala Salamanca", audio = "32db76fe1c03.mp3" }
+6e422282385f = { texto = "Señala San Sebastián", audio = "6e422282385f.mp3" }
+d4fbdfd894f6 = { texto = "Señala Santa Cruz de Tenerife", audio = "d4fbdfd894f6.mp3" }
+c1e42e86f3e3 = { texto = "Señala Santander", audio = "c1e42e86f3e3.mp3" }
+87ce729d977a = { texto = "Señala Segovia", audio = "87ce729d977a.mp3" }
+1e284e8cba3d = { texto = "Señala Sevilla", audio = "1e284e8cba3d.mp3" }
+e34569db04f9 = { texto = "Señala Soria", audio = "e34569db04f9.mp3" }
+4cd8cd1d2c1c = { texto = "Señala Tarragona", audio = "4cd8cd1d2c1c.mp3" }
+ae81fedcc00f = { texto = "Señala Teruel", audio = "ae81fedcc00f.mp3" }
+1707020eb365 = { texto = "Señala Toledo", audio = "1707020eb365.mp3" }
+6c8bc42e7829 = { texto = "Señala Valencia", audio = "6c8bc42e7829.mp3" }
+f3ed0d7bdfba = { texto = "Señala Valladolid", audio = "f3ed0d7bdfba.mp3" }
+3207c790f055 = { texto = "Señala Bilbao", audio = "3207c790f055.mp3" }
+23020ef3922a = { texto = "Señala Zamora", audio = "23020ef3922a.mp3" }
+e43263c73814 = { texto = "Señala Zaragoza", audio = "e43263c73814.mp3" }
+5b576b44880c = { texto = "Señala la ciudad de Ceuta", audio = "5b576b44880c.mp3" }
+d34b12fa0eba = { texto = "Señala la ciudad de Melilla", audio = "d34b12fa0eba.mp3" }
+ca5466d4dfce = { texto = "Señala Almería", audio = "ca5466d4dfce.mp3" }
+8e66e731c7e2 = { texto = "Señala la capital de Francia", audio = "8e66e731c7e2.mp3" }
+e931d32ee9d1 = { texto = "Señala la capital de Reino Unido", audio = "e931d32ee9d1.mp3" }
+bebf25477636 = { texto = "Señala la capital de Italia", audio = "bebf25477636.mp3" }
+79dd350d3ad8 = { texto = "Señala la capital de Alemania", audio = "79dd350d3ad8.mp3" }
+5cdb3db5b5fb = { texto = "Señala la capital de Portugal", audio = "5cdb3db5b5fb.mp3" }
+7b0744f67368 = { texto = "Señala la capital de Grecia", audio = "7b0744f67368.mp3" }
+54d350ef94b2 = { texto = "Señala la capital de Austria", audio = "54d350ef94b2.mp3" }
+511e19791f9a = { texto = "Señala la capital de Suecia", audio = "511e19791f9a.mp3" }
+924e2aa8e1a0 = { texto = "Señala la capital de Noruega", audio = "924e2aa8e1a0.mp3" }
+80891998e206 = { texto = "Señala la capital de Dinamarca", audio = "80891998e206.mp3" }
+136ba1f53a65 = { texto = "Señala la capital de Finlandia", audio = "136ba1f53a65.mp3" }
+52890439636d = { texto = "Señala la capital de Irlanda", audio = "52890439636d.mp3" }
+d38ee8dd28d9 = { texto = "Señala la capital de Polonia", audio = "d38ee8dd28d9.mp3" }
+735f2f38e4bf = { texto = "Señala la capital de Hungría", audio = "735f2f38e4bf.mp3" }
+b8a11db9ed1f = { texto = "Señala la capital de República Checa", audio = "b8a11db9ed1f.mp3" }
+a219ba87b1f7 = { texto = "Señala la capital de Rusia", audio = "a219ba87b1f7.mp3" }
+5c827007f12a = { texto = "Señala la capital de Ucrania", audio = "5c827007f12a.mp3" }
+8e5e3119fafb = { texto = "Señala la capital de Bélgica", audio = "8e5e3119fafb.mp3" }
+6602d31627eb = { texto = "Señala la capital de Países Bajos", audio = "6602d31627eb.mp3" }
+6f159d184b2d = { texto = "Señala la capital de Suiza", audio = "6f159d184b2d.mp3" }
+f61d5019bf60 = { texto = "Señala la capital de China", audio = "f61d5019bf60.mp3" }
+20c6881b53ca = { texto = "Señala la capital de Japón", audio = "20c6881b53ca.mp3" }
+3ff39f4f5f5f = { texto = "Señala la capital de India", audio = "3ff39f4f5f5f.mp3" }
+b34e17cbd32f = { texto = "Señala la capital de Corea del Sur", audio = "b34e17cbd32f.mp3" }
+88e76fc31234 = { texto = "Señala la capital de Tailandia", audio = "88e76fc31234.mp3" }
+0c6cf4c6a962 = { texto = "Señala la capital de Indonesia", audio = "0c6cf4c6a962.mp3" }
+51474d272b16 = { texto = "Señala la capital de Irán", audio = "51474d272b16.mp3" }
+2a07ba688034 = { texto = "Señala la capital de Arabia Saudí", audio = "2a07ba688034.mp3" }
+dc202012b4da = { texto = "Señala la capital de Turquía", audio = "dc202012b4da.mp3" }
+c109be84f7bb = { texto = "Señala la capital de Filipinas", audio = "c109be84f7bb.mp3" }
+74e83f3516d1 = { texto = "Señala la capital de Egipto", audio = "74e83f3516d1.mp3" }
+6f73096bb125 = { texto = "Señala la capital de Marruecos", audio = "6f73096bb125.mp3" }
+55ba3f930679 = { texto = "Señala la capital de Argelia", audio = "55ba3f930679.mp3" }
+235a642f616e = { texto = "Señala la capital de Kenia", audio = "235a642f616e.mp3" }
+f1a06a43c3f0 = { texto = "Señala la capital de Sudáfrica", audio = "f1a06a43c3f0.mp3" }
+4982ff8ff87a = { texto = "Señala la capital de Etiopía", audio = "4982ff8ff87a.mp3" }
+162c86b58cf9 = { texto = "Señala la capital de Nigeria", audio = "162c86b58cf9.mp3" }
+8dd78411dce5 = { texto = "Señala la capital de Senegal", audio = "8dd78411dce5.mp3" }
+d9aba0945df8 = { texto = "Señala la capital de Estados Unidos", audio = "d9aba0945df8.mp3" }
+7a0bf1526882 = { texto = "Señala la capital de Canadá", audio = "7a0bf1526882.mp3" }
+f5085ee5e9d0 = { texto = "Señala la capital de México", audio = "f5085ee5e9d0.mp3" }
+9d588e893bee = { texto = "Señala la capital de Cuba", audio = "9d588e893bee.mp3" }
+22f755e36294 = { texto = "Señala la capital de Brasil", audio = "22f755e36294.mp3" }
+15342d83b611 = { texto = "Señala la capital de Argentina", audio = "15342d83b611.mp3" }
+dff78e540265 = { texto = "Señala la capital de Chile", audio = "dff78e540265.mp3" }
+0e8b35767e13 = { texto = "Señala la capital de Perú", audio = "0e8b35767e13.mp3" }
+071fcb0e756b = { texto = "Señala la capital de Colombia", audio = "071fcb0e756b.mp3" }
+2cd11e22ef4b = { texto = "Señala la capital de Venezuela", audio = "2cd11e22ef4b.mp3" }
+2442ef8e61b4 = { texto = "Señala la capital de Ecuador", audio = "2442ef8e61b4.mp3" }
+05821f6c6a9f = { texto = "Señala la capital de Uruguay", audio = "05821f6c6a9f.mp3" }
+c6111e86e9df = { texto = "Señala la capital de Paraguay", audio = "c6111e86e9df.mp3" }
+2e4f1075b2d3 = { texto = "Señala la capital de Australia", audio = "2e4f1075b2d3.mp3" }
+111c6fdb9e5e = { texto = "Señala la capital de Nueva Zelanda", audio = "111c6fdb9e5e.mp3" }
+4aef200bf206 = { texto = "Señala dónde está el Coliseo de Roma", audio = "4aef200bf206.mp3" }
+043d3dbb9749 = { texto = "Señala dónde está la Torre de Pisa", audio = "043d3dbb9749.mp3" }
+40df684df594 = { texto = "Señala dónde está el Big Ben", audio = "40df684df594.mp3" }
+a7fe7a694668 = { texto = "Señala dónde está la Estatua de la Libertad", audio = "a7fe7a694668.mp3" }
+69c1833a3560 = { texto = "Señala dónde está el Taj Mahal", audio = "69c1833a3560.mp3" }
+28ecf1f3579c = { texto = "Señala dónde está Machu Picchu", audio = "28ecf1f3579c.mp3" }
+a68a786e9469 = { texto = "Señala dónde está el Cristo Redentor", audio = "a68a786e9469.mp3" }
+2bbf3b030a4a = { texto = "Señala dónde está la Acrópolis de Atenas", audio = "2bbf3b030a4a.mp3" }
+1a4b65f756a7 = { texto = "Señala dónde está la Alhambra", audio = "1a4b65f756a7.mp3" }
+2fa96c234a0d = { texto = "Señala dónde está la Puerta de Brandeburgo", audio = "2fa96c234a0d.mp3" }
+b26a82f0b34b = { texto = "Señala dónde está la Ópera de Sídney", audio = "b26a82f0b34b.mp3" }
+78850011f732 = { texto = "Señala dónde está el monte Fuji", audio = "78850011f732.mp3" }
+851e4324eed9 = { texto = "Señala dónde está el Kilimanjaro", audio = "851e4324eed9.mp3" }
+60c03b27ef8f = { texto = "Señala dónde está las cataratas del Niágara", audio = "60c03b27ef8f.mp3" }
+9aa21092b9ae = { texto = "Señala dónde está Angkor Wat", audio = "9aa21092b9ae.mp3" }
+b4bc9d4cbb9d = { texto = "Señala dónde está la ciudad de Petra", audio = "b4bc9d4cbb9d.mp3" }
+a11d4c37ecfe = { texto = "Señala dónde está Stonehenge", audio = "a11d4c37ecfe.mp3" }
+3821a5a74a4b = { texto = "Señala dónde está el Burj Khalifa", audio = "3821a5a74a4b.mp3" }
+693a6c0556ef = { texto = "Señala dónde está el Acueducto de Segovia", audio = "693a6c0556ef.mp3" }
+9cb175e8c8d7 = { texto = "Señala dónde está la Mezquita-Catedral de Córdoba", audio = "9cb175e8c8d7.mp3" }
+0611baa4fb25 = { texto = "Señala dónde está la Ciudad de las Artes y las Ciencias", audio = "0611baa4fb25.mp3" }
+39d608a7cfc8 = { texto = "Señala dónde está el Teide", audio = "39d608a7cfc8.mp3" }
+82d209d2215f = { texto = "Señala dónde está el Mont Blanc", audio = "82d209d2215f.mp3" }
+bfa263d0dfad = { texto = "Señala dónde está el Cervino (Matterhorn)", audio = "bfa263d0dfad.mp3" }
+a41cadf3106f = { texto = "Señala dónde está la Torre CN", audio = "a41cadf3106f.mp3" }
+c491fc6f272d = { texto = "Señala dónde está las cataratas del Iguazú", audio = "c491fc6f272d.mp3" }
+4a9ad43cbb7b = { texto = "Señala dónde está Uluru (Ayers Rock)", audio = "4a9ad43cbb7b.mp3" }
+35efa7ced5d4 = { texto = "Señala dónde está la Torre de Belém", audio = "35efa7ced5d4.mp3" }
+826d75961a4a = { texto = "Señala dónde está el Palacio de Versalles", audio = "826d75961a4a.mp3" }
+1d13a8cc1b9e = { texto = "Señala dónde está el Mulhacén", audio = "1d13a8cc1b9e.mp3" }
+bc5749b09582 = { texto = "Señala dónde está los Picos de Europa", audio = "bc5749b09582.mp3" }
+86acc5e492c5 = { texto = "Señala dónde está la Ciudad Prohibida", audio = "86acc5e492c5.mp3" }
+e544641e29b2 = { texto = "Señala dónde está Santa Sofía", audio = "e544641e29b2.mp3" }
+5cc62d13bc3f = { texto = "Señala dónde está el templo de Karnak", audio = "5cc62d13bc3f.mp3" }
+fe5564a90466 = { texto = "Señala dónde está la Casa Blanca", audio = "fe5564a90466.mp3" }
+7a8548857223 = { texto = "Señala dónde está el puente Golden Gate", audio = "7a8548857223.mp3" }
+7593ba01a1ec = { texto = "Señala dónde está la Torre de Hércules", audio = "7593ba01a1ec.mp3" }
+398356a124ee = { texto = "Señala dónde está la Sagrada Familia", audio = "398356a124ee.mp3" }
+ddd67e1b18c1 = { texto = "Señala dónde está el monte Everest", audio = "ddd67e1b18c1.mp3" }
+6d3fed977462 = { texto = "Señala dónde está el Kremlin", audio = "6d3fed977462.mp3" }
+3bb0835f3d08 = { texto = "Señala dónde está el monasterio de El Escorial", audio = "3bb0835f3d08.mp3" }
+1a389fd3eb5a = { texto = "Señala dónde está el lago Titicaca", audio = "1a389fd3eb5a.mp3" }
+ef2fbd951d7b = { texto = "Señala dónde está la Gran Esfinge de Guiza", audio = "ef2fbd951d7b.mp3" }
+fe0068873514 = { texto = "Señala dónde está el Mont-Saint-Michel", audio = "fe0068873514.mp3" }
+b4129fc3d6b8 = { texto = "Señala dónde está el cabo de Hornos", audio = "b4129fc3d6b8.mp3" }
+9dd7ad8fc5fe = { texto = "Señala dónde está el cabo de Buena Esperanza", audio = "9dd7ad8fc5fe.mp3" }
+68c01494f09a = { texto = "Señala dónde está el estrecho de Gibraltar", audio = "68c01494f09a.mp3" }
+e81fc310ca76 = { texto = "Señala dónde está el canal de Panamá", audio = "e81fc310ca76.mp3" }
+b437f7bceb96 = { texto = "Señala dónde está el Vesubio", audio = "b437f7bceb96.mp3" }
+a1d834da32e8 = { texto = "Señala dónde está el Gran Cañón del Colorado", audio = "a1d834da32e8.mp3" }
+b37c18517e50 = { texto = "Señala dónde está el mar Muerto", audio = "b37c18517e50.mp3" }
+c53353ff15e9 = { texto = "Señala dónde está las islas Galápagos", audio = "c53353ff15e9.mp3" }
+bdfbe4d0a3d6 = { texto = "Señala dónde está la isla de Pascua", audio = "bdfbe4d0a3d6.mp3" }
+a878634365cb = { texto = "Señala dónde está el cabo Norte", audio = "a878634365cb.mp3" }
+da442da26cb9 = { texto = "Señala dónde está el lago Ness", audio = "da442da26cb9.mp3" }
+eac64831d4a3 = { texto = "Señala dónde está el cabo de Gata", audio = "eac64831d4a3.mp3" }
+3cdf72b18b9c = { texto = "Toca dentro de la isla de Ibiza", audio = "3cdf72b18b9c.mp3" }
+32dc6cca8ae4 = { texto = "Toca dentro de la isla de Menorca", audio = "32dc6cca8ae4.mp3" }
+a78edaf7415b = { texto = "Toca dentro de la isla de Formentera", audio = "a78edaf7415b.mp3" }
+8e8d2054e754 = { texto = "Toca dentro de la isla de Tenerife", audio = "8e8d2054e754.mp3" }
+a7b8f72d3e2e = { texto = "Toca dentro de la isla de Gran Canaria", audio = "a7b8f72d3e2e.mp3" }
+750b03d4ce3c = { texto = "Toca dentro de la isla de Lanzarote", audio = "750b03d4ce3c.mp3" }
+0bd7f92c14aa = { texto = "Toca dentro de la isla de Fuerteventura", audio = "0bd7f92c14aa.mp3" }
+baa07a4818d6 = { texto = "Toca dentro de la isla de La Palma", audio = "baa07a4818d6.mp3" }
+7a348b7f9a5e = { texto = "Toca dentro de la isla de Sicilia", audio = "7a348b7f9a5e.mp3" }
+016cc744a0b8 = { texto = "Toca dentro de la isla de Cerdeña", audio = "016cc744a0b8.mp3" }
+4d745d55ff02 = { texto = "Toca dentro de la isla de Córcega", audio = "4d745d55ff02.mp3" }
+df0577d2376a = { texto = "Toca dentro de Islandia", audio = "df0577d2376a.mp3" }
+8199fd8c2120 = { texto = "Toca dentro de la isla de Creta", audio = "8199fd8c2120.mp3" }
+b458c698a75e = { texto = "Toca dentro de Chipre", audio = "b458c698a75e.mp3" }
+f9acb43d5178 = { texto = "Toca dentro de Cuba", audio = "f9acb43d5178.mp3" }
+f0173612a3ee = { texto = "Toca dentro de Madagascar", audio = "f0173612a3ee.mp3" }
+07971d50e98d = { texto = "Toca dentro de la isla de Puerto Rico", audio = "07971d50e98d.mp3" }
+50a2004b9d0f = { texto = "Toca dentro de la isla de Jamaica", audio = "50a2004b9d0f.mp3" }
+4216c8f8fb8f = { texto = "Toca dentro de la isla de Rodas", audio = "4216c8f8fb8f.mp3" }

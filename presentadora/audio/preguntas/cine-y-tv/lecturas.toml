@@ -1,0 +1,866 @@
+# Lecturas de «🎬 Cine y TV» (cine_y_tv.toml): lo que lee la presentadora en cada pregunta.
+# clave = { texto = "lo que lee", audio = "clave.mp3" }   (el audio va en esta misma carpeta)
+# Puedes retocar «texto» (p. ej. cómo se pronuncia algo); las claves no se cambian.
+# Se actualiza con: .venv\Scripts\python tools\voz.py --sincronizar
+
+874769c5c6b0 = { texto = "¿Quién dirigió «Parque Jurásico» (1993)?", audio = "874769c5c6b0.mp3" }
+0c07fd16afa4 = { texto = "¿Cómo se llama el muñeco vaquero de «Toy Story»?", audio = "0c07fd16afa4.mp3" }
+d9748d1e77b9 = { texto = "¿Cuál fue la primera película en lengua no inglesa en ganar el Óscar a mejor película (2020)?", audio = "d9748d1e77b9.mp3" }
+7cbd98d8e1be = { texto = "¿En qué ciudad vive la familia Simpson?", audio = "7cbd98d8e1be.mp3" }
+5b07a4c2f965 = { texto = "¿Qué director español ganó el Óscar por «Todo sobre mi madre»?", audio = "5b07a4c2f965.mp3" }
+e7053c7af1f3 = { texto = "¿Cómo se llama el padre de Luke Skywalker?", audio = "e7053c7af1f3.mp3" }
+f58226acac8d = { texto = "¿De qué color es la pastilla que Neo toma en «Matrix»?", audio = "f58226acac8d.mp3" }
+054d5be94603 = { texto = "¿Qué serie española trata sobre el atraco a la Fábrica Nacional de Moneda y Timbre?", audio = "054d5be94603.mp3" }
+11adb92facbb = { texto = "¿Qué animal es Nemo?", audio = "11adb92facbb.mp3" }
+bb37d67e29b5 = { texto = "¿Cuál es la película más taquillera de la historia (sin ajustar inflación)?", audio = "bb37d67e29b5.mp3" }
+19d65ab15fc8 = { texto = "¿Quién dirigió «Mujeres al borde de un ataque de nervios» (1988)?", audio = "19d65ab15fc8.mp3" }
+31c3c8e9a2b8 = { texto = "¿Qué papel interpreta Javier Bardem en «Mar adentro» (2004)?", audio = "31c3c8e9a2b8.mp3" }
+d8bc1454f50a = { texto = "¿Qué actriz protagoniza «Volver» (2006), de Almodóvar?", audio = "d8bc1454f50a.mp3" }
+d98d5fdf918b = { texto = "¿Qué actriz protagoniza «Los otros» (2001), de Amenábar?", audio = "d98d5fdf918b.mp3" }
+5d87006c6d45 = { texto = "¿Quién dirigió «El laberinto del fauno» (2006)?", audio = "5d87006c6d45.mp3" }
+0776db58a004 = { texto = "¿Quién dirigió «El orfanato» (2007)?", audio = "0776db58a004.mp3" }
+46a31fdedc06 = { texto = "¿Qué catástrofe real cuenta «Lo imposible» (2012), de Bayona?", audio = "46a31fdedc06.mp3" }
+a60aac52eec5 = { texto = "¿Quién dirigió «Bienvenido, Mister Marshall» (1953)?", audio = "a60aac52eec5.mp3" }
+80459efd9c1f = { texto = "¿Qué director español firmó «El verdugo» (1963)?", audio = "80459efd9c1f.mp3" }
+2878cff35701 = { texto = "¿Qué director aragonés dirigió «Viridiana» (1961)?", audio = "2878cff35701.mp3" }
+273b3fdb67d8 = { texto = "¿Con qué pintor colaboró Luis Buñuel en «Un perro andaluz» (1929)?", audio = "273b3fdb67d8.mp3" }
+36acfc3f597d = { texto = "¿Qué película de José Luis Garci ganó el Óscar a mejor película de habla no inglesa en 1983?", audio = "36acfc3f597d.mp3" }
+778a5955bd47 = { texto = "¿Quién dirigió «Amanece que no es poco» (1989)?", audio = "778a5955bd47.mp3" }
+767e5cb5655e = { texto = "¿Qué película de Fernando Trueba ganó el Óscar a mejor película de habla no inglesa en 1993?", audio = "767e5cb5655e.mp3" }
+4b5f1abb8f65 = { texto = "¿Qué actor andaluz protagoniza «Ocho apellidos vascos» (2014) junto a Clara Lago?", audio = "4b5f1abb8f65.mp3" }
+ecf6cf5c72c4 = { texto = "¿Cómo se llama el protagonista sevillano de «Ocho apellidos vascos»?", audio = "ecf6cf5c72c4.mp3" }
+6cf9b64ca343 = { texto = "¿Quién crea e interpreta al policía Torrente?", audio = "6cf9b64ca343.mp3" }
+09c3a5b83c08 = { texto = "¿Qué deporte practican los protagonistas de «Campeones» (2018)?", audio = "09c3a5b83c08.mp3" }
+7c13e3d89b61 = { texto = "¿Quién dirigió «Campeones» (2018)?", audio = "7c13e3d89b61.mp3" }
+f6215cdaf236 = { texto = "¿Quién dirigió «La gran aventura de Mortadelo y Filemón» (2003)?", audio = "f6215cdaf236.mp3" }
+9ba68d7a1585 = { texto = "¿Quién dirigió «El día de la bestia» (1995)?", audio = "9ba68d7a1585.mp3" }
+ade5ff09f431 = { texto = "¿Qué actriz protagoniza «La comunidad» (2000), de Álex de la Iglesia?", audio = "ade5ff09f431.mp3" }
+9ce621438503 = { texto = "¿Qué director dirigió «¡Ay, Carmela!» (1990)?", audio = "9ce621438503.mp3" }
+6bb6f2400016 = { texto = "¿Cuál fue el primer largometraje de Alejandro Amenábar (1996)?", audio = "6bb6f2400016.mp3" }
+dd368b2f3593 = { texto = "¿Qué película de Tom Cruise es un remake de «Abre los ojos»?", audio = "dd368b2f3593.mp3" }
+d93166e7a9a4 = { texto = "¿Qué filósofa y astrónoma de Alejandría protagoniza «Ágora» (2009)?", audio = "d93166e7a9a4.mp3" }
+12aaec1179d8 = { texto = "¿Qué profesión tiene la protagonista de «REC» (2007)?", audio = "12aaec1179d8.mp3" }
+4cc986544553 = { texto = "¿Qué actor interpreta a Malamadre en «Celda 211» (2009)?", audio = "4cc986544553.mp3" }
+d889cfa84fac = { texto = "¿Quién dirigió «Te doy mis ojos» (2003)?", audio = "d889cfa84fac.mp3" }
+fe64cf3954a8 = { texto = "¿Qué actor protagoniza «¡Átame!» (1989) junto a Victoria Abril?", audio = "fe64cf3954a8.mp3" }
+0186a196e187 = { texto = "¿Por qué película ganó Antonio Banderas el premio al mejor actor en Cannes (2019)?", audio = "0186a196e187.mp3" }
+98cc6ffbe580 = { texto = "¿A qué personaje de «Shrek 2» pone voz original Antonio Banderas?", audio = "98cc6ffbe580.mp3" }
+53663743c09b = { texto = "¿Por qué película ganó Penélope Cruz el Óscar a mejor actriz de reparto (ceremonia de 2009)?", audio = "53663743c09b.mp3" }
+fd70673b22eb = { texto = "¿Por qué película ganó Javier Bardem el Óscar a mejor actor de reparto?", audio = "fd70673b22eb.mp3" }
+fa4c7dc5259d = { texto = "¿Qué villano de James Bond interpreta Javier Bardem en «Skyfall» (2012)?", audio = "fa4c7dc5259d.mp3" }
+6b899e3f7830 = { texto = "¿Quién dirigió «Los lunes al sol» (2002)?", audio = "6b899e3f7830.mp3" }
+ef68988233a5 = { texto = "¿Qué actriz protagoniza «¿Qué he hecho yo para merecer esto!!» (1984)?", audio = "ef68988233a5.mp3" }
+93c1c12fd0ab = { texto = "¿Qué actor protagoniza «La ciudad no es para mí» (1965)?", audio = "93c1c12fd0ab.mp3" }
+5666cb886935 = { texto = "¿Qué tipo de familia retrata «La gran familia» (1962)?", audio = "5666cb886935.mp3" }
+09432ae8a589 = { texto = "¿Qué escritor escribió la novela en que se basa «Los santos inocentes» (1984)?", audio = "09432ae8a589.mp3" }
+c5fbfee46ce9 = { texto = "¿Qué película de terror clásica ve la niña protagonista de «El espíritu de la colmena»?", audio = "c5fbfee46ce9.mp3" }
+31c8386dc08e = { texto = "¿Qué representa la estatuilla de los premios Goya?", audio = "31c8386dc08e.mp3" }
+6f06a587c38e = { texto = "¿Qué escultor diseñó la estatuilla de los premios Goya?", audio = "6f06a587c38e.mp3" }
+d2dcc38f98ff = { texto = "¿Qué película ganó el primer Goya a mejor película (1987)?", audio = "d2dcc38f98ff.mp3" }
+60c0e9ad1701 = { texto = "¿Qué Óscar ganó «Hable con ella» (2002)?", audio = "60c0e9ad1701.mp3" }
+0c76f8b70e85 = { texto = "¿Qué película de Amenábar ganó el Óscar a mejor película de habla no inglesa?", audio = "0c76f8b70e85.mp3" }
+dc9a9eda967a = { texto = "¿Qué película de la saga Jurassic dirigió J. A. Bayona?", audio = "dc9a9eda967a.mp3" }
+228da2f8875a = { texto = "¿En qué cordillera transcurre «La sociedad de la nieve» (2023)?", audio = "228da2f8875a.mp3" }
+2d7a46f9a397 = { texto = "¿Qué personaje interpreta Luis Escobar en «La escopeta nacional» (1978)?", audio = "2d7a46f9a397.mp3" }
+7901181c6ef5 = { texto = "¿Qué profesión tiene Torrente, protagonista de la saga de Santiago Segura?", audio = "7901181c6ef5.mp3" }
+dd0a9ee74c66 = { texto = "¿Qué película familiar de Santiago Segura se estrenó en 2019?", audio = "dd0a9ee74c66.mp3" }
+d265cff4bb5c = { texto = "¿Qué oficio tiene Tadeo Jones antes de convertirse en explorador?", audio = "d265cff4bb5c.mp3" }
+5c2ff5994888 = { texto = "¿Quién dirigió «Los cronocrímenes» (2007)?", audio = "5c2ff5994888.mp3" }
+b078f6b2254b = { texto = "¿En qué película de Almodóvar debutó Antonio Banderas (1982)?", audio = "b078f6b2254b.mp3" }
+d376ee248a2a = { texto = "¿Qué actor protagoniza «La piel que habito» (2011)?", audio = "d376ee248a2a.mp3" }
+59f65ab8f5b6 = { texto = "¿A qué escritor interpreta Karra Elejalde en «Mientras dure la guerra» (2019)?", audio = "59f65ab8f5b6.mp3" }
+62ee5cb70a89 = { texto = "¿Qué película dirigida por Carlos Saura (1976) tiene como protagonista a la niña Ana Torrent?", audio = "62ee5cb70a89.mp3" }
+fe2d1eb1c670 = { texto = "¿Qué película ganó el Goya a mejor película en la gala de 2022?", audio = "fe2d1eb1c670.mp3" }
+518e4744046e = { texto = "¿Qué película ganó el Goya a mejor película en la gala de 2024?", audio = "518e4744046e.mp3" }
+1c136301243b = { texto = "¿Cómo se llama el barco de Chanquete en «Verano azul»?", audio = "1c136301243b.mp3" }
+fe6a1be1e0f6 = { texto = "¿En qué localidad malagueña se rodó «Verano azul» (1981)?", audio = "fe6a1be1e0f6.mp3" }
+79c36cd31fa9 = { texto = "¿Qué actor daba vida a Chanquete en «Verano azul»?", audio = "79c36cd31fa9.mp3" }
+1c607a080e2b = { texto = "¿Qué cadena emitió «Farmacia de guardia» (1991)?", audio = "1c607a080e2b.mp3" }
+2ae48a1926d7 = { texto = "¿Qué actor interpreta a Nacho Martín en «Médico de familia»?", audio = "2ae48a1926d7.mp3" }
+3b79b3f54d20 = { texto = "¿Cómo se apellida la familia protagonista de «Cuéntame cómo pasó»?", audio = "3b79b3f54d20.mp3" }
+6873f2444c5f = { texto = "¿Qué actor interpreta a Antonio Alcántara en «Cuéntame cómo pasó»?", audio = "6873f2444c5f.mp3" }
+4a7489c6cb02 = { texto = "¿En qué barrio madrileño viven los Alcántara?", audio = "4a7489c6cb02.mp3" }
+980e2ab7e89b = { texto = "¿En qué año arranca la primera temporada de «Cuéntame cómo pasó»?", audio = "980e2ab7e89b.mp3" }
+f5d121ebef85 = { texto = "¿Qué actor interpreta a Diego Serrano en «Los Serrano»?", audio = "f5d121ebef85.mp3" }
+edd9101a66d4 = { texto = "¿Qué actriz interpreta a Lucía en «Los Serrano»?", audio = "edd9101a66d4.mp3" }
+e3fdcc5c29a2 = { texto = "¿En qué calle vive la comunidad de «Aquí no hay quien viva»?", audio = "e3fdcc5c29a2.mp3" }
+3f5ee5b5580f = { texto = "¿Qué actor interpreta a Juan Cuesta en «Aquí no hay quien viva»?", audio = "3f5ee5b5580f.mp3" }
+c586fcaa0a0c = { texto = "¿Cómo se llama la urbanización de «La que se avecina»?", audio = "c586fcaa0a0c.mp3" }
+d0577a0b50de = { texto = "¿Qué actor interpreta a Antonio Recio en «La que se avecina»?", audio = "d0577a0b50de.mp3" }
+caa214a152ae = { texto = "¿Quién interpreta a Carlos en «7 vidas»?", audio = "caa214a152ae.mp3" }
+63f5a38d362f = { texto = "¿Qué profesión tienen los protagonistas de «Los hombres de Paco»?", audio = "63f5a38d362f.mp3" }
+d25f69cc2ba2 = { texto = "¿Qué actor interpreta a Lucas Fernández en «Los hombres de Paco»?", audio = "d25f69cc2ba2.mp3" }
+2f418008c919 = { texto = "¿Cómo se llama el internado de la serie «El internado» (2007)?", audio = "2f418008c919.mp3" }
+4de0f31b5cae = { texto = "¿Qué actriz hispano-cubana, luego estrella de Hollywood, apareció en «El internado»?", audio = "4de0f31b5cae.mp3" }
+cf0316fb7b7c = { texto = "¿Cómo se llama el instituto de «Física o Química»?", audio = "cf0316fb7b7c.mp3" }
+3bb4cf934a43 = { texto = "¿En qué siglo transcurre «Águila Roja»?", audio = "3bb4cf934a43.mp3" }
+c9173d463a60 = { texto = "¿Qué actor interpreta a Gonzalo de Montalvo en «Águila Roja»?", audio = "c9173d463a60.mp3" }
+a52972a25ca7 = { texto = "¿A qué se dedica el negocio de la serie «Velvet»?", audio = "a52972a25ca7.mp3" }
+2df274f914c5 = { texto = "¿Qué actor interpreta a Alberto Márquez en «Velvet»?", audio = "2df274f914c5.mp3" }
+0ce775d9192d = { texto = "¿En qué época transcurre «Gran Hotel»?", audio = "0ce775d9192d.mp3" }
+ecb14713baf4 = { texto = "¿Qué hace el Ministerio del Tiempo en la serie?", audio = "ecb14713baf4.mp3" }
+8aee60fa845e = { texto = "¿A qué personaje interpreta Nacho Fresneda en «El ministerio del tiempo»?", audio = "8aee60fa845e.mp3" }
+1da04d16da89 = { texto = "¿Qué actor interpreta al Profesor en «La casa de papel»?", audio = "1da04d16da89.mp3" }
+2a3e3df3f5a5 = { texto = "¿Qué canción es el himno de «La casa de papel»?", audio = "2a3e3df3f5a5.mp3" }
+43308a3b1127 = { texto = "¿Qué máscara llevan los atracadores de «La casa de papel»?", audio = "43308a3b1127.mp3" }
+342178730c44 = { texto = "¿Cuál es el nombre real del Profesor en «La casa de papel»?", audio = "342178730c44.mp3" }
+9a6891dc9dd5 = { texto = "¿Qué personaje interpreta Pedro Alonso en «La casa de papel»?", audio = "9a6891dc9dd5.mp3" }
+3b329e85867d = { texto = "¿Cómo se llama el colegio de la serie «Élite»?", audio = "3b329e85867d.mp3" }
+ab347e90a73f = { texto = "¿Cómo se llama la prisión de «Vis a vis»?", audio = "ab347e90a73f.mp3" }
+776954684a3e = { texto = "¿A qué se dedica Paquita Salas?", audio = "776954684a3e.mp3" }
+fc39993a7eb1 = { texto = "¿Quién interpreta a Paquita Salas?", audio = "fc39993a7eb1.mp3" }
+6d4faa80c729 = { texto = "¿Cuál es la muletilla clásica de Bart en la versión española de «Los Simpson»?", audio = "6d4faa80c729.mp3" }
+fe0ecd6879a8 = { texto = "¿Qué profesión tienen las protagonistas de «Las chicas del cable»?", audio = "fe0ecd6879a8.mp3" }
+131c8baed274 = { texto = "¿Qué actriz interpreta a Aída en la serie del mismo nombre?", audio = "131c8baed274.mp3" }
+e8c1e65ad34d = { texto = "¿Qué asignatura imparte Merlí?", audio = "e8c1e65ad34d.mp3" }
+bec64f91827b = { texto = "¿Qué cadena emitió «Hospital Central» (2000)?", audio = "bec64f91827b.mp3" }
+fe3bd21bf7d7 = { texto = "¿En qué cadena se estrenó «Al salir de clase» (1997)?", audio = "fe3bd21bf7d7.mp3" }
+2e0798b21dd5 = { texto = "¿Quién creó y dirigió «Un, dos, tres... responda otra vez»?", audio = "2e0798b21dd5.mp3" }
+e9ca2b70b737 = { texto = "¿Qué presentadora condujo el «Un, dos, tres» en los años 70 y 80?", audio = "e9ca2b70b737.mp3" }
+ae2daaf0eac2 = { texto = "¿Quién presenta «Pasapalabra» desde 2020 en Antena 3?", audio = "ae2daaf0eac2.mp3" }
+3069ec84a380 = { texto = "¿Cómo se llama la prueba final de «Pasapalabra»?", audio = "3069ec84a380.mp3" }
+57cc98f5671c = { texto = "¿Quién presenta «Saber y ganar»?", audio = "57cc98f5671c.mp3" }
+0993bf6b3fd5 = { texto = "¿En qué cadena se emite «Saber y ganar»?", audio = "0993bf6b3fd5.mp3" }
+1b154f18b9ad = { texto = "¿Quién ganó la primera edición de «Operación Triunfo» (2001)?", audio = "1b154f18b9ad.mp3" }
+8b086b78e912 = { texto = "¿Con qué canción representó Rosa López a España en Eurovisión 2002?", audio = "8b086b78e912.mp3" }
+87abd9dd305f = { texto = "¿Qué cantante de «Operación Triunfo» 2001 es conocido por «Ave María»?", audio = "87abd9dd305f.mp3" }
+e65072455e10 = { texto = "¿Quién presentaba las galas de la primera edición de «Operación Triunfo»?", audio = "e65072455e10.mp3" }
+a551cd5c3683 = { texto = "¿Qué dúo de «Operación Triunfo» 2017 representó a España en Eurovisión 2018?", audio = "a551cd5c3683.mp3" }
+73c0d5f6857e = { texto = "¿Quién presentó las primeras ediciones de «Gran Hermano» en Telecinco?", audio = "73c0d5f6857e.mp3" }
+f2a37005558b = { texto = "¿En qué localidad madrileña está la casa de «Gran Hermano»?", audio = "f2a37005558b.mp3" }
+1561e047a362 = { texto = "¿Quién ganó la primera edición de «Gran Hermano» (2000)?", audio = "1561e047a362.mp3" }
+f448b2d98c23 = { texto = "¿Quiénes son las hormigas de «El hormiguero»?", audio = "f448b2d98c23.mp3" }
+3853df8e8e0a = { texto = "¿En qué cadena se emite «El hormiguero» desde 2011?", audio = "3853df8e8e0a.mp3" }
+a109b670e3fb = { texto = "¿Quién presenta «El hormiguero»?", audio = "a109b670e3fb.mp3" }
+e58c7ace5d16 = { texto = "¿Cuál de estos chefs es jurado de «MasterChef» España?", audio = "e58c7ace5d16.mp3" }
+aca5a702ef22 = { texto = "¿Qué cadena emite «MasterChef» España?", audio = "aca5a702ef22.mp3" }
+4fbee893328a = { texto = "¿Quién presentaba «Crónicas marcianas»?", audio = "4fbee893328a.mp3" }
+0d12174dcaeb = { texto = "¿Qué animal es Espinete en «Barrio Sésamo»?", audio = "0d12174dcaeb.mp3" }
+dc7304932607 = { texto = "¿Qué cadena autonómica emite «Club Super3»?", audio = "dc7304932607.mp3" }
+2c10feaa88a6 = { texto = "¿A quién doblaba al español Constantino Romero, voz de Clint Eastwood?", audio = "2c10feaa88a6.mp3" }
+eb6f8512d9fd = { texto = "¿Quién presenta «La ruleta de la suerte»?", audio = "eb6f8512d9fd.mp3" }
+059d5c06d6c0 = { texto = "¿Quién presentó «Sorpresa, sorpresa» en Antena 3?", audio = "059d5c06d6c0.mp3" }
+f82b890f5a52 = { texto = "¿Quién presenta «La Revuelta» en La 1 desde 2024?", audio = "f82b890f5a52.mp3" }
+b754f6557f09 = { texto = "¿Quién presenta «El Intermedio» en La Sexta?", audio = "b754f6557f09.mp3" }
+84005561d600 = { texto = "¿Quién presentó «Sálvame» durante años en Telecinco?", audio = "84005561d600.mp3" }
+50c5228d302b = { texto = "¿Quién presenta «Tu cara me suena» en Antena 3?", audio = "50c5228d302b.mp3" }
+f41dc61783cf = { texto = "¿Qué reloj marca las campanadas de Nochevieja en TVE?", audio = "f41dc61783cf.mp3" }
+d2c182653325 = { texto = "¿Qué presentadora es famosa por sus vestidos en las campanadas de Nochevieja de Antena 3 y La Sexta?", audio = "d2c182653325.mp3" }
+fa0976878a23 = { texto = "¿Quién ganó Eurovisión 1968 para España?", audio = "fa0976878a23.mp3" }
+44d07c2105a2 = { texto = "¿Con qué canción ganó Massiel Eurovisión 1968?", audio = "44d07c2105a2.mp3" }
+154ce061a3c7 = { texto = "¿Quién ganó Eurovisión 1969 para España, en un empate a cuatro?", audio = "154ce061a3c7.mp3" }
+06de8d7ad069 = { texto = "¿Qué grupo español quedó segundo en Eurovisión 1973 con «Eres tú»?", audio = "06de8d7ad069.mp3" }
+b57f509cd1c0 = { texto = "¿Con qué canción quedó tercera Chanel en Eurovisión 2022?", audio = "b57f509cd1c0.mp3" }
+5ad8537fb33a = { texto = "¿Quién cantó «Quédate conmigo» en Eurovisión 2012?", audio = "5ad8537fb33a.mp3" }
+d9e661de0491 = { texto = "¿Qué cantante española se quedó sin puntos en Eurovisión 1983?", audio = "d9e661de0491.mp3" }
+f01af61a2d06 = { texto = "¿Qué personaje representó a España en Eurovisión 2008 con «Baila el Chiki-chiki»?", audio = "f01af61a2d06.mp3" }
+6a6591471fff = { texto = "¿Con qué canción representó Blanca Paloma a España en Eurovisión 2023?", audio = "6a6591471fff.mp3" }
+8384d48ef8f4 = { texto = "¿Qué grupo cantó «Zorra» en Eurovisión 2024?", audio = "8384d48ef8f4.mp3" }
+d2db019455c3 = { texto = "¿Dónde se celebró Eurovisión 1969?", audio = "d2db019455c3.mp3" }
+be4974e787f9 = { texto = "¿Cómo se llama el planeta natal de Luke Skywalker?", audio = "be4974e787f9.mp3" }
+f34e419d2988 = { texto = "¿De qué color es el sable láser de Mace Windu?", audio = "f34e419d2988.mp3" }
+66cd8ed7ef90 = { texto = "¿Cómo se llama la nave de Han Solo?", audio = "66cd8ed7ef90.mp3" }
+aacf59c7c338 = { texto = "¿Qué planeta destruye la Estrella de la Muerte en «Una nueva esperanza»?", audio = "aacf59c7c338.mp3" }
+7169ddbe53a9 = { texto = "¿Cómo se llama el bebé de «The Mandalorian»?", audio = "7169ddbe53a9.mp3" }
+ad129d730cff = { texto = "¿Cómo se llama la lechuza de Harry Potter?", audio = "ad129d730cff.mp3" }
+449141ed95f3 = { texto = "¿Cómo se llama el elfo doméstico que ayuda a Harry Potter?", audio = "449141ed95f3.mp3" }
+819db12c983d = { texto = "¿Qué deporte se juega a lomos de una escoba en «Harry Potter»?", audio = "819db12c983d.mp3" }
+1c6a6c9ab167 = { texto = "¿Cómo se llama el profesor de Pociones en Hogwarts?", audio = "1c6a6c9ab167.mp3" }
+c788cc14f08e = { texto = "¿Qué actriz interpreta a Hermione Granger?", audio = "c788cc14f08e.mp3" }
+b38ce5f19084 = { texto = "¿Qué hechizo se usa para desarmar al oponente en «Harry Potter»?", audio = "b38ce5f19084.mp3" }
+2edb18768882 = { texto = "¿Quién dirigió la trilogía cinematográfica de «El señor de los anillos»?", audio = "2edb18768882.mp3" }
+2a21cfb31ecf = { texto = "¿Qué actor interpreta a Gandalf?", audio = "2a21cfb31ecf.mp3" }
+3170f604aafe = { texto = "¿Qué actor interpreta a Aragorn?", audio = "3170f604aafe.mp3" }
+a05f75af5a42 = { texto = "¿Cuántos Óscar ganó «El retorno del rey» (2004)?", audio = "a05f75af5a42.mp3" }
+a2494d558e0a = { texto = "¿En qué país se rodó la trilogía de «El señor de los anillos»?", audio = "a2494d558e0a.mp3" }
+1d267a454416 = { texto = "¿Quién interpreta a Gollum?", audio = "1d267a454416.mp3" }
+f91b63a6ff79 = { texto = "¿Cómo se llama el Señor Oscuro de «El señor de los anillos»?", audio = "f91b63a6ff79.mp3" }
+a8de9260e5fb = { texto = "¿Qué canción de «Titanic» canta Céline Dion?", audio = "a8de9260e5fb.mp3" }
+f95b39a69b1e = { texto = "¿Cuántos Óscar ganó «Titanic» (1997)?", audio = "f95b39a69b1e.mp3" }
+98bb944c8ba7 = { texto = "¿Cómo se llama el diamante de «Titanic»?", audio = "98bb944c8ba7.mp3" }
+136547d12d43 = { texto = "¿En qué año se hundió el Titanic real?", audio = "136547d12d43.mp3" }
+5471e01859a2 = { texto = "¿Cómo se titula en España la canción «Let It Go» de «Frozen»?", audio = "5471e01859a2.mp3" }
+0ddfe1d2dd25 = { texto = "¿Cómo se llama el robot protagonista de la película de Pixar de 2008?", audio = "0ddfe1d2dd25.mp3" }
+85953a787156 = { texto = "¿De qué color es Tristeza en «Del revés» (Inside Out)?", audio = "85953a787156.mp3" }
+d7106a1952fa = { texto = "¿Qué usa el anciano de «Up» para volar con su casa?", audio = "d7106a1952fa.mp3" }
+324839dd656f = { texto = "¿Cómo se llama el protagonista de «Cars»?", audio = "324839dd656f.mp3" }
+da7228cc5896 = { texto = "¿Qué problema tiene Dory en «Buscando a Nemo»?", audio = "da7228cc5896.mp3" }
+2e783fd6ff22 = { texto = "¿Qué animal es el protagonista de «Ratatouille»?", audio = "2e783fd6ff22.mp3" }
+fb5ec7c3b913 = { texto = "¿En qué país está ambientada «Coco»?", audio = "fb5ec7c3b913.mp3" }
+8075c0de2514 = { texto = "¿Cuál fue el primer largometraje de animación de Disney (1937)?", audio = "8075c0de2514.mp3" }
+5d8b87e41d03 = { texto = "¿Cómo se llama el cangrejo de «La Sirenita»?", audio = "5d8b87e41d03.mp3" }
+aad62656c1ea = { texto = "¿Cómo se llama el dragón de «Mulán»?", audio = "aad62656c1ea.mp3" }
+e4c02a67f976 = { texto = "¿Qué canción de «Encanto» se hizo viral en 2021?", audio = "e4c02a67f976.mp3" }
+085dad07e706 = { texto = "¿Cómo se llama el niño dueño de los juguetes en «Toy Story»?", audio = "085dad07e706.mp3" }
+df848d45fdea = { texto = "¿Cuál es el apellido de la familia de «Los Increíbles»?", audio = "df848d45fdea.mp3" }
+cccaba5d5cb9 = { texto = "¿Cómo se titula en España la película «Despicable Me»?", audio = "cccaba5d5cb9.mp3" }
+7e218334f09b = { texto = "¿Cómo se llama el martillo de Thor?", audio = "7e218334f09b.mp3" }
+5c2899cb1e1c = { texto = "¿Qué villano chasquea los dedos en «Vengadores: Infinity War»?", audio = "5c2899cb1e1c.mp3" }
+3309029c407e = { texto = "¿De qué metal está hecho el escudo del Capitán América?", audio = "3309029c407e.mp3" }
+78f4bf26302e = { texto = "¿Cómo se llama el reino africano de «Black Panther»?", audio = "78f4bf26302e.mp3" }
+562b64cbc7d2 = { texto = "¿Cuántas Gemas del Infinito hay en el universo Marvel?", audio = "562b64cbc7d2.mp3" }
+2f0a98a3776f = { texto = "¿Cuál es la identidad secreta de Hulk?", audio = "2f0a98a3776f.mp3" }
+1a50514bce88 = { texto = "¿Quién interpreta a Viuda Negra en el cine?", audio = "1a50514bce88.mp3" }
+93a7567abb5d = { texto = "¿Cómo se llama la ciudad de Batman?", audio = "93a7567abb5d.mp3" }
+c33e3a85b235 = { texto = "¿Qué actor ganó un Óscar póstumo por interpretar al Joker en «El caballero oscuro»?", audio = "c33e3a85b235.mp3" }
+3e688670da06 = { texto = "¿Cómo se llama el café donde se reúnen los protagonistas de «Friends»?", audio = "3e688670da06.mp3" }
+b168dff012d3 = { texto = "¿Qué actor interpreta a Chandler Bing?", audio = "b168dff012d3.mp3" }
+71791f7fb6a0 = { texto = "¿A qué se dedica Ross Geller en «Friends»?", audio = "71791f7fb6a0.mp3" }
+49f1b510f22a = { texto = "¿Cómo se llama el mono de Ross en «Friends»?", audio = "49f1b510f22a.mp3" }
+c6e51848928a = { texto = "¿Cuántas temporadas tiene «Friends»?", audio = "c6e51848928a.mp3" }
+d641030131f4 = { texto = "¿Quién creó «Los Simpson»?", audio = "d641030131f4.mp3" }
+64cc921fa00c = { texto = "¿Cómo se llama el dueño de la central nuclear de «Los Simpson»?", audio = "64cc921fa00c.mp3" }
+d71ad9d21938 = { texto = "¿Cómo se llama el mejor amigo de Bart Simpson?", audio = "d71ad9d21938.mp3" }
+329ca90133c7 = { texto = "¿Qué cerveza bebe Homer Simpson?", audio = "329ca90133c7.mp3" }
+747516719ec0 = { texto = "¿Cómo se llama el director de la escuela de Springfield?", audio = "747516719ec0.mp3" }
+c291753fb7c0 = { texto = "¿En qué ciudad vive la familia Griffin de «Padre de familia»?", audio = "c291753fb7c0.mp3" }
+4cd7c9af0ccd = { texto = "¿Cómo se llama el protagonista de «Juego de Tronos» que se une a la Guardia de la Noche?", audio = "4cd7c9af0ccd.mp3" }
+89e18ddfd1db = { texto = "¿Cuál es el lema de la casa Stark?", audio = "89e18ddfd1db.mp3" }
+3df89dc849ec = { texto = "¿Qué casa tiene como emblema un león?", audio = "3df89dc849ec.mp3" }
+33f4d94d2819 = { texto = "¿Quién es la Madre de Dragones?", audio = "33f4d94d2819.mp3" }
+86732cc73929 = { texto = "¿Qué actor interpreta a Tyrion Lannister?", audio = "86732cc73929.mp3" }
+b6d620926fec = { texto = "¿En qué ciudad española se rodaron escenas de Dorne en «Juego de Tronos»?", audio = "b6d620926fec.mp3" }
+57567f14c55d = { texto = "¿Quién escribió las novelas «Canción de hielo y fuego»?", audio = "57567f14c55d.mp3" }
+9a1a45a992db = { texto = "¿Cómo se llama el profesor de química de «Breaking Bad»?", audio = "9a1a45a992db.mp3" }
+d570130b06cf = { texto = "¿Cuál es el alias de Walter White en el mundo del narcotráfico?", audio = "d570130b06cf.mp3" }
+c72463ff94f1 = { texto = "¿Qué actor interpreta a Walter White?", audio = "c72463ff94f1.mp3" }
+eb8f59836e0b = { texto = "¿En qué ciudad estadounidense transcurre «Breaking Bad»?", audio = "eb8f59836e0b.mp3" }
+87bbfc04fe43 = { texto = "¿Cómo se llama el abogado de «Breaking Bad» y de su serie derivada?", audio = "87bbfc04fe43.mp3" }
+742de4ff9725 = { texto = "¿Cómo se llama la niña telepática de «Stranger Things»?", audio = "742de4ff9725.mp3" }
+b50c2e6273e1 = { texto = "¿Cómo se llama el pueblo de «Stranger Things»?", audio = "b50c2e6273e1.mp3" }
+1d4cb9e42134 = { texto = "¿A qué juego de rol juegan los chicos de «Stranger Things»?", audio = "1d4cb9e42134.mp3" }
+69a4901af777 = { texto = "¿Cómo se llama el monstruo de la primera temporada de «Stranger Things»?", audio = "69a4901af777.mp3" }
+67c8fb98b208 = { texto = "¿Qué canción de Kate Bush impulsa la trama de la cuarta temporada de «Stranger Things»?", audio = "67c8fb98b208.mp3" }
+a824d6206421 = { texto = "¿Quién dirigió «Psicosis» (1960)?", audio = "a824d6206421.mp3" }
+2ff3a8581d41 = { texto = "¿Qué actor protagoniza «Casablanca» junto a Ingrid Bergman?", audio = "2ff3a8581d41.mp3" }
+5e2c565e3c60 = { texto = "¿Quién protagoniza «Cantando bajo la lluvia»?", audio = "5e2c565e3c60.mp3" }
+9c5173f59c89 = { texto = "¿Quién dirigió «Ciudadano Kane» (1941)?", audio = "9c5173f59c89.mp3" }
+d812aefe372a = { texto = "¿Qué calzado mágico lleva Dorothy en «El mago de Oz»?", audio = "d812aefe372a.mp3" }
+cd122395e772 = { texto = "¿Quién interpreta a Dorothy en «El mago de Oz» (1939)?", audio = "cd122395e772.mp3" }
+dbbadb200e68 = { texto = "¿Qué actriz protagoniza «Desayuno con diamantes»?", audio = "dbbadb200e68.mp3" }
+c93df909feb6 = { texto = "¿Cómo se llama el motel de «Psicosis»?", audio = "c93df909feb6.mp3" }
+d7740e80bb8b = { texto = "¿Quién dirigió «El padrino» (1972)?", audio = "d7740e80bb8b.mp3" }
+c245034ca34d = { texto = "¿Qué actor interpreta a Vito Corleone en «El padrino»?", audio = "c245034ca34d.mp3" }
+8955fd7bfde9 = { texto = "¿Qué arma típica lleva Indiana Jones?", audio = "8955fd7bfde9.mp3" }
+ddc15a731a26 = { texto = "¿Qué coche es la máquina del tiempo de «Regreso al futuro»?", audio = "ddc15a731a26.mp3" }
+c0f9033658d6 = { texto = "¿A qué velocidad en millas por hora hay que ir para viajar en el tiempo en «Regreso al futuro»?", audio = "c0f9033658d6.mp3" }
+0eeb9d81e5c1 = { texto = "¿Quién dirigió «Pulp Fiction» (1994)?", audio = "0eeb9d81e5c1.mp3" }
+af3ab2ded3df = { texto = "¿Qué actor protagoniza «El resplandor» (1980)?", audio = "af3ab2ded3df.mp3" }
+bb58fc3379aa = { texto = "¿Quién dirigió «2001: Una odisea del espacio»?", audio = "bb58fc3379aa.mp3" }
+1f4ce58227c7 = { texto = "¿Qué ofrece Forrest Gump a sus compañeros de banco?", audio = "1f4ce58227c7.mp3" }
+b6814066d959 = { texto = "¿Qué insecto conserva el ADN de los dinosaurios en «Parque Jurásico»?", audio = "b6814066d959.mp3" }
+cd43a9159e82 = { texto = "¿Qué actriz protagoniza «Mary Poppins» (1964)?", audio = "cd43a9159e82.mp3" }
+245a26c81181 = { texto = "¿En qué país está ambientada «Sonrisas y lágrimas»?", audio = "245a26c81181.mp3" }
+17f10563f527 = { texto = "¿Qué película de Hitchcock tiene como amenaza a bandadas de aves?", audio = "17f10563f527.mp3" }
+0d2bdaeb52d0 = { texto = "¿Cuántos Óscar ganó «Ben-Hur» (1959)?", audio = "0d2bdaeb52d0.mp3" }
+549a89b09702 = { texto = "¿Qué actriz interpreta a Cleopatra en la película de 1963?", audio = "549a89b09702.mp3" }
+34a75ac74899 = { texto = "¿Quién dirigió «Oppenheimer» (2023)?", audio = "34a75ac74899.mp3" }
+59a05b38c2ae = { texto = "¿Qué actriz interpreta a Barbie en la película de 2023?", audio = "59a05b38c2ae.mp3" }
+29a0fc4f87cb = { texto = "¿Qué película ganó el Óscar a mejor película en 2025?", audio = "29a0fc4f87cb.mp3" }
+8a0ce1a1ab3c = { texto = "¿Qué actor ganó el Óscar por «Joker» en 2020?", audio = "8a0ce1a1ab3c.mp3" }
+20b767e26f20 = { texto = "¿Con qué película ganó Leonardo DiCaprio su Óscar a mejor actor?", audio = "20b767e26f20.mp3" }
+91af4973ccae = { texto = "¿Qué objeto usa Cobb para saber si sueña en «Origen»?", audio = "91af4973ccae.mp3" }
+ef91db73af9e = { texto = "¿Qué actor protagoniza «Top Gun: Maverick» (2022)?", audio = "ef91db73af9e.mp3" }
+c6d5852e8bb0 = { texto = "¿Qué actor interpretó más veces a James Bond en películas oficiales?", audio = "c6d5852e8bb0.mp3" }
+ad958197dd7c = { texto = "¿Quién interpretó a James Bond en «Skyfall»?", audio = "ad958197dd7c.mp3" }
+be46cd7db085 = { texto = "¿Quién fue el primer actor en interpretar a James Bond en el cine?", audio = "be46cd7db085.mp3" }
+065d4ee63b13 = { texto = "¿Cómo prefiere James Bond su martini?", audio = "065d4ee63b13.mp3" }
+5b73fc26fa20 = { texto = "¿Cómo se llama el bar de «Cómo conocí a vuestra madre»?", audio = "5b73fc26fa20.mp3" }
+ad5325ab4235 = { texto = "¿Qué ocurre en el inicio de «Perdidos» (2004)?", audio = "ad5325ab4235.mp3" }
+4e392e836208 = { texto = "¿En qué país se ambienta «El juego del calamar»?", audio = "4e392e836208.mp3" }
+ac864722c644 = { texto = "¿Qué dos agentes protagonizan «Expediente X»?", audio = "ac864722c644.mp3" }
+d64020ec2771 = { texto = "¿Qué forma tiene la TARDIS de «Doctor Who»?", audio = "d64020ec2771.mp3" }
+6333b8d0856a = { texto = "¿Qué actor interpreta al doctor de la serie «House»?", audio = "6333b8d0856a.mp3" }
+7050cc001156 = { texto = "¿Quién es el asesino de «Pesadilla en Elm Street»?", audio = "7050cc001156.mp3" }
+e57358f2983b = { texto = "¿Qué actriz protagoniza «Merlina» (2022)?", audio = "e57358f2983b.mp3" }
+4053dfbe4556 = { texto = "¿Qué actor protagoniza «The Last of Us» (HBO, 2023) como Joel?", audio = "4053dfbe4556.mp3" }
+df5b6b96a6eb = { texto = "¿Qué famosa frase dice E.T. en la película de Spielberg?", audio = "df5b6b96a6eb.mp3" }
+fc4e7d75a43a = { texto = "¿Cómo se llama el compositor clásico cuya música adora el protagonista de «La naranja mecánica»?", audio = "fc4e7d75a43a.mp3" }
+c6335a7fdcb6 = { texto = "¿Cómo se llama la ciudad en la que vive Superman?", audio = "c6335a7fdcb6.mp3" }
+7c56fdfdff19 = { texto = "¿Cómo se llama la ciudad natal de Batman?", audio = "7c56fdfdff19.mp3" }
+c4b9bf823a0a = { texto = "¿Cómo se llama la protagonista del musical «West Side Story»?", audio = "c4b9bf823a0a.mp3" }
+cd3400bc3a6b = { texto = "¿Cómo se llamaba la novia de Tarzán?", audio = "cd3400bc3a6b.mp3" }
+e9797df63663 = { texto = "¿Cómo se llaman los premios conferidos anualmente por la Asociación de la Prensa Extranjera de Hollywood?", audio = "e9797df63663.mp3" }
+e0b6bccb4e5a = { texto = "¿Cuál de las siguientes películas ganó 9 Oscars en 1988?", audio = "e0b6bccb4e5a.mp3" }
+b226c71eb0f9 = { texto = "¿Cuál era el nombre de Darth Vader antes de pasarse al lado oscuro?", audio = "b226c71eb0f9.mp3" }
+cb385dab19ae = { texto = "¿Cuál es el nombre de nacimiento de Superman?", audio = "cb385dab19ae.mp3" }
+468ca7d1241a = { texto = "¿Cuál es el verdadero nombre de Batman?", audio = "468ca7d1241a.mp3" }
+f9db3d2411f9 = { texto = "¿Cuál fue el primer largometraje animado de Disney?", audio = "f9db3d2411f9.mp3" }
+319d43b3b992 = { texto = "¿Cuál fue la primera película de James Bond?", audio = "319d43b3b992.mp3" }
+d6d86127ecba = { texto = "¿Cuándo se estrenó «El cantante de jazz», la primera película con diálogo sincronizado?", audio = "d6d86127ecba.mp3" }
+e90a1c94d8de = { texto = "¿Cuándo se instituyó la ceremonia de los premios Oscar?", audio = "e90a1c94d8de.mp3" }
+60136a5163a7 = { texto = "¿De quién eran las famosas películas «El gran dictador» y «Tiempos modernos»?", audio = "60136a5163a7.mp3" }
+797a5f8adb5f = { texto = "¿Dónde nació el actor Will Smith?", audio = "797a5f8adb5f.mp3" }
+df01ab751d2d = { texto = "¿En qué año se estrenó la película «Lo que el viento se llevó»?", audio = "df01ab751d2d.mp3" }
+cc3c7566ec18 = { texto = "¿En qué científico está basada la película «Una mente maravillosa»?", audio = "cc3c7566ec18.mp3" }
+2ce5013cab2e = { texto = "¿En qué novela del siglo XIX está basado «El diario de Bridget Jones»?", audio = "2ce5013cab2e.mp3" }
+93b23d8c4772 = { texto = "¿En qué película de 1993 se travistió Robin Williams?", audio = "93b23d8c4772.mp3" }
+6649989c51a0 = { texto = "¿En qué película de Disney la heroína se alista en el ejército y salva China de los Hunos?", audio = "6649989c51a0.mp3" }
+80fdd4aed731 = { texto = "¿Qué actor interpretó a Rocky Balboa?", audio = "80fdd4aed731.mp3" }
+8254c42b27d7 = { texto = "¿Qué actriz es conocida por aparecer en «Mary Poppins» y «Sonrisas y lágrimas»?", audio = "8254c42b27d7.mp3" }
+35f7c5e0b940 = { texto = "¿Qué actriz ganadora de un Oscar de la Era Dorada de Hollywood se convirtió en la princesa de Mónaco?", audio = "35f7c5e0b940.mp3" }
+5409e7f303e7 = { texto = "¿Qué película ganó el Oscar a la mejor película en 1944?", audio = "5409e7f303e7.mp3" }
+085a2e46a1a0 = { texto = "¿Qué película ganó Oscars en las 5 categorías más importantes: mejor película, actor, actriz, director y adaptación?", audio = "085a2e46a1a0.mp3" }
+003647a7817d = { texto = "¿Quién dirigió películas como «Titanic», «Terminator» 1 y 2, «Aliens» y «Avatar»?", audio = "003647a7817d.mp3" }
+4aa13450c9f8 = { texto = "¿Quién creó la saga de Star Wars?", audio = "4aa13450c9f8.mp3" }
+2520f43e5b62 = { texto = "¿Quién fue el director de las trilogías de «El señor de los anillos» y «El Hobbit»?", audio = "2520f43e5b62.mp3" }
+15924cd2e301 = { texto = "¿Quién interpretó al protagonista travestido en «Tootsie»?", audio = "15924cd2e301.mp3" }
+6f5518612ae3 = { texto = "¿Cómo se llama la cafetería que visitan a menudo los protagonistas de la serie «Friends»?", audio = "6f5518612ae3.mp3" }
+8d5578c0cb48 = { texto = "¿Cuál era el apellido de Rachel en la exitosa serie «Friends»?", audio = "8d5578c0cb48.mp3" }
+0f2fdd7cc9be = { texto = "¿Cuál era el nombre de la nave en la que la tripulación de «Star Trek» solía viajar por el espacio?", audio = "0f2fdd7cc9be.mp3" }
+1e4ce1651384 = { texto = "¿Cuál es el apellido de soltera de Marge Simpson?", audio = "1e4ce1651384.mp3" }
+4da82cfc4e87 = { texto = "¿Cuál es el lema de la familia Stark en la serie «Juego de Tronos»?", audio = "4da82cfc4e87.mp3" }
+640eb474d351 = { texto = "¿Cuál es el nombre del perro en «Garfield»?", audio = "640eb474d351.mp3" }
+ac13d5394ee2 = { texto = "¿En qué gran guerra se basa la trama de «Juego de tronos»?", audio = "ac13d5394ee2.mp3" }
+8512ff158496 = { texto = "¿Qué asignatura enseñaba Walter White en la serie «Breaking Bad»?", audio = "8512ff158496.mp3" }
+25637545ee1b = { texto = "¿Qué cadena de televisión británica no pone anuncios?", audio = "25637545ee1b.mp3" }
+c68a8459d884 = { texto = "¿Quién fue el creador de «Los Simpson»?", audio = "c68a8459d884.mp3" }
+61d7a5f7c373 = { texto = "¿Qué género de películas prefiere?", audio = "61d7a5f7c373.mp3" }
+8b98cc7bb1bd = { texto = "¿Qué tipo de personaje prefiere?", audio = "8b98cc7bb1bd.mp3" }
+c9093b3a449d = { texto = "¿Qué película elegiría para una noche de sofá?", audio = "c9093b3a449d.mp3" }
+cc2df82cb251 = { texto = "¿Qué prefiere ver?", audio = "cc2df82cb251.mp3" }
+0cb883187011 = { texto = "¿Cómo prefiere ver una serie?", audio = "0cb883187011.mp3" }
+edb4cc4f19b9 = { texto = "¿Qué le gusta más en el cine?", audio = "edb4cc4f19b9.mp3" }
+9b6b1f043fcf = { texto = "¿Qué saga elegiría?", audio = "9b6b1f043fcf.mp3" }
+3f88bf8cceb0 = { texto = "¿Qué película de animación prefiere?", audio = "3f88bf8cceb0.mp3" }
+478d9c5c7247 = { texto = "¿Qué programa de tele elegiría?", audio = "478d9c5c7247.mp3" }
+4a613c0f3729 = { texto = "¿Dónde prefiere ver una película?", audio = "4a613c0f3729.mp3" }
+af99a687798f = { texto = "¿Qué serie española prefiere?", audio = "af99a687798f.mp3" }
+fa9b005e778d = { texto = "¿Qué tipo de final prefiere en una película?", audio = "fa9b005e778d.mp3" }
+ec1a62bb4941 = { texto = "¿Cómo prefiere ver las películas extranjeras?", audio = "ec1a62bb4941.mp3" }
+897db6c097d0 = { texto = "¿Qué personaje de ficción elegiría ser?", audio = "897db6c097d0.mp3" }
+75742d0bee35 = { texto = "¿Qué haría durante los anuncios?", audio = "75742d0bee35.mp3" }
+558217fd2171 = { texto = "¿Qué película navideña prefiere?", audio = "558217fd2171.mp3" }
+0eefc55acc3f = { texto = "¿Qué tipo de película elegiría con la familia?", audio = "0eefc55acc3f.mp3" }
+c56b7059d8d8 = { texto = "¿Qué prefiere de una película?", audio = "c56b7059d8d8.mp3" }
+3d1b292dd072 = { texto = "¿Qué superpoder elegiría en una peli?", audio = "3d1b292dd072.mp3" }
+0bc1fe2a93e1 = { texto = "¿Qué plataforma elegiría si solo pudiera quedarse con una?", audio = "0bc1fe2a93e1.mp3" }
+f459288cc049 = { texto = "¿Qué tipo de serie prefiere?", audio = "f459288cc049.mp3" }
+ea6f361ae932 = { texto = "¿Qué prefiere ver el domingo por la noche?", audio = "ea6f361ae932.mp3" }
+3c0c707d8f67 = { texto = "¿Qué le gustaría más ser en una película?", audio = "3c0c707d8f67.mp3" }
+67f28af076cb = { texto = "¿Qué dibujos animados veía de pequeño?", audio = "67f28af076cb.mp3" }
+011c55c60a4a = { texto = "¿Qué prefiere ver con los amigos?", audio = "011c55c60a4a.mp3" }
+7992cb88d48b = { texto = "¿En qué año se estrenó la primera película de Star Wars?", audio = "7992cb88d48b.mp3" }
+c40d2dc1f782 = { texto = "¿En qué año se estrenó Parque Jurásico?", audio = "c40d2dc1f782.mp3" }
+4fcfb7a78919 = { texto = "¿En qué año se estrenó Titanic, de James Cameron?", audio = "4fcfb7a78919.mp3" }
+bcd4fd57ff6c = { texto = "¿En qué año se estrenó El Padrino?", audio = "bcd4fd57ff6c.mp3" }
+93befa367e22 = { texto = "¿En qué año se estrenó Regreso al futuro?", audio = "93befa367e22.mp3" }
+669ca625106e = { texto = "¿En qué año se estrenó Toy Story?", audio = "669ca625106e.mp3" }
+18b35cabcec4 = { texto = "¿En qué año se estrenó la primera película de Harry Potter?", audio = "18b35cabcec4.mp3" }
+8311d77ea455 = { texto = "¿En qué año se estrenó El Rey León de Disney (la película de animación)?", audio = "8311d77ea455.mp3" }
+d5660787a198 = { texto = "¿En qué año se estrenó Avatar, de James Cameron?", audio = "d5660787a198.mp3" }
+a964cb23844a = { texto = "¿En qué año se emitió por primera vez Los Simpson?", audio = "a964cb23844a.mp3" }
+ad24094edbb8 = { texto = "¿En qué año se estrenó La casa de papel en Antena 3?", audio = "ad24094edbb8.mp3" }
+3245a1a185c7 = { texto = "¿En qué año se emitió por primera vez Verano azul?", audio = "3245a1a185c7.mp3" }
+9da824e0e3f7 = { texto = "¿En qué año empezó a emitirse Cuéntame cómo pasó?", audio = "9da824e0e3f7.mp3" }
+aa70cb80dde8 = { texto = "¿En qué año se estrenó Ocho apellidos vascos?", audio = "aa70cb80dde8.mp3" }
+2dcb7473130f = { texto = "¿En qué año se estrenó Mar adentro, de Alejandro Amenábar?", audio = "2dcb7473130f.mp3" }
+beefa45966e1 = { texto = "¿Cómo se llama el ratón de Disney?", audio = "beefa45966e1.mp3" }
+61b76d310590 = { texto = "¿Quién vive en una piña debajo del mar?", audio = "61b76d310590.mp3" }
+cd00de984315 = { texto = "¿Qué personaje es una cerdita rosa?", audio = "cd00de984315.mp3" }
+d29ae95e9681 = { texto = "¿A qué muñeco de madera le crece la nariz al mentir?", audio = "d29ae95e9681.mp3" }
+4d2d5553bf0d = { texto = "¿Quién perdió un zapato de cristal?", audio = "4d2d5553bf0d.mp3" }
+68c91960230f = { texto = "¿Con cuántos enanitos vive Blancanieves?", audio = "68c91960230f.mp3" }
+52d3a54951d9 = { texto = "¿Cómo se llama el niño que no quiere crecer?", audio = "52d3a54951d9.mp3" }
+d5d49bfcc711 = { texto = "¿Qué personaje lleva una caperuza roja?", audio = "d5d49bfcc711.mp3" }
+c761e0df987f = { texto = "¿Cómo se llama el vaquero de Toy Story?", audio = "c761e0df987f.mp3" }
+e5337e549d3d = { texto = "¿De qué color es Pikachu?", audio = "e5337e549d3d.mp3" }
+4ac1ec517bd0 = { texto = "¿Cómo se llama el erizo azul de los videojuegos?", audio = "4ac1ec517bd0.mp3" }
+f69fe88dd1fd = { texto = "¿Qué fontanero con bigote salta en los videojuegos?", audio = "f69fe88dd1fd.mp3" }
+60999aa60709 = { texto = "¿Cómo se llama la novia de Mickey?", audio = "60999aa60709.mp3" }
+40556963f364 = { texto = "¿De qué color es la piel de los Simpson?", audio = "40556963f364.mp3" }
+bb8623a738d2 = { texto = "¿Cómo se llama el padre de los Simpson?", audio = "bb8623a738d2.mp3" }
+a223060c1694 = { texto = "¿De qué color es Shrek?", audio = "a223060c1694.mp3" }
+88941c5a8270 = { texto = "¿Qué animal es Bambi?", audio = "88941c5a8270.mp3" }
+6fb3caf8bba0 = { texto = "¿Qué animal es Simba?", audio = "6fb3caf8bba0.mp3" }
+16f25dc9c121 = { texto = "¿Qué elefante de Disney vuela con las orejas?", audio = "16f25dc9c121.mp3" }
+ff89efb98930 = { texto = "¿Qué prefiere para ver una peli?", audio = "ff89efb98930.mp3" }
+c57534cc6f68 = { texto = "¿Cómo prefiere ver cine extranjero?", audio = "c57534cc6f68.mp3" }
+ede2889d4564 = { texto = "¿Qué actriz protagoniza «Thelma y Louise» (1991) junto a Susan Sarandon?", audio = "ede2889d4564.mp3" }
+b912ff5ef1a3 = { texto = "¿Quién dirigió «Alien, el octavo pasajero» (1979)?", audio = "b912ff5ef1a3.mp3" }
+3a3b59db3ab6 = { texto = "¿Quién dirigió «Casablanca» (1942)?", audio = "3a3b59db3ab6.mp3" }
+d77d8926295b = { texto = "¿Qué actor protagoniza «Abre los ojos» (1997), de Alejandro Amenábar?", audio = "d77d8926295b.mp3" }
+e11923839417 = { texto = "¿Quién dirigió «Atrapado en el tiempo» (1993), con Bill Murray?", audio = "e11923839417.mp3" }
+b317ae6b43cd = { texto = "¿Qué película ganó el Goya a mejor película en la gala de 2023?", audio = "b317ae6b43cd.mp3" }
+ca8789e89621 = { texto = "¿Qué película ganó el Goya a mejor película en la gala de 2020?", audio = "ca8789e89621.mp3" }
+4d998fc6e58d = { texto = "¿Qué actriz interpreta a Nairobi en «La casa de papel»?", audio = "4d998fc6e58d.mp3" }
+9ca9e2b7f64a = { texto = "¿Quiénes adaptaron para la tele «Canción de hielo y fuego» como «Juego de tronos»?", audio = "9ca9e2b7f64a.mp3" }
+545960102883 = { texto = "¿Cuál de estas películas NO dirigió Steven Spielberg?", audio = "545960102883.mp3" }
+f98aed5247cd = { texto = "¿Qué actor interpreta a Forrest Gump?", audio = "f98aed5247cd.mp3" }
+db0b188a0f23 = { texto = "¿Qué cadena emite «Cuéntame cómo pasó»?", audio = "db0b188a0f23.mp3" }
+28832a419e6c = { texto = "¿Quién dirigió «La lista de Schindler» (1993)?", audio = "28832a419e6c.mp3" }
+60fb3358acb4 = { texto = "¿Qué actriz interpreta a Once (Eleven) en «Stranger Things»?", audio = "60fb3358acb4.mp3" }
+f3785ab7942d = { texto = "¿Qué actor interpreta al capitán Jack Sparrow en «Piratas del Caribe»?", audio = "f3785ab7942d.mp3" }
+0a7c343537f1 = { texto = "¿Quién dice «Yo soy tu padre»?", audio = "0a7c343537f1.mp3" }
+a321f0beffff = { texto = "¿Qué come Popeye para ser fuerte?", audio = "a321f0beffff.mp3" }
+02a83d89caa8 = { texto = "¿Qué animal es Scooby-Doo?", audio = "02a83d89caa8.mp3" }
+74e1c954d840 = { texto = "¿Qué le falta al Capitán Garfio?", audio = "74e1c954d840.mp3" }
+0f715d4231ed = { texto = "¿Contra qué choca el Titanic?", audio = "0f715d4231ed.mp3" }
+24062ca023aa = { texto = "¿Qué es E.T.?", audio = "24062ca023aa.mp3" }
+a8289acb314b = { texto = "¿Quién es el compañero de Mortadelo?", audio = "a8289acb314b.mp3" }
+9102be3c4e55 = { texto = "¿Qué pintor da nombre a los premios del cine español?", audio = "9102be3c4e55.mp3" }
+7315363fadbc = { texto = "¿Con qué canción ganó ABBA Eurovisión en 1974?", audio = "7315363fadbc.mp3" }
+8e41b4861a5b = { texto = "¿Qué país ganó Eurovisión en 2023 con Loreen?", audio = "8e41b4861a5b.mp3" }
+62a46a976969 = { texto = "¿Qué vehículo conduce Batman?", audio = "62a46a976969.mp3" }
+749fc7a1e873 = { texto = "¿Qué es Chewbacca?", audio = "749fc7a1e873.mp3" }
+4c11c540cf78 = { texto = "¿Quién forma dúo con Juan Muñoz en «Cruz y Raya»?", audio = "4c11c540cf78.mp3" }
+0d38e55bf5b0 = { texto = "¿De qué color es el sable láser de Darth Vader?", audio = "0d38e55bf5b0.mp3" }
+fc62337965df = { texto = "¿Quién es el eterno enemigo de Batman, de sonrisa pintada?", audio = "fc62337965df.mp3" }
+6b00f930379f = { texto = "¿Qué fabrica Willy Wonka?", audio = "6b00f930379f.mp3" }
+d6d91acf7b25 = { texto = "¿Qué actor es Indiana Jones?", audio = "d6d91acf7b25.mp3" }
+f12036129ddf = { texto = "¿Qué actor es el agente 007 en «Casino Royale» (2006)?", audio = "f12036129ddf.mp3" }
+29ee6411c8b7 = { texto = "¿Qué animal es Dumbo?", audio = "29ee6411c8b7.mp3" }
+488151c7811e = { texto = "¿Cómo se llama el perro alto y torpe, amigo de Mickey?", audio = "488151c7811e.mp3" }
+d276afd1653c = { texto = "¿Quién es el mejor amigo de Bob Esponja?", audio = "d276afd1653c.mp3" }
+9b571d16615f = { texto = "¿Qué serie tiene un trono de hierro?", audio = "9b571d16615f.mp3" }
+2f8664c76fb3 = { texto = "¿Cómo se llama el villano de «Frozen» que engaña a Anna?", audio = "2f8664c76fb3.mp3" }
+6d3884f8d332 = { texto = "¿Qué superhéroe lleva un escudo con una estrella?", audio = "6d3884f8d332.mp3" }
+300abafbb835 = { texto = "¿Quién rescata a Nemo?", audio = "300abafbb835.mp3" }
+2f59af400b05 = { texto = "¿Qué famoso robot de «Star Wars» es dorado?", audio = "2f59af400b05.mp3" }
+e9912aaf4bad = { texto = "¿De qué color es el coche de «Cars», Rayo McQueen?", audio = "e9912aaf4bad.mp3" }
+916389ba9f53 = { texto = "¿Quién presenta «Pasapalabra» desde 2020?", audio = "916389ba9f53.mp3" }
+aed009315dad = { texto = "¿Cómo se llama el cantante de «Bohemian Rhapsody» en la película?", audio = "aed009315dad.mp3" }
+f099f32ecf3d = { texto = "¿Qué serie española trata de una «casa de papel»?", audio = "f099f32ecf3d.mp3" }
+9e688b698ba5 = { texto = "¿En qué serie vive la familia Alcántara?", audio = "9e688b698ba5.mp3" }
+ffe0c07cc16e = { texto = "¿Qué animal es Mufasa?", audio = "ffe0c07cc16e.mp3" }
+ece0752e9a2b = { texto = "¿Qué niño mago lleva una cicatriz de rayo?", audio = "ece0752e9a2b.mp3" }
+90f88611497b = { texto = "¿Qué dibujos tienen a Homer y Marge?", audio = "90f88611497b.mp3" }
+66f34e735d96 = { texto = "¿Cómo se llama el hada de Peter Pan?", audio = "66f34e735d96.mp3" }
+d5adc9f223d5 = { texto = "¿Qué es Spider-Man?", audio = "d5adc9f223d5.mp3" }
+6cb332af0b52 = { texto = "¿Qué mago aparece en «El Señor de los Anillos»?", audio = "6cb332af0b52.mp3" }
+7da64d945b73 = { texto = "¿Ganó «Titanic» más de diez Óscar?", audio = "7da64d945b73.mp3" }
+b3e6acefec62 = { texto = "«Los Simpson» es una serie de dibujos animados.", audio = "b3e6acefec62.mp3" }
+a3acdf818789 = { texto = "«Shrek» es una película de Pixar.", audio = "a3acdf818789.mp3" }
+e3e7cb474832 = { texto = "«Frozen» es una película de Disney.", audio = "e3e7cb474832.mp3" }
+2916539f9995 = { texto = "Pedro Almodóvar es director de cine.", audio = "2916539f9995.mp3" }
+fb7518806fd1 = { texto = "Penélope Cruz ha ganado un Óscar.", audio = "fb7518806fd1.mp3" }
+a010138364b5 = { texto = "«El hormiguero» se emite en Telecinco.", audio = "a010138364b5.mp3" }
+fbb16dd06d04 = { texto = "«La casa de papel» es una serie española.", audio = "fbb16dd06d04.mp3" }
+5ec498a03fe0 = { texto = "Spielberg dirigió «Parque Jurásico».", audio = "5ec498a03fe0.mp3" }
+851f281ba154 = { texto = "Nemo es una tortuga.", audio = "851f281ba154.mp3" }
+dfcd0d820bd8 = { texto = "«Eurovisión» es un concurso de cocina.", audio = "dfcd0d820bd8.mp3" }
+269ed0295d39 = { texto = "¿Qué cantante representó a España en Eurovisión 2022 con «SloMo»?", audio = "269ed0295d39.mp3" }
+a7661d78ab37 = { texto = "¿Qué cadena emite «MasterChef» en España?", audio = "a7661d78ab37.mp3" }
+1e39a0f4baa4 = { texto = "¿Quién es el villano de «Los Increíbles» (2004)?", audio = "1e39a0f4baa4.mp3" }
+b9a2601e4be4 = { texto = "¿Cómo se llama el mono de Aladdín?", audio = "b9a2601e4be4.mp3" }
+fe08bf29da10 = { texto = "¿Qué actor pone la voz a Woody en la versión original de «Toy Story»?", audio = "fe08bf29da10.mp3" }
+cc802424d4ed = { texto = "¿Cómo se llama el profesor del colegio de «Hogwarts» con barba larga?", audio = "cc802424d4ed.mp3" }
+1ee4d8b9da1d = { texto = "¿Qué insecto es Pepito Grillo?", audio = "1ee4d8b9da1d.mp3" }
+bcc3f30343b2 = { texto = "¿Cómo se llama la película de Disney con una sirena pelirroja?", audio = "bcc3f30343b2.mp3" }
+60ae93f52c50 = { texto = "¿De qué color es la piel de Hulk?", audio = "60ae93f52c50.mp3" }
+7d3a90aa5b09 = { texto = "¿Quién interpreta a Joker en «Joker» (2019)?", audio = "7d3a90aa5b09.mp3" }
+d9c42c084f9f = { texto = "¿Qué saga tiene un «anillo único»?", audio = "d9c42c084f9f.mp3" }
+b8aff80f80f9 = { texto = "¿Quién interpreta a la Mujer Maravilla en 2017?", audio = "b8aff80f80f9.mp3" }
+fe1ed9bce1a5 = { texto = "¿Cuál de estas es una película de terror?", audio = "fe1ed9bce1a5.mp3" }
+bac13b0aeb47 = { texto = "¿Qué premio entrega la Academia de Hollywood?", audio = "bac13b0aeb47.mp3" }
+1500fef52c92 = { texto = "¿Qué premio entrega la Academia de Cine de España?", audio = "1500fef52c92.mp3" }
+adb78bba910b = { texto = "¿De qué material es el muñeco Pinocho?", audio = "adb78bba910b.mp3" }
+6b84c879197f = { texto = "¿Qué serie española trata de un internado llamado Laguna Negra?", audio = "6b84c879197f.mp3" }
+895be10240f8 = { texto = "¿Qué profesión tiene Walter White al inicio de «Breaking Bad»?", audio = "895be10240f8.mp3" }
+afaf50f759f3 = { texto = "¿Quién es Leia en «Star Wars»?", audio = "afaf50f759f3.mp3" }
+570e0008dbea = { texto = "¿Quién es Homer Simpson?", audio = "570e0008dbea.mp3" }
+3c14e239189e = { texto = "¿Qué ciudad es el escenario de «Gotham»?", audio = "3c14e239189e.mp3" }
+9250fac08de2 = { texto = "¿Qué deporte practica Rocky Balboa?", audio = "9250fac08de2.mp3" }
+d5b09e65ea1e = { texto = "¿Qué cantante británica de «Skyfall» ganó el Óscar a mejor canción?", audio = "d5b09e65ea1e.mp3" }
+f2d65e62f676 = { texto = "¿De qué país es el director Guillermo del Toro?", audio = "f2d65e62f676.mp3" }
+5998de7120b8 = { texto = "¿Quién hace de Spider-Man en «No Way Home»?", audio = "5998de7120b8.mp3" }
+46fcb870c262 = { texto = "¿En qué se convierte el Doctor Jekyll?", audio = "46fcb870c262.mp3" }
+60be8f2be093 = { texto = "¿Quién es el hermano de Mario en los videojuegos y el cine?", audio = "60be8f2be093.mp3" }
+bafeec153bd1 = { texto = "¿Qué actor español pone cara a Torrente?", audio = "bafeec153bd1.mp3" }
+e2efa7346567 = { texto = "¿Qué actor ganó el Óscar de 2024 por «Oppenheimer»?", audio = "e2efa7346567.mp3" }
+40c695f26e39 = { texto = "¿Qué personaje de Disney vive en una lámpara?", audio = "40c695f26e39.mp3" }
+ad76fd121145 = { texto = "¿Qué cantante famoso es el protagonista de «Rocketman»?", audio = "ad76fd121145.mp3" }
+d4a6fa442106 = { texto = "¿Qué tipo de animal es Baloo, de «El libro de la selva»?", audio = "d4a6fa442106.mp3" }
+6b80d267c3cf = { texto = "¿En qué cadena se emite «La Revuelta»?", audio = "6b80d267c3cf.mp3" }
+079065ba4ed1 = { texto = "¿Qué actor británico es Mr. Bean?", audio = "079065ba4ed1.mp3" }
+0156a3410a17 = { texto = "¿Cómo se llama el ratón protagonista de «Ratatouille»?", audio = "0156a3410a17.mp3" }
+1079f5e35b52 = { texto = "¿Cuál es el nombre del dragón de «Cómo entrenar a tu dragón»?", audio = "1079f5e35b52.mp3" }
+09cc3ea7fc18 = { texto = "¿Quién derrota a Voldemort en «Harry Potter»?", audio = "09cc3ea7fc18.mp3" }
+80a9b696dd67 = { texto = "¿Quién dirigió «Mar adentro»?", audio = "80a9b696dd67.mp3" }
+078c3480d99d = { texto = "¿En qué año se estrenó «Viridiana», de Luis Buñuel?", audio = "078c3480d99d.mp3" }
+5209ac36f3f5 = { texto = "¿En qué año se estrenó «Los santos inocentes»?", audio = "5209ac36f3f5.mp3" }
+bbc46d0a9c15 = { texto = "¿En qué año se estrenó «Abre los ojos», de Alejandro Amenábar?", audio = "bbc46d0a9c15.mp3" }
+864698df977a = { texto = "¿En qué año se estrenó «Los otros», de Alejandro Amenábar?", audio = "864698df977a.mp3" }
+4e5ec0b8fe21 = { texto = "¿En qué año se estrenó «Hable con ella», de Pedro Almodóvar?", audio = "4e5ec0b8fe21.mp3" }
+9a91e9163b60 = { texto = "¿En qué año se estrenó «Volver», de Pedro Almodóvar?", audio = "9a91e9163b60.mp3" }
+406e2c1819c4 = { texto = "¿En qué año se estrenó «El orfanato», de J. A. Bayona?", audio = "406e2c1819c4.mp3" }
+09c82df530b4 = { texto = "¿En qué año se estrenó «Celda 211»?", audio = "09c82df530b4.mp3" }
+f945f6049199 = { texto = "¿En qué año se estrenó «Lo imposible», de J. A. Bayona?", audio = "f945f6049199.mp3" }
+a8730bab5b32 = { texto = "¿En qué año se estrenó «Campeones», de Javier Fesser?", audio = "a8730bab5b32.mp3" }
+049f682d06c2 = { texto = "¿En qué año se estrenó «Dolor y gloria», de Pedro Almodóvar?", audio = "049f682d06c2.mp3" }
+3ccc113f0f2f = { texto = "¿En qué año se estrenó «La sociedad de la nieve»?", audio = "3ccc113f0f2f.mp3" }
+550651255070 = { texto = "¿En qué año se estrenó «Torrente, el brazo tonto de la ley»?", audio = "550651255070.mp3" }
+a1eb1c6a0d67 = { texto = "¿En qué año se estrenó «Tesis», de Alejandro Amenábar?", audio = "a1eb1c6a0d67.mp3" }
+61e6b934cfda = { texto = "¿En qué año se estrenó «El día de la bestia», de Álex de la Iglesia?", audio = "61e6b934cfda.mp3" }
+f4388b6e4244 = { texto = "¿En qué año se estrenó «Amanece que no es poco»?", audio = "f4388b6e4244.mp3" }
+1bf6cef52ab6 = { texto = "¿En qué año se estrenó «Todo sobre mi madre»?", audio = "1bf6cef52ab6.mp3" }
+c6ad0c5776dc = { texto = "¿En qué año se estrenó «El laberinto del fauno»?", audio = "c6ad0c5776dc.mp3" }
+c16e8883157f = { texto = "¿En qué año se estrenó «Los lunes al sol»?", audio = "c16e8883157f.mp3" }
+57b92aa79222 = { texto = "¿En qué año se estrenó «Ocho apellidos catalanes»?", audio = "57b92aa79222.mp3" }
+543b35da9b9e = { texto = "¿En qué año se estrenó «Los Serrano»?", audio = "543b35da9b9e.mp3" }
+9003e120cc50 = { texto = "¿En qué año se estrenó «Aquí no hay quien viva»?", audio = "9003e120cc50.mp3" }
+632eb54eb797 = { texto = "¿En qué año se estrenó «Física o Química»?", audio = "632eb54eb797.mp3" }
+4f2486adaaf1 = { texto = "¿En qué año se estrenó «Águila Roja»?", audio = "4f2486adaaf1.mp3" }
+2ff254a83680 = { texto = "¿En qué año se estrenó «El ministerio del tiempo»?", audio = "2ff254a83680.mp3" }
+c6eb37e25b71 = { texto = "¿En qué año se estrenó «Velvet» en Antena 3?", audio = "c6eb37e25b71.mp3" }
+334f4f113d56 = { texto = "¿En qué año se estrenó «Las chicas del cable» en Netflix?", audio = "334f4f113d56.mp3" }
+1d0fa3f71236 = { texto = "¿En qué año se estrenó «Élite» en Netflix?", audio = "1d0fa3f71236.mp3" }
+4127c0ee077c = { texto = "¿En qué año se estrenó «Vis a vis»?", audio = "4127c0ee077c.mp3" }
+ff255d44b99c = { texto = "¿En qué año se estrenó «Merlí» en TV3?", audio = "ff255d44b99c.mp3" }
+0b6976a3f482 = { texto = "¿En qué año empezó «El hormiguero»?", audio = "0b6976a3f482.mp3" }
+f337150bb1bc = { texto = "¿En qué año se estrenó «MasterChef» España?", audio = "f337150bb1bc.mp3" }
+939862113a4c = { texto = "¿En qué año empezó «Pasapalabra» en Antena 3?", audio = "939862113a4c.mp3" }
+07d36eca8f96 = { texto = "¿En qué año empezó a emitirse «Saber y ganar»?", audio = "07d36eca8f96.mp3" }
+b9aebcb00247 = { texto = "¿En qué año empezó «Crónicas marcianas»?", audio = "b9aebcb00247.mp3" }
+2200b76f21a2 = { texto = "¿En qué año se estrenó «La Revuelta» en La 1?", audio = "2200b76f21a2.mp3" }
+aa6c19b166b0 = { texto = "¿En qué año se estrenó «Tu cara me suena»?", audio = "aa6c19b166b0.mp3" }
+78d9fe9556a7 = { texto = "¿En qué año participó España en Eurovisión por primera vez?", audio = "78d9fe9556a7.mp3" }
+baf7100aab3a = { texto = "¿En qué año empezó TVE a emitir con regularidad?", audio = "baf7100aab3a.mp3" }
+2a8ddce70fdb = { texto = "¿En qué año se estrenó «Casablanca»?", audio = "2a8ddce70fdb.mp3" }
+7d992fd72afa = { texto = "¿En qué año se estrenó «Psicosis», de Alfred Hitchcock?", audio = "7d992fd72afa.mp3" }
+7b0ed15e1088 = { texto = "¿En qué año se estrenó «El mago de Oz» con Judy Garland?", audio = "7b0ed15e1088.mp3" }
+4092f1837172 = { texto = "¿En qué año se estrenó «2001: Una odisea del espacio»?", audio = "4092f1837172.mp3" }
+6c17e3cb2526 = { texto = "¿En qué año se estrenó «El resplandor», de Stanley Kubrick?", audio = "6c17e3cb2526.mp3" }
+105725a05346 = { texto = "¿En qué año se estrenó «E.T., el extraterrestre»?", audio = "105725a05346.mp3" }
+ae39da7ac50e = { texto = "¿En qué año se estrenó «Matrix»?", audio = "ae39da7ac50e.mp3" }
+1249841416c6 = { texto = "¿En qué año se estrenó «Gladiator», de Ridley Scott?", audio = "1249841416c6.mp3" }
+68000be0381d = { texto = "¿En qué año se estrenó «Shrek»?", audio = "68000be0381d.mp3" }
+04f9ea0d1446 = { texto = "¿En qué año se estrenó «Vengadores: Endgame»?", audio = "04f9ea0d1446.mp3" }
+2b219518b12f = { texto = "¿En qué año se estrenó «Barbie», de Greta Gerwig?", audio = "2b219518b12f.mp3" }
+17c3bcb77496 = { texto = "¿En qué año se estrenó «Friends»?", audio = "17c3bcb77496.mp3" }
+ce036c0b34ff = { texto = "¿En qué año se estrenó «Juego de tronos»?", audio = "ce036c0b34ff.mp3" }
+79cba2358fb0 = { texto = "¿En qué año se estrenó «Breaking Bad»?", audio = "79cba2358fb0.mp3" }
+cd7e5fd1bb2b = { texto = "¿En qué año se estrenó «Stranger Things»?", audio = "cd7e5fd1bb2b.mp3" }
+79c9c75723fc = { texto = "¿En qué año se estrenó «El juego del calamar»?", audio = "79c9c75723fc.mp3" }
+4b6fc2c0e26c = { texto = "¿En qué año se emitió el último capítulo de «Friends»?", audio = "4b6fc2c0e26c.mp3" }
+ff05584907d9 = { texto = "¿En qué año terminó «Juego de tronos»?", audio = "ff05584907d9.mp3" }
+9f177e976054 = { texto = "¿En qué año se estrenó «Indiana Jones: En busca del arca perdida»?", audio = "9f177e976054.mp3" }
+2a3ab10c6660 = { texto = "¿En qué año se estrenó «La vida es bella», de Roberto Benigni?", audio = "2a3ab10c6660.mp3" }
+18ecdbeb22e6 = { texto = "¿En qué año se estrenó «El Señor de los Anillos: La comunidad del anillo»?", audio = "18ecdbeb22e6.mp3" }
+a898284d27f8 = { texto = "¿En qué año se estrenó «Origen» (Inception)?", audio = "a898284d27f8.mp3" }
+21b2bd2d63fa = { texto = "¿En qué año se estrenó «Oppenheimer»?", audio = "21b2bd2d63fa.mp3" }
+d179362f34bc = { texto = "¿En qué año se celebró la primera ceremonia de los Óscar?", audio = "d179362f34bc.mp3" }
+556468aa2356 = { texto = "¿En qué año debutó Mickey Mouse en «Steamboat Willie»?", audio = "556468aa2356.mp3" }
+06bc1393e2c1 = { texto = "¿En qué año nació Pedro Almodóvar?", audio = "06bc1393e2c1.mp3" }
+7d3d61a5fcbc = { texto = "¿En qué año nació Javier Bardem?", audio = "7d3d61a5fcbc.mp3" }
+c97ac42e6833 = { texto = "¿En qué año nació Penélope Cruz?", audio = "c97ac42e6833.mp3" }
+d8eab470f516 = { texto = "¿En qué año nació Antonio Banderas?", audio = "d8eab470f516.mp3" }
+d38bc348dcb8 = { texto = "¿En qué año nació Steven Spielberg?", audio = "d38bc348dcb8.mp3" }
+7e5022c0ec7d = { texto = "¿En qué año murió Alfred Hitchcock?", audio = "7e5022c0ec7d.mp3" }
+e6dcaf1b93e7 = { texto = "¿En qué año murió Charles Chaplin?", audio = "e6dcaf1b93e7.mp3" }
+6841f77a0163 = { texto = "¿En qué año murió Marilyn Monroe?", audio = "6841f77a0163.mp3" }
+ec8c660af475 = { texto = "¿En qué año murió Luis Buñuel?", audio = "ec8c660af475.mp3" }
+f29d59f532dc = { texto = "¿En qué año murió Luis García Berlanga?", audio = "f29d59f532dc.mp3" }
+c9492819a219 = { texto = "¿En qué año murió Lola Flores?", audio = "c9492819a219.mp3" }
+85a1dfb10082 = { texto = "¿En qué año murió Sara Montiel?", audio = "85a1dfb10082.mp3" }
+d2205f6fba38 = { texto = "¿En qué año murió Walt Disney?", audio = "d2205f6fba38.mp3" }
+93e5829ec24f = { texto = "¿Cuántas películas componen la saga principal de Star Wars (episodios I a IX)?", audio = "93e5829ec24f.mp3" }
+112f1c9f4c7b = { texto = "¿Cuántas películas tiene la saga cinematográfica de «Harry Potter»?", audio = "112f1c9f4c7b.mp3" }
+64142a3558e8 = { texto = "¿Cuántas temporadas tuvo «Juego de tronos»?", audio = "64142a3558e8.mp3" }
+ec2a07d45e5d = { texto = "¿Cuántas temporadas tuvo «Breaking Bad»?", audio = "ec2a07d45e5d.mp3" }
+7af039bfafd8 = { texto = "¿Cuántas temporadas tuvo «Los Serrano»?", audio = "7af039bfafd8.mp3" }
+57673f63e930 = { texto = "¿Cuántas temporadas tuvo «Aquí no hay quien viva»?", audio = "57673f63e930.mp3" }
+bef553079d1c = { texto = "¿Cuántas temporadas tuvo «Física o Química»?", audio = "bef553079d1c.mp3" }
+99dbcbc61ae2 = { texto = "¿Cuántos Óscar a mejor película de habla no inglesa ha ganado España hasta 2025?", audio = "99dbcbc61ae2.mp3" }
+1c93238426d7 = { texto = "¿Cuántas películas oficiales de James Bond (Eon) hay hasta «Sin tiempo para morir»?", audio = "1c93238426d7.mp3" }
+b62ce7c2c59d = { texto = "¿Cuánto dura «Titanic» (1997)?", audio = "b62ce7c2c59d.mp3" }
+db02c32e6b6b = { texto = "¿Cuánto dura «El padrino» (1972)?", audio = "db02c32e6b6b.mp3" }
+40df812eea02 = { texto = "¿Cuánto recaudó «Avatar» (2009) en todo el mundo, aproximadamente?", audio = "40df812eea02.mp3" }
+511fa7c3cf95 = { texto = "¿Cuántos episodios tuvo «Friends» en total?", audio = "511fa7c3cf95.mp3" }
+522800e9896c = { texto = "¿Cuántos años cumple Harry Potter al recibir su carta de Hogwarts?", audio = "522800e9896c.mp3" }
+8cf438af56dc = { texto = "¿Cuántas temporadas tuvo «Perdidos» (Lost)?", audio = "8cf438af56dc.mp3" }
+d7e0972817db = { texto = "¿En qué años se emitió «Cuéntame cómo pasó» en TVE?", audio = "d7e0972817db.mp3" }
+6bf541cb785b = { texto = "¿En qué años se emitió «Médico de familia»?", audio = "6bf541cb785b.mp3" }
+4ba04f86df06 = { texto = "¿En qué años se emitió «Farmacia de guardia»?", audio = "4ba04f86df06.mp3" }
+cdafa87f3ddd = { texto = "¿En qué años se emitió «Los Serrano»?", audio = "cdafa87f3ddd.mp3" }
+09308220c903 = { texto = "¿En qué años se emitió «Aquí no hay quien viva»?", audio = "09308220c903.mp3" }
+f9b2ba8f137a = { texto = "¿En qué años se emitió «7 vidas»?", audio = "f9b2ba8f137a.mp3" }
+eda25729d39e = { texto = "¿En qué años se emitió «Hospital Central»?", audio = "eda25729d39e.mp3" }
+b1fff6ae5954 = { texto = "¿En qué años se emitió «Los hombres de Paco»?", audio = "b1fff6ae5954.mp3" }
+824846d07ab3 = { texto = "¿En qué años se emitió «El internado»?", audio = "824846d07ab3.mp3" }
+b84a75447692 = { texto = "¿En qué años se emitió «Física o Química»?", audio = "b84a75447692.mp3" }
+33b50ff2cc5f = { texto = "¿En qué años se emitió «Águila Roja»?", audio = "33b50ff2cc5f.mp3" }
+20b0ce15e477 = { texto = "¿En qué años se emitió «Gran Hotel»?", audio = "20b0ce15e477.mp3" }
+9f429f03b042 = { texto = "¿En qué años se emitió «El ministerio del tiempo»?", audio = "9f429f03b042.mp3" }
+abb691808d81 = { texto = "¿En qué años se emitió «Velvet»?", audio = "abb691808d81.mp3" }
+c6adc3b326ad = { texto = "¿En qué años se emitió «Las chicas del cable»?", audio = "c6adc3b326ad.mp3" }
+1d068f972df5 = { texto = "¿En qué años se emitió «Vis a vis»?", audio = "1d068f972df5.mp3" }
+73992837ad9c = { texto = "¿En qué años se emitió «La casa de papel»?", audio = "73992837ad9c.mp3" }
+b584fc59991c = { texto = "¿En qué años se emitió «Élite»?", audio = "b584fc59991c.mp3" }
+ddb2cce539af = { texto = "¿En qué años se emitió «Merlí»?", audio = "ddb2cce539af.mp3" }
+806c7febee56 = { texto = "¿En qué años se emitió «Aída»?", audio = "806c7febee56.mp3" }
+e96a680385d8 = { texto = "¿En qué años se emitió «Al salir de clase»?", audio = "e96a680385d8.mp3" }
+d4aec073a829 = { texto = "¿En qué años se emitió «Compañeros»?", audio = "d4aec073a829.mp3" }
+4e0b0561a6bf = { texto = "¿En qué años se emitió «El comisario»?", audio = "4e0b0561a6bf.mp3" }
+b9bf2d026772 = { texto = "¿En qué años se emitió «Periodistas»?", audio = "b9bf2d026772.mp3" }
+6b4451525eca = { texto = "¿En qué años se emitió «Crónicas marcianas»?", audio = "6b4451525eca.mp3" }
+b71d92e34269 = { texto = "¿En qué años se emitió «Ana y los 7»?", audio = "b71d92e34269.mp3" }
+3ecb7cbf04ee = { texto = "¿En qué años se emitió «Un paso adelante»?", audio = "3ecb7cbf04ee.mp3" }
+b0d92d26a0c0 = { texto = "¿En qué años se emitió «Isabel» en TVE?", audio = "b0d92d26a0c0.mp3" }
+657bf25bf785 = { texto = "¿En qué años se emitió «Los misterios de Laura»?", audio = "657bf25bf785.mp3" }
+5ec601accdac = { texto = "¿En qué años se emitió «El barco»?", audio = "5ec601accdac.mp3" }
+cbfdf64ea69f = { texto = "¿En qué años se emitió «Paquita Salas»?", audio = "cbfdf64ea69f.mp3" }
+c65f6d5d6a80 = { texto = "¿Entre qué años se desarrolló la primera edición de «Operación Triunfo»?", audio = "c65f6d5d6a80.mp3" }
+53e590a246e1 = { texto = "¿En qué años se emitió «Friends»?", audio = "53e590a246e1.mp3" }
+5ef40c81fb5b = { texto = "¿En qué años se emitió «Juego de tronos»?", audio = "5ef40c81fb5b.mp3" }
+c811a713b7be = { texto = "¿En qué años se emitió «Breaking Bad»?", audio = "c811a713b7be.mp3" }
+ae9c84a7a0e5 = { texto = "¿En qué años se emitió «Better Call Saul»?", audio = "ae9c84a7a0e5.mp3" }
+65455f9378e4 = { texto = "¿En qué años se emitió «Perdidos» (Lost)?", audio = "65455f9378e4.mp3" }
+e0cf62d8f3ff = { texto = "¿En qué años se emitió «Los Soprano»?", audio = "e0cf62d8f3ff.mp3" }
+b8ed68217396 = { texto = "¿En qué años se emitió «The Wire»?", audio = "b8ed68217396.mp3" }
+b016a28ca0e0 = { texto = "¿En qué años se emitió «Seinfeld»?", audio = "b016a28ca0e0.mp3" }
+6449f2c601d4 = { texto = "¿En qué años se emitió «House»?", audio = "6449f2c601d4.mp3" }
+ad8245059e9b = { texto = "¿En qué años se emitió «Expediente X» en su etapa original?", audio = "ad8245059e9b.mp3" }
+667afc22bdad = { texto = "¿En qué años se emitió «The Big Bang Theory»?", audio = "667afc22bdad.mp3" }
+4ce834940598 = { texto = "¿En qué años se emitió «Cómo conocí a vuestra madre»?", audio = "4ce834940598.mp3" }
+2cb892f51f94 = { texto = "¿En qué años se emitió «M*A*S*H»?", audio = "2cb892f51f94.mp3" }
+3fe1cc48bbb7 = { texto = "¿En qué años se emitió «Twin Peaks» en su etapa original?", audio = "3fe1cc48bbb7.mp3" }
+e0b7cf5aa4c8 = { texto = "¿En qué años se emitió «Dallas» en su serie original?", audio = "e0b7cf5aa4c8.mp3" }
+da43f0d98956 = { texto = "¿En qué años se emitió la serie original de «Star Trek»?", audio = "da43f0d98956.mp3" }
+8954046c32c7 = { texto = "¿En qué años se emitió «El equipo A»?", audio = "8954046c32c7.mp3" }
+9690a3d9c879 = { texto = "¿En qué años se emitió «Cheers»?", audio = "9690a3d9c879.mp3" }
+36fd7e846574 = { texto = "¿En qué años se emitió «The Office» (versión estadounidense)?", audio = "36fd7e846574.mp3" }
+111cd0d26b60 = { texto = "¿En qué años se emitió «Modern Family»?", audio = "111cd0d26b60.mp3" }
+ac1291496b31 = { texto = "¿En qué años se emitió «Mad Men»?", audio = "ac1291496b31.mp3" }
+acb1619b277f = { texto = "¿En qué años se emitió «Dexter»? (etapa original)", audio = "acb1619b277f.mp3" }
+7594860a6f86 = { texto = "¿En qué años se emitió «The Walking Dead»? (serie original)", audio = "7594860a6f86.mp3" }
+97811c48802d = { texto = "¿En qué años se emitió «Downton Abbey»?", audio = "97811c48802d.mp3" }
+ace16c193b7c = { texto = "¿En qué años se emitió «Peaky Blinders»?", audio = "ace16c193b7c.mp3" }
+74c9594b9934 = { texto = "¿En qué años se emitió «The Crown»?", audio = "74c9594b9934.mp3" }
+07c42b6d6ef6 = { texto = "¿En qué años se emitió «Stranger Things»?", audio = "07c42b6d6ef6.mp3" }
+0fc93000f026 = { texto = "¿En qué años se emitió «Gossip Girl»? (serie original)", audio = "0fc93000f026.mp3" }
+9a098b1c0aae = { texto = "¿En qué años se emitió «Glee»?", audio = "9a098b1c0aae.mp3" }
+d4a5531a06c6 = { texto = "¿En qué años se emitió «Buffy, cazavampiros»?", audio = "d4a5531a06c6.mp3" }
+347873b1a66c = { texto = "¿En qué años se emitió «Urgencias»?", audio = "347873b1a66c.mp3" }
+56e22dedd547 = { texto = "¿En qué años se emitió «El ala oeste de la Casa Blanca»?", audio = "56e22dedd547.mp3" }
+9d83cb6f92b7 = { texto = "¿En qué años se emitió «Sexo en Nueva York»?", audio = "9d83cb6f92b7.mp3" }
+fcfe8452902a = { texto = "¿En qué años se emitió «Mujeres desesperadas»?", audio = "fcfe8452902a.mp3" }
+10eae51eb59e = { texto = "¿En qué años se emitió «Scrubs»? (etapa original)", audio = "10eae51eb59e.mp3" }
+4864475a9d7c = { texto = "¿En qué años se emitió «Dos hombres y medio»?", audio = "4864475a9d7c.mp3" }
+90b38b9dabc6 = { texto = "¿En qué años se emitió «Smallville»?", audio = "90b38b9dabc6.mp3" }
+55eb44459d97 = { texto = "¿En qué años se emitió «Sherlock», con Benedict Cumberbatch?", audio = "55eb44459d97.mp3" }
+328a01b322e4 = { texto = "¿En qué años se emitió «Vikingos»?", audio = "328a01b322e4.mp3" }
+5be3c8002c40 = { texto = "¿En qué años se emitió «Narcos»?", audio = "5be3c8002c40.mp3" }
+5399fc7547da = { texto = "¿En qué años se emitió «Dark»?", audio = "5399fc7547da.mp3" }
+0cab2e2a2cc5 = { texto = "¿En qué años se emitió «Hannah Montana»?", audio = "0cab2e2a2cc5.mp3" }
+c1c01b973fea = { texto = "¿En qué años se emitió «Fringe»?", audio = "c1c01b973fea.mp3" }
+6bbc3bd86f2b = { texto = "¿En qué años se emitió «Sensación de vivir»?", audio = "6bbc3bd86f2b.mp3" }
+729528cc76f0 = { texto = "¿En qué años se emitió «El príncipe de Bel-Air»?", audio = "729528cc76f0.mp3" }
+dd19929689f8 = { texto = "¿En qué años se emitió «Merlín», de la BBC?", audio = "dd19929689f8.mp3" }
+d23908a74fc6 = { texto = "¿En qué años se emitió «Heroes»? (etapa original)", audio = "d23908a74fc6.mp3" }
+97e297287421 = { texto = "¿Qué años vivió Alfred Hitchcock?", audio = "97e297287421.mp3" }
+dfa50e2c5f79 = { texto = "¿Qué años vivió Luis Buñuel?", audio = "dfa50e2c5f79.mp3" }
+31d3717bd035 = { texto = "¿Qué años vivió Charles Chaplin?", audio = "31d3717bd035.mp3" }
+3b4d3d260651 = { texto = "¿Qué años vivió Marilyn Monroe?", audio = "3b4d3d260651.mp3" }
+2ee01d067822 = { texto = "¿Qué años vivió Luis García Berlanga?", audio = "2ee01d067822.mp3" }
+5f0088800f71 = { texto = "¿Qué años vivió Fernando Fernán Gómez?", audio = "5f0088800f71.mp3" }
+148d7365dffd = { texto = "¿Qué años vivió Lola Flores?", audio = "148d7365dffd.mp3" }
+fc0bbeca1bcb = { texto = "¿Qué años vivió Sara Montiel?", audio = "fc0bbeca1bcb.mp3" }
+084fdf9d373e = { texto = "¿Qué años vivió Audrey Hepburn?", audio = "084fdf9d373e.mp3" }
+230b5748ca34 = { texto = "¿Qué años vivió James Dean?", audio = "230b5748ca34.mp3" }
+1eeef85087e3 = { texto = "¿Qué años vivió Orson Welles?", audio = "1eeef85087e3.mp3" }
+7b3ad982cc50 = { texto = "¿Qué años vivió Stanley Kubrick?", audio = "7b3ad982cc50.mp3" }
+d12d36476fad = { texto = "¿Qué años vivió Walt Disney?", audio = "d12d36476fad.mp3" }
+81d5e00b96f2 = { texto = "¿Qué años vivió Paco Martínez Soria?", audio = "81d5e00b96f2.mp3" }
+6d6e8befefe2 = { texto = "¿Qué años vivió Sean Connery?", audio = "6d6e8befefe2.mp3" }
+5c9b9951bae9 = { texto = "¿Qué años vivió Elizabeth Taylor?", audio = "5c9b9951bae9.mp3" }
+8c6b67c02321 = { texto = "¿Qué años vivió Federico Fellini?", audio = "8c6b67c02321.mp3" }
+a4b3e6988784 = { texto = "¿Qué años vivió Akira Kurosawa?", audio = "a4b3e6988784.mp3" }
+e888cf4529ac = { texto = "¿Qué años vivió Humphrey Bogart?", audio = "e888cf4529ac.mp3" }
+abebc536b46b = { texto = "¿Qué años vivió Ingrid Bergman?", audio = "abebc536b46b.mp3" }
+d28750ddf547 = { texto = "¿Qué años vivió Grace Kelly?", audio = "d28750ddf547.mp3" }
+e8a8303319af = { texto = "¿Qué años vivió Cary Grant?", audio = "e8a8303319af.mp3" }
+16f0199e86d9 = { texto = "¿Qué años vivió John Wayne?", audio = "16f0199e86d9.mp3" }
+619bf3b9dac2 = { texto = "¿Qué años vivió Carlos Saura?", audio = "619bf3b9dac2.mp3" }
+785f71e6f7be = { texto = "¿Qué años vivió Chiquito de la Calzada?", audio = "785f71e6f7be.mp3" }
+f30bbae0559e = { texto = "¿Qué años vivió Alfredo Landa?", audio = "f30bbae0559e.mp3" }
+165e16485092 = { texto = "¿Qué años vivió Rocío Dúrcal?", audio = "165e16485092.mp3" }
+4330cb40476b = { texto = "¿Qué años vivió Fernando Rey?", audio = "4330cb40476b.mp3" }
+3d8f05080627 = { texto = "¿Qué años vivió Paco Rabal?", audio = "3d8f05080627.mp3" }
+7cfd91dfb16e = { texto = "¿Qué película ha visto más veces?", audio = "7cfd91dfb16e.mp3" }
+be012f048225 = { texto = "¿Qué haría si se enfadara con el final de una serie?", audio = "be012f048225.mp3" }
+57e7b7bf740e = { texto = "¿Cuál prefiere de estas series españolas?", audio = "57e7b7bf740e.mp3" }
+56e8d09b64f7 = { texto = "¿Con qué protagonista de serie se iría de vacaciones?", audio = "56e8d09b64f7.mp3" }
+1eaa2f2fb5e3 = { texto = "¿Qué tipo de película le haría llorar más?", audio = "1eaa2f2fb5e3.mp3" }
+05d159f5fccd = { texto = "¿Qué tipo de película le da más miedo?", audio = "05d159f5fccd.mp3" }
+3ec232f439fb = { texto = "¿Cómo elige qué ver esta noche?", audio = "3ec232f439fb.mp3" }
+15662c41f142 = { texto = "¿Qué le resulta más molesto en el cine?", audio = "15662c41f142.mp3" }
+e1b09bec59c8 = { texto = "¿Qué le gusta más del cine de Almodóvar?", audio = "e1b09bec59c8.mp3" }
+6bac3ed35422 = { texto = "¿Qué personaje de «La casa de papel» elegiría?", audio = "6bac3ed35422.mp3" }
+95eb2f45b116 = { texto = "¿Qué haría con una entrada para la gala de los Óscar?", audio = "95eb2f45b116.mp3" }
+529b2794fd64 = { texto = "¿Qué elegiría llevarse del plató de una serie?", audio = "529b2794fd64.mp3" }
+e78e1b03c4e1 = { texto = "¿Qué haría el sábado por la tarde?", audio = "e78e1b03c4e1.mp3" }
+3f581193fcab = { texto = "¿Qué preferiría ser en un concurso de la tele?", audio = "3f581193fcab.mp3" }
+703b663d52b2 = { texto = "¿Qué concurso le gustaría ganar?", audio = "703b663d52b2.mp3" }
+bc7ecf7b60fc = { texto = "¿Qué serie vio de pequeño con la familia?", audio = "bc7ecf7b60fc.mp3" }
+affba05d9727 = { texto = "¿Qué escena prefiere en una película?", audio = "affba05d9727.mp3" }
+9c1c41fc2ec1 = { texto = "¿Qué le gusta más de una serie?", audio = "9c1c41fc2ec1.mp3" }
+dee5b308c7df = { texto = "¿Qué haría si se durmiera en mitad de una película?", audio = "dee5b308c7df.mp3" }
+d91eac7a1629 = { texto = "¿Cómo vería una película de miedo?", audio = "d91eac7a1629.mp3" }
+00422df64f8e = { texto = "¿Qué le gusta comer al ver una peli?", audio = "00422df64f8e.mp3" }
+0d61c45e4d5a = { texto = "¿Qué haría con un personaje de ficción como amigo?", audio = "0d61c45e4d5a.mp3" }
+eaa59961eaa9 = { texto = "¿Qué haría en la escena de una peli de acción?", audio = "eaa59961eaa9.mp3" }
+51ef9add0a3a = { texto = "¿Qué disfraz se pondría en una fiesta de cine?", audio = "51ef9add0a3a.mp3" }
+b5419272a8c2 = { texto = "¿Qué cantante querría ver en un biopic?", audio = "b5419272a8c2.mp3" }
+9ed779509161 = { texto = "¿Cómo prefiere los finales de las series?", audio = "9ed779509161.mp3" }
+8c184ba44eb1 = { texto = "¿Qué suele hacer mientras ve la tele?", audio = "8c184ba44eb1.mp3" }
+75b9a80bc831 = { texto = "¿Qué tipo de humor prefiere en la tele?", audio = "75b9a80bc831.mp3" }
+0ad814754c0c = { texto = "¿Qué haría en una maratón de películas?", audio = "0ad814754c0c.mp3" }
+6c19ae7caab5 = { texto = "¿Qué sala de cine prefiere?", audio = "6c19ae7caab5.mp3" }
+6b5757f41c88 = { texto = "¿Qué le gusta más de Eurovisión?", audio = "6b5757f41c88.mp3" }
+79a47769e8d1 = { texto = "¿Qué haría si le ofrecen un cameo en una película?", audio = "79a47769e8d1.mp3" }
+98d1b5ff186d = { texto = "¿Cómo escoge una película en la tele?", audio = "98d1b5ff186d.mp3" }
+da568a7a4ab2 = { texto = "¿Qué tipo de personaje de serie le cae mejor?", audio = "da568a7a4ab2.mp3" }
+532fdb4b048d = { texto = "¿Qué le gusta más en un reparto?", audio = "532fdb4b048d.mp3" }
+304f773a50a7 = { texto = "¿Qué haría si pudiera entrar en una peli?", audio = "304f773a50a7.mp3" }
+dec8369a4915 = { texto = "¿Qué le gusta más: los libros o sus adaptaciones al cine?", audio = "dec8369a4915.mp3" }
+3734e04b1236 = { texto = "¿Qué haría con un día entero de tele?", audio = "3734e04b1236.mp3" }
+cf626cf0a82b = { texto = "¿Cómo vive el estreno de una serie que espera?", audio = "cf626cf0a82b.mp3" }
+2d730db999ca = { texto = "¿Qué le provocan los reboots y las segundas partes?", audio = "2d730db999ca.mp3" }
+b27ea7c43b30 = { texto = "¿Prefiere ver una película...?", audio = "b27ea7c43b30.mp3" }
+919d84ef79c1 = { texto = "¿Qué actor de comedia le hace más gracia?", audio = "919d84ef79c1.mp3" }
+781697e4c56c = { texto = "¿Qué cómico español de la tele prefiere?", audio = "781697e4c56c.mp3" }
+7c465d27c6ca = { texto = "¿Qué presentador le gustaría tener de amigo?", audio = "7c465d27c6ca.mp3" }
+cdbfda23f057 = { texto = "¿Qué dibujo animado de su infancia vería otra vez?", audio = "cdbfda23f057.mp3" }
+6f68707d75a7 = { texto = "¿Qué tipo de villano le gusta más?", audio = "6f68707d75a7.mp3" }
+f36932495e7d = { texto = "¿Qué elegiría como banda sonora de su vida?", audio = "f36932495e7d.mp3" }
+2c2ab0ba2655 = { texto = "¿Qué le llamaría más de un cartel de cine?", audio = "2c2ab0ba2655.mp3" }
+5753b5cdcd44 = { texto = "¿Qué haría si en un cine le tocara al lado una persona famosa?", audio = "5753b5cdcd44.mp3" }
+7911431f9db6 = { texto = "¿Qué personaje de Disney se parece más a su carácter?", audio = "7911431f9db6.mp3" }
+1d8a6495f777 = { texto = "¿Cómo elige quién ve la tele?", audio = "1d8a6495f777.mp3" }
+a4413937a6b5 = { texto = "¿Qué espía le gustaría ser?", audio = "a4413937a6b5.mp3" }
+5a3503bc78aa = { texto = "¿Qué detective prefiere?", audio = "5a3503bc78aa.mp3" }
+65b715108c76 = { texto = "¿Qué le gusta más de una peli de miedo?", audio = "65b715108c76.mp3" }
+cf67b762269e = { texto = "¿Qué le parecen las películas de superhéroes?", audio = "cf67b762269e.mp3" }
+c608ee233bd6 = { texto = "¿En qué época de cine le habría gustado trabajar?", audio = "c608ee233bd6.mp3" }
+a808447fac76 = { texto = "¿Qué decorado elegiría para una cita en una película?", audio = "a808447fac76.mp3" }
+c7600f157b69 = { texto = "¿Qué haría con unas entradas para un estreno?", audio = "c7600f157b69.mp3" }
+cde826c04f4e = { texto = "¿Cómo prefiere los créditos finales?", audio = "cde826c04f4e.mp3" }
+9a92621febd5 = { texto = "¿Qué le hace reír más?", audio = "9a92621febd5.mp3" }
+c05cacd86b57 = { texto = "¿Qué parque de atracciones de cine prefiere?", audio = "c05cacd86b57.mp3" }
+65a05d005ad0 = { texto = "¿Qué haría si le dieran un Óscar?", audio = "65a05d005ad0.mp3" }
+41ae52e0cfd3 = { texto = "¿Qué haría si le dieran un Goya?", audio = "41ae52e0cfd3.mp3" }
+f593ad615102 = { texto = "¿Qué serie de época le gusta más?", audio = "f593ad615102.mp3" }
+7d607a8d89c8 = { texto = "¿Qué serie de ciencia ficción prefiere?", audio = "7d607a8d89c8.mp3" }
+4e71a43b9230 = { texto = "¿A qué hora suele ver series?", audio = "4e71a43b9230.mp3" }
+d81296856db3 = { texto = "¿Qué tipo de documentales prefiere?", audio = "d81296856db3.mp3" }
+e96cb99a7ec2 = { texto = "¿Qué tipo de reality se vería?", audio = "e96cb99a7ec2.mp3" }
+a31ede9e51c9 = { texto = "¿Qué le gustaría ver de nuevo en el cine?", audio = "a31ede9e51c9.mp3" }
+8dc84b82f0fc = { texto = "¿Qué programa de madrugada se atrevería a ver?", audio = "8dc84b82f0fc.mp3" }
+003704e29f68 = { texto = "¿Qué superhéroe prefiere?", audio = "003704e29f68.mp3" }
+f2b43aad7d3f = { texto = "¿Qué villano de película le cae mejor?", audio = "f2b43aad7d3f.mp3" }
+5c621e20a8f1 = { texto = "¿Qué casa de Hogwarts elegiría?", audio = "5c621e20a8f1.mp3" }
+04595c71e7e8 = { texto = "¿Qué película de Disney le emociona más?", audio = "04595c71e7e8.mp3" }
+a76e2dff2169 = { texto = "¿Qué serie de dibujos para adultos prefiere?", audio = "a76e2dff2169.mp3" }
+bf9d44828dad = { texto = "¿Qué comedia española prefiere?", audio = "bf9d44828dad.mp3" }
+fbd703a272b8 = { texto = "¿Qué actor español prefiere?", audio = "fbd703a272b8.mp3" }
+ec80f546c46c = { texto = "¿Qué actriz española prefiere?", audio = "ec80f546c46c.mp3" }
+b5cf5e406d17 = { texto = "¿Qué director prefiere?", audio = "b5cf5e406d17.mp3" }
+1b5545fe0765 = { texto = "Señala la ciudad que acoge cada septiembre un gran festival internacional de cine en el País Vasco", audio = "1b5545fe0765.mp3" }
+dcb3481f2573 = { texto = "Señala la localidad catalana que celebra un famoso festival de cine fantástico y de terror", audio = "dcb3481f2573.mp3" }
+8b13b62df19c = { texto = "Señala la ciudad que organiza el Festival de Málaga de cine en español", audio = "8b13b62df19c.mp3" }
+7dca245192ed = { texto = "Señala la ciudad de la Semana Internacional de Cine, la Seminci", audio = "7dca245192ed.mp3" }
+17506803503b = { texto = "Señala la ciudad asturiana que celebra su Festival Internacional de Cine cada noviembre", audio = "17506803503b.mp3" }
+f89ba8de0f1b = { texto = "Señala la ciudad aragonesa donde nació el director Carlos Saura", audio = "f89ba8de0f1b.mp3" }
+cdf908ca8fd1 = { texto = "Señala la ciudad que celebra el Festival de Cine Iberoamericano cada noviembre", audio = "cdf908ca8fd1.mp3" }
+c730a01a048c = { texto = "Señala la ciudad madrileña del festival de cortometrajes Alcine", audio = "c730a01a048c.mp3" }
+49bc3885c61b = { texto = "Señala la ciudad que acoge el Benidorm Fest, la preselección española para Eurovisión", audio = "49bc3885c61b.mp3" }
+88c26da33c25 = { texto = "Señala el desierto almeriense donde se rodaron tantos westerns europeos", audio = "88c26da33c25.mp3" }
+b77d79320762 = { texto = "Señala la ciudad granadina donde se rodaron escenas de «Indiana Jones y la última cruzada»", audio = "b77d79320762.mp3" }
+03d9a3f972ba = { texto = "Señala el palacio que fue los Jardines de Dorne en «Juego de tronos»", audio = "03d9a3f972ba.mp3" }
+6b0cd98541bf = { texto = "Señala la ciudad catalana que fue Braavos en «Juego de tronos»", audio = "6b0cd98541bf.mp3" }
+76d46e8abc08 = { texto = "Señala la localidad castellonense que hizo de Meereen en «Juego de tronos»", audio = "76d46e8abc08.mp3" }
+288d814577ab = { texto = "Señala la localidad sevillana que fue Rocadragón y Desembarco del Rey en «Juego de tronos»", audio = "288d814577ab.mp3" }
+6906b4eaf79b = { texto = "Señala la localidad cordobesa cuyo castillo fue Altojardín en «Juego de tronos»", audio = "6906b4eaf79b.mp3" }
+615195c2b9fc = { texto = "Señala la localidad guipuzcoana de la playa de Itzurun, escenario de «Juego de tronos»", audio = "615195c2b9fc.mp3" }
+249b7ca18d41 = { texto = "Señala la localidad turolense donde nació Luis Buñuel", audio = "249b7ca18d41.mp3" }
+bc4aa516b1a4 = { texto = "Señala el pueblo de Ciudad Real donde nació Pedro Almodóvar", audio = "bc4aa516b1a4.mp3" }
+6f115b8a5c2e = { texto = "Señala el pueblo de Ciudad Real donde nació la actriz Sara Montiel", audio = "6f115b8a5c2e.mp3" }
+f3018feca48c = { texto = "Señala la ciudad zaragozana donde nació Paco Martínez Soria, el de «La ciudad no es para mí»", audio = "f3018feca48c.mp3" }
+3d7fc6b7d213 = { texto = "Señala la ciudad gaditana donde nació la artista Lola Flores", audio = "3d7fc6b7d213.mp3" }
+4a0185e33936 = { texto = "Señala la localidad gaditana de Rosa López, ganadora de la primera «Operación Triunfo»", audio = "4a0185e33936.mp3" }
+c19598626130 = { texto = "Señala la ciudad madrileña donde nació Penélope Cruz", audio = "c19598626130.mp3" }
+d5e221779eea = { texto = "Señala la ciudad natal de Javier Bardem", audio = "d5e221779eea.mp3" }
+b797591c5d1e = { texto = "Señala la ciudad cántabra donde nació el actor Antonio Resines", audio = "b797591c5d1e.mp3" }
+5b6d12ff4e74 = { texto = "Señala la ciudad donde nació el director Alejandro Amenábar", audio = "5b6d12ff4e74.mp3" }
+413925a0bcbf = { texto = "Señala la ciudad donde nació el actor y director Fernando Fernán Gómez", audio = "413925a0bcbf.mp3" }
+3a9bd320786b = { texto = "Señala el pueblo madrileño que hizo de Villar del Río en «Bienvenido, Mister Marshall»", audio = "3a9bd320786b.mp3" }
+8ce6747e8ba5 = { texto = "Señala el pueblo zaragozano en ruinas donde se rodó «La vaquilla»", audio = "8ce6747e8ba5.mp3" }
+b761e988b015 = { texto = "Señala la localidad de la sede de TV3, la televisión pública catalana", audio = "b761e988b015.mp3" }
+d47a8bf3557a = { texto = "Señala el barrio de Los Ángeles, símbolo del cine estadounidense", audio = "d47a8bf3557a.mp3" }
+f790b23707ad = { texto = "Señala la ciudad californiana de los estudios Warner Bros. y Disney", audio = "f790b23707ad.mp3" }
+9f06ca25677d = { texto = "Señala los célebres estudios de cine de Cinecittà", audio = "9f06ca25677d.mp3" }
+e912cf79c61c = { texto = "Señala los estudios británicos donde se ruedan las películas de James Bond", audio = "e912cf79c61c.mp3" }
+4d5ec1242fbc = { texto = "Señala la ciudad californiana donde está la sede de Pixar", audio = "4d5ec1242fbc.mp3" }
+26d3449882e9 = { texto = "Señala la ciudad japonesa donde tiene sede el Estudio Ghibli", audio = "26d3449882e9.mp3" }
+f9752dd56c3e = { texto = "Señala la ciudad inglesa de los estudios Aardman, creadores de Wallace y Gromit", audio = "f9752dd56c3e.mp3" }
+1ef4cbd0f6bc = { texto = "Señala la ciudad francesa del festival que otorga la Palma de Oro", audio = "1ef4cbd0f6bc.mp3" }
+84de2b9d205b = { texto = "Señala la ciudad que celebra la Mostra de cine y entrega el León de Oro", audio = "84de2b9d205b.mp3" }
+e0eb9eff1017 = { texto = "Señala la ciudad del festival de cine que entrega el Oso de Oro", audio = "e0eb9eff1017.mp3" }
+e746091c5eda = { texto = "Señala la ciudad de Utah que acoge el festival de Sundance", audio = "e746091c5eda.mp3" }
+186d42f6a07a = { texto = "Señala la ciudad canadiense de uno de los festivales de cine más importantes de América", audio = "186d42f6a07a.mp3" }
+c19a447cb9e4 = { texto = "Señala la ciudad india donde se concentra Bollywood", audio = "c19a447cb9e4.mp3" }
+7abf3fcbe0b0 = { texto = "Señala la ciudad que fue gran centro del cine de artes marciales de Bruce Lee y Jackie Chan", audio = "7abf3fcbe0b0.mp3" }
+009c209c5e5b = { texto = "Señala la ciudad nigeriana considerada el centro de Nollywood", audio = "009c209c5e5b.mp3" }
+cf826a6b5a07 = { texto = "Señala la ciudad surcoreana del mayor festival de cine de Asia", audio = "cf826a6b5a07.mp3" }
+f0d3bd81920e = { texto = "Señala la ciudad suiza del festival que entrega el Leopardo de Oro", audio = "f0d3bd81920e.mp3" }
+65a52688c0a0 = { texto = "Señala la ciudad checa de un famoso balneario con festival de cine internacional", audio = "65a52688c0a0.mp3" }
+8dcc3a00d51a = { texto = "Señala la ciudad francesa del festival internacional de cine de animación", audio = "8dcc3a00d51a.mp3" }
+3f5f4d4dabcb = { texto = "Señala la ciudad que acogió Eurovisión 2023 en nombre de Ucrania", audio = "3f5f4d4dabcb.mp3" }
+df277d0af609 = { texto = "Señala la ciudad que acogió Eurovisión 2024", audio = "df277d0af609.mp3" }
+3805e9aedd45 = { texto = "Señala la ciudad italiana que acogió Eurovisión 2022", audio = "3805e9aedd45.mp3" }
+8f08c81a33c4 = { texto = "Señala la ciudad que acogió Eurovisión 2021", audio = "8f08c81a33c4.mp3" }
+7ec90076afb4 = { texto = "Señala la ciudad que acogió Eurovisión 2025", audio = "7ec90076afb4.mp3" }
+d6bd7d23b0af = { texto = "Señala la ciudad que acogió Eurovisión 2019", audio = "d6bd7d23b0af.mp3" }
+7e12326013f6 = { texto = "Señala la ciudad que acogió Eurovisión 2018", audio = "7e12326013f6.mp3" }
+b1b0312acb5a = { texto = "Señala la ciudad que acogió Eurovisión 2017", audio = "b1b0312acb5a.mp3" }
+a876c6527e89 = { texto = "Señala la ciudad que acogió Eurovisión 2012", audio = "a876c6527e89.mp3" }
+f843905e662b = { texto = "Señala la ciudad alemana que acogió Eurovisión 2011", audio = "f843905e662b.mp3" }
+3ba614e3f1a6 = { texto = "Señala la ciudad que acogió Eurovisión 2008", audio = "3ba614e3f1a6.mp3" }
+bef6845b4ecf = { texto = "Señala la ciudad que acogió Eurovisión 2007, tras la victoria de Lordi", audio = "bef6845b4ecf.mp3" }
+41ad8d246265 = { texto = "Señala la ciudad que acogió Eurovisión 2006", audio = "41ad8d246265.mp3" }
+5ec3b3e896f0 = { texto = "Señala la ciudad que acogió Eurovisión 2004", audio = "5ec3b3e896f0.mp3" }
+cdfc1b556249 = { texto = "Señala la ciudad que acogió Eurovisión 2003", audio = "cdfc1b556249.mp3" }
+c1c272bd0d3f = { texto = "Señala la ciudad que acogió Eurovisión 2014", audio = "c1c272bd0d3f.mp3" }
+0c0d836b1233 = { texto = "Señala la ciudad que acogió Eurovisión 2015", audio = "0c0d836b1233.mp3" }
+577f1b0e1c53 = { texto = "Señala la ciudad que acogió Eurovisión 2016", audio = "577f1b0e1c53.mp3" }
+75fbadf94db7 = { texto = "Señala la ciudad que acogió Eurovisión 2010, con Lena como ganadora", audio = "75fbadf94db7.mp3" }
+fe1f67de11ab = { texto = "Señala la ciudad que acogió Eurovisión 2009", audio = "fe1f67de11ab.mp3" }
+06f323e51df4 = { texto = "Señala la ciudad inglesa donde ABBA ganó Eurovisión en 1974", audio = "06f323e51df4.mp3" }
+e15b9490c2d2 = { texto = "Señala la ciudad inglesa que acogió Eurovisión 1982", audio = "e15b9490c2d2.mp3" }
+17b5cdffc970 = { texto = "Señala la ciudad croata que fue Desembarco del Rey en «Juego de tronos»", audio = "17b5cdffc970.mp3" }
+dcbc55a5a63c = { texto = "Señala la ciudad donde se construyó el Titanic y se rodaron los interiores de «Juego de tronos»", audio = "dcbc55a5a63c.mp3" }
+78aa66703c09 = { texto = "Señala la localidad neozelandesa de la aldea de Hobbiton de «El señor de los anillos»", audio = "78aa66703c09.mp3" }
+b28e1570ed39 = { texto = "Señala la localidad tunecina donde se rodó Tatooine, el hogar de Luke Skywalker", audio = "b28e1570ed39.mp3" }
+2afcd042791c = { texto = "Señala el islote irlandés donde Luke se esconde al final de «El despertar de la Fuerza»", audio = "2afcd042791c.mp3" }
+cddb0304b767 = { texto = "Señala la isla hawaiana donde se rodó «Parque Jurásico»", audio = "cddb0304b767.mp3" }
+1741ce537830 = { texto = "Señala el castillo inglés donde se rodó «Downton Abbey»", audio = "1741ce537830.mp3" }
+ee9e8d0e7c9e = { texto = "Señala el castillo del norte de Inglaterra donde se rodaron las clases de vuelo de «Harry Potter»", audio = "ee9e8d0e7c9e.mp3" }
+67495a83a6f4 = { texto = "Señala el viaducto escocés por donde pasa el tren de Hogwarts en «Harry Potter»", audio = "67495a83a6f4.mp3" }
+08ebc128d1e0 = { texto = "Señala la ciudad de Nuevo México donde transcurre «Breaking Bad»", audio = "08ebc128d1e0.mp3" }
+e92c7adc9717 = { texto = "Señala la ciudad colombiana donde transcurre buena parte de «Narcos»", audio = "e92c7adc9717.mp3" }
+40d9d5559a95 = { texto = "Señala la ciudad donde transcurre la película «Parásitos»", audio = "40d9d5559a95.mp3" }
+af841f288876 = { texto = "Señala la ciudad canadiense donde se rodó «Expediente X»", audio = "af841f288876.mp3" }
+ec8c2f462676 = { texto = "Señala la ciudad de Oregón donde se rodó «Los Goonies»", audio = "ec8c2f462676.mp3" }
+6dc0944e9e67 = { texto = "Señala la isla griega donde se rodó «Mamma Mia!»", audio = "6dc0944e9e67.mp3" }
+b67aed67f6a2 = { texto = "Señala el pueblo siciliano donde se rodaron escenas de «El padrino»", audio = "b67aed67f6a2.mp3" }
+6062f98ab155 = { texto = "Señala la ciudad siciliana donde se rodó «Cinema Paradiso»", audio = "6062f98ab155.mp3" }
+9dc7bc1dc9fd = { texto = "Señala la ciudad jordana excavada en la roca de «Indiana Jones y la última cruzada»", audio = "9dc7bc1dc9fd.mp3" }
+a9187bab6e8c = { texto = "Señala el desierto jordano de «Lawrence de Arabia» y «Dune»", audio = "a9187bab6e8c.mp3" }
+40218815f10a = { texto = "Señala el castillo californiano que inspiró Xanadú en «Ciudadano Kane»", audio = "40218815f10a.mp3" }
+09e4d870e38b = { texto = "Señala el barrio parisino de la película «Amélie»", audio = "09e4d870e38b.mp3" }
+794c618f69e2 = { texto = "Señala la ciudad donde viven los protagonistas de «Friends»", audio = "794c618f69e2.mp3" }
+6d4c342eb1f5 = { texto = "Señala la ciudad donde transcurre «Lost in Translation»", audio = "6d4c342eb1f5.mp3" }
+8a32c2466ca3 = { texto = "Señala la ciudad donde transcurre «Roma», de Alfonso Cuarón", audio = "8a32c2466ca3.mp3" }
+86d301ccb3c6 = { texto = "Señala la ciudad marroquí de los estudios donde se rodaron «Gladiator» y «Juego de tronos»", audio = "86d301ccb3c6.mp3" }
+b8218b50edcf = { texto = "Señala la ciudad marroquí que da título al clásico con Humphrey Bogart", audio = "b8218b50edcf.mp3" }
+a54bca3edcfb = { texto = "Señala la ciudad fantasma ucraniana de la miniserie «Chernobyl»", audio = "a54bca3edcfb.mp3" }
+e4309576b245 = { texto = "Señala la ciudad escocesa donde J. K. Rowling escribió parte de «Harry Potter»", audio = "e4309576b245.mp3" }
+aa9cb5e16c38 = { texto = "Señala la ciudad donde se rodó «Amadeus», de Miloš Forman", audio = "aa9cb5e16c38.mp3" }
+08efc214c646 = { texto = "Señala el valle estadounidense inmortalizado en los westerns de John Ford", audio = "08efc214c646.mp3" }
+327a5cea5f86 = { texto = "Señala la isla de la bahía de San Francisco donde se rodó «La Roca»", audio = "327a5cea5f86.mp3" }
+9da39e743b15 = { texto = "Señala el pueblo de Washington donde transcurre «Crepúsculo»", audio = "9da39e743b15.mp3" }
+61bba889ea54 = { texto = "Señala el castillo escocés de «Highlander»", audio = "61bba889ea54.mp3" }
+98864de179ce = { texto = "Señala la catarata venezolana que inspiró el paisaje de «Up»", audio = "98864de179ce.mp3" }
+f16257354913 = { texto = "Señala la ciudad de «La dolce vita» y «Vacaciones en Roma»", audio = "f16257354913.mp3" }
+ad83a09f8d50 = { texto = "Señala la ciudad donde vive Sherlock Holmes en la calle Baker Street", audio = "ad83a09f8d50.mp3" }

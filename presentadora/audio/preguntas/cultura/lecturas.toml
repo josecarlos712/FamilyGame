@@ -1,0 +1,746 @@
+# Lecturas de «💡 Cultura general» (cultura.toml): lo que lee la presentadora en cada pregunta.
+# clave = { texto = "lo que lee", audio = "clave.mp3" }   (el audio va en esta misma carpeta)
+# Puedes retocar «texto» (p. ej. cómo se pronuncia algo); las claves no se cambian.
+# Se actualiza con: .venv\Scripts\python tools\voz.py --sincronizar
+
+7b9b96940136 = { texto = "¿Cómo se le llama a una uva seca?", audio = "7b9b96940136.mp3" }
+970888ccba88 = { texto = "¿Cómo se llama el desayuno hecho con copos de avena, frutas, nueces y yogur?", audio = "970888ccba88.mp3" }
+d0e97848a630 = { texto = "¿Cómo se llama la fruta cuyo valor nutricial viene en un 75% de las grasas?", audio = "d0e97848a630.mp3" }
+fa9d7ab407d0 = { texto = "¿Con qué órgano se hace el foie gras?", audio = "fa9d7ab407d0.mp3" }
+8b002bd3badb = { texto = "¿Con qué se hace principalmente el cuscús?", audio = "8b002bd3badb.mp3" }
+2256e3728087 = { texto = "¿Con qué tipo de leche se hace el queso feta principalmente?", audio = "2256e3728087.mp3" }
+d5b86bab7ff8 = { texto = "¿Cuál de estos cócteles combina vodka con zumo de naranja?", audio = "d5b86bab7ff8.mp3" }
+4692f31ad33e = { texto = "¿Cuál de las siguientes comidas es una mejor fuente de proteína?", audio = "4692f31ad33e.mp3" }
+2eaf2ad81e49 = { texto = "¿Cuál es el animal cuya leche se utiliza para hacer el queso Mozzarella?", audio = "2eaf2ad81e49.mp3" }
+9a041f4dc070 = { texto = "¿Cuál es el ingrediente principal de la sopa rusa «Borscht»?", audio = "9a041f4dc070.mp3" }
+f04127619a59 = { texto = "¿De qué animal se obtiene la carne de Kobe?", audio = "f04127619a59.mp3" }
+9be932e3bdbf = { texto = "¿De qué está hecho el sake?", audio = "9be932e3bdbf.mp3" }
+095e9a9106bc = { texto = "¿De qué está hecho el tequila?", audio = "095e9a9106bc.mp3" }
+12d5bc37916a = { texto = "¿De qué está hecho el tofu?", audio = "12d5bc37916a.mp3" }
+3c7b787fb343 = { texto = "¿De qué está hecho el turrón?", audio = "3c7b787fb343.mp3" }
+8c467a7789f9 = { texto = "¿De qué está hecho el vodka?", audio = "8c467a7789f9.mp3" }
+0e57516237df = { texto = "¿De qué está hecho el whiskey?", audio = "0e57516237df.mp3" }
+6caa247a6858 = { texto = "¿De qué país proviene el sushi?", audio = "6caa247a6858.mp3" }
+e53ce373fe52 = { texto = "¿De qué parte del árbol se saca la canela?", audio = "e53ce373fe52.mp3" }
+c265eb378cb9 = { texto = "¿En qué país se cultivaron las primeras naranjas?", audio = "c265eb378cb9.mp3" }
+079c0970fcfa = { texto = "¿En qué tipo de grasas que ayudan a reducir el colesterol es rico el aceite de oliva?", audio = "079c0970fcfa.mp3" }
+3100eadef64b = { texto = "¿Qué es el basmati?", audio = "3100eadef64b.mp3" }
+e47ef96b8ede = { texto = "¿Qué país produce el vino Tokay?", audio = "e47ef96b8ede.mp3" }
+342ebc032b8d = { texto = "¿Qué popular verdura fue cultivada primero por los antiguos egipcios?", audio = "342ebc032b8d.mp3" }
+f6a7ca75e640 = { texto = "¿Qué proporción de agua contienen los pepinos?", audio = "f6a7ca75e640.mp3" }
+62897565a9b1 = { texto = "¿Qué proceso se utiliza para matar microbios en la leche, el zumo y la comida enlatada?", audio = "62897565a9b1.mp3" }
+8fbdfee5cee3 = { texto = "¿Qué significa la palabra «brut» cuando hablamos de champán?", audio = "8fbdfee5cee3.mp3" }
+43aa42da5cbb = { texto = "¿Qué son las trufas?", audio = "43aa42da5cbb.mp3" }
+47bba6aa1465 = { texto = "¿Qué son los «portobello» y los «shiitake»?", audio = "47bba6aa1465.mp3" }
+4d0e5a361125 = { texto = "¿Cómo llamamos a las ganancias totales de un individuo que provienen de sus salarios, inversiones y otras fuentes?", audio = "4d0e5a361125.mp3" }
+9f541e3dc693 = { texto = "¿Cómo se le llama a un negocio o una empresa dirigida por una sola persona?", audio = "9f541e3dc693.mp3" }
+d7e42deb2351 = { texto = "¿Cómo se le llama al cheque que representa una porción de los beneficios de una corporación?", audio = "d7e42deb2351.mp3" }
+855e1cebbbf3 = { texto = "¿Cómo se le llama al uso de las recaudaciones de ingresos del gobierno para influir en la economía?", audio = "855e1cebbbf3.mp3" }
+8175881cbea3 = { texto = "¿Cómo se denomina al declive económico de una economía?", audio = "8175881cbea3.mp3" }
+67c52af4cb73 = { texto = "¿Cómo se denomina al hecho de que una persona o empresa específica sea el único suministrador de una mercancía particular?", audio = "67c52af4cb73.mp3" }
+50d42eb7a6c4 = { texto = "¿Cómo se llama el dinero extra que se debe pagar al pedir un préstamo?", audio = "50d42eb7a6c4.mp3" }
+9ded20b08cd7 = { texto = "¿Cómo se llama el sistema en el que ciudadanos privados controlan los medios de producción?", audio = "9ded20b08cd7.mp3" }
+5b2888eada45 = { texto = "¿Cuál es la fuerza que motiva a las personas y organizaciones a obtener un beneficio monetario?", audio = "5b2888eada45.mp3" }
+10370cc324c4 = { texto = "¿Cuál suele ser la principal fuente de ingresos de un gobierno?", audio = "10370cc324c4.mp3" }
+02f5cba43fd8 = { texto = "¿Cuándo comenzó la crisis del euro?", audio = "02f5cba43fd8.mp3" }
+c7247c31d95e = { texto = "¿Cuándo entraron en circulación las monedas físicas de Euro?", audio = "c7247c31d95e.mp3" }
+c10598e13d13 = { texto = "¿Dónde está el cuartel general del Banco Central Europeo?", audio = "c10598e13d13.mp3" }
+d5a14260997d = { texto = "¿En qué década tuvo lugar la Gran Depresión?", audio = "d5a14260997d.mp3" }
+ac5b73b8fb54 = { texto = "¿En qué industria se hizo rico John Davidson Rockefeller?", audio = "ac5b73b8fb54.mp3" }
+2a36f74e1d98 = { texto = "¿En qué país es la rupia la unidad monetaria?", audio = "2a36f74e1d98.mp3" }
+cd390deed9e0 = { texto = "¿En qué país utilizan el yen como moneda?", audio = "cd390deed9e0.mp3" }
+0bbce26ca307 = { texto = "¿Qué ciudad se considera el lugar de nacimiento del mercado de valores?", audio = "0bbce26ca307.mp3" }
+1ecf83c8808d = { texto = "¿Qué estudia y colecciona la numismática?", audio = "1ecf83c8808d.mp3" }
+a4cc541fb9ab = { texto = "¿Qué ley busca mantener la competitividad del mercado regulando la conducta anti-competitiva de las compañías?", audio = "a4cc541fb9ab.mp3" }
+c38b0060fb9c = { texto = "¿Cómo se denomina al bajón sostenido y a largo plazo en la actividad económica de una o más economías?", audio = "c38b0060fb9c.mp3" }
+6d5537e3213b = { texto = "¿Cómo se denomina a la ralentización en la actividad económica durante un ciclo de negocios normal?", audio = "6d5537e3213b.mp3" }
+5004960aa306 = { texto = "¿Qué nombre se le da a las negociaciones entre representates de los trabajadores y la administración?", audio = "5004960aa306.mp3" }
+4b7e2107689f = { texto = "¿Qué otro nombre hay para un intercambio de valores?", audio = "4b7e2107689f.mp3" }
+c4d2a562327c = { texto = "¿Qué país usa el dong como moneda?", audio = "c4d2a562327c.mp3" }
+ba4a609a3ab8 = { texto = "¿Qué parte de la economía trata el comportamiento y decisiones de pequeñas unidades, como los individuos y las firmas?", audio = "ba4a609a3ab8.mp3" }
+6df97227630c = { texto = "¿Qué rama de la economía trata el rendimiento, estructura, comportamiento y decisiones de una economía en general?", audio = "6df97227630c.mp3" }
+4a86201c51d3 = { texto = "¿Qué significa USD?", audio = "4a86201c51d3.mp3" }
+314d94a308ad = { texto = "¿Qué utilizaban como moneda Siberia, Mongolia, Tibet y China en el siglo 18?", audio = "314d94a308ad.mp3" }
+fe73052be320 = { texto = "¿De qué color es la cruz de la bandera griega?", audio = "fe73052be320.mp3" }
+3bdb295b821a = { texto = "¿Qué país llama a parte de su población «Sami»?", audio = "3bdb295b821a.mp3" }
+5f80dc42f0d2 = { texto = "¿Qué país tiene su mapa en su bandera?", audio = "5f80dc42f0d2.mp3" }
+036f560337d6 = { texto = "¿Qué inventaron y patentaron W. Davis y Levi Strauss?", audio = "036f560337d6.mp3" }
+457ddf286f2c = { texto = "¿De cuál de estos países es la agencia de noticias Reuters?", audio = "457ddf286f2c.mp3" }
+045f635644c2 = { texto = "¿De qué color es habitualmente una lata de crema Nivea?", audio = "045f635644c2.mp3" }
+1bf1549ba1e0 = { texto = "¿De qué país es la marca deportiva Adidas?", audio = "1bf1549ba1e0.mp3" }
+45c2603efc20 = { texto = "¿De qué país es Nokia?", audio = "45c2603efc20.mp3" }
+73bb1dcd8b25 = { texto = "¿De qué son marcas Pall Mall, Viceroy y Woodbine?", audio = "73bb1dcd8b25.mp3" }
+dfe1b9289cd6 = { texto = "¿Dónde están los cuarteles generales de Samsung?", audio = "dfe1b9289cd6.mp3" }
+636888e9139d = { texto = "¿Dónde están los cuarteles oficiales de Opera Software, famosos por su navegador de Internet?", audio = "636888e9139d.mp3" }
+a66690da6684 = { texto = "¿En qué ciudad abrió el primer Starbucks en 1971?", audio = "a66690da6684.mp3" }
+1cd6439a34f1 = { texto = "¿En qué ciudad japonesa están los cuarteles generales de Toyota?", audio = "1cd6439a34f1.mp3" }
+06805feb6928 = { texto = "¿En qué país se creó la compañía «Lego»?", audio = "06805feb6928.mp3" }
+f4b2c5903cad = { texto = "¿Qué compañía de ordenadores sacó los videojuegos de «Sonic the Hedgehog»?", audio = "f4b2c5903cad.mp3" }
+8e9dd8d91024 = { texto = "¿Qué compañía desarrolló la primera impresora láser?", audio = "8e9dd8d91024.mp3" }
+69bffff06223 = { texto = "¿Qué compañía fue fundada por Bill Gates?", audio = "69bffff06223.mp3" }
+5cb435130ec5 = { texto = "¿Qué compañía posee Marvel, los Muppets, Pixar y Hulu?", audio = "5cb435130ec5.mp3" }
+08c6f9c7e7d6 = { texto = "¿Qué compañía tiene como logo 4 círculos entrelazados?", audio = "08c6f9c7e7d6.mp3" }
+38139910c3e5 = { texto = "¿Qué compañía tiene como logo una silueta azul de un niño pescando y sentado sobre una luna creciente?", audio = "38139910c3e5.mp3" }
+23485dcb454c = { texto = "¿Qué tipo de Coca-Cola estaba originalmente anunciada específicamente para hombres?", audio = "23485dcb454c.mp3" }
+e61979c0280f = { texto = "¿Quién tuvo los derechos de autor de «Cumpleaños feliz» durante casi 30 años?", audio = "e61979c0280f.mp3" }
+b9f2d90d6062 = { texto = "¿Quiénes fueron junto con Steve Jobs los co-fundadores de Apple?", audio = "b9f2d90d6062.mp3" }
+b25687b224bb = { texto = "¿«Fidelidad, Valor, Integridad» es el lema de qué organización?", audio = "b25687b224bb.mp3" }
+1272dc2b49be = { texto = "¿Qué es el infame Grupo Lazarus?", audio = "1272dc2b49be.mp3" }
+afdb38a4572b = { texto = "¿Qué organización proporciona asistencia humanitaria y de desarrollo a niños y madres en países en desarrollo?", audio = "afdb38a4572b.mp3" }
+e2bf623211dd = { texto = "¿Qué sociedad internacional para personas inteligentes se fundó en Oxford en 1946?", audio = "e2bf623211dd.mp3" }
+963845c3ce75 = { texto = "¿Cuál es el libro más vendido del mundo?", audio = "963845c3ce75.mp3" }
+e9a93561c84e = { texto = "¿Cuál es la religión con más seguidores del mundo?", audio = "e9a93561c84e.mp3" }
+8eacefb1abbc = { texto = "¿Con qué otro nombre se conoce al tren japonés «Shinkansen»?", audio = "8eacefb1abbc.mp3" }
+d512c1679e08 = { texto = "¿Qué compañía de automóviles fabrica el modelo de automóvil Celica?", audio = "d512c1679e08.mp3" }
+fb1eb927334a = { texto = "¿Qué fabricante de automóviles sueco comenzó como compañía de aviones?", audio = "fb1eb927334a.mp3" }
+cbdda58d137b = { texto = "¿Qué plato prefiere?", audio = "cbdda58d137b.mp3" }
+48cba91982ad = { texto = "¿Qué desayuno prefiere?", audio = "48cba91982ad.mp3" }
+b5a64496e655 = { texto = "¿Cuál elegiría como postre?", audio = "b5a64496e655.mp3" }
+fe4e1d731509 = { texto = "¿Qué tortilla de patatas prefiere?", audio = "fe4e1d731509.mp3" }
+120c40c64466 = { texto = "¿Qué bebida prefiere para acompañar la comida?", audio = "120c40c64466.mp3" }
+b69c2087fd15 = { texto = "¿Qué tapa elegiría?", audio = "b69c2087fd15.mp3" }
+ec4e11f45cfb = { texto = "¿Qué fruta prefiere?", audio = "ec4e11f45cfb.mp3" }
+ea2d58f5d74a = { texto = "¿Qué sabor de helado elegiría?", audio = "ea2d58f5d74a.mp3" }
+954535ca0c99 = { texto = "¿Qué prefiere para cenar?", audio = "954535ca0c99.mp3" }
+991d024adc12 = { texto = "¿Qué legumbre prefiere?", audio = "991d024adc12.mp3" }
+83fe1e4dc7b1 = { texto = "¿Qué pizza elegiría?", audio = "83fe1e4dc7b1.mp3" }
+9a478835208b = { texto = "¿Qué dulce navideño prefiere?", audio = "9a478835208b.mp3" }
+b22dfff104d9 = { texto = "¿Qué marisco prefiere?", audio = "b22dfff104d9.mp3" }
+6858615b7c3c = { texto = "¿Qué bocadillo elegiría?", audio = "6858615b7c3c.mp3" }
+e3d7fc49e3b3 = { texto = "¿Qué comida rápida prefiere?", audio = "e3d7fc49e3b3.mp3" }
+4718a9b8561d = { texto = "¿Qué carne prefiere?", audio = "4718a9b8561d.mp3" }
+c1d1d626fffe = { texto = "¿Qué snack elegiría para el sofá?", audio = "c1d1d626fffe.mp3" }
+a0024bdc47c9 = { texto = "¿Qué bebida caliente prefiere?", audio = "a0024bdc47c9.mp3" }
+f74d31c845da = { texto = "¿Qué verdura le gusta más?", audio = "f74d31c845da.mp3" }
+39b9a6fa84d0 = { texto = "¿Cómo prefiere los huevos?", audio = "39b9a6fa84d0.mp3" }
+d72fb9063011 = { texto = "¿Cuál elegiría como plato de cuchara?", audio = "d72fb9063011.mp3" }
+124f6d4e073a = { texto = "¿Qué haría un domingo por la tarde?", audio = "124f6d4e073a.mp3" }
+b91186b04def = { texto = "¿Qué plan nocturno prefiere?", audio = "b91186b04def.mp3" }
+e50f024e9bf9 = { texto = "¿Qué tipo de fiesta prefiere?", audio = "e50f024e9bf9.mp3" }
+4baab68cf880 = { texto = "¿Qué fiesta española disfruta más?", audio = "4baab68cf880.mp3" }
+8130dc151042 = { texto = "¿Cuándo prefiere hacer la compra?", audio = "8130dc151042.mp3" }
+4cf1d0510326 = { texto = "¿Qué tarea de casa prefiere?", audio = "4cf1d0510326.mp3" }
+ea8d68273373 = { texto = "¿Cómo prefiere pasar una tarde de lluvia?", audio = "ea8d68273373.mp3" }
+d54e2e31a118 = { texto = "¿Qué hobby elegiría?", audio = "d54e2e31a118.mp3" }
+2f8e5ba09a5b = { texto = "¿Qué regalo preferiría recibir?", audio = "2f8e5ba09a5b.mp3" }
+f4eb85d0e3f2 = { texto = "¿Qué haría antes un sábado por la noche?", audio = "f4eb85d0e3f2.mp3" }
+94f2e21f14a6 = { texto = "¿Qué prefiere para merendar?", audio = "94f2e21f14a6.mp3" }
+682db7bbc69e = { texto = "¿Qué prefiere como transporte diario?", audio = "682db7bbc69e.mp3" }
+5f87ce5cda1f = { texto = "¿Qué prefiere del campo o la ciudad?", audio = "5f87ce5cda1f.mp3" }
+2107edd2fc46 = { texto = "¿Cómo prefiere celebrar su cumpleaños?", audio = "2107edd2fc46.mp3" }
+e18e8b997f52 = { texto = "¿Qué queso prefiere?", audio = "e18e8b997f52.mp3" }
+e13a161464cb = { texto = "¿Qué embutido elegiría?", audio = "e13a161464cb.mp3" }
+274b55dbf52c = { texto = "¿Qué refresco prefiere?", audio = "274b55dbf52c.mp3" }
+f49f6355fd6c = { texto = "¿Cómo prefiere el café?", audio = "f49f6355fd6c.mp3" }
+b1381c9841c6 = { texto = "¿Qué haría antes en la sobremesa?", audio = "b1381c9841c6.mp3" }
+90642e39f052 = { texto = "¿Qué juego de mesa elegiría?", audio = "90642e39f052.mp3" }
+2f7c5df912a6 = { texto = "¿Qué ropa prefiere para estar en casa?", audio = "2f7c5df912a6.mp3" }
+cdc533807634 = { texto = "¿Qué prefiere para celebrar el Año Nuevo?", audio = "cdc533807634.mp3" }
+7234fc18fff5 = { texto = "¿Qué plan prefiere con el buen tiempo?", audio = "7234fc18fff5.mp3" }
+ef65c74ce2ed = { texto = "¿Qué pasta elegiría?", audio = "ef65c74ce2ed.mp3" }
+c36c7097138b = { texto = "¿En qué año se inauguró el Metro de Madrid?", audio = "c36c7097138b.mp3" }
+b3b0a61a7e12 = { texto = "¿En qué año empezó a funcionar el AVE Madrid-Sevilla?", audio = "b3b0a61a7e12.mp3" }
+3e4c7c65b496 = { texto = "¿Cuántos minutos tarda el AVE de Madrid a Barcelona, como mínimo?", audio = "3e4c7c65b496.mp3" }
+3d2ed16c0406 = { texto = "¿Cuánto era el salario mínimo interprofesional en España en 2024, en 14 pagas al mes?", audio = "3d2ed16c0406.mp3" }
+123ae0804de2 = { texto = "¿A cuántas pesetas equivalía un euro al cambio fijado?", audio = "123ae0804de2.mp3" }
+d605e7935e40 = { texto = "¿Cuántos escaños tiene el Congreso de los Diputados?", audio = "d605e7935e40.mp3" }
+ad216477b110 = { texto = "¿Cuántas cartas tiene la baraja española?", audio = "ad216477b110.mp3" }
+53181a27c7a5 = { texto = "¿Cuántas fichas tiene un juego de dominó?", audio = "53181a27c7a5.mp3" }
+10343901c9dc = { texto = "¿Cuántas piezas hay en un tablero de ajedrez al empezar la partida?", audio = "10343901c9dc.mp3" }
+0a55a4a868a9 = { texto = "¿Cuántas estrellas hay en la bandera de la Unión Europea?", audio = "0a55a4a868a9.mp3" }
+be03ea6b229a = { texto = "¿Cuántos colores tiene la bandera de España?", audio = "be03ea6b229a.mp3" }
+910816171fc6 = { texto = "¿Cuántas horas de sueño considera ideales?", audio = "910816171fc6.mp3" }
+78483594dd14 = { texto = "¿A qué hora prefiere levantarse?", audio = "78483594dd14.mp3" }
+b191a63609b8 = { texto = "¿Cuántos hijos le parece ideal tener?", audio = "b191a63609b8.mp3" }
+b1f5c87ea964 = { texto = "¿Cuántas mascotas le gustaría tener?", audio = "b1f5c87ea964.mp3" }
+8c19357820ee = { texto = "¿Qué temperatura ambiente prefiere?", audio = "8c19357820ee.mp3" }
+13b851457fa4 = { texto = "¿A qué hora prefiere acostarse?", audio = "13b851457fa4.mp3" }
+568284739d33 = { texto = "¿Cuánto tiempo de siesta le parece ideal?", audio = "568284739d33.mp3" }
+acf66e9e0374 = { texto = "¿Cuántos amigos íntimos prefiere tener?", audio = "acf66e9e0374.mp3" }
+1d1edc16d6e6 = { texto = "¿Cuántos días de vacaciones seguidos prefiere?", audio = "1d1edc16d6e6.mp3" }
+7096cd8e7434 = { texto = "¿Cuánto tiempo le gustaría viajar al año?", audio = "7096cd8e7434.mp3" }
+33bbb9a11132 = { texto = "¿A qué hora prefiere cenar?", audio = "33bbb9a11132.mp3" }
+17d287fca824 = { texto = "¿Cuántas personas prefiere en una cena?", audio = "17d287fca824.mp3" }
+2736d920affe = { texto = "¿Cuántas horas de pantalla al día le parecen razonables?", audio = "2736d920affe.mp3" }
+88ef47e72977 = { texto = "¿Cuántos años le gustaría vivir?", audio = "88ef47e72977.mp3" }
+d37d3c97ad2f = { texto = "¿Qué color del semáforo significa «parar»?", audio = "d37d3c97ad2f.mp3" }
+0bccb4884bc7 = { texto = "¿Qué color del semáforo significa «pasar»?", audio = "0bccb4884bc7.mp3" }
+e31b7b481928 = { texto = "¿Cuántos céntimos tiene un euro?", audio = "e31b7b481928.mp3" }
+beb0ee883110 = { texto = "¿Qué plato lleva huevos y patatas?", audio = "beb0ee883110.mp3" }
+455fa014e3ae = { texto = "¿Qué plato valenciano lleva arroz?", audio = "455fa014e3ae.mp3" }
+f2734137638d = { texto = "¿Qué se come con las doce campanadas?", audio = "f2734137638d.mp3" }
+15e17448bfaa = { texto = "¿Quién trae los regalos el 6 de enero?", audio = "15e17448bfaa.mp3" }
+43d00d3ec160 = { texto = "¿Qué fiesta es el 25 de diciembre?", audio = "43d00d3ec160.mp3" }
+c34d9f8a6c60 = { texto = "¿Qué dulce navideño se hace con almendra?", audio = "c34d9f8a6c60.mp3" }
+b071cb78a239 = { texto = "¿Qué sopa fría española lleva tomate?", audio = "b071cb78a239.mp3" }
+a11497f13022 = { texto = "¿De qué animal es el jamón?", audio = "a11497f13022.mp3" }
+8a65ff4f72fa = { texto = "¿Qué fiesta de Pamplona tiene toros por la calle?", audio = "8a65ff4f72fa.mp3" }
+560ae1b108de = { texto = "¿Qué fiesta de Valencia quema figuras gigantes?", audio = "560ae1b108de.mp3" }
+5a714eeca830 = { texto = "¿Cuál es la lengua más hablada en España?", audio = "5a714eeca830.mp3" }
+c0ba36632a9c = { texto = "¿Qué moneda se usa en España?", audio = "c0ba36632a9c.mp3" }
+fdb0f44bd5d8 = { texto = "¿Qué baile típico es de Andalucía?", audio = "fdb0f44bd5d8.mp3" }
+ce1721317dfa = { texto = "¿Qué día va después del lunes?", audio = "ce1721317dfa.mp3" }
+09e05a27b308 = { texto = "¿Qué día va antes del domingo?", audio = "09e05a27b308.mp3" }
+0bb3e0752b8c = { texto = "¿Cuál es el primer mes del año?", audio = "0bb3e0752b8c.mp3" }
+f260678f65c8 = { texto = "¿Cuál es el último mes del año?", audio = "f260678f65c8.mp3" }
+eefce2697ace = { texto = "¿Cuántos meses tiene un año?", audio = "eefce2697ace.mp3" }
+61443ac3f545 = { texto = "¿En qué mes es Navidad?", audio = "61443ac3f545.mp3" }
+e7a9a715c177 = { texto = "¿Qué mes va después de mayo?", audio = "e7a9a715c177.mp3" }
+6ded3ba1d2c2 = { texto = "¿Cuáles son los días del fin de semana?", audio = "6ded3ba1d2c2.mp3" }
+5a4bd2813d55 = { texto = "¿De qué fruta se hace el vino?", audio = "5a4bd2813d55.mp3" }
+82fb6652d373 = { texto = "¿Qué sabor tiene el azúcar?", audio = "82fb6652d373.mp3" }
+cdf4167cae83 = { texto = "¿Qué sabor tiene la sal?", audio = "cdf4167cae83.mp3" }
+e8aeb108f9c1 = { texto = "¿Qué sabor tiene el limón?", audio = "e8aeb108f9c1.mp3" }
+277e41ff2443 = { texto = "¿Con qué se hace el pan?", audio = "277e41ff2443.mp3" }
+024430b966e9 = { texto = "¿Qué fruta es verde por fuera y roja por dentro?", audio = "024430b966e9.mp3" }
+72f7116d2c2b = { texto = "¿Qué verdura nos hace llorar al cortarla?", audio = "72f7116d2c2b.mp3" }
+91c267a654dd = { texto = "¿Qué comida italiana lleva tomate y queso?", audio = "91c267a654dd.mp3" }
+e4ae936df0ad = { texto = "¿Qué bebida blanca nos da la vaca?", audio = "e4ae936df0ad.mp3" }
+ce927dc4c06a = { texto = "¿Qué fruta cae del manzano?", audio = "ce927dc4c06a.mp3" }
+4725f2846a8e = { texto = "¿Qué se come en un cucurucho?", audio = "4725f2846a8e.mp3" }
+6a8d6ba1b7c0 = { texto = "¿De qué fruta sale el aceite de oliva?", audio = "6a8d6ba1b7c0.mp3" }
+d258a5994563 = { texto = "Un año tiene 12 meses.", audio = "d258a5994563.mp3" }
+6051f721d7f7 = { texto = "El domingo va antes del lunes.", audio = "6051f721d7f7.mp3" }
+e4d5e7e7ef27 = { texto = "Un semáforo en rojo significa «pasa».", audio = "e4d5e7e7ef27.mp3" }
+95b6f6c5c97b = { texto = "¿Qué prefiere?", audio = "95b6f6c5c97b.mp3" }
+800a0fc8c9b5 = { texto = "¿Qué sabor prefiere?", audio = "800a0fc8c9b5.mp3" }
+5e21fd6fa546 = { texto = "¿Qué mascota prefiere, perro o gato?", audio = "5e21fd6fa546.mp3" }
+3fcfc508a472 = { texto = "¿Cuándo prefiere trabajar?", audio = "3fcfc508a472.mp3" }
+19412c2734fa = { texto = "¿Qué prefiere, verano o invierno?", audio = "19412c2734fa.mp3" }
+8350a7e14b74 = { texto = "¿Qué prefiere tomar de beber?", audio = "8350a7e14b74.mp3" }
+c63c45685235 = { texto = "¿Qué elegiría para viajar?", audio = "c63c45685235.mp3" }
+9bc218247ddb = { texto = "¿Qué prefiere hacer en casa?", audio = "9bc218247ddb.mp3" }
+fc7d433d8850 = { texto = "¿Qué prefiere al llegar a casa?", audio = "fc7d433d8850.mp3" }
+425a29b0bbd9 = { texto = "¿Cómo prefiere la tortilla, con o sin cebolla?", audio = "425a29b0bbd9.mp3" }
+4ab172708767 = { texto = "¿Qué prefiere en vacaciones?", audio = "4ab172708767.mp3" }
+85cc0362a7f6 = { texto = "¿Qué prefiere para una cita?", audio = "85cc0362a7f6.mp3" }
+da251b59c097 = { texto = "¿Qué elegiría como plan?", audio = "da251b59c097.mp3" }
+fef980a89ea4 = { texto = "¿Qué prefiere con el pan?", audio = "fef980a89ea4.mp3" }
+a54d9f86f8fb = { texto = "¿Qué prefiere como hora del día?", audio = "a54d9f86f8fb.mp3" }
+4bc5d0482c9d = { texto = "¿Qué prefiere como regalo?", audio = "4bc5d0482c9d.mp3" }
+577db7554e2a = { texto = "¿Qué dulce típico de Semana Santa se hace con rebanadas de pan empapadas en leche o vino, fritas y con azúcar?", audio = "577db7554e2a.mp3" }
+6cdbcf6d9d35 = { texto = "¿Cuál de estos quesos españoles tiene denominación de origen?", audio = "6cdbcf6d9d35.mp3" }
+d2ac55150838 = { texto = "¿Qué especia da su color amarillo característico a la paella?", audio = "d2ac55150838.mp3" }
+6ea0b55225a5 = { texto = "¿Qué se quema en muchas playas y plazas españolas en la noche de San Juan?", audio = "6ea0b55225a5.mp3" }
+168100b08316 = { texto = "¿En qué país se celebra la fiesta de los colores llamada Holi?", audio = "168100b08316.mp3" }
+545368cf8935 = { texto = "¿Cómo termina el refrán «A caballo regalado…»?", audio = "545368cf8935.mp3" }
+e272d2b23175 = { texto = "¿Cómo termina el refrán «En casa del herrero…»?", audio = "e272d2b23175.mp3" }
+46b951018dc4 = { texto = "¿Cómo se llama la fiesta judía de las luces, que dura ocho días?", audio = "46b951018dc4.mp3" }
+64035f19ecb8 = { texto = "¿Con qué se hace la horchata valenciana?", audio = "64035f19ecb8.mp3" }
+a36d3faf0c16 = { texto = "¿Qué vino espumoso catalán se elabora por el método tradicional, con segunda fermentación en botella?", audio = "a36d3faf0c16.mp3" }
+dde11e88740c = { texto = "¿Qué embutido rojo y untable es típico de Mallorca?", audio = "dde11e88740c.mp3" }
+9b1b6fe69efd = { texto = "¿En qué comunidad autónoma es típico el pulpo «á feira»?", audio = "9b1b6fe69efd.mp3" }
+13685f7c4a0c = { texto = "¿Qué se celebra en España el 12 de octubre?", audio = "13685f7c4a0c.mp3" }
+03fdfc3643bf = { texto = "¿Qué día se celebra el Día de la Constitución Española?", audio = "03fdfc3643bf.mp3" }
+4d619814e5bf = { texto = "¿Qué fruto seco es la base del mazapán?", audio = "4d619814e5bf.mp3" }
+89a3edf325a0 = { texto = "¿Qué país celebra el Songkran, una fiesta del año nuevo con batallas de agua?", audio = "89a3edf325a0.mp3" }
+2037a4f5c600 = { texto = "¿Cuál es la aerolínea tradicional de bandera de España?", audio = "2037a4f5c600.mp3" }
+0a41c8d3e2ba = { texto = "¿Qué estación valenciana de alta velocidad lleva el nombre de un pintor?", audio = "0a41c8d3e2ba.mp3" }
+d4aa240277e1 = { texto = "¿Qué plato japonés consiste en lonchas de pescado crudo servidas sin arroz?", audio = "d4aa240277e1.mp3" }
+8a27645404b3 = { texto = "¿Qué bebida lleva vino tinto, fruta troceada y un poco de refresco o licor?", audio = "8a27645404b3.mp3" }
+bfc475da44bd = { texto = "¿Cuál es el ingrediente principal del hummus?", audio = "bfc475da44bd.mp3" }
+13eb6517386c = { texto = "¿De qué país procede el kimchi, verdura fermentada con chile?", audio = "13eb6517386c.mp3" }
+06f66126f712 = { texto = "¿Cómo termina el refrán «Más vale pájaro en mano…»?", audio = "06f66126f712.mp3" }
+82b6c591f1d6 = { texto = "¿Cuántas uvas se toman en Nochevieja?", audio = "82b6c591f1d6.mp3" }
+ea6c224d37a8 = { texto = "¿De qué color es un taxi típico de Nueva York?", audio = "ea6c224d37a8.mp3" }
+17b67c6a8ae5 = { texto = "¿Con qué fruta se hace la sidra?", audio = "17b67c6a8ae5.mp3" }
+e2964cea0198 = { texto = "¿Con qué se hace el queso?", audio = "e2964cea0198.mp3" }
+2fbffb525171 = { texto = "¿Qué moneda se usa en Estados Unidos?", audio = "2fbffb525171.mp3" }
+e0ff74710808 = { texto = "¿Qué moneda se usa en el Reino Unido?", audio = "e0ff74710808.mp3" }
+743c3c928f6c = { texto = "¿Qué vehículo va sobre raíles?", audio = "743c3c928f6c.mp3" }
+2621461cc2aa = { texto = "¿Qué transporte vuela?", audio = "2621461cc2aa.mp3" }
+73a15cbe084c = { texto = "¿De qué color es el cartel de «Stop»?", audio = "73a15cbe084c.mp3" }
+41ca805ab639 = { texto = "¿Cuántas ruedas tiene un coche normal?", audio = "41ca805ab639.mp3" }
+d90369b1ac36 = { texto = "¿Qué día es Nochebuena?", audio = "d90369b1ac36.mp3" }
+d31fe10db6a1 = { texto = "¿Qué día es Nochevieja?", audio = "d31fe10db6a1.mp3" }
+2dc6c971a33b = { texto = "¿Qué animal protagoniza los encierros?", audio = "2dc6c971a33b.mp3" }
+0f7f771a5817 = { texto = "¿Qué ingrediente principal tiene el guacamole?", audio = "0f7f771a5817.mp3" }
+478599c981d7 = { texto = "¿De qué país es típico el guacamole?", audio = "478599c981d7.mp3" }
+38dd4fddf868 = { texto = "¿Qué bebida es típica de Escocia?", audio = "38dd4fddf868.mp3" }
+e0b0080bb5b8 = { texto = "¿Qué pasta es larga y fina?", audio = "e0b0080bb5b8.mp3" }
+65c8d395b451 = { texto = "¿Qué ingrediente principal lleva el chocolate?", audio = "65c8d395b451.mp3" }
+5ac266e6b602 = { texto = "¿Qué marca tiene una manzana mordida como logo?", audio = "5ac266e6b602.mp3" }
+6f73a81db88e = { texto = "¿Qué cadena tiene unos arcos dorados como logo?", audio = "6f73a81db88e.mp3" }
+d302a42096f1 = { texto = "¿Qué marca de ropa deportiva tiene un «tick» como logo?", audio = "d302a42096f1.mp3" }
+f4fcb211b528 = { texto = "¿Qué marca de coches tiene un toro como logo?", audio = "f4fcb211b528.mp3" }
+c3a97b34c371 = { texto = "¿Qué marca de coches tiene un caballo rampante?", audio = "c3a97b34c371.mp3" }
+72e8d775723a = { texto = "¿De qué país es la tienda de ropa Zara?", audio = "72e8d775723a.mp3" }
+0eadc0b9e979 = { texto = "¿De qué país es la tienda de muebles Ikea?", audio = "0eadc0b9e979.mp3" }
+8a1c3d1b8267 = { texto = "¿De qué país es la marca Volkswagen?", audio = "8a1c3d1b8267.mp3" }
+5582ca417e96 = { texto = "¿Qué impuesto pagamos al comprar casi todo?", audio = "5582ca417e96.mp3" }
+ac58d70fb536 = { texto = "¿Cómo se llama lo que se paga cada mes por una casa alquilada?", audio = "ac58d70fb536.mp3" }
+c2b18b0faaf1 = { texto = "¿Cuál es la aerolínea de bandera de Portugal?", audio = "c2b18b0faaf1.mp3" }
+3e2d59a066ad = { texto = "¿Qué electrodoméstico enfría los alimentos?", audio = "3e2d59a066ad.mp3" }
+46f7566d0b3a = { texto = "¿Qué objeto abre una cerradura?", audio = "46f7566d0b3a.mp3" }
+2b29b662248d = { texto = "¿Qué transporte público va bajo tierra en las ciudades?", audio = "2b29b662248d.mp3" }
+cea8de56ed10 = { texto = "¿Qué tren une Madrid y Barcelona a gran velocidad?", audio = "cea8de56ed10.mp3" }
+492e0ca64e21 = { texto = "¿Cuántas ruedas tiene una moto?", audio = "492e0ca64e21.mp3" }
+f28fe50922e5 = { texto = "¿Qué vehículo flota en el mar?", audio = "f28fe50922e5.mp3" }
+6b54fb344559 = { texto = "Completa: «A buen hambre, no hay…»", audio = "6b54fb344559.mp3" }
+926270ec7c61 = { texto = "Completa: «Dime con quién andas y te diré…»", audio = "926270ec7c61.mp3" }
+7718b3e8d4b3 = { texto = "Completa: «Ojos que no ven…»", audio = "7718b3e8d4b3.mp3" }
+b83f92d2485b = { texto = "Completa: «Camarón que se duerme…»", audio = "b83f92d2485b.mp3" }
+29440ef30993 = { texto = "Completa: «Más vale tarde que…»", audio = "29440ef30993.mp3" }
+084cb451c73a = { texto = "Completa: «El que ríe el último…»", audio = "084cb451c73a.mp3" }
+5f6a8157e804 = { texto = "Completa: «Perro ladrador…»", audio = "5f6a8157e804.mp3" }
+3ecabf8bca03 = { texto = "Completa: «De tal palo…»", audio = "3ecabf8bca03.mp3" }
+e008e0532a3e = { texto = "Completa: «Al mal tiempo…»", audio = "e008e0532a3e.mp3" }
+fcef24deefe5 = { texto = "Completa: «En boca cerrada…»", audio = "fcef24deefe5.mp3" }
+1ff5adb20b48 = { texto = "Completa: «Cuando el río suena…»", audio = "1ff5adb20b48.mp3" }
+343be4eb84d6 = { texto = "Completa: «Agua que no has de beber…»", audio = "343be4eb84d6.mp3" }
+73b46f61a1df = { texto = "Completa: «Quien a buen árbol se arrima…»", audio = "73b46f61a1df.mp3" }
+23b43e9d10f4 = { texto = "Completa: «Al que madruga…»", audio = "23b43e9d10f4.mp3" }
+26a64c1da92f = { texto = "Completa: «No por mucho madrugar…»", audio = "26a64c1da92f.mp3" }
+dede94efd29d = { texto = "Completa: «Quien bien te quiere te hará…»", audio = "dede94efd29d.mp3" }
+ce9cec57d032 = { texto = "Completa: «Año de nieves…»", audio = "ce9cec57d032.mp3" }
+b74cfd32657d = { texto = "Completa: «No hay mal que por bien…»", audio = "b74cfd32657d.mp3" }
+6ebed2820009 = { texto = "Completa: «Ande yo caliente…»", audio = "6ebed2820009.mp3" }
+cea78e20f73e = { texto = "Completa: «Dos no pelean si…»", audio = "cea78e20f73e.mp3" }
+30ceb9694a41 = { texto = "Completa: «Panza llena…»", audio = "30ceb9694a41.mp3" }
+2ed09c8f0121 = { texto = "Completa: «Donde hay patrón…»", audio = "2ed09c8f0121.mp3" }
+94b3e54f3481 = { texto = "Completa: «Cría cuervos…»", audio = "94b3e54f3481.mp3" }
+cfd7eca2a784 = { texto = "Completa: «Cada oveja…»", audio = "cfd7eca2a784.mp3" }
+62440d09c2f8 = { texto = "Completa: «Más sabe el diablo por viejo que…»", audio = "62440d09c2f8.mp3" }
+5ea9a08fcfd9 = { texto = "¿La paella es originaria de Valencia?", audio = "5ea9a08fcfd9.mp3" }
+4c842e643ab3 = { texto = "¿El gazpacho se suele servir frío?", audio = "4c842e643ab3.mp3" }
+751c77d8c5d1 = { texto = "¿El tequila es una bebida de México?", audio = "751c77d8c5d1.mp3" }
+f4cbb46c5d97 = { texto = "¿Las Fallas se celebran en marzo?", audio = "f4cbb46c5d97.mp3" }
+1a45a8247b21 = { texto = "¿Los Sanfermines se celebran en julio?", audio = "1a45a8247b21.mp3" }
+635d8ca93400 = { texto = "¿Halloween es el 31 de octubre?", audio = "635d8ca93400.mp3" }
+5e3fb57325c2 = { texto = "¿El 1 de mayo es el Día del Trabajo?", audio = "5e3fb57325c2.mp3" }
+688c9922c8d9 = { texto = "¿San Valentín es el 14 de febrero?", audio = "688c9922c8d9.mp3" }
+a244f3a4c27d = { texto = "¿Se usa el euro en el Reino Unido?", audio = "a244f3a4c27d.mp3" }
+747deb2e70c4 = { texto = "¿Se usa el euro en Francia?", audio = "747deb2e70c4.mp3" }
+fc2fad0c5bbd = { texto = "¿El tofu se hace con soja?", audio = "fc2fad0c5bbd.mp3" }
+31ba9e59713a = { texto = "¿El queso manchego se hace con leche de oveja?", audio = "31ba9e59713a.mp3" }
+4432443b53a5 = { texto = "¿El Concorde era un avión supersónico?", audio = "4432443b53a5.mp3" }
+5b9e6456c77d = { texto = "¿Un kilo son mil gramos?", audio = "5b9e6456c77d.mp3" }
+9119e6eb92cd = { texto = "¿El cava es un vino con burbujas?", audio = "9119e6eb92cd.mp3" }
+a92eeb60db2b = { texto = "¿La mantequilla se hace con leche?", audio = "a92eeb60db2b.mp3" }
+fa933e25f8bf = { texto = "¿El Carnaval se celebra después de la Cuaresma?", audio = "fa933e25f8bf.mp3" }
+d016efc6d6eb = { texto = "¿El sushi lleva siempre arroz?", audio = "d016efc6d6eb.mp3" }
+6a71f97ff3c2 = { texto = "¿En qué año se inauguró el Metro de Barcelona (Gran Metro)?", audio = "6a71f97ff3c2.mp3" }
+7df7f1806ca5 = { texto = "¿En qué año llegó el AVE a Barcelona desde Madrid?", audio = "7df7f1806ca5.mp3" }
+a38b23f751de = { texto = "¿En qué año llegó el AVE a Valencia desde Madrid?", audio = "a38b23f751de.mp3" }
+a34636c5b225 = { texto = "¿En qué año se inauguró el Metro de Londres, el primero del mundo?", audio = "a34636c5b225.mp3" }
+d33693ec1175 = { texto = "¿En qué año se creó la Coca-Cola en Atlanta?", audio = "d33693ec1175.mp3" }
+74dcae50b0aa = { texto = "¿En qué año abrió su primera tienda Zara en La Coruña?", audio = "74dcae50b0aa.mp3" }
+5221ab4fbc33 = { texto = "¿En qué año se fundó El Corte Inglés?", audio = "5221ab4fbc33.mp3" }
+00d089cd2efa = { texto = "¿En qué año nació Mercadona como empresa de alimentación?", audio = "00d089cd2efa.mp3" }
+e509aaf23803 = { texto = "¿En qué año se fundó la compañía aérea Iberia?", audio = "e509aaf23803.mp3" }
+4dfd7ef6bfbe = { texto = "¿En qué año salió el primer Seat 600?", audio = "4dfd7ef6bfbe.mp3" }
+ba811bd6bbf2 = { texto = "¿En qué año se creó Renfe?", audio = "ba811bd6bbf2.mp3" }
+679deb52f03f = { texto = "¿En qué año se fundó la Compañía Telefónica Nacional de España?", audio = "679deb52f03f.mp3" }
+8c3a740bc7d3 = { texto = "¿En qué año nació el euro como moneda virtual, antes de las monedas físicas?", audio = "8c3a740bc7d3.mp3" }
+0e72ba9c60d9 = { texto = "¿En qué año abrió el primer McDonald's de España, en Madrid?", audio = "0e72ba9c60d9.mp3" }
+3c1f507e9562 = { texto = "¿En qué año abrió su primera tienda Ikea en España, en Badalona?", audio = "3c1f507e9562.mp3" }
+4e1b0c354a8f = { texto = "¿En qué año se fundó la cervecera Mahou?", audio = "4e1b0c354a8f.mp3" }
+98cab094a340 = { texto = "¿En qué año se fundó la cervecera Damm?", audio = "98cab094a340.mp3" }
+a8972548cc82 = { texto = "¿En qué año se celebró la primera fiesta de la cerveza de Múnich, el Oktoberfest?", audio = "a8972548cc82.mp3" }
+872334a0a0d4 = { texto = "¿En qué año se escaneó por primera vez un código de barras en un supermercado?", audio = "872334a0a0d4.mp3" }
+32504799bf39 = { texto = "¿En qué año apareció la primera tarjeta de crédito, la Diners Club?", audio = "32504799bf39.mp3" }
+b2a2fefbbff8 = { texto = "¿En qué año se instaló el primer cajero automático, en Londres?", audio = "b2a2fefbbff8.mp3" }
+0ad1c7015711 = { texto = "¿En qué año hicieron su primer vuelo a motor los hermanos Wright?", audio = "0ad1c7015711.mp3" }
+448240d08a12 = { texto = "¿En qué año se inauguró el Canal de Panamá?", audio = "448240d08a12.mp3" }
+6211e001acc6 = { texto = "¿En qué año se inauguró el Canal de Suez?", audio = "6211e001acc6.mp3" }
+c6a5c8c5cee8 = { texto = "¿En qué año hizo su primer viaje el Orient Express?", audio = "c6a5c8c5cee8.mp3" }
+5b9050a43807 = { texto = "¿En qué año salió al mercado el Ford T, el coche popular?", audio = "5b9050a43807.mp3" }
+7d687303f627 = { texto = "¿En qué año circuló el primer tren en España, entre Barcelona y Mataró?", audio = "7d687303f627.mp3" }
+efedce1efb71 = { texto = "¿En qué año se inauguró el túnel bajo el Canal de la Mancha?", audio = "efedce1efb71.mp3" }
+9234223c00dc = { texto = "¿En qué año salió a la venta el primer iPhone?", audio = "9234223c00dc.mp3" }
+1b3e122a3242 = { texto = "¿En qué año se presentó el Seat Ibiza?", audio = "1b3e122a3242.mp3" }
+e96072b99bb8 = { texto = "¿En qué año se creó el servicio de Correos en España?", audio = "e96072b99bb8.mp3" }
+3832479600c9 = { texto = "¿En qué año se instaló en Londres el primer semáforo del mundo?", audio = "3832479600c9.mp3" }
+18bd532e0b6a = { texto = "¿En qué año se inauguró el Metro de Bilbao?", audio = "18bd532e0b6a.mp3" }
+ed405a88d9ca = { texto = "¿En qué año se inauguró el Metro de Nueva York?", audio = "ed405a88d9ca.mp3" }
+99df4a89d45c = { texto = "¿En qué año se inauguró el Metro de París?", audio = "99df4a89d45c.mp3" }
+0c28edf24c88 = { texto = "¿En qué año se inauguró el Metro de Moscú?", audio = "0c28edf24c88.mp3" }
+1acb46d20e97 = { texto = "¿En qué año se inauguró el aeropuerto de Madrid-Barajas?", audio = "1acb46d20e97.mp3" }
+8ec5aa6adec5 = { texto = "¿En qué año se inauguró la Terminal 4 de Barajas?", audio = "8ec5aa6adec5.mp3" }
+1323d6d256c0 = { texto = "¿En qué año se fundó la marca Seat?", audio = "1323d6d256c0.mp3" }
+c6c528bce1c9 = { texto = "¿En qué año se fundó Ikea?", audio = "c6c528bce1c9.mp3" }
+57183cc3f77f = { texto = "¿En qué año se fundó Adidas?", audio = "57183cc3f77f.mp3" }
+404edf740b45 = { texto = "¿En qué año se creó la Pepsi?", audio = "404edf740b45.mp3" }
+eaf4aed8df6e = { texto = "¿En qué año se fundó Apple?", audio = "eaf4aed8df6e.mp3" }
+99f30a21a8f7 = { texto = "¿En qué año se fundó Google?", audio = "99f30a21a8f7.mp3" }
+15f54bb96ed7 = { texto = "¿En qué año se fundó Samsung?", audio = "15f54bb96ed7.mp3" }
+c84f33966dd1 = { texto = "¿En qué año se fundó Nokia?", audio = "c84f33966dd1.mp3" }
+5107284260fb = { texto = "¿En qué año se fundó Nestlé?", audio = "5107284260fb.mp3" }
+88b0182bc1f9 = { texto = "¿En qué año se fundó H&M?", audio = "88b0182bc1f9.mp3" }
+4950092ebe7b = { texto = "¿En qué año se implantó la peseta como moneda en España?", audio = "4950092ebe7b.mp3" }
+35a4a692a2fb = { texto = "¿En qué año fueron declaradas las Fallas Patrimonio Inmaterial de la Humanidad?", audio = "35a4a692a2fb.mp3" }
+28a877992c2a = { texto = "¿En qué año fue declarada la Fiesta de los Patios de Córdoba Patrimonio Inmaterial de la Humanidad?", audio = "28a877992c2a.mp3" }
+7cd435fc1cad = { texto = "¿En qué año declaró la UNESCO el flamenco Patrimonio Inmaterial de la Humanidad?", audio = "7cd435fc1cad.mp3" }
+926d7d2e58a5 = { texto = "¿En qué año se celebró la primera Tomatina de Buñol?", audio = "926d7d2e58a5.mp3" }
+c70eea906df4 = { texto = "¿En qué año se publicó «Fiesta», la novela de Hemingway que dio fama internacional a San Fermín?", audio = "c70eea906df4.mp3" }
+5946fff35029 = { texto = "¿En qué año adoptó Croacia el euro?", audio = "5946fff35029.mp3" }
+5a2fbf9de125 = { texto = "¿En qué año entró en vigor en España la ley que prohíbe fumar en bares y restaurantes?", audio = "5a2fbf9de125.mp3" }
+a915ff1e0171 = { texto = "¿En qué año se implantó el carné de conducir por puntos en España?", audio = "a915ff1e0171.mp3" }
+83a8ea356c66 = { texto = "¿En qué año se fundó Microsoft?", audio = "83a8ea356c66.mp3" }
+1f44413a0a24 = { texto = "¿En qué año se fundó Amazon?", audio = "1f44413a0a24.mp3" }
+534d35ab9f5b = { texto = "¿En qué año nació Netflix?", audio = "534d35ab9f5b.mp3" }
+35303a80674e = { texto = "¿En qué año se fundó Toyota?", audio = "35303a80674e.mp3" }
+386643bc16ae = { texto = "¿En qué año se fundó Volkswagen?", audio = "386643bc16ae.mp3" }
+99a002aa3716 = { texto = "¿En qué año se fundó Burger King?", audio = "99a002aa3716.mp3" }
+f4ae955b1d17 = { texto = "¿En qué año se fundó la marca Lacoste?", audio = "f4ae955b1d17.mp3" }
+7095986ec5ba = { texto = "¿En qué año se fundó Ferrari como empresa?", audio = "7095986ec5ba.mp3" }
+2ca5fdc27afa = { texto = "¿En qué año se fundó Lego?", audio = "2ca5fdc27afa.mp3" }
+c837e001e86b = { texto = "¿En qué año empezó a circular el Shinkansen japonés, el primer tren de alta velocidad?", audio = "c837e001e86b.mp3" }
+7fe8670286cb = { texto = "¿En qué año se inauguró el TGV París-Lyon?", audio = "7fe8670286cb.mp3" }
+bd1c2eddaba5 = { texto = "¿En qué año empezó a volar comercialmente el Concorde?", audio = "bd1c2eddaba5.mp3" }
+9a6bb219928c = { texto = "¿En qué año empezó a operar con pasajeros el Airbus A380?", audio = "9a6bb219928c.mp3" }
+0ccce752f1a9 = { texto = "¿En qué año empezó a volar comercialmente el Boeing 747?", audio = "0ccce752f1a9.mp3" }
+9d18c42562b6 = { texto = "¿En qué año se inauguró la estación de Atocha de Madrid?", audio = "9d18c42562b6.mp3" }
+2dc77b183dfa = { texto = "¿En qué año se inauguró la estación Grand Central Terminal de Nueva York?", audio = "2dc77b183dfa.mp3" }
+d2f55fabd61a = { texto = "¿En qué año se inauguró la estación internacional de Canfranc?", audio = "d2f55fabd61a.mp3" }
+2ca6d32e74a1 = { texto = "¿En qué año se fundó YouTube?", audio = "2ca6d32e74a1.mp3" }
+7a51b8a60770 = { texto = "¿En qué año nació Facebook?", audio = "7a51b8a60770.mp3" }
+8eb32bab1708 = { texto = "¿En qué año nació WhatsApp?", audio = "8eb32bab1708.mp3" }
+a325458ab04e = { texto = "¿Cuántos kilómetros mide aproximadamente el Camino Francés de Santiago, desde Saint-Jean-Pied-de-Port?", audio = "a325458ab04e.mp3" }
+b449112de1b6 = { texto = "¿Cuántos kilómetros mide la línea de alta velocidad Madrid-Barcelona?", audio = "b449112de1b6.mp3" }
+65a9d64a4974 = { texto = "¿Cuántos kilómetros mide el Canal de Panamá?", audio = "65a9d64a4974.mp3" }
+6155b08ee34e = { texto = "¿A qué velocidad máxima comercial circula el AVE en la línea Madrid-Sevilla?", audio = "6155b08ee34e.mp3" }
+4807daba8baa = { texto = "¿Qué graduación alcohólica tiene una cerveza típica, en porcentaje de alcohol?", audio = "4807daba8baa.mp3" }
+8b573e0a183c = { texto = "¿Qué graduación alcohólica suele tener un vino tinto corriente, en porcentaje?", audio = "8b573e0a183c.mp3" }
+ad1e54a3f3e0 = { texto = "¿Qué graduación mínima suele tener un whisky, en porcentaje de alcohol?", audio = "ad1e54a3f3e0.mp3" }
+8118ed7e4b72 = { texto = "¿Cuál es el tipo general del IVA en España?", audio = "8118ed7e4b72.mp3" }
+b7208992220c = { texto = "¿Cuántos países usaban el euro como moneda en 2024?", audio = "b7208992220c.mp3" }
+642d4803895a = { texto = "¿Cuántos países son miembros de la ONU?", audio = "642d4803895a.mp3" }
+e8ed8839519a = { texto = "¿Cuántos kilómetros medía la Ruta 66 estadounidense, de Chicago a Los Ángeles?", audio = "e8ed8839519a.mp3" }
+330350d9e798 = { texto = "¿Cuántos kilómetros mide el Transiberiano, de Moscú a Vladivostok?", audio = "330350d9e798.mp3" }
+f4670ccda79e = { texto = "¿Cuántas horas dura aproximadamente un vuelo directo de Madrid a Nueva York?", audio = "f4670ccda79e.mp3" }
+14a10a84e1ea = { texto = "¿Cuántas horas se tarda en coche, por autopista, de Madrid a Barcelona?", audio = "14a10a84e1ea.mp3" }
+9b59bb2659b2 = { texto = "¿Cuál es la velocidad máxima permitida en las autopistas españolas?", audio = "9b59bb2659b2.mp3" }
+c15c34133055 = { texto = "¿Cuántos días duran los Sanfermines, del 6 al 14 de julio?", audio = "c15c34133055.mp3" }
+fb0012ea401a = { texto = "¿Cuántos días de vacaciones anuales mínimos tiene un trabajador en España?", audio = "fb0012ea401a.mp3" }
+fd1d765eb1ea = { texto = "¿Cuántas horas semanales es la jornada máxima ordinaria legal en España (2024)?", audio = "fd1d765eb1ea.mp3" }
+70da63db7321 = { texto = "¿Cuántos minutos hay que cocer un huevo para que quede duro?", audio = "70da63db7321.mp3" }
+0e71862efe42 = { texto = "¿A qué temperatura debería estar el frigorífico en su zona central?", audio = "0e71862efe42.mp3" }
+462212851441 = { texto = "¿A qué temperatura debería estar un congelador doméstico?", audio = "462212851441.mp3" }
+206d4fb9c526 = { texto = "¿Cuántos gramos de azúcar tiene una lata de refresco de cola de 330 ml?", audio = "206d4fb9c526.mp3" }
+f9f9a8b8d5e0 = { texto = "¿Cuántos kilómetros por carretera hay aproximadamente entre Madrid y Barcelona?", audio = "f9f9a8b8d5e0.mp3" }
+b0cc030fea03 = { texto = "¿Cuántos kilómetros de red de alta velocidad tenía España en 2023, aproximadamente?", audio = "b0cc030fea03.mp3" }
+081fbf0c5078 = { texto = "¿Entre qué años estuvo en circulación la peseta como moneda de España?", audio = "081fbf0c5078.mp3" }
+ed3de3f1563a = { texto = "¿Entre qué años estuvo en circulación la lira italiana?", audio = "ed3de3f1563a.mp3" }
+85687d26e287 = { texto = "¿Entre qué años estuvo en circulación el marco alemán?", audio = "85687d26e287.mp3" }
+0f447b4d47d7 = { texto = "¿Entre qué años voló comercialmente el Concorde?", audio = "0f447b4d47d7.mp3" }
+91fee9a97d3e = { texto = "¿Entre qué años operó la aerolínea estadounidense Pan Am?", audio = "91fee9a97d3e.mp3" }
+3414f9b95bdd = { texto = "¿Entre qué días de marzo se celebran las Fallas de Valencia?", audio = "3414f9b95bdd.mp3" }
+63ae3e13195f = { texto = "¿Entre qué días de julio se celebran los Sanfermines?", audio = "63ae3e13195f.mp3" }
+23a15bef1483 = { texto = "¿Entre qué años vivió Levi Strauss, inventor de los vaqueros?", audio = "23a15bef1483.mp3" }
+35cf2a39abb0 = { texto = "¿Entre qué años vivió Coco Chanel?", audio = "35cf2a39abb0.mp3" }
+13e9e1754bde = { texto = "¿Entre qué años vivió Walt Disney?", audio = "13e9e1754bde.mp3" }
+d83b00b8c32c = { texto = "¿Entre qué años vivió Henry Ford?", audio = "d83b00b8c32c.mp3" }
+a7f2d4fe42d8 = { texto = "¿Entre qué años vivió Karl Benz, inventor del automóvil?", audio = "a7f2d4fe42d8.mp3" }
+87ab1217d35e = { texto = "¿Entre qué años vivió Louis Pasteur, que dio nombre a la pasteurización?", audio = "87ab1217d35e.mp3" }
+8631bba0d4c5 = { texto = "¿Entre qué años vivió Alexander Graham Bell, inventor del teléfono?", audio = "8631bba0d4c5.mp3" }
+7f0b840c5c43 = { texto = "¿Entre qué años vivió Isaac Peral, inventor del submarino español?", audio = "7f0b840c5c43.mp3" }
+71909d31791c = { texto = "¿Entre qué años vivió el modisto Cristóbal Balenciaga?", audio = "71909d31791c.mp3" }
+52d5be6f8b71 = { texto = "¿Entre qué años vivió Ramón Areces, fundador de El Corte Inglés?", audio = "52d5be6f8b71.mp3" }
+edbcf5fdb480 = { texto = "¿Entre qué años vivió Ferdinand Porsche?", audio = "edbcf5fdb480.mp3" }
+1decbd02ff66 = { texto = "¿Entre qué años vivió Enzo Ferrari?", audio = "1decbd02ff66.mp3" }
+c68445b80432 = { texto = "¿Entre qué años vivió el cocinero Auguste Escoffier?", audio = "c68445b80432.mp3" }
+66858595507b = { texto = "¿Entre qué años vivió Louis Braille, inventor del alfabeto para ciegos?", audio = "66858595507b.mp3" }
+9a712b13c06c = { texto = "¿Entre qué años vivió Ray Kroc, impulsor de McDonald's?", audio = "9a712b13c06c.mp3" }
+1976d5a4e494 = { texto = "¿Entre qué años vivió Henry Heinz, el del kétchup?", audio = "1976d5a4e494.mp3" }
+6a3272ef5752 = { texto = "¿Entre qué años vivió Milton Hershey, el chocolatero?", audio = "6a3272ef5752.mp3" }
+014247040e60 = { texto = "¿Entre qué años vivió Michele Ferrero, creador de la Nutella?", audio = "014247040e60.mp3" }
+b9a1c5d0c778 = { texto = "¿Entre qué años vivió Louis Vuitton?", audio = "b9a1c5d0c778.mp3" }
+b6ddfd07219e = { texto = "¿Entre qué años vivió Christian Dior?", audio = "b6ddfd07219e.mp3" }
+32ff71298fa4 = { texto = "¿Entre qué años vivió Gianni Versace?", audio = "32ff71298fa4.mp3" }
+4b9aff1c8a4b = { texto = "¿Entre qué años vivió Orville Wright, aviador?", audio = "4b9aff1c8a4b.mp3" }
+171f048d5b8b = { texto = "¿Entre qué años vivió Charles Lindbergh?", audio = "171f048d5b8b.mp3" }
+b665d81a3a1d = { texto = "¿Entre qué años vivió Gustave Eiffel?", audio = "b665d81a3a1d.mp3" }
+2efdf1898e83 = { texto = "¿Entre qué años vivió Guglielmo Marconi, pionero de la radio?", audio = "2efdf1898e83.mp3" }
+197e21c323eb = { texto = "¿Entre qué años vivió Louis Daguerre, inventor del daguerrotipo?", audio = "197e21c323eb.mp3" }
+6a9e08e62e48 = { texto = "¿Entre qué años vivió Samuel Morse, inventor del telégrafo?", audio = "6a9e08e62e48.mp3" }
+b4fef3d5fd4a = { texto = "¿Entre qué años vivió Leonardo Torres Quevedo, ingeniero cántabro?", audio = "b4fef3d5fd4a.mp3" }
+789639149a9f = { texto = "¿Entre qué años vivió Narcís Monturiol, inventor del submarino Ictíneo?", audio = "789639149a9f.mp3" }
+4e726d54d301 = { texto = "¿Entre qué años vivió Ildefons Cerdà, urbanista del Eixample de Barcelona?", audio = "4e726d54d301.mp3" }
+61001c8e05f4 = { texto = "¿Entre qué años vivió Juan de la Cierva, inventor del autogiro?", audio = "61001c8e05f4.mp3" }
+6019f7eb1cb0 = { texto = "¿Entre qué años vivió el cocinero Paul Bocuse?", audio = "6019f7eb1cb0.mp3" }
+2d6d0496a6d3 = { texto = "¿Entre qué años vivió la cocinera Julia Child?", audio = "2d6d0496a6d3.mp3" }
+48c552d35978 = { texto = "¿Entre qué años vivió Santi Santamaria, cocinero catalán con tres estrellas Michelin?", audio = "48c552d35978.mp3" }
+497d2b977198 = { texto = "¿Entre qué años vivió Karl Drais, inventor de la bicicleta primitiva?", audio = "497d2b977198.mp3" }
+282cc3cec21e = { texto = "¿Entre qué años vivió George Stephenson, padre del ferrocarril?", audio = "282cc3cec21e.mp3" }
+d8ccc3bfb035 = { texto = "¿Entre qué años vivió Isambard Kingdom Brunel, ingeniero británico?", audio = "d8ccc3bfb035.mp3" }
+ed7a8e2015ed = { texto = "¿Entre qué años vivió Soichiro Honda, fundador de Honda?", audio = "ed7a8e2015ed.mp3" }
+06441b7a4e3c = { texto = "¿Entre qué años vivió André Citroën?", audio = "06441b7a4e3c.mp3" }
+21dd1dac617c = { texto = "¿Entre qué años vivió Ettore Bugatti?", audio = "21dd1dac617c.mp3" }
+901ae02c490e = { texto = "¿Entre qué años vivió Adi Dassler, fundador de Adidas?", audio = "901ae02c490e.mp3" }
+9aef1c4d3faf = { texto = "¿Entre qué años vivió Gottlieb Daimler, pionero del motor de gasolina?", audio = "9aef1c4d3faf.mp3" }
+5bd373d37dfc = { texto = "¿Entre qué años vivió Rudolf Diesel?", audio = "5bd373d37dfc.mp3" }
+8c2565331c05 = { texto = "¿Entre qué años vivió Wilbur Wright, aviador?", audio = "8c2565331c05.mp3" }
+b54c2cdf11d5 = { texto = "¿Entre qué años vivió la aviadora Amelia Earhart?", audio = "b54c2cdf11d5.mp3" }
+8cb12888f1b9 = { texto = "¿Entre qué años vivió Louis Blériot, aviador que cruzó el Canal de la Mancha?", audio = "8cb12888f1b9.mp3" }
+9bdf10d784df = { texto = "¿Entre qué años vivió John Boyd Dunlop, inventor del neumático?", audio = "9bdf10d784df.mp3" }
+558af6060595 = { texto = "¿Entre qué años vivió André Michelin, el de los neumáticos y la guía?", audio = "558af6060595.mp3" }
+ba2eaf854975 = { texto = "¿Entre qué años vivió Charles Goodyear, inventor del caucho vulcanizado?", audio = "ba2eaf854975.mp3" }
+4c43996760c5 = { texto = "¿Entre qué años vivió el Coronel Sanders, fundador de KFC?", audio = "4c43996760c5.mp3" }
+4e75f7f4c822 = { texto = "¿Entre qué años vivió Armand Peugeot?", audio = "4e75f7f4c822.mp3" }
+62ffe451a493 = { texto = "¿Entre qué años vivió Louis Renault?", audio = "62ffe451a493.mp3" }
+a5818a057e59 = { texto = "¿Entre qué años vivió Hugo Boss, modisto alemán?", audio = "a5818a057e59.mp3" }
+65f08958bbbb = { texto = "¿Entre qué años vivió Rudolf Dassler, fundador de Puma?", audio = "65f08958bbbb.mp3" }
+8428b88d8d06 = { texto = "¿Entre qué años vivió Ferdinand von Zeppelin, creador de los dirigibles?", audio = "8428b88d8d06.mp3" }
+2d8774ac3f07 = { texto = "¿Entre qué años vivió Alessandro Volta, inventor de la pila?", audio = "2d8774ac3f07.mp3" }
+9dae18351f3c = { texto = "¿Entre qué años vivió Auguste Lumière, pionero del cine?", audio = "9dae18351f3c.mp3" }
+eb91a34e4b8e = { texto = "¿Entre qué años vivió el cocinero Marie-Antoine Carême?", audio = "eb91a34e4b8e.mp3" }
+90ecf34be60f = { texto = "¿Entre qué años vivió Alberto Santos-Dumont, pionero de la aviación?", audio = "90ecf34be60f.mp3" }
+eef95c0e9ec6 = { texto = "¿Entre qué años vivió George Eastman, fundador de Kodak?", audio = "eef95c0e9ec6.mp3" }
+1a3e4d193205 = { texto = "¿Entre qué años vivió Willis Carrier, inventor del aire acondicionado?", audio = "1a3e4d193205.mp3" }
+1ff61b8e20ba = { texto = "¿Entre qué años vivió Henri Nestlé, fundador de Nestlé?", audio = "1ff61b8e20ba.mp3" }
+67d45efacccf = { texto = "¿Entre qué años vivió László Bíró, inventor del bolígrafo?", audio = "67d45efacccf.mp3" }
+2926970bb8a4 = { texto = "¿Entre qué años duró la Ley Seca en Estados Unidos?", audio = "2926970bb8a4.mp3" }
+f608dab2d28b = { texto = "¿Entre qué años se vivió la fiebre del oro de California?", audio = "f608dab2d28b.mp3" }
+8da0d3480885 = { texto = "¿Entre qué años causó la peste negra su gran oleada en Europa?", audio = "8da0d3480885.mp3" }
+a81dc649fc3f = { texto = "¿Entre qué años se vivió la tulipomanía holandesa, la primera burbuja financiera?", audio = "a81dc649fc3f.mp3" }
+cf21ecf319e3 = { texto = "¿Entre qué años funcionó como carretera oficial la mítica Ruta 66?", audio = "cf21ecf319e3.mp3" }
+85e6a3e26896 = { texto = "¿Entre qué años se suele fechar la Revolución Industrial británica?", audio = "85e6a3e26896.mp3" }
+f52b9be8d0ed = { texto = "¿Entre qué años se construyó el Titanic?", audio = "f52b9be8d0ed.mp3" }
+5ececceb87d0 = { texto = "¿Entre qué años se excavó el Canal de Panamá bajo mando de Estados Unidos?", audio = "5ececceb87d0.mp3" }
+2eb55d6e3765 = { texto = "¿Entre qué años se excavó el Canal de Suez?", audio = "2eb55d6e3765.mp3" }
+6792635f245a = { texto = "¿Entre qué años se construyó la Torre Eiffel?", audio = "6792635f245a.mp3" }
+142cc9a3814e = { texto = "¿Entre qué años se construyó el túnel bajo el Canal de la Mancha?", audio = "142cc9a3814e.mp3" }
+0f8771dba914 = { texto = "¿Entre qué años se construyó el Empire State Building?", audio = "0f8771dba914.mp3" }
+8484a9fe082c = { texto = "¿Entre qué años se construyó el puente Golden Gate?", audio = "8484a9fe082c.mp3" }
+fe7c298c1b8d = { texto = "¿Entre qué años se construyó la presa Hoover?", audio = "fe7c298c1b8d.mp3" }
+f75d63089963 = { texto = "¿Entre qué años se construyó el ferrocarril Transiberiano?", audio = "f75d63089963.mp3" }
+e9c53a19ef2c = { texto = "¿Entre qué años se construyó el Burj Khalifa, el rascacielos más alto del mundo?", audio = "e9c53a19ef2c.mp3" }
+16dbcbde50a1 = { texto = "¿Entre qué horas suele comerse en España?", audio = "16dbcbde50a1.mp3" }
+ce0eeb6fea67 = { texto = "¿Entre qué horas suele cenarse en España?", audio = "ce0eeb6fea67.mp3" }
+c1774d786360 = { texto = "¿Entre qué horas suele echarse la siesta en España?", audio = "c1774d786360.mp3" }
+0a45bd321a1c = { texto = "¿Entre qué horas suele ser una jornada de oficina en España?", audio = "0a45bd321a1c.mp3" }
+a435a90bb7e9 = { texto = "¿Entre qué horas suele desayunarse en España?", audio = "a435a90bb7e9.mp3" }
+8d1fa6e5d860 = { texto = "¿Entre qué horas suele merendarse en España?", audio = "8d1fa6e5d860.mp3" }
+2ae00a75afcb = { texto = "¿Entre qué edades es obligatoria la escolarización en España?", audio = "2ae00a75afcb.mp3" }
+c5018fa09f3c = { texto = "¿Entre qué edades se cursa la Educación Primaria en España?", audio = "c5018fa09f3c.mp3" }
+f95da27af78e = { texto = "¿Entre qué edades se cursa la ESO en España?", audio = "f95da27af78e.mp3" }
+1b5558603612 = { texto = "¿Entre qué edades se cursa el Bachillerato en España?", audio = "1b5558603612.mp3" }
+99dcfb248180 = { texto = "¿Entre qué meses se vendimia habitualmente en La Rioja?", audio = "99dcfb248180.mp3" }
+bbabce567353 = { texto = "¿Entre qué temperaturas se sirve un vino tinto joven?", audio = "bbabce567353.mp3" }
+814fff3fd402 = { texto = "¿A qué temperaturas se sirve el vino blanco?", audio = "814fff3fd402.mp3" }
+2ff720719c79 = { texto = "¿A qué temperaturas se sirve el cava?", audio = "2ff720719c79.mp3" }
+772c3b2a6541 = { texto = "¿Entre qué temperaturas debe mantenerse un frigorífico doméstico?", audio = "772c3b2a6541.mp3" }
+69bcebba4c79 = { texto = "¿A qué temperaturas se asa un pollo en el horno?", audio = "69bcebba4c79.mp3" }
+c7e69c592513 = { texto = "¿Cuántos minutos se cuece un huevo duro en agua hirviendo?", audio = "c7e69c592513.mp3" }
+80ad5f57b09c = { texto = "¿Cuántos minutos se cuece la pasta al dente?", audio = "80ad5f57b09c.mp3" }
+f071857d73c5 = { texto = "¿Qué graduación alcohólica tiene una cerveza normal, en porcentaje?", audio = "f071857d73c5.mp3" }
+9d6fcf3de409 = { texto = "¿Qué graduación alcohólica tiene un vino de mesa, en porcentaje?", audio = "9d6fcf3de409.mp3" }
+721ec9fbcc3f = { texto = "¿Qué graduación tiene un vino fino de Jerez?", audio = "721ec9fbcc3f.mp3" }
+ee448dd45d8c = { texto = "¿Qué graduación tiene un oloroso de Jerez?", audio = "ee448dd45d8c.mp3" }
+51542284cebf = { texto = "¿Entre qué años duró la dictadura de Franco en España?", audio = "51542284cebf.mp3" }
+17452049def1 = { texto = "¿Entre qué años se vendió en España el Seat 600?", audio = "17452049def1.mp3" }
+b08b3c3e72f7 = { texto = "¿Entre qué años se fabricó el Ford T?", audio = "b08b3c3e72f7.mp3" }
+55a6d745005b = { texto = "¿Entre qué años se fabricó el Volkswagen Escarabajo original?", audio = "55a6d745005b.mp3" }
+8a17fc2b9d3b = { texto = "¿Entre qué años se fabricó el Seat 127?", audio = "8a17fc2b9d3b.mp3" }
+d26200cb0e2e = { texto = "¿Cómo prefiere el desayuno de fin de semana?", audio = "d26200cb0e2e.mp3" }
+083822fd6bb5 = { texto = "¿Qué prefiere para el aperitivo del domingo?", audio = "083822fd6bb5.mp3" }
+4fd57cd93d07 = { texto = "¿Qué prefiere en una barbacoa?", audio = "4fd57cd93d07.mp3" }
+2698f03d7529 = { texto = "¿Cuál es su forma favorita de comer el pollo?", audio = "2698f03d7529.mp3" }
+c8c8ccd41973 = { texto = "¿Qué prefiere de postre en un restaurante?", audio = "c8c8ccd41973.mp3" }
+6dbcd5df0258 = { texto = "¿Cómo prefiere las patatas?", audio = "6dbcd5df0258.mp3" }
+3a64f8a4dd48 = { texto = "¿Qué salsa elegiría para mojar?", audio = "3a64f8a4dd48.mp3" }
+ec4481af3a3a = { texto = "¿Qué prefiere en la cena de Navidad?", audio = "ec4481af3a3a.mp3" }
+129fa65b7e78 = { texto = "¿Qué turrón elegiría?", audio = "129fa65b7e78.mp3" }
+65495bb59864 = { texto = "¿Qué prefiere para el Año Nuevo?", audio = "65495bb59864.mp3" }
+177bd1288e84 = { texto = "¿Cómo se toma el café con leche?", audio = "177bd1288e84.mp3" }
+ad0e90eea2e9 = { texto = "¿Qué le gusta más de un menú del día?", audio = "ad0e90eea2e9.mp3" }
+95c310be0245 = { texto = "¿Qué pide en una heladería?", audio = "95c310be0245.mp3" }
+8756ec4a8578 = { texto = "¿Qué hace con el pan en la mesa?", audio = "8756ec4a8578.mp3" }
+0770881e466c = { texto = "¿Qué prefiere para una comida rápida?", audio = "0770881e466c.mp3" }
+96fa086eab72 = { texto = "¿Qué prefiere en un bar de tapas?", audio = "96fa086eab72.mp3" }
+a45e5cbaeb85 = { texto = "¿Qué fruta prefiere en verano?", audio = "a45e5cbaeb85.mp3" }
+b95126c21ba8 = { texto = "¿Qué le gusta más para cenar el sábado?", audio = "b95126c21ba8.mp3" }
+f9bb5e5c48af = { texto = "¿Qué prefiere para el tentempié de media mañana?", audio = "f9bb5e5c48af.mp3" }
+94201a0eef21 = { texto = "¿Qué sabor prefiere en las patatas fritas de bolsa?", audio = "94201a0eef21.mp3" }
+124bc36277c3 = { texto = "¿Cómo prefiere la carne?", audio = "124bc36277c3.mp3" }
+bc1cc0c7b70d = { texto = "¿Qué pasta prefiere?", audio = "bc1cc0c7b70d.mp3" }
+a3c82ab13885 = { texto = "¿Cuál es su refresco favorito?", audio = "a3c82ab13885.mp3" }
+c6b475d4e5e3 = { texto = "¿Qué desayunaría en un viaje?", audio = "c6b475d4e5e3.mp3" }
+78a2eb2d7373 = { texto = "¿Qué alojamiento prefiere?", audio = "78a2eb2d7373.mp3" }
+b5d853518cc9 = { texto = "¿Dónde prefiere ir de vacaciones?", audio = "b5d853518cc9.mp3" }
+9c806e3ce924 = { texto = "¿Qué le gusta hacer al llegar a un destino?", audio = "9c806e3ce924.mp3" }
+637ee7aa74ae = { texto = "¿Qué prefiere al hacer la maleta?", audio = "637ee7aa74ae.mp3" }
+9610b9934fbd = { texto = "¿Qué asiento prefiere en el avión o el tren?", audio = "9610b9934fbd.mp3" }
+1f680ca27b1f = { texto = "¿Qué haría en un viaje largo en coche?", audio = "1f680ca27b1f.mp3" }
+121b9ce762bc = { texto = "¿Cuál es su plan de viaje ideal?", audio = "121b9ce762bc.mp3" }
+877164a04cdd = { texto = "¿Cuántas fotos hace de viaje?", audio = "877164a04cdd.mp3" }
+6e52550b5456 = { texto = "¿Qué compra de recuerdo?", audio = "6e52550b5456.mp3" }
+f57ecc0fe1bb = { texto = "¿Qué fiesta española le llama más?", audio = "f57ecc0fe1bb.mp3" }
+d6e34e71f49c = { texto = "¿Qué le gusta de la Navidad?", audio = "d6e34e71f49c.mp3" }
+afa06d27b84f = { texto = "¿Qué haría el día de Reyes?", audio = "afa06d27b84f.mp3" }
+c6e63700abd4 = { texto = "¿Qué haría en el Carnaval?", audio = "c6e63700abd4.mp3" }
+ed2403efddba = { texto = "¿Cómo prefiere pasar Nochevieja?", audio = "ed2403efddba.mp3" }
+4eb019be3f42 = { texto = "¿Qué le gusta hacer en San Juan?", audio = "4eb019be3f42.mp3" }
+3ca4f09c70f7 = { texto = "¿Qué le gusta del verano?", audio = "3ca4f09c70f7.mp3" }
+275ba659bb1c = { texto = "¿Qué hobby tiene más a menudo?", audio = "275ba659bb1c.mp3" }
+748fc47c37b3 = { texto = "¿Qué le gusta más en su tiempo libre?", audio = "748fc47c37b3.mp3" }
+61a9bef6dd7c = { texto = "¿Qué haría un sábado por la mañana?", audio = "61a9bef6dd7c.mp3" }
+9357e40efa0c = { texto = "¿Qué música escucha más?", audio = "9357e40efa0c.mp3" }
+33d262907ced = { texto = "¿Dónde ve las series?", audio = "33d262907ced.mp3" }
+4f02435d39dd = { texto = "¿Qué haría en una tarde de domingo de invierno?", audio = "4f02435d39dd.mp3" }
+590676fcc2c7 = { texto = "¿Cómo prefiere hacer la compra?", audio = "590676fcc2c7.mp3" }
+5de94e36c9bb = { texto = "¿Qué prefiere en una tienda?", audio = "5de94e36c9bb.mp3" }
+e5d4f9ead5c3 = { texto = "¿Qué prefiere para pagar?", audio = "e5d4f9ead5c3.mp3" }
+5bbb6b4aa96e = { texto = "¿Cuál es su manía más habitual?", audio = "5bbb6b4aa96e.mp3" }
+707717262c42 = { texto = "¿Cómo se organiza?", audio = "707717262c42.mp3" }
+87c054a199f6 = { texto = "¿Qué le pasa al sonar el despertador?", audio = "87c054a199f6.mp3" }
+f3422bc04ee7 = { texto = "¿Cuál es su rutina de mañana?", audio = "f3422bc04ee7.mp3" }
+9a7be7e9a723 = { texto = "¿Cuándo se ducha?", audio = "9a7be7e9a723.mp3" }
+dc98b9158bc1 = { texto = "¿Qué prefiere para ir al trabajo o al cole?", audio = "dc98b9158bc1.mp3" }
+552fb36ae973 = { texto = "¿Qué hace en la cola del supermercado?", audio = "552fb36ae973.mp3" }
+1726ce618b10 = { texto = "¿Cómo lleva los cumpleaños?", audio = "1726ce618b10.mp3" }
+0f7861042c7d = { texto = "¿Qué regalo hace más a menudo?", audio = "0f7861042c7d.mp3" }
+bf39eaef9cd0 = { texto = "¿Qué prefiere en casa?", audio = "bf39eaef9cd0.mp3" }
+88ba4fb3a2e5 = { texto = "¿A qué temperatura prefiere el aire?", audio = "88ba4fb3a2e5.mp3" }
+e2965650e6bb = { texto = "¿Cómo prefiere dormir?", audio = "e2965650e6bb.mp3" }
+da2525269fdf = { texto = "¿Cuándo pone la lavadora?", audio = "da2525269fdf.mp3" }
+da49a4a54641 = { texto = "¿Qué haría en un atasco?", audio = "da49a4a54641.mp3" }
+34bc0c1219bd = { texto = "¿Qué tipo de coche prefiere?", audio = "34bc0c1219bd.mp3" }
+8957eab80ca4 = { texto = "¿Qué llevaría en el bolso o la mochila?", audio = "8957eab80ca4.mp3" }
+23954a4ca5b1 = { texto = "¿Cómo prefiere salir de fiesta?", audio = "23954a4ca5b1.mp3" }
+fb7552a96a2d = { texto = "¿Qué prefiere en una terraza?", audio = "fb7552a96a2d.mp3" }
+6174aa0fd511 = { texto = "¿Qué tipo de viajes prefiere?", audio = "6174aa0fd511.mp3" }
+51995738a370 = { texto = "¿Qué le gusta del mercado?", audio = "51995738a370.mp3" }
+cdc8d167d524 = { texto = "¿Qué pide en un chiringuito?", audio = "cdc8d167d524.mp3" }
+044eb5e438ec = { texto = "¿Cómo se toma el té?", audio = "044eb5e438ec.mp3" }
+6e41ed1fb662 = { texto = "¿Qué merienda de niño le gustaba más?", audio = "6e41ed1fb662.mp3" }
+3a275706b9f1 = { texto = "¿Cómo comía el huevo frito de pequeño?", audio = "3a275706b9f1.mp3" }
+8fab22016bc6 = { texto = "¿Qué tradición familiar le gusta más?", audio = "8fab22016bc6.mp3" }
+40ea608304ed = { texto = "¿Qué refrán le gustaría tener como lema?", audio = "40ea608304ed.mp3" }
+affcca8c3ae4 = { texto = "¿Dónde tomaría el sol?", audio = "affcca8c3ae4.mp3" }
+92b85be51dd8 = { texto = "¿Qué marca de ropa prefiere?", audio = "92b85be51dd8.mp3" }
+383ece7c72b8 = { texto = "¿Qué zapatillas lleva más?", audio = "383ece7c72b8.mp3" }
+923be4fb10c4 = { texto = "¿Qué móvil prefiere?", audio = "923be4fb10c4.mp3" }
+2bbf313d96c8 = { texto = "¿Qué tipo de transporte le da más pereza?", audio = "2bbf313d96c8.mp3" }
+cb32caf74954 = { texto = "¿Qué le gustaría hacer en un día libre?", audio = "cb32caf74954.mp3" }
+009fc0b560a2 = { texto = "¿Cómo prefiere su pizza?", audio = "009fc0b560a2.mp3" }
+785437e48185 = { texto = "¿Cómo se come un bocadillo?", audio = "785437e48185.mp3" }
+68c561598f82 = { texto = "¿Qué haría con una hora libre?", audio = "68c561598f82.mp3" }
+e0ad994f9e1e = { texto = "¿Cómo come el pan con aceite?", audio = "e0ad994f9e1e.mp3" }
+deb84036012d = { texto = "¿Cómo come las sardinas?", audio = "deb84036012d.mp3" }
+d563152e81fd = { texto = "¿Cómo prefiere los macarrones?", audio = "d563152e81fd.mp3" }
+8a6a17f662a0 = { texto = "Señala la ciudad donde se celebran los Sanfermines.", audio = "8a6a17f662a0.mp3" }
+09967b9640d5 = { texto = "Señala la ciudad famosa por las Fallas.", audio = "09967b9640d5.mp3" }
+bd61852e6f7d = { texto = "Señala la localidad donde se celebra la Tomatina.", audio = "bd61852e6f7d.mp3" }
+100aa5496106 = { texto = "Señala la localidad de la Batalla del Vino, en la Rioja Alta.", audio = "100aa5496106.mp3" }
+2e900fd3f9f9 = { texto = "Señala la ciudad famosa por su Carnaval y sus chirigotas.", audio = "2e900fd3f9f9.mp3" }
+6a90914e89c9 = { texto = "Señala la ciudad con uno de los carnavales más famosos de Canarias.", audio = "6a90914e89c9.mp3" }
+0f30e86639d7 = { texto = "Señala la localidad famosa por su Carnaval y su festival de cine fantástico.", audio = "0f30e86639d7.mp3" }
+65543dea9c44 = { texto = "Señala la ciudad famosa por sus Moros y Cristianos de abril.", audio = "65543dea9c44.mp3" }
+1e8f457f2c9c = { texto = "Señala la ciudad donde se representa cada agosto el Misteri.", audio = "1e8f457f2c9c.mp3" }
+8eb147103447 = { texto = "Señala la ciudad con una de las Semanas Santas más sobrias de España.", audio = "8eb147103447.mp3" }
+886e8c9711f7 = { texto = "Señala la ciudad murciana famosa por sus procesiones bordadas de Semana Santa.", audio = "886e8c9711f7.mp3" }
+e0f14ff89e66 = { texto = "Señala la ciudad de la Semana Santa con la procesión del Camino del Calvario y las casas colgadas.", audio = "e0f14ff89e66.mp3" }
+b344b57f62a1 = { texto = "Señala la localidad catalana cuna de los castells, las torres humanas.", audio = "b344b57f62a1.mp3" }
+e8ad54985c84 = { texto = "Señala la localidad catalana de los castells y del vino del Penedès.", audio = "e8ad54985c84.mp3" }
+ac48a1413b40 = { texto = "Señala la localidad valenciana de la fiesta de la Mare de Déu de la Salut, con muixeranga.", audio = "ac48a1413b40.mp3" }
+4bb3f5dd5384 = { texto = "Señala la localidad valenciana de la Fiesta de la Vendimia, con vinos de interior.", audio = "4bb3f5dd5384.mp3" }
+47b86c951b6e = { texto = "Señala la ciudad del vino de Jerez y la Feria del Caballo.", audio = "47b86c951b6e.mp3" }
+9ff5fac3887c = { texto = "Señala la ciudad gaditana de la manzanilla y las carreras de caballos en la playa.", audio = "9ff5fac3887c.mp3" }
+d9e9c42a82db = { texto = "Señala la ciudad de la Feria de Abril.", audio = "d9e9c42a82db.mp3" }
+dbf60656b99a = { texto = "Señala la ciudad del Festival de los Patios.", audio = "dbf60656b99a.mp3" }
+1a5876528082 = { texto = "Señala la ciudad de la Feria de Agosto y la Semana Santa con tronos.", audio = "1a5876528082.mp3" }
+3552408eec57 = { texto = "Señala la ciudad donde se toma tapa gratis con cada bebida.", audio = "3552408eec57.mp3" }
+d0779afd12b1 = { texto = "Señala la ciudad salmantina famosa por su Carnaval del Toro.", audio = "d0779afd12b1.mp3" }
+62ab002d07ec = { texto = "Señala la ciudad famosa por el cochinillo asado y el acueducto.", audio = "62ab002d07ec.mp3" }
+1a3ba29531d6 = { texto = "Señala la ciudad extremeña con teatro romano y su Carnaval.", audio = "1a3ba29531d6.mp3" }
+420f93bae005 = { texto = "Señala la localidad vallisoletana donde se firmó el famoso tratado de 1494 y hay toro en septiembre.", audio = "420f93bae005.mp3" }
+1307fa68143d = { texto = "Señala la ciudad meta del Camino de Santiago.", audio = "1307fa68143d.mp3" }
+eb3acc3d5574 = { texto = "Señala la localidad gallega de la Feira do Cocido.", audio = "eb3acc3d5574.mp3" }
+a6095d3a1c9b = { texto = "Señala la localidad ourensana de la Fiesta de la Historia y del vino Ribeiro.", audio = "a6095d3a1c9b.mp3" }
+20d917503156 = { texto = "Señala la localidad gallega fronteriza con Portugal, famosa por su catedral.", audio = "20d917503156.mp3" }
+7c67fcaa1b9d = { texto = "Señala la localidad asturiana famosa por su sidra y su Festival de la Sidra.", audio = "7c67fcaa1b9d.mp3" }
+1151146a4305 = { texto = "Señala la ciudad asturiana de la Semana Grande y de la cultura de la sidra.", audio = "1151146a4305.mp3" }
+512f3e613bd5 = { texto = "Señala la localidad asturiana, capital de la manzana y la sidra natural.", audio = "512f3e613bd5.mp3" }
+98e5ed87bda3 = { texto = "Señala la localidad guipuzcoana famosa por sus alubias negras.", audio = "98e5ed87bda3.mp3" }
+e0ecad97c5d0 = { texto = "Señala la localidad guipuzcoana del Alarde de San Marcial.", audio = "e0ecad97c5d0.mp3" }
+c87539fafe91 = { texto = "Señala la ciudad de la Tamborrada del 20 de enero y de los pintxos.", audio = "c87539fafe91.mp3" }
+4415935eb08a = { texto = "Señala la localidad vasca de la que sale el txakoli.", audio = "4415935eb08a.mp3" }
+4bb068da2f28 = { texto = "Señala la ciudad de las fiestas de La Blanca, con la bajada del Celedón.", audio = "4bb068da2f28.mp3" }
+834b38937882 = { texto = "Señala la ciudad menorquina que da nombre a un queso con denominación de origen.", audio = "834b38937882.mp3" }
+38a5b8dbf434 = { texto = "Señala la ciudad menorquina de las fiestas de Sant Joan con caballos.", audio = "38a5b8dbf434.mp3" }
+309bb8471791 = { texto = "Señala la ciudad balear conocida por la fiesta nocturna y las salinas.", audio = "309bb8471791.mp3" }
+28fce4ef99f3 = { texto = "Señala la ciudad oscense capital de la denominación de origen Somontano.", audio = "28fce4ef99f3.mp3" }
+9fdbe4bfab14 = { texto = "Señala la ciudad capital de La Rioja y de su vino con denominación de origen calificada.", audio = "9fdbe4bfab14.mp3" }
+a6484370458b = { texto = "Señala la ciudad burgalesa conocida por su lechazo asado y el Ribera del Duero.", audio = "a6484370458b.mp3" }
+988ba98c8640 = { texto = "Señala la localidad pontevedresa capital del albariño de las Rías Baixas.", audio = "988ba98c8640.mp3" }
+87d9a2d1e11c = { texto = "Señala la ciudad leonesa capital del vino del Bierzo.", audio = "87d9a2d1e11c.mp3" }
+968c4ab40708 = { texto = "Señala la localidad catalana capital del cava.", audio = "968c4ab40708.mp3" }
+aa9a4e75e634 = { texto = "Señala la localidad salmantina cuna de un famoso jamón ibérico con denominación de origen.", audio = "aa9a4e75e634.mp3" }
+6f26f0a2b128 = { texto = "Señala la localidad onubense famosa por su jamón ibérico de bellota.", audio = "6f26f0a2b128.mp3" }
+9b50fc780093 = { texto = "Señala el concejo asturiano donde se elabora el queso azul del mismo nombre.", audio = "9b50fc780093.mp3" }
+cc131f7813b6 = { texto = "Señala la localidad cordobesa de un célebre aceite de oliva con denominación de origen.", audio = "cc131f7813b6.mp3" }
+b755521e5997 = { texto = "Señala la localidad murciana de un arroz con denominación de origen.", audio = "b755521e5997.mp3" }
+a561fb202f0b = { texto = "Señala la ciudad manchega famosa por sus vinos tintos y claretes.", audio = "a561fb202f0b.mp3" }
+da52c27eac5f = { texto = "Señala la localidad murciana famosa por sus vinos monastrell.", audio = "da52c27eac5f.mp3" }
+98cd8335db49 = { texto = "Señala la localidad cordobesa famosa por sus vinos finos de Montilla-Moriles.", audio = "98cd8335db49.mp3" }
+224895b1312b = { texto = "Señala la localidad zamorana que da nombre a una denominación de origen de vinos tintos.", audio = "224895b1312b.mp3" }
+97d7edf28abe = { texto = "Señala la localidad vallisoletana famosa por sus vinos rosados.", audio = "97d7edf28abe.mp3" }
+e2f69b913fca = { texto = "Señala la ciudad zaragozana con denominación de origen de vinos de garnacha.", audio = "e2f69b913fca.mp3" }
+958183692f8c = { texto = "Señala la localidad turolense famosa por su melocotón y la Semana Santa con tambores.", audio = "958183692f8c.mp3" }
+7047fa89063e = { texto = "Señala la localidad manchega famosa por sus berenjenas encurtidas y su corral de comedias.", audio = "7047fa89063e.mp3" }
+4ee323ac9696 = { texto = "Señala la localidad extremeña que da nombre a una famosa torta de queso.", audio = "4ee323ac9696.mp3" }
+3fdd84a5866e = { texto = "Señala la localidad cántabra famosa por sus anchoas.", audio = "3fdd84a5866e.mp3" }
+a9d4ea6d53ab = { texto = "Señala la localidad cántabra de la Batalla de Flores.", audio = "a9d4ea6d53ab.mp3" }
+1be9dbda61af = { texto = "Señala la ciudad de la morcilla de arroz y la catedral gótica.", audio = "1be9dbda61af.mp3" }
+b22e9ea7d3a6 = { texto = "Señala la ciudad famosa por sus yemas de Santa Teresa.", audio = "b22e9ea7d3a6.mp3" }
+efdcec1d0087 = { texto = "Señala la localidad leonesa famosa por sus mantecadas y su chocolate.", audio = "efdcec1d0087.mp3" }
+c370dcce15f4 = { texto = "Señala la localidad vallisoletana que fue famosa por sus ferias medievales.", audio = "c370dcce15f4.mp3" }
+07d3bee8881b = { texto = "Señala la localidad madrileña famosa por sus fresas y espárragos.", audio = "07d3bee8881b.mp3" }
+08d0f35de811 = { texto = "Señala la localidad madrileña famosa por su anís y su Plaza Mayor con corridas.", audio = "08d0f35de811.mp3" }
+76bd520550fe = { texto = "Señala la ciudad de la fiesta de Los Amantes y de la Vaquilla del Ángel.", audio = "76bd520550fe.mp3" }
+b6db5064cb3d = { texto = "Señala la localidad castellonense famosa por sus flaones y la fiesta del Sexenni.", audio = "b6db5064cb3d.mp3" }
+551ac127eb5e = { texto = "Señala la ciudad alicantina de las salinas y las lagunas rosas.", audio = "551ac127eb5e.mp3" }
+b2955ec85dbe = { texto = "Señala la ciudad valenciana famosa por su feria de agosto y su castillo.", audio = "b2955ec85dbe.mp3" }
+0c4132d3226a = { texto = "Señala la ciudad famosa por sus navajas y cuchillos.", audio = "0c4132d3226a.mp3" }
+b0471d579bcc = { texto = "Señala la ciudad famosa por el mazapán y las espadas.", audio = "b0471d579bcc.mp3" }
+8e57d346bae9 = { texto = "Señala la ciudad del Rastro dominical y de los cocidos de la capital.", audio = "8e57d346bae9.mp3" }
+bce927f0297f = { texto = "Señala la ciudad asturiana famosa por sus carbayones y la fabada.", audio = "bce927f0297f.mp3" }
+51b0b9c86a5e = { texto = "Señala la localidad asturiana del Descenso del Sella en piragua.", audio = "51b0b9c86a5e.mp3" }
+3ddc975174c0 = { texto = "Señala la ciudad francesa del champán.", audio = "3ddc975174c0.mp3" }
+1d005301eff8 = { texto = "Señala la ciudad francesa del champán, a la que llaman su capital.", audio = "1d005301eff8.mp3" }
+3718d5207a48 = { texto = "Señala la ciudad francesa del vino más famoso del mundo.", audio = "3718d5207a48.mp3" }
+ceb68f5e22e3 = { texto = "Señala la ciudad francesa famosa por su mostaza.", audio = "ceb68f5e22e3.mp3" }
+e9e8d0491653 = { texto = "Señala la ciudad italiana del queso parmesano y del jamón.", audio = "e9e8d0491653.mp3" }
+fae05d572f21 = { texto = "Señala la ciudad italiana del vinagre balsámico y de las Ferrari.", audio = "fae05d572f21.mp3" }
+9ccab0f9dc50 = { texto = "Señala la ciudad italiana donde nació la pizza.", audio = "9ccab0f9dc50.mp3" }
+8e512cb291f3 = { texto = "Señala la localidad francesa de un famoso queso azul.", audio = "8e512cb291f3.mp3" }
+84cee16f84bb = { texto = "Señala la localidad francesa cuyo nombre se da a un famoso destilado de uva.", audio = "84cee16f84bb.mp3" }
+c0a2968536de = { texto = "Señala la ciudad portuguesa del vino que lleva su nombre.", audio = "c0a2968536de.mp3" }
+eaabd8970a54 = { texto = "Señala la ciudad alemana del Oktoberfest, la mayor fiesta de la cerveza.", audio = "eaabd8970a54.mp3" }
+8c7f637e3bfd = { texto = "Señala la ciudad italiana de su célebre Carnaval de máscaras.", audio = "8c7f637e3bfd.mp3" }
+bab596b566a2 = { texto = "Señala la ciudad checa que dio nombre a un tipo de cerveza.", audio = "bab596b566a2.mp3" }
+f0f38b7e5c2a = { texto = "Señala la ciudad belga famosa por sus gofres y su chocolate.", audio = "f0f38b7e5c2a.mp3" }
+4bff2aeef0d2 = { texto = "Señala el aeropuerto Adolfo Suárez Madrid-Barajas.", audio = "4bff2aeef0d2.mp3" }
+08b6853f4a7b = { texto = "Señala el aeropuerto Josep Tarradellas Barcelona-El Prat.", audio = "08b6853f4a7b.mp3" }
+716b6a089e1f = { texto = "Señala la estación de Atocha, con un jardín tropical.", audio = "716b6a089e1f.mp3" }
+4382a7318f75 = { texto = "Señala la estación de Sants, la mayor de Cataluña.", audio = "4382a7318f75.mp3" }
+5faeb35a89b3 = { texto = "Señala la estación internacional del Pirineo oscense, famosa por su edificio imponente.", audio = "5faeb35a89b3.mp3" }
+3e95e541e30f = { texto = "Señala el aeropuerto londinense de Heathrow.", audio = "3e95e541e30f.mp3" }
+6cf41ebf3e79 = { texto = "Señala el aeropuerto parisino de Charles de Gaulle.", audio = "6cf41ebf3e79.mp3" }
+197a259d283b = { texto = "Señala el aeropuerto holandés de Schiphol.", audio = "197a259d283b.mp3" }
+fa205bb9718e = { texto = "Señala el aeropuerto de Fráncfort del Meno, nudo europeo.", audio = "fa205bb9718e.mp3" }
+da69a016c009 = { texto = "Señala la estación Grand Central Terminal, en Nueva York.", audio = "da69a016c009.mp3" }
+03034955b80d = { texto = "Señala la estación londinense de King's Cross, con el andén 9¾ de Harry Potter.", audio = "03034955b80d.mp3" }
+07e1b8a4a503 = { texto = "Señala la estación de Termini, la principal de Roma.", audio = "07e1b8a4a503.mp3" }
+c11f2d992ff7 = { texto = "Señala el aeropuerto de Changi.", audio = "c11f2d992ff7.mp3" }
+e518daef8987 = { texto = "Señala el aeropuerto de Haneda, uno de los más grandes de Japón.", audio = "e518daef8987.mp3" }
+9e7b8e2525f0 = { texto = "Señala el aeropuerto internacional de Dubái.", audio = "9e7b8e2525f0.mp3" }
+da7a5676a240 = { texto = "Señala el aeropuerto John F. Kennedy.", audio = "da7a5676a240.mp3" }
+75e3cc933b21 = { texto = "Señala la ciudad brasileña del carnaval más famoso del mundo.", audio = "75e3cc933b21.mp3" }
+281a295e99e3 = { texto = "Señala la ciudad estadounidense del Mardi Gras y del jazz.", audio = "281a295e99e3.mp3" }
+8a290f9b44d9 = { texto = "Señala la localidad india de su famosa feria de camellos.", audio = "8a290f9b44d9.mp3" }
+b1135cf3ba98 = { texto = "Señala la ciudad del Día de Muertos más famoso.", audio = "b1135cf3ba98.mp3" }
+0537957f0347 = { texto = "Señala el Mercado de La Boquería.", audio = "0537957f0347.mp3" }
+c38bfdf67b19 = { texto = "Señala el Mercado de San Miguel, junto a la Plaza Mayor.", audio = "c38bfdf67b19.mp3" }
+264ca13126e4 = { texto = "Señala el Mercado Central de Valencia.", audio = "264ca13126e4.mp3" }
+c2bb32581d50 = { texto = "Señala el Mercado de la Ribera, uno de los mayores cubiertos de Europa.", audio = "c2bb32581d50.mp3" }
+cc17b28c9ca2 = { texto = "Señala la ciudad del Gran Bazar y del Orient Express.", audio = "cc17b28c9ca2.mp3" }
+bbb037112b8e = { texto = "Señala la ciudad famosa por su mercado flotante y su comida callejera.", audio = "bbb037112b8e.mp3" }
+3502572223d4 = { texto = "Señala la ciudad marroquí de la plaza Yamaa el Fna y sus zocos.", audio = "3502572223d4.mp3" }
+7af67fe86fad = { texto = "Señala la ciudad japonesa de la ceremonia del té y de sus geishas.", audio = "7af67fe86fad.mp3" }
+be8daa5d1884 = { texto = "Señala la ciudad catalana de la Semana Santa y de los castells.", audio = "be8daa5d1884.mp3" }
+7b094b29b511 = { texto = "Señala la ciudad de la Aste Nagusia y del Mercado de la Ribera.", audio = "7b094b29b511.mp3" }
+030dff3c47b0 = { texto = "Señala la ciudad cántabra famosa por las anchoas y los sobaos pasiegos.", audio = "030dff3c47b0.mp3" }
+f698510475ae = { texto = "Señala la ciudad famosa por el hornazo del Lunes de Aguas.", audio = "f698510475ae.mp3" }

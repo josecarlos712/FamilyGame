@@ -67,7 +67,14 @@ introducción y luego la pregunta tal cual, y comenta los resultados y el marcad
 - El anfitrión tiene en la cabecera del móvil un botón 🗣/💬/🤐 (con voz / solo texto / apagada).
 - La tecla **M** en la tele la silencia.
 - Chrome exige un clic en la tele antes de dejarla hablar.
-- Las frases están en `presentadora/frases.toml`; guía en [docs/presentadora.md](docs/presentadora.md).
+- Todas sus frases están en `presentadora/frases.toml`, agrupadas por situación; guía en
+  [docs/presentadora.md](docs/presentadora.md). Para añadir una, copia una línea en su sección con
+  una clave nueva y pulsa «Recargar preguntas».
+- Cada frase lleva un puntero `audio` a su futura grabación (IndexTTS), en
+  `presentadora/audio/<situación>/`. Mientras en esa ruta no haya un audio de verdad (no existe o está
+  vacío), no se reproduce y la tele usa la voz del navegador. `tools\voz.py` dice cuáles faltan.
+- Lo que lee en cada pregunta está aparte, por categorías: `presentadora/audio/preguntas/<categoria>/`
+  (`lecturas.toml` y sus audios). `tools\voz.py --sincronizar` lo actualiza al añadir preguntas.
 
 ## Añadir preguntas (sin tocar código)
 

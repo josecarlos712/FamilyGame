@@ -13,7 +13,7 @@ from familygame.config import TimingConfig
 from familygame.game import engine as E
 from familygame.game.engine import Game, GameError
 from familygame.host.director import Outcome, Standing, interlude_cues, reveal_cues
-from familygame.host.presenter import Presenter, parse_lines
+from familygame.host.presenter import Presenter, is_real_audio, parse_lines
 from familygame.questions.registry import TypeRegistry
 
 
@@ -85,14 +85,60 @@ def test_load_broken_toml(tmp_path: Path) -> None:
     assert p.count() == 0 and p.errors
 
 
-def test_load_detects_audio(tmp_path: Path) -> None:
-    (tmp_path / "frases.toml").write_text('[x]\na1 = "hola"\n', encoding="utf-8")
-    (tmp_path / "audio").mkdir()
-    (tmp_path / "audio" / "x.a1.mp3").write_bytes(b"")
-    (tmp_path / "audio" / "notas.txt").write_bytes(b"")
+FAKE_MP3 = b"ID3" + bytes(1024)
+
+
+def write_lines(folder: Path, body: str) -> None:
+    (folder / "frases.toml").write_text(body, encoding="utf-8")
+
+
+def test_lines_point_to_their_audio(tmp_path: Path) -> None:
+    write_lines(tmp_path, '[x]\na1 = "hola"\na2 = { texto = "adiós", audio = "grabaciones/despedida.ogg" }\n')
     p = Presenter.load(tmp_path)
-    assert p.count() == 1 and set(p.audio) == {"x.a1"}
-    assert p.pick("x")["audio"] is True
+    audio = {line.id: line.audio for line in p.cues["x"]}
+    assert audio == {"x.a1": "audio/otras/x/a1.mp3", "x.a2": "grabaciones/despedida.ogg"}
+    assert p.audio == {} and p.pick("x")["audio"] is False  # only pointers so far
+
+
+def test_only_real_recordings_count(tmp_path: Path) -> None:
+    write_lines(tmp_path, '[x]\na1 = { texto = "uno", audio = "audio/x/a1.mp3" }\n'
+                          'a2 = { texto = "dos", audio = "audio/x/a2.mp3" }\n'
+                          'a3 = { texto = "tres", audio = "audio/x/a3.wav" }\n'
+                          'a4 = { texto = "hola {nombre}", audio = "audio/x/a4.mp3" }\n')
+    folder = tmp_path / "audio" / "x"
+    folder.mkdir(parents=True)
+    (folder / "a1.mp3").write_bytes(FAKE_MP3)
+    (folder / "a2.mp3").write_text("pendiente de grabar con IndexTTS" * 40, encoding="utf-8")  # a placeholder
+    (folder / "a3.wav").write_bytes(b"RIFF\0\0\0\0WAVE" + bytes(1024))
+    (folder / "a4.mp3").write_bytes(FAKE_MP3)
+    p = Presenter.load(tmp_path)
+    assert set(p.audio) == {"x.a1", "x.a3", "x.a4"}
+    assert is_real_audio(folder / "a1.mp3") and not is_real_audio(folder / "a2.mp3")
+    assert not is_real_audio(folder / "nada.mp3") and not is_real_audio(folder)
+    for _ in range(20):
+        line = p.pick("x", nombre="Ana")
+        assert line["audio"] is (line["id"] in ("x.a1", "x.a3"))  # a line with a name never uses audio
+
+
+def test_tiny_file_is_not_audio(tmp_path: Path) -> None:
+    (tmp_path / "a.mp3").write_bytes(b"ID3")
+    assert not is_real_audio(tmp_path / "a.mp3")
+
+
+def test_bad_audio_pointers_fall_back(tmp_path: Path) -> None:
+    write_lines(tmp_path, '[x]\na1 = { texto = "uno", audio = "../fuera.mp3" }\n'
+                          'a2 = { texto = "dos", audio = "C:/x.mp3" }\n'
+                          'a3 = { texto = "tres", audio = "audio/x/a3.txt" }\n'
+                          'a4 = { texto = "cuatro", voz = "rara" }\n')
+    p = Presenter.load(tmp_path)
+    assert [line.audio for line in p.cues["x"]] == [f"audio/otras/x/a{i}.mp3" for i in range(1, 5)]
+    assert len(p.errors) == 4
+
+
+def test_real_frases_file_has_one_audio_per_line(root: Path) -> None:
+    p = Presenter.load(root / "presentadora")
+    lines = [line for lines in p.cues.values() for line in lines]
+    assert lines and len({line.audio for line in lines}) == len(lines)
 
 
 # ----- director.reveal_cues ---------------------------------------------------
@@ -285,3 +331,73 @@ def test_round_awards_skip_ties(registry) -> None:
     }
     awards = {award["kind"]: award["player"] for award in game._round_awards()}
     assert awards == {"puntos": a, "rapido": a}
+
+
+# ----- question readings (audio/preguntas/<categoria>/lecturas.toml) -----------------------
+
+def test_readings_sync_keeps_edits_and_orphans(registry, tmp_path: Path) -> None:
+    from test_engine import make_library
+
+    from familygame.host.readings import load_readings, sync_readings
+
+    library = make_library(registry)
+    report = sync_readings(library, tmp_path)
+    readings, errors = load_readings(tmp_path)
+    assert not errors and readings and all(not r.real for r in readings.values())
+    assert sum(r["added"] for r in report.values()) == len(readings)
+    key, first = next(iter(readings.items()))
+    cat, digest = key.split(":")
+    file = tmp_path / "audio" / "preguntas" / cat / "lecturas.toml"
+    file.write_text(file.read_text(encoding="utf-8").replace(first.text, "Texto retocado")
+                    + 'viejo00000000 = { texto = "Pregunta borrada", audio = "viejo00000000.mp3" }\n',
+                    encoding="utf-8")
+    (file.parent / f"{digest}.mp3").write_bytes(FAKE_MP3)
+    report = sync_readings(library, tmp_path)
+    assert report[cat]["added"] == 0 and report[cat]["orphans"] == 1
+    readings, _ = load_readings(tmp_path)
+    assert readings[key].text == "Texto retocado" and readings[key].real
+    assert f"{cat}:viejo00000000" in readings
+
+
+def test_presenter_reads_questions_from_their_file(tmp_path: Path) -> None:
+    write_lines(tmp_path, '[x]\na1 = "hola"\n')
+    folder = tmp_path / "audio" / "preguntas" / "ciencia"
+    folder.mkdir(parents=True)
+    (folder / "lecturas.toml").write_text(
+        'abc = { texto = "¿Qué es el H2O?", audio = "abc.mp3" }\n'
+        'def = { texto = "¿Y esto?", audio = "def.mp3" }\n'
+        'mal = { texto = "fuera", audio = "../../x.mp3" }\n', encoding="utf-8")
+    (folder / "abc.mp3").write_bytes(FAKE_MP3)
+    (folder / "def.mp3").write_bytes(b"")  # an empty file is only a pointer
+    p = Presenter.load(tmp_path)
+    assert p.reading("ciencia:abc") == {"id": "pregunta:ciencia:abc", "text": "¿Qué es el H2O?", "audio": True}
+    assert p.reading("ciencia:def")["audio"] is False
+    assert p.reading("ciencia:otra") is None and p.reading("ciencia:mal") is None
+    assert p.audio["pregunta:ciencia:abc"] == (folder / "abc.mp3").resolve()
+    assert any("mal" in e for e in p.errors)
+
+
+def test_default_audio_folders_by_situation() -> None:
+    from familygame.host.presenter import default_audio
+
+    assert default_audio("partida.inicio", "a1") == "audio/inicio/a1.mp3"
+    assert default_audio("turno", "a2") == "audio/turno/a2.mp3"
+    assert default_audio("turno.ruleta", "a1") == "audio/turno/ruleta/a1.mp3"
+    assert default_audio("revelar.solitario.bien", "a3") == "audio/solucion/solitario/bien/a3.mp3"
+    assert default_audio("pregunta.tipo.test", "a1") == "audio/entradilla/tipo/test/a1.mp3"
+    assert default_audio("rara.cosa", "a1") == "audio/otras/rara/cosa/a1.mp3"
+
+
+def test_tv_view_carries_the_question_reading(registry) -> None:
+    from familygame.host.readings import Reading
+
+    game, (a, _) = new_game(registry, Presenter(parse_lines(LINES)[0], rng=Random(0)))
+    keys = [q.key for cat in game.library.categories.values() for q in cat.questions]
+    game.presenter.readings = {k: Reading(k, f"Lectura {k}", f"{k}.mp3", Path(f"{k}.mp3"), True) for k in keys}
+    clock = Clock()
+    game.start(a, clock())
+    act(game, clock)
+    assert game.phase in (E.BRIEFING, E.READING), game.phase
+    key = game.current.question.key
+    assert game.tv_view()["question"]["reading"] == {"id": f"pregunta:{key}", "text": f"Lectura {key}", "audio": True}
+    assert "reading" not in game.phone_view(a)["question"]

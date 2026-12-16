@@ -2,9 +2,18 @@
 
 Lines live in ``presentadora/frases.toml`` (see ``docs/presentadora.md``). Each table is a
 *cue* (``[turno.ruleta]``) and each key inside it is one line with a stable id
-(``turno.ruleta.a1``), so recorded audio can be matched to it later. Lines may carry
-placeholders such as ``{nombre}``; a line is only used when every placeholder it needs
-has a value.
+(``turno.ruleta.a1``)::
+
+    a1 = { texto = "Gira la ruleta.", audio = "audio/turno/ruleta/a1.mp3" }
+
+``audio`` points to the recording of that line (made later, e.g. with IndexTTS). Until a real
+audio file is there the pointer is just a name and the TV uses the browser voice. A plain
+string (``a1 = "Gira la ruleta."``) is also accepted and points to the default path. Lines may
+carry placeholders such as ``{nombre}``; a line is only used when every placeholder it needs
+has a value, and such lines always use the browser voice (a recording cannot say the name).
+
+The literal reading of each question lives apart, one file per category with its recordings:
+``audio/preguntas/<categoria>/lecturas.toml`` (see ``readings.py``).
 
 Pure logic: no clock, an injected ``Random``.
 """
@@ -24,6 +33,7 @@ log = logging.getLogger(__name__)
 
 RECENT = 40  # lines not repeated until this many others have been said
 AUDIO_EXTENSIONS = (".mp3", ".ogg", ".wav")
+MIN_AUDIO_BYTES = 512  # anything smaller is a placeholder, not a recording
 CHARS_PER_SECOND = 14.0  # rough speaking speed, to give the TV time to say the intro
 
 
@@ -34,6 +44,7 @@ class Line:
     id: str
     text: str
     fields: frozenset[str]
+    audio: str = ""  # pointer to its recording, relative to the presenter folder
 
     @property
     def fixed(self) -> bool:
@@ -46,8 +57,43 @@ def _fields(text: str) -> frozenset[str]:
     return frozenset(name for _, name, _, _ in string.Formatter().parse(text) if name)
 
 
+# Audio folder of each situation (longest cue prefix wins); the rest of the cue becomes subfolders.
+SITUATION_FOLDERS = {
+    "partida.inicio": "inicio", "elegir": "eleccion", "turno": "turno", "pregunta": "entradilla",
+    "especialista": "especialista", "revelar": "solucion", "intermedio": "marcador",
+    "desempate": "desempate", "final": "final",
+}
+READINGS_DIR = "audio/preguntas"  # literal question readings: <categoria>/lecturas.toml + recordings
+
+
+def default_audio(cue: str, key: str) -> str:
+    """Where the recording of a line goes when the file does not say.
+
+    ``turno.ruleta`` / ``a1`` -> ``audio/turno/ruleta/a1.mp3``; ``revelar.nadie`` -> ``audio/solucion/nadie/...``.
+    """
+    prefix = max((p for p in SITUATION_FOLDERS if cue == p or cue.startswith(p + ".")), key=len, default="")
+    rest = cue[len(prefix):].strip(".").split(".") if prefix else ["otras", *cue.split(".")]
+    folders = [SITUATION_FOLDERS[prefix]] if prefix else []
+    return "/".join(["audio", *folders, *[r for r in rest if r], f"{key}.mp3"])
+
+
+def _audio_pointer(value: Any, cue: str, key: str, path: str, errors: list[str]) -> str:
+    if value is None:
+        return default_audio(cue, key)
+    pointer = value.strip().replace("\\", "/") if isinstance(value, str) else ""
+    parts = pointer.split("/")
+    if (not pointer or pointer.startswith("/") or ":" in pointer or ".." in parts
+            or Path(pointer).suffix.lower() not in AUDIO_EXTENSIONS):
+        errors.append(f"{path}: «audio» debe ser una ruta relativa a .mp3, .ogg o .wav (se usa la de siempre)")
+        return default_audio(cue, key)
+    return pointer
+
+
 def parse_lines(data: dict[str, Any], prefix: str = "") -> tuple[dict[str, list[Line]], list[str]]:
     """Turn the TOML tables into ``{cue: [Line, ...]}``.
+
+    A line is either a string or an inline table ``{ texto = "...", audio = "..." }``; any other
+    table is a deeper cue.
 
     Returns:
         The lines by cue and a list of problems found (bad entries are skipped).
@@ -56,23 +102,48 @@ def parse_lines(data: dict[str, Any], prefix: str = "") -> tuple[dict[str, list[
     errors: list[str] = []
     for key, value in data.items():
         path = f"{prefix}.{key}" if prefix else key
-        if isinstance(value, dict):
+        if isinstance(value, dict) and "texto" not in value:
             sub, errs = parse_lines(value, path)
             for cue, lines in sub.items():
                 cues.setdefault(cue, []).extend(lines)
             errors.extend(errs)
-        elif isinstance(value, str) and prefix:
-            text = " ".join(value.split())
-            try:
-                fields = _fields(text)
-            except ValueError as exc:
-                errors.append(f"{path}: llaves mal cerradas ({exc})")
-                continue
-            if text:
-                cues.setdefault(prefix, []).append(Line(path, text, fields))
-        else:
+            continue
+        raw = value.get("texto") if isinstance(value, dict) else value
+        if not isinstance(raw, str) or not prefix:
             errors.append(f"{path}: se esperaba un texto dentro de una sección")
+            continue
+        if isinstance(value, dict) and set(value) - {"texto", "audio"}:
+            errors.append(f"{path}: campos desconocidos {sorted(set(value) - {'texto', 'audio'})}")
+        text = " ".join(raw.split())
+        try:
+            fields = _fields(text)
+        except ValueError as exc:
+            errors.append(f"{path}: llaves mal cerradas ({exc})")
+            continue
+        if not text:
+            continue
+        audio = _audio_pointer(value.get("audio") if isinstance(value, dict) else None, prefix, key, path, errors)
+        cues.setdefault(prefix, []).append(Line(path, text, fields, audio))
     return cues, errors
+
+
+def is_real_audio(path: Path) -> bool:
+    """True if ``path`` holds an actual recording, not a missing file or a placeholder.
+
+    Checks the size and the file signature (MP3, Ogg, WAV or FLAC), whatever the extension says.
+    """
+    try:
+        if not path.is_file() or path.stat().st_size < MIN_AUDIO_BYTES:
+            return False
+        with path.open("rb") as fh:
+            head = fh.read(12)
+    except OSError:
+        return False
+    if head.startswith((b"ID3", b"OggS", b"fLaC")):
+        return True
+    if head.startswith(b"RIFF") and head[8:12] == b"WAVE":
+        return True
+    return len(head) >= 2 and head[0] == 0xFF and head[1] & 0xE0 == 0xE0  # bare MPEG audio frame
 
 
 def speech_seconds(text: str) -> float:
@@ -94,8 +165,9 @@ class Presenter:
     ) -> None:
         self.cues = cues or {}
         self.rng = rng or Random()  # her own, so the match draws stay the same with or without her
-        self.audio: dict[str, Path] = dict(audio or {})  # line id -> recorded file in presentadora/audio/
+        self.audio: dict[str, Path] = dict(audio or {})  # line id -> its real recording
         self.recent: deque[str] = deque(maxlen=RECENT)
+        self.readings: dict[str, Any] = {}  # question key -> Reading (see readings.py)
         self.errors: list[str] = []
 
     @classmethod
@@ -118,10 +190,38 @@ class Presenter:
         presenter.cues, presenter.errors = parse_lines(data)
         for err in presenter.errors:
             log.warning("Presentadora: %s", err)
-        audio_dir = folder / "audio"
-        if audio_dir.is_dir():
-            presenter.audio = {f.stem: f for f in audio_dir.iterdir() if f.suffix.lower() in AUDIO_EXTENSIONS}
+        presenter.audio = {
+            line.id: target for line, target, real in presenter.audio_status(folder) if real
+        }
+        from familygame.host.readings import load_readings  # here to avoid an import cycle
+
+        presenter.readings, errors = load_readings(folder)
+        presenter.errors.extend(errors)
+        for reading in presenter.readings.values():
+            if reading.real:
+                presenter.audio[reading.id] = reading.path
         return presenter
+
+    def reading(self, question_key: str) -> dict[str, Any] | None:
+        """How to read a question aloud: its text in ``lecturas.toml`` and whether it is recorded."""
+        found = self.readings.get(question_key)
+        if found is None:
+            return None
+        return {"id": found.id, "text": found.text, "audio": found.real}
+
+    def audio_status(self, folder: Path) -> list[tuple[Line, Path, bool]]:
+        """Every line with the file its pointer names and whether a real recording is there.
+
+        Pointers that leave ``folder`` count as missing.
+        """
+        root = folder.resolve()
+        status = []
+        for lines in self.cues.values():
+            for line in lines:
+                target = (root / line.audio).resolve()
+                inside = target == root or root in target.parents
+                status.append((line, target, inside and is_real_audio(target)))
+        return status
 
     def count(self) -> int:
         return sum(len(lines) for lines in self.cues.values())

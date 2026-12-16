@@ -2017,6 +2017,8 @@ class Game:
             info["data"] = {**info["data"], **q.tv_data(cur.state)}
         elif pid in cur.participants:
             info["data"] = {**info["data"], **q.private_data(cur.state, pid)}
+        if pid is None and self.phase in (BRIEFING, READING):  # what the TV says aloud (lecturas.toml)
+            info["reading"] = self.presenter.reading(q.key)
         info.update(
             {
                 "title": q.display_name, "rules": q.rules, "family": cur.family,
