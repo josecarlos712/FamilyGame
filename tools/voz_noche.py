@@ -1,7 +1,9 @@
 """Grabación nocturna desatendida de lecturas de preguntas con IndexTTS.
 
 Uso:
-    .venv\\Scripts\\python tools\\voz_noche.py --hasta 09:00 --pausa 05:30-06:15 [--tanda 150] [--dry-run]
+    .venv\\Scripts\\python tools\\voz_noche.py [--hasta 09:00] --pausa 05:30-06:15 [--tanda 150] [--dry-run]
+
+Sin --hasta sigue hasta acabar las lecturas o hasta que se pare con Ctrl+C.
 
 Graba por tandas las lecturas «limpias» (sin números, siglas ni símbolos) que aún no tienen audio
 real, repartidas por categorías, solo cuando la GPU está libre y fuera de las pausas. Estado, guiones
@@ -43,6 +45,7 @@ POLL = 5.0
 MIN_BYTES = 1000
 MAX_FAILS = 2
 MAX_EMPTY_BATCHES = 3
+NO_LIMIT = datetime(9999, 12, 31)  # --hasta not given: run until done or stopped
 FORBIDDEN = set("=/+°×*−%&@#~^<>|_[]{}")
 ACRONYM = re.compile(r"[A-ZÁÉÍÓÚÜÑ]{2,}")
 FFMPEG_FILTER = (
@@ -218,7 +221,8 @@ class Night:
         guion = out_dir / "guion.txt"
         guion.write_text("".join(r.text + "\n" for r in items), encoding="utf-8")
         cmd = [self.tts, "--voice", "familygame_narradora", "-f", str(guion), "--lines", "-o", str(out_dir)]
-        log.info("Tanda de %d líneas en %s (hasta las %s).", len(items), out_dir.name, stop_at.strftime("%H:%M"))
+        limit = "sin hora de parada" if stop_at >= NO_LIMIT else f"hasta las {stop_at:%H:%M}"
+        log.info("Tanda de %d líneas en %s (%s).", len(items), out_dir.name, limit)
         killed = False
         code: int | None = None
         try:
@@ -315,7 +319,7 @@ def summary(night: Night) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--hasta", required=True, help="hora de parada HH:MM (la siguiente que llegue)")
+    parser.add_argument("--hasta", help="hora de parada HH:MM (la siguiente que llegue); sin ella, hasta acabar")
     parser.add_argument("--pausa", action="append", default=[], help="ventana sin GPU HH:MM-HH:MM (repetible)")
     parser.add_argument("--tanda", type=int, default=150, help="líneas por llamada al TTS")
     parser.add_argument("--tts", default=DEFAULT_TTS, help="ruta de tts.bat")
@@ -323,7 +327,7 @@ def main() -> int:
     args = parser.parse_args()
     try:
         pauses = [parse_pause(p) for p in args.pausa]
-        hasta = next_occurrence(datetime.now(), parse_hhmm(args.hasta))
+        hasta = next_occurrence(datetime.now(), parse_hhmm(args.hasta)) if args.hasta else NO_LIMIT
     except ValueError as exc:
         parser.error(str(exc))
 
@@ -344,7 +348,8 @@ def main() -> int:
         print("Primeras 10:")
         for r in pending[:10]:
             print(f"  [{category(r)}] {r.text}")
-        print(f"Ahora {now:%d/%m %H:%M} -> hasta {hasta:%d/%m %H:%M}, tandas de {args.tanda}")
+        until = "hasta acabar o Ctrl+C" if hasta >= NO_LIMIT else f"hasta {hasta:%d/%m %H:%M}"
+        print(f"Ahora {now:%d/%m %H:%M} -> {until}, tandas de {args.tanda}")
         for s, e in pause_windows(now, pauses):
             if e > now and s < hasta:
                 print(f"  pausa {s:%d/%m %H:%M} - {e:%H:%M}")

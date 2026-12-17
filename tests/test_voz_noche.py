@@ -157,3 +157,11 @@ def test_read_aloud_keys_skip_specialist_categories() -> None:
     cats = {k.split(":", 1)[0] for k in keys}
     assert "historia" in cats
     assert "tecnologia" not in cats and "la-que-se-avecina" not in cats
+
+
+def test_without_limit_the_next_stop_is_the_pause() -> None:
+    from datetime import datetime
+    now = datetime(2026, 12, 18, 1, 0)
+    stop = vn.next_stop(now, vn.NO_LIMIT, [vn.parse_pause("05:30-06:15")])
+    assert stop == datetime(2026, 12, 18, 5, 30)
+    assert vn.pause_end(datetime(2026, 12, 18, 6, 0), [vn.parse_pause("05:30-06:15")]) == datetime(2026, 12, 18, 6, 15)
