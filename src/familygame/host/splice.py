@@ -31,16 +31,19 @@ VALORES_DIR = "audio/valores"
 SAMPLE_RATE = 44100
 CROSSFADE = round(0.012 * SAMPLE_RATE)  # 12 ms
 GAIN_RANGE = (0.5, 2.0)
+VALUE_AIR = 0.08  # seconds of silence put before a value that follows another piece
 
 FIELD_CLASS = {"nombre": "nombre", "nombres": "nombre", "otro": "nombre", "categoria": "categoria", "racha": "numero",
                "ronda": "numero", "premio": "premio"}
 FILLERS = {"nombre": "Marta", "nombres": "Marta y Lucía", "otro": "Lucía", "categoria": "Historia", "racha": "siete", "ronda": "dos",
            "premio": "El rayo"}
+# Every carrier leaves a pause before the value (so its attack is whole) and a pause or a «t» closure
+# after it (so the cut lands in silence, never inside a word).
 VALUE_CARRIERS = {
-    "ini": "{v} toca ahora.",  # the «t» closure leaves a clean gap after the value "ini_coma": "{v}, te toca a ti.", "ini_fin": "{v}. Eso es.",
-    "med": "Madre mía, {v} va con todo.", "med_coma": "Pues ahora {v}, que no se diga.",
-    "med_fin": "Y esto se lo lleva {v}.",
-    "lista_y": "Pues ahora {v} y Marta.", "lista_coma": "Pues ahora {v}, Marta y Lucía.",
+    "ini": "Vale. {v} toca ahora.", "ini_coma": "Vale. {v}, toca ahora.", "ini_fin": "Vale. {v}. Toca ahora.",
+    "med": "Madre mía, {v} toca con todo.", "med_coma": "Pues ahora, {v}, toca ya.",
+    "med_fin": "Y esto se lo lleva… {v}. Toca ahora.",
+    "lista_y": "Pues ahora, {v} y… Marta.", "lista_coma": "Pues ahora, {v}, Marta y Lucía.",
 }
 LIST_VARIANTS = ("lista_y", "lista_coma")  # names inside a list of several: «Ana, Luis y Marta»
 NUMBER_WORDS = (
@@ -239,12 +242,15 @@ def assemble(parts: list[tuple[Any, ...]], dest: Path) -> None:
     if not parts:
         raise ValueError("no hay trozos que unir")
     out: list[float] = []
+    air = [0.0] * round(VALUE_AIR * SAMPLE_RATE)
     for part in parts:
         samples = [float(s) for s in _read(part[1])]
         if part[0] == "valor":
             own = _rms(_read(part[1]))
             gain = min(max(part[2] / own, GAIN_RANGE[0]), GAIN_RANGE[1]) if own > 0 else 1.0
             samples = [s * gain for s in samples]
+            # a short breath before the value so it is not rushed in (its clip already ends in >= 200 ms of quiet)
+            samples = (air if out else []) + samples
         overlap = min(CROSSFADE, len(out), len(samples)) if out else 0
         for i in range(overlap):
             theta = (math.pi / 2) * i / (overlap - 1) if overlap > 1 else 0.0

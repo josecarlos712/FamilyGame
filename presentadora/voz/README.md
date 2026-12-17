@@ -74,7 +74,8 @@ trozos (sección siguiente). Sin grabación no se lee nada: no hay voz del naveg
   en frases portadoras cortas, en la misma variante de posición (`ini`, `ini_coma`, `ini_fin`, `med`,
   `med_coma`, `med_fin`, `lista_coma`/`lista_y`) y se cortan en
   `presentadora/audio/valores/<clase>/<variante>/<slug>.wav` (nombre, categoria, numero 1–20 en
-  letras, premio). El servidor une todo en un WAV (fundido de 12 ms) en `data/voz_cache/`. Todo o
+  letras, premio). El servidor une todo en un WAV (fundido de 12 ms y 80 ms de pausa antes de cada valor; cada valor
+  acaba con al menos 200 ms de silencio) en `data/voz_cache/`. Todo o
   nada: si falta una pieza, la frase no suena.
 - Regenerar:
 

@@ -230,7 +230,7 @@ opciones de las mecánicas.
   `ini_coma`, `ini_fin`, `med`, `med_coma`, `med_fin`, y `lista_coma`/`lista_y` para listas de
   nombres) y se cortan igual en `presentadora/audio/valores/<clase>/<variante>/<slug>.wav` (clases:
   nombre, categoria, numero del 1 al 20 en letras, premio).
-- Al reproducir, el servidor une fragmentos y valores en un WAV (fundido de 12 ms, volumen del valor
+- Al reproducir, el servidor une fragmentos y valores en un WAV (fundido de 12 ms, 80 ms de pausa antes de cada valor, volumen del valor
   igualado al del relleno) en caché en `data/voz_cache/`. Varios nombres («Ana y Luis») suenan
   «Ana, Luis y Marta» desde clips `lista_coma` / `lista_y`. Todo o nada: si falta una pieza, la frase
   no suena.

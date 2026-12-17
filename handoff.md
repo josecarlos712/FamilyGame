@@ -66,18 +66,27 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   grabación (232 enteras, 191 a trozos) y no falta ningún valor del manifiesto. Las piezas que
   fallan se regraban solas, una toma por frase, y solo se repiten las que vuelven a fallar, con otra
   `--seed` (con una sola línea `tts.bat` nombra el MP3 con fecha: renombrarlo a `es_001.mp3`).
-  `voz_cortar.py` acepta cifras de Whisper («7» = «siete»). Los valores `ini_fin` («Geografía. Eso
-  es.») se cortan en la pausa del punto (primer tramo ≥ 0,3 s bajo −33 dB), porque Whisper alarga
-  el final de la palabra; antes se colaba el «Eso es». Trampa: `data/voz_cache/` se indexa por el id
-  de la frase, no por el contenido de las piezas; si recortas piezas, vacíala.
-  Valores `ini`: la portadora es «{v} toca ahora.» (antes «va primero»: sin hueco tras la palabra,
-  el corte caía en una consonante interna, «Cienci|a»). `first_gap` corta en el silencio de la «t»;
-  si no lo hay, vuelve al punto más silencioso. Los 41 `ini` se regrabaron así el 17/12. Una
-  palabra suelta al principio del audio pierde el ataque suave («Geografía» → «Teografía»): por eso
-  `ini_fin/geografia` sale de «Categoría estrella: Geografía. Así de claro.». Whisper desvaría con
-  palabras sueltas: compruébalas en la toma entera, no en el recorte. Fallos típicos de IndexTTS: se come la
-  palabra en portadoras cortas o dice «Por qué mon» por «Pokémon». El usuario oyó la muestra: trozos sueltos sonaban mal; recortados de frase
-  entera, bien.
+  `voz_cortar.py` acepta cifras de Whisper («7» = «siete», también decenas).
+  **Reglas de los valores (petición del usuario: «más aire, que no atropelle»):**
+  - Cada pieza acaba con ≥ 200 ms de silencio tras la palabra (`with_tail` rellena; si el corte acaba
+    con voz, es un fallo y se regraba). Al montar se pone 80 ms de silencio delante de cada valor
+    (`VALUE_AIR`).
+  - Las portadoras (`VALUE_CARRIERS`) dejan pausa antes del valor («Vale.», coma, «…») y pausa o una
+    «t» después («toca»). Sin pausa delante, la voz arranca en el milisegundo 0 y se pierde el ataque
+    («Teografía»); sin hueco detrás, el corte caía dentro de la palabra («Cienci|a»).
+  - El corte busca silencios reales (10 ms bajo −45 dB): `first_gap`/`last_gap` alrededor del tiempo
+    de Whisper, y en final de frase o listas exige ≥ 120 ms (una «t» interna, como en «cuatro», dura
+    ~50 ms y engañaba). `lead_start`/`tail_end` usan tramos de 10 ms (un pico de ruido los engañaba).
+  - El 17/12 se revisaron las 197 piezas: 140 rellenadas, ~140 regrabadas con portadoras nuevas, «Ana»
+    (`ini_coma`) y «Luis y» (`lista_y`) cortadas a mano por sus silencios. Las anteriores están en
+    `data/olvidados/valores_antes_20261217/` (fuera de git). Muestras antes/después:
+    `data/muestras_voz/`.
+  - Comprobar: que acaben en silencio con ≥ 200 ms de cola y que la duración cuadre con las sílabas
+    (≈ 0,22 s por sílaba; los monosílabos dan 0,4–0,5 s y es normal). Whisper desvaría con palabras
+    sueltas («Cogotafía»): no sirve para juzgar un recorte, solo la toma entera.
+  Trampa: `data/voz_cache/` se indexa por el id de la frase, no por el contenido de las piezas; si
+  recortas piezas, vacíala. Fallos típicos de IndexTTS: se salta el «Vale.» del principio, se come la
+  palabra en portadoras cortas o dice «Por qué mon» por «Pokémon».
 - **Nombres en vivo:** `[voz]` en `config.local.toml` (fuera de git). Al unirse, renombrar o empezar,
   los nombres sin voz se generan en segundo plano si la GPU usa ≤ 3000 MiB. `tools/bots.py
   --nombres Ana,Luis,Marta` para probar con nombres reales (ya grabados).

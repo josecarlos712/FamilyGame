@@ -98,7 +98,7 @@ def test_manifest(tmp_path: Path) -> None:
     values = [i for i in items if i["tipo"] == "valor"]
     assert {(v["clase"], v["variante"], v["slug"]) for v in values} == {  # only classes/variants in use
         ("nombre", v, "ana") for v in ("med_coma", "lista_y", "lista_coma")}
-    assert any(v["texto"] == "Pues ahora Ana, que no se diga." for v in values)
+    assert any(v["texto"] == "Pues ahora, Ana, toca ya." for v in values)
     assert (out / "guion.txt").read_text(encoding="utf-8").splitlines() == [i["texto"] for i in items]
     assert res == {"lineas": 1, "grabadas": 0, "frases": 1, "valores": 3}
     record(tmp_path, line)
@@ -180,7 +180,7 @@ def test_manifest_list_variants(tmp_path: Path) -> None:
         encoding="utf-8"))["items"] if v["tipo"] == "valor"}
     assert set(values) == {"med_fin", "lista_y", "lista_coma"}
     assert values["lista_y"]["palabras"] == "Ana y" and values["lista_y"]["hasta_siguiente"] is True
-    assert values["lista_coma"]["texto"] == "Pues ahora Ana, Marta y Lucía." and "hasta_siguiente" not in values["med_fin"]
+    assert values["lista_coma"]["texto"] == "Pues ahora, Ana, Marta y Lucía." and "hasta_siguiente" not in values["med_fin"]
 
 
 # ----- assemble -----------------------------------------------------------------
@@ -203,8 +203,9 @@ def test_assemble_length_and_scaling(tmp_path: Path) -> None:
     out = tmp_path / "o.wav"
     assemble([("trozo", a), ("valor", b, own * 1.5), ("trozo", c)], out)
     data = read(out)
-    assert len(data) == 3000 + 4000 + 3000 - 2 * splice.CROSSFADE
-    middle = data[3100: 3000 + 4000 - 2 * splice.CROSSFADE - 100 - splice.CROSSFADE]
+    air = round(splice.VALUE_AIR * splice.SAMPLE_RATE)
+    assert len(data) == 3000 + air + 4000 + 3000 - 2 * splice.CROSSFADE
+    middle = data[3000 + air + 100: 3000 + air + 4000 - 2 * splice.CROSSFADE - 100]
     assert rms(middle) == pytest.approx(own * 1.5, rel=0.05)
     assemble([("valor", b, own * 10)], out)  # gain is clipped to 2.0
     assert rms(read(out)) == pytest.approx(own * 2.0, rel=0.01)
@@ -234,3 +235,28 @@ def test_route_serves_spliced_wav(client: TestClient, tmp_path: Path) -> None:  
     cache = next((tmp_path / "data" / "voz_cache").glob("*.wav"))
     cache.unlink()
     assert client.get(f"/voz/{got['id']}").status_code == 404  # piece vanished: browser voice takes over
+
+
+def test_every_variant_has_a_carrier_with_a_pause_before_the_value() -> None:
+    variants = {"ini", "ini_coma", "ini_fin", "med", "med_coma", "med_fin", *splice.LIST_VARIANTS}
+    assert set(splice.VALUE_CARRIERS) == variants
+    for variant, carrier in splice.VALUE_CARRIERS.items():
+        before = carrier.split("{v}")[0]
+        assert before.rstrip().endswith((".", ",", "…")), variant
+
+
+def test_assemble_breathes_before_a_value(tmp_path: Path) -> None:
+    def tone(name: str, seconds: float) -> Path:
+        path = tmp_path / name
+        with wave.open(str(path), "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(splice.SAMPLE_RATE)
+            n = round(seconds * splice.SAMPLE_RATE)
+            w.writeframes(array.array("h", [8000] * n).tobytes())
+        return path
+    frag, val = tone("f.wav", 0.1), tone("v.wav", 0.1)
+    out = tmp_path / "out.wav"
+    assemble([("trozo", frag), ("valor", val, 8000 / 32768)], out)
+    with wave.open(str(out)) as w:
+        n = w.getnframes()
+    expected = 2 * round(0.1 * splice.SAMPLE_RATE) + round(splice.VALUE_AIR * splice.SAMPLE_RATE) - splice.CROSSFADE
+    assert n == expected

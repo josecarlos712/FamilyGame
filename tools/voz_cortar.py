@@ -22,6 +22,7 @@ import numpy as np
 
 SR = 44100
 KEEP = 0.12  # seconds of silence kept at the clip edges
+TAIL = 0.20  # a value clip ends with at least this much quiet after the word (the user's rule)
 SILENCE = 10 ** (-45 / 20)
 MIN_FRAGMENT = 0.03
 TV_ALIASES = ("tv", "tele", "teve", "tb")
@@ -62,16 +63,26 @@ def rms(a: np.ndarray) -> float:
     return float(np.sqrt(np.mean(a ** 2))) if len(a) else 1e-9
 
 
+def loud_frames(a: np.ndarray) -> np.ndarray:
+    """Indices of 10 ms frames whose RMS is above SILENCE (single noise peaks do not count)."""
+    hop = int(0.01 * SR)
+    n = len(a) // hop
+    if not n:
+        return np.array([], dtype=int)
+    frames = a[:n * hop].reshape(n, hop)
+    return np.flatnonzero(np.sqrt(np.mean(frames ** 2, axis=1)) > SILENCE)
+
+
 def lead_start(a: np.ndarray) -> int:
     """Sample index where audio starts, keeping KEEP seconds of leading silence."""
-    loud = np.flatnonzero(np.abs(a) > SILENCE)
-    return max(0, int(loud[0]) - int(KEEP * SR)) if len(loud) else 0
+    loud = loud_frames(a)
+    return max(0, int(loud[0]) * int(0.01 * SR) - int(KEEP * SR)) if len(loud) else 0
 
 
 def tail_end(a: np.ndarray) -> int:
     """Sample index where audio ends, keeping KEEP seconds of trailing silence."""
-    loud = np.flatnonzero(np.abs(a) > SILENCE)
-    return min(len(a), int(loud[-1]) + 1 + int(KEEP * SR)) if len(loud) else len(a)
+    loud = loud_frames(a)
+    return min(len(a), (int(loud[-1]) + 1) * int(0.01 * SR) + int(KEEP * SR)) if len(loud) else len(a)
 
 
 def quiet(a: np.ndarray, t: float, win: float = 0.06) -> int:
@@ -117,6 +128,25 @@ def first_gap(a: np.ndarray, t: float, before: float = 0.06, after: float = 0.25
             run += 1
             if run >= need:
                 return k + hop - run * hop + 2 * hop
+        else:
+            run = 0
+    return None
+
+
+def last_gap(a: np.ndarray, t: float, before: float = 0.25, after: float = 0.06,
+             min_len: float = 0.03) -> int | None:
+    """Cut point in the last silent run (below -45 dBFS, ``min_len`` s) from ``t - before`` to ``t + after``.
+
+    Returns the run's end minus 20 ms of it, or None when there is no such gap.
+    """
+    hop = int(0.01 * SR)
+    need, run = max(1, int(round(min_len / 0.01))), 0
+    lo, hi = max(0, int((t - before) * SR)), min(len(a), int((t + after) * SR))
+    for k in range(hi - hop, lo - 1, -hop):
+        if np.sqrt(np.mean(a[k:k + hop] ** 2)) < SILENCE:
+            run += 1
+            if run >= need:
+                return k + run * hop - 2 * hop
         else:
             run = 0
     return None
@@ -214,17 +244,26 @@ def cut_value(a: np.ndarray, words: list[dict], item: dict, dest: Path) -> None:
     """Write the value clip for a ``valor`` item."""
     i, j = find_span(words, item["palabras"])
     var = item["variante"]
-    s = lead_start(a) if var.startswith("ini") else quiet(a, words[i]["start"])
+    if i == 0:  # the value opens the take (old carriers); new ones put «Vale.» before it
+        s = lead_start(a)
+    else:
+        gap = last_gap(a, words[i]["start"])
+        s = gap if gap is not None else quiet(a, words[i]["start"])
     if item.get("hasta_siguiente"):
-        e = quiet(a, words[j + 1]["start"]) if j + 1 < len(words) else len(a)
-    elif var.endswith("_fin") and j + 1 < len(words):  # «Geografía. Eso es.»: stop in the gap, not at the end
-        gap_start, gap_end = words[j]["end"], max(words[j]["end"], words[j + 1]["start"])
-        e = quiet(a, (gap_start + gap_end) / 2, win=max(0.02, (gap_end - gap_start) / 2))
-        e = s + tail_end(a[s:e])
-        # Whisper may place the word end late: stop at the full stop's pause (from where the voice starts)
-        pause = first_pause(a, s + int((KEEP + 0.1) * SR), e)
-        if pause is not None:
-            e = min(e, pause + int(KEEP * SR))
+        if j + 1 < len(words):  # «Luis y… | Marta»: end in the first pause after «y» (Whisper misplaces «Marta»)
+            gap = first_gap(a, words[j]["end"], before=0.06, after=0.8, min_len=0.12)
+            e = gap if gap is not None else quiet(a, words[j + 1]["start"])
+        else:
+            e = len(a)
+    elif var.endswith("_fin") and j + 1 < len(words):  # «… Geografía. Toca ahora.»: stop in the full stop's pause
+        # Whisper may place the word end late («Geografía» ending after «Eso es»): the first long pause
+        # (breath included) after the voice starts wins when it comes earlier.
+        look_from = words[j]["end"]
+        pause = first_pause(a, s + int((KEEP + 0.1) * SR), len(a))
+        if pause is not None and pause / SR < look_from:
+            look_from = pause / SR
+        gap = first_gap(a, look_from, before=0.06, after=0.8, min_len=0.12)  # a real pause, not a «t» inside the word
+        e = gap if gap is not None else quiet(a, look_from)
     elif var.endswith("_fin"):
         e = tail_end(a)
     else:
@@ -234,7 +273,18 @@ def cut_value(a: np.ndarray, words: list[dict], item: dict, dest: Path) -> None:
         e = gap if gap is not None else quiet(a, words[j]["end"])
     if e <= s:
         raise LookupError("empty cut")
-    write_wav(a[s:e], dest)
+    write_wav(with_tail(a[s:e]), dest)
+
+
+def with_tail(clip: np.ndarray) -> np.ndarray:
+    """``clip`` with at least TAIL seconds of quiet after the last voiced frame; LookupError if it ends in voice."""
+    loud = loud_frames(clip)
+    hop = int(0.01 * SR)
+    if not len(loud) or rms(clip[-hop:]) > SILENCE:
+        raise LookupError("el corte acaba con voz")
+    quiet_after = len(clip) - (int(loud[-1]) + 1) * hop
+    missing = int(TAIL * SR) - quiet_after
+    return np.concatenate([clip, np.zeros(missing, np.float32)]) if missing > 0 else clip
 
 
 def main() -> int:
