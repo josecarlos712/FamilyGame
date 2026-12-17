@@ -5,6 +5,7 @@ nombre = "Tecnología"
 icono = "💻"
 color = "#22b8cf"
 descripcion = "Móviles, internet, ordenadores y trucos del día a día"
+especialista = true
 
 [[pregunta]]
 enunciado = "¿Qué significa la «W» de Wi-Fi en el uso cotidiano?"

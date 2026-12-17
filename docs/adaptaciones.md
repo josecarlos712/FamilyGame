@@ -21,7 +21,7 @@ originales. Las cifras cambian al editar el banco.
 
 El reparto por categoría es Geografía (233), Cine y TV (217), Arte (215), Historia (202),
 Deportes (196), Ciencia (157), Cultura (146), La que se avecina (108), Animales y naturaleza (99),
-Años 80 y 90 (94) y Tecnología (63). Las especialidades se mantienen aparte: desde que La que se avecina y Años 80 y 90 pasaron a especialidad, sus adaptaciones ya no salen en las rondas normales.
+Años 80 y 90 (94) y Tecnología (63). Las especialidades se mantienen aparte: desde que La que se avecina y Años 80 y 90 pasaron a especialidad, sus adaptaciones ya no salen en las rondas normales (igual que Tecnología).
 
 El [segundo catálogo](adaptaciones-extra.md) aporta 720 variantes. Hay otras 65 votaciones
 en `salon.py` y 89 variantes en `sensory.py` con pictogramas y campanadas. Las doce mecánicas

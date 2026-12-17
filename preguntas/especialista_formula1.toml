@@ -1,0 +1,116 @@
+# Categoría especialista: solo sale en la ronda «Especialista» para quien la haya elegido.
+# Solo valen tipos que se juegan en el móvil (test, slider, rango, mapa…). Añade preguntas con el editor.
+[categoria]
+nombre = "Fórmula 1"
+icono = "🏎️"
+color = "#e03131"
+descripcion = "Pilotos, escuderías, circuitos y campeonatos"
+especialista = true
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se disputó el primer Mundial de Fórmula 1?"
+min = 1940
+max = 1970
+paso = 1
+respuesta = 1950
+tolerancia = 0
+inicio = 1960
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos títulos mundiales de pilotos ganó Fernando Alonso?"
+min = 0
+max = 7
+paso = 1
+respuesta = 2
+tolerancia = 0
+inicio = 4
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos títulos mundiales de pilotos ganó Michael Schumacher?"
+min = 0
+max = 10
+paso = 1
+respuesta = 7
+tolerancia = 0
+inicio = 4
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué escudería ganó Fernando Alonso sus dos Mundiales?"
+opciones = ["Renault", "Ferrari", "McLaren", "Minardi"]
+correcta = "Renault"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué años fue campeón del mundo Fernando Alonso?"
+opciones = ["2005 y 2006", "2004 y 2005", "2006 y 2007", "2007 y 2012"]
+correcta = "2005 y 2006"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué escudería es la más antigua que sigue en la Fórmula 1?"
+opciones = ["Ferrari", "McLaren", "Williams", "Mercedes"]
+correcta = "Ferrari"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué indica la bandera a cuadros?"
+opciones = ["Final de la carrera", "Pista mojada", "Coche lento delante", "Sanción"]
+correcta = "Final de la carrera"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué bandera obliga a dejar pasar a un coche que va a doblarte?"
+opciones = ["Azul", "Amarilla", "Roja", "Verde"]
+correcta = "Azul"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad se corre el Gran Premio de Mónaco?"
+opciones = ["Montecarlo", "Niza", "San Remo", "Cannes"]
+correcta = "Montecarlo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el sistema que abre el alerón trasero para adelantar?"
+opciones = ["DRS", "KERS", "ABS", "ERS"]
+correcta = "DRS"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué piloto británico igualó los siete títulos de Schumacher?"
+opciones = ["Lewis Hamilton", "Jenson Button", "Nigel Mansell", "Damon Hill"]
+correcta = "Lewis Hamilton"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué circuito español acoge el Gran Premio de España desde 1991?"
+opciones = ["Montmeló (Barcelona-Cataluña)", "Jerez", "Jarama", "Valencia"]
+correcta = "Montmeló (Barcelona-Cataluña)"
+tiempo = 25
+dificultad = 2

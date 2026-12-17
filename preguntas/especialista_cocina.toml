@@ -1,0 +1,108 @@
+# Categoría especialista: solo sale en la ronda «Especialista» para quien la haya elegido.
+# Solo valen tipos que se juegan en el móvil (test, slider, rango, mapa…). Añade preguntas con el editor.
+[categoria]
+nombre = "Cocina"
+icono = "🍳"
+color = "#f08c00"
+descripcion = "Recetas, ingredientes, técnicas y platos del mundo"
+especialista = true
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué ingrediente da el color amarillo a la paella valenciana tradicional?"
+opciones = ["Azafrán", "Cúrcuma", "Pimentón", "Curry"]
+correcta = "Azafrán"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué salsa fría se hace con yema, aceite, vinagre o limón y sal?"
+opciones = ["Mayonesa", "Bechamel", "Holandesa", "Alioli"]
+correcta = "Mayonesa"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué tres ingredientes lleva la bechamel además de la sal?"
+opciones = ["Mantequilla, harina y leche", "Huevo, aceite y limón", "Nata, queso y harina", "Leche, huevo y azúcar"]
+correcta = "Mantequilla, harina y leche"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significa cocinar la pasta «al dente»?"
+opciones = ["Que quede ligeramente firme", "Que quede muy blanda", "Que se cueza sin sal", "Que se fría después"]
+correcta = "Que quede ligeramente firme"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hongo se usa para hacer subir el pan?"
+opciones = ["Levadura", "Moho", "Champiñón", "Trufa"]
+correcta = "Levadura"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué país es originario el sushi tal como se conoce hoy?"
+opciones = ["Japón", "China", "Corea", "Tailandia"]
+correcta = "Japón"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué técnica cuece un alimento en bolsa al vacío a baja temperatura?"
+opciones = ["Sous vide", "Flambeado", "Confitado", "Escalfado"]
+correcta = "Sous vide"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué es «escalfar» un huevo?"
+opciones = ["Cocerlo sin cáscara en agua caliente", "Freírlo con mucho aceite", "Batirlo con leche", "Hornearlo"]
+correcta = "Cocerlo sin cáscara en agua caliente"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué legumbre es la base del hummus?"
+opciones = ["Garbanzo", "Lenteja", "Alubia", "Guisante"]
+correcta = "Garbanzo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué queso se usa en la pizza margarita clásica?"
+opciones = ["Mozzarella", "Parmesano", "Gorgonzola", "Manchego"]
+correcta = "Mozzarella"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿A cuántos grados hierve el agua a nivel del mar?"
+min = 50
+max = 150
+paso = 1
+respuesta = 100
+tolerancia = 0
+inicio = 80
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué reacción dora la carne al sellarla?"
+opciones = ["Reacción de Maillard", "Fermentación", "Emulsión", "Caramelización del agua"]
+correcta = "Reacción de Maillard"
+tiempo = 25
+dificultad = 3

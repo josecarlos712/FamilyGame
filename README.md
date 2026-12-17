@@ -118,8 +118,8 @@ respuestas destacadas. [Criterios de la ceremonia](docs/ceremonia.md).
 
 ### Especialidades
 
-Cada jugador puede elegir Pokémon, el sistema solar, la historia de Madrid y Barça o cine y Goyas.
-Son 46 preguntas en total. [Temas y fuentes](docs/especialistas.md).
+Cada jugador puede elegir La que se avecina, Años 80 y 90, Tecnología, Sistema solar, Clair Obscur:
+Expedition 33, Fórmula 1 o Cocina. [Temas y fuentes](docs/especialistas.md).
 
 ### Variantes de las preguntas
 

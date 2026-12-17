@@ -41,7 +41,7 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   cambios de puesto y premios de ronda. El flujo y los mensajes están en `docs/arquitectura.md`.
 - Elección personal `picking` para estrella, peor y especialidad. En la ronda especialista
   `_qs(cur, pid)` identifica la pregunta de cada jugador. Solo entran tipos autónomos.
-  F5 añade tres especialidades y hay 46 preguntas en cuatro temas. Ver `docs/especialistas.md`. La que se avecina y Años 80 y 90 también son especialidad (`especialista = true`), así que ya no salen en rondas normales ni generan variantes.
+  F5 añade tres especialidades y hay 46 preguntas en cuatro temas. Ver `docs/especialistas.md`. Especialidades actuales: La que se avecina, Años 80 y 90, Tecnología, Sistema solar, Clair Obscur, Fórmula 1 y Cocina (`especialista = true`); no salen en rondas normales ni generan variantes. Cine, Madrid-Barça y Pokémon están en `preguntas/_olvidados/`. Una categoría sin preguntas cuenta como error: no crear archivos vacíos.
 - F4 con 7.654 originales contando mapas. Las 12 mecánicas suman 40 originales más 1.730 variantes
   en 11 categorías normales. Solo `load_library` genera variantes. `source_keys` reserva los hechos
   de origen y `reading_key` reutiliza las lecturas. Ver `docs/adaptaciones.md` y `tests/test_adaptations.py`.

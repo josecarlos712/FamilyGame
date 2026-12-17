@@ -1,0 +1,108 @@
+# Categoría especialista: solo sale en la ronda «Especialista» para quien la haya elegido.
+# Solo valen tipos que se juegan en el móvil (test, slider, rango, mapa…). Añade preguntas con el editor.
+[categoria]
+nombre = "Clair Obscur: Expedition 33"
+icono = "🎨"
+color = "#b197fc"
+descripcion = "La Pintora, la Expedición 33 y el mundo de Lumière"
+especialista = true
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué estudio ha desarrollado Clair Obscur: Expedition 33?"
+opciones = ["Sandfall Interactive", "Ubisoft Montpellier", "Quantic Dream", "Don't Nod"]
+correcta = "Sandfall Interactive"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la figura que cada año pinta un número en el Monolito?"
+opciones = ["La Pintora", "La Escultora", "La Dama del Lienzo", "La Conservadora"]
+correcta = "La Pintora"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué les ocurre a quienes tienen la edad que pinta la Pintora?"
+opciones = ["Desaparecen convertidos en pétalos", "Se vuelven estatuas", "Pierden la memoria", "Quedan atrapados en un cuadro"]
+correcta = "Desaparecen convertidos en pétalos"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama ese borrado anual de la gente?"
+opciones = ["Gommage", "Effacement", "Peinture", "Silence"]
+correcta = "Gommage"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la ciudad de la que parte la Expedición 33?"
+opciones = ["Lumière", "Lutèce", "Belle Rive", "Montmartre"]
+correcta = "Lumière"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué personaje lleva un brazo mecánico y protagoniza el prólogo?"
+opciones = ["Gustave", "Verso", "Monoco", "Renoir"]
+correcta = "Gustave"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué relación tiene Maelle con Gustave al empezar?"
+opciones = ["Es su hermana adoptiva", "Es su hija", "Es su prometida", "Es su maestra"]
+correcta = "Es su hermana adoptiva"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llaman las pequeñas criaturas con cabeza de pincel que viven en el Continente?"
+opciones = ["Gestrales", "Nevrones", "Lumineros", "Pinceles"]
+correcta = "Gestrales"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué criatura gigante y bonachona lleva al grupo por el Continente?"
+opciones = ["Esquie", "Monoco", "Curator", "Noco"]
+correcta = "Esquie"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué estética histórica inspira el mundo del juego?"
+opciones = ["La Belle Époque francesa", "El Japón feudal", "La Inglaterra victoriana", "La Roma imperial"]
+correcta = "La Belle Époque francesa"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué añade el combate por turnos para defenderse en tiempo real?"
+opciones = ["Esquivar y bloquear a tiempo", "Construir muros", "Invocar refuerzos", "Pausar el turno enemigo"]
+correcta = "Esquivar y bloquear a tiempo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año salió Clair Obscur: Expedition 33?"
+min = 2020
+max = 2030
+paso = 1
+respuesta = 2025
+tolerancia = 0
+inicio = 2022
+dificultad = 1
+tiempo = 25

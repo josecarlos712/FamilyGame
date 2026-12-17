@@ -1,16 +1,21 @@
 """Specialist packs must work on the phone without the TV plugin."""
-import pytest
-from familygame.categories import load_category_file
+from familygame.categories import load_category_file, load_library
 from familygame.editor.service import EditorPaths, EditorService
 
-@pytest.mark.parametrize("stem", ["astronomia", "futbol", "cine"])
-def test_specialist_pack(root, registry, env, tmp_path, stem):
-    p = root / "preguntas" / f"especialista_{stem}.toml"
-    category = load_category_file(p, registry, env)
+
+def test_specialist_categories_only_hold_phone_questions(root, registry, env):
+    library = load_library(root / "preguntas", registry, env)
+    specialists = [c for c in library.categories.values() if c.specialist]
+    assert specialists
+    for category in specialists:
+        assert not category.errors and not category.unavailable, category.id
+        assert all(q.standalone for q in category.questions), category.id
+
+
+def test_astronomy_pack_passes_editor_review(root, registry, env, tmp_path):
+    category = load_category_file(root / "preguntas" / "especialista_astronomia.toml", registry, env)
     assert category.specialist
-    assert not category.errors and not category.unavailable
     assert len(category.questions) >= 12
-    assert all(q.standalone for q in category.questions)
     service = EditorService(EditorPaths(tmp_path, root / "question_types", tmp_path / "copias"))
     text = "\n\n".join(q.prompt + "\n" + "\n".join(("+ " if i == q.correct_index else "- ") + o for i, o in enumerate(q.options)) for q in category.questions)
     assert all(item["ok"] for item in service.review(text, "test"))
