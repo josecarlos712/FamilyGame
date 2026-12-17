@@ -70,6 +70,9 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   --personalidad travieso`. Pendiente: grabar las 162 `tN` (fijas enteras, con huecos a trozos).
   IndexTTS no alarga vocales a demanda («ruletaaaa», `<slow>`, sílabas, «aaa» aparte: 6 tomas, ninguna
   convenció; muestras en `data/muestras_voz/ruleta/`). Descartado meter la cancioncilla.
+  Bots para escuchar a Alicia: `tools/bots.py --esperar-voz --personalidad travieso` (no actúan ni
+  pulsan Continuar hasta que su frase acaba, estimada a 10 caracteres/s; el autoguardado de bots
+  en `data/` impide entrar a bots nuevos con los mismos nombres: apartarlo a `data/olvidados/`).
   `/static` va con `no-cache` (antes el móvil guardaba un `phone.js` viejo y no salía el selector).
 - **Frases con huecos a trozos** (`host/splice.py`, `tools/voz_cortar.py`, `host/namevoice.py`,
   ver `presentadora/voz/README.md`): cada frase se grabó con rellenos («Marta», «Historia»…),

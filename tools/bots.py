@@ -2,7 +2,7 @@
 
 Uso:
     .venv\\Scripts\\python tools\\bots.py [--puerto 8765] [--bots 2] [--jugadores 3]
-        [--mecanicas ruleta,moneda,rival,eleccion] [--rondas N] [--continuar 2] [--nombres Mamá,Papá]
+        [--mecanicas ruleta,moneda,rival,eleccion] [--rondas N] [--continuar 2] [--esperar-voz] [--personalidad travieso] [--nombres Mamá,Papá]
 
 El primer bot que entra es el anfitrión: activa solo las mecánicas indicadas y empieza la partida
 cuando hay `--jugadores` jugadores (bots + los que entren desde el navegador). Los bots giran la
@@ -20,6 +20,9 @@ import json
 import random
 
 import websockets
+
+CHARS_PER_SECOND = 10.0  # Alicia's real pace with pauses (the engine's 14 is too fast for her clips)
+VOICE_MARGIN = 2.5  # seconds of air after the line, and for the TV queue's pauses
 
 BOT_NAMES: set[str] = set()  # names the bots joined with (to tell them from people)
 PENDING: set[asyncio.Task] = set()  # referencias para que no se recojan las tareas
@@ -46,7 +49,8 @@ async def bot(n: int, args: argparse.Namespace) -> None:
             return
         taken = set(lobby["takenColors"])
         colors = COLORS + [entry["color"] for entry in lobby["palette"]]
-        color = next((candidate for candidate in colors if candidate not in taken), None)
+        free = [candidate for candidate in dict.fromkeys(colors) if candidate not in taken]
+        color = free[n % len(free)] if free else None  # all bots read the same lobby: spread them out
         if color is None:
             print(f"[bot {n + 1}] No quedan colores disponibles.")
             return
@@ -60,6 +64,7 @@ async def bot(n: int, args: argparse.Namespace) -> None:
         done_rounds = 0
         answered: set[tuple] = set()
         continued: set[tuple] = set()
+        host_seq, voice_until = None, 0.0  # the presenter's current line and when it should be over
         async for raw in ws:
             msg = json.loads(raw)
             if msg["t"] == "joined":
@@ -72,6 +77,13 @@ async def bot(n: int, args: argparse.Namespace) -> None:
             if msg["t"] != "state" or me is None:
                 continue
             s, now = msg["state"], msg["now"]
+            said = s.get("host") or {}
+            if said.get("seq") != host_seq:
+                host_seq = said.get("seq")
+                voice_until = now + sum(len(line.get("text", "")) for line in said.get("lines", [])) / CHARS_PER_SECOND
+            def hold(t: float) -> float:
+                """Seconds to wait so her current line is not cut (0 without --esperar-voz)."""
+                return max(0.0, voice_until - t + VOICE_MARGIN) if args.esperar_voz else 0.0
             phase = s.get("phase")
             if phase == "finished" or (phase == "lobby" and seen_match):
                 return
@@ -79,6 +91,7 @@ async def bot(n: int, args: argparse.Namespace) -> None:
                 seen_match = True
             if phase == "picking" and not picked:
                 picked = True
+                await asyncio.sleep(hold(now))
                 await ws.send(json.dumps({"t": "picks", **pick_categories(s.get("categories", []))}))
             choice = s.get("choice") or {}
             if phase == "choosing" and choice.get("result"):
@@ -99,6 +112,8 @@ async def bot(n: int, args: argparse.Namespace) -> None:
                 for mech in ALL:
                     if (mech in active) != (mech in args.mecanicas):
                         await ws.send(json.dumps({"t": "settings", "changes": {"toggleMechanic": mech}}))
+                if args.personalidad:
+                    await ws.send(json.dumps({"t": "settings", "changes": {"personality": args.personalidad}}))
             if phase == "lobby" and host and not started and len(s.get("players", [])) >= args.jugadores:
                 started = True
                 await asyncio.sleep(1)
@@ -107,7 +122,7 @@ async def bot(n: int, args: argparse.Namespace) -> None:
             if (phase == "choosing" and choice.get("actorId") == me
                     and not choice.get("result") and not s.get("paused") and key not in acted):
                 acted.add(key)
-                wait = max(0.0, choice["introUntil"] - now) + 0.1
+                wait = max(max(0.0, choice["introUntil"] - now) + 0.1, hold(now))
                 task = asyncio.create_task(act(ws, choice, wait))
                 PENDING.add(task)
                 task.add_done_callback(PENDING.discard)
@@ -115,17 +130,25 @@ async def bot(n: int, args: argparse.Namespace) -> None:
             qkey = (question.get("key"), question.get("number"), question.get("stage"))
             if should_answer(s, me) and qkey not in answered:
                 answered.add(qkey)
+                delay = 0.0
                 if question["type"] == "memoria":
-                    ready_at = question["openAt"] + question["data"]["duration"]
-                    await asyncio.sleep(max(0, ready_at - now))
-                await ws.send(json.dumps({"t": "answer", "value": answer_for(question, n)}))
+                    delay = max(0, question["openAt"] + question["data"]["duration"] - now)
+                if args.esperar_voz:  # let her finish the intro and read the whole question
+                    reading = (question.get("reading") or {}).get("text") or question.get("prompt") or ""
+                    delay = max(delay, hold(now) + len(reading) / CHARS_PER_SECOND)
+                    if question.get("deadline"):
+                        delay = min(delay, max(0.0, question["deadline"] - now - 2))
+                task = asyncio.create_task(send_later(ws, {"t": "answer", "value": answer_for(question, n)}, delay))
+                PENDING.add(task)
+                task.add_done_callback(PENDING.discard)
             nkey = (phase, question.get("key"), s.get("round", {}).get("question"))
             if host and args.rondas and phase == "reveal" and done_rounds >= args.rondas:
                 await ws.send(json.dumps({"t": "lobby"}))
                 return
             if can_continue(s, me) and nkey not in continued:
                 continued.add(nkey)
-                await press_continue(ws, args.continuar)
+                wait = max(args.continuar, hold(now))
+                await press_continue(ws, wait)
 
 
 def pick_categories(categories: list[dict]) -> dict:
@@ -188,6 +211,12 @@ def answer_for(q: dict, n: int = 0) -> object:
     return next(i for i, _ in enumerate(d["options"]) if i not in d.get("disabled", []))
 
 
+async def send_later(ws: websockets.ClientConnection, message: dict, wait: float) -> None:
+    """Espera `wait` segundos y manda `message`."""
+    await asyncio.sleep(wait)
+    await ws.send(json.dumps(message))
+
+
 async def press_continue(ws: websockets.ClientConnection, wait: float) -> None:
     """Espera `wait` segundos y pulsa «Continuar»."""
     await asyncio.sleep(wait)
@@ -211,6 +240,9 @@ async def main() -> None:
     p.add_argument("--mecanicas", default=",".join(ALL))
     p.add_argument("--rondas", type=int, default=0)
     p.add_argument("--continuar", type=float, default=2.0, help="segundos antes de pulsar Continuar")
+    p.add_argument("--personalidad", default="", help="personalidad de la presentadora (p. ej. travieso)")
+    p.add_argument("--esperar-voz", action="store_true",
+                   help="no pulsar Continuar hasta que la presentadora haya tenido tiempo de acabar su frase")
     p.add_argument("--nombres", default="", help="nombres del juego separados por comas (si se omiten, se eligen entre los disponibles)")
     args = p.parse_args()
     args.nombres = [n.strip() for n in args.nombres.split(",") if n.strip()]
