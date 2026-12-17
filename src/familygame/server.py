@@ -7,18 +7,21 @@ import sqlite3
 import base64
 import binascii
 import contextlib
+import hashlib
 import io
 import json
 import logging
 import re
 import socket
 import time
+import wave
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, AsyncIterator
 
 import segno
 from starlette.applications import Starlette
+from starlette.concurrency import run_in_threadpool
 from starlette.requests import Request
 from starlette.responses import FileResponse, JSONResponse, Response
 from starlette.routing import Mount, Route, WebSocketRoute
@@ -30,7 +33,9 @@ from familygame.review import ReviewBank
 from familygame.config import AppConfig
 from familygame.game.engine import Game, GameError
 from familygame.game.picker import QuestionHistory
+from familygame.host.namevoice import NameVoice
 from familygame.host.presenter import Presenter, is_real_audio
+from familygame.host.splice import assemble
 from familygame.music import AUDIO_TYPES, MusicLibrary
 from familygame.questions.base import Environment
 from familygame.questions.registry import load_question_types
@@ -147,6 +152,7 @@ class GameServer:
             max_players=config.max_players,
             presenter=Presenter.load(paths.presenter),
         )
+        self.namevoice = NameVoice(config.voice, paths.root, self.game.presenter)
         self.lock = asyncio.Lock()
         self.tvs: set[WebSocket] = set()
         self.phones: dict[WebSocket, str | None] = {}
@@ -259,6 +265,7 @@ class GameServer:
         self.env = env
         self.game.set_library(self.reviews.apply(load_library(self.paths.questions, self.registry, env)))
         self.game.presenter = Presenter.load(self.paths.presenter)  # her lines can be edited too
+        self.namevoice.presenter = self.game.presenter
 
     # ----------------------------------------------------------------- sending
 
@@ -330,6 +337,10 @@ class GameServer:
             self.photos[pid] = (raw, mime)
             self.game.set_photo(pid, self._photo_counter)
 
+    def _request_name_voices(self) -> None:
+        """Ask for the voice clips of every current player name (runs in the background)."""
+        self.namevoice.request([p.name for p in self.game.players.values()])
+
     async def handle_phone(self, ws: WebSocket, msg: dict[str, Any]) -> None:
         """Apply one message from a phone (called with the lock held)."""
         kind = msg.get("t")
@@ -369,6 +380,7 @@ class GameServer:
             player = game.join(msg.get("name"), msg.get("color"), avatar, now)
             self._store_photo(player.id, avatar)
             self._bind(ws, player.id)
+            self._request_name_voices()
             await self._send(ws, {"t": "joined", "id": player.id, "token": player.token})
             return
         if not pid or pid not in game.players:
@@ -377,6 +389,7 @@ class GameServer:
             avatar = msg.get("avatar")
             game.update_profile(pid, msg.get("name"), msg.get("color"), avatar)
             self._store_photo(pid, avatar)
+            self._request_name_voices()
         elif kind == "settings":
             changes = msg.get("changes")
             changes = changes if isinstance(changes, dict) else {}
@@ -397,6 +410,7 @@ class GameServer:
             await self._send(ws, {"t": "music", **self.music.listing()})
         elif kind == "start":
             game.start(pid, now)
+            self._request_name_voices()
         elif kind == "choose":
             game.choose(pid, str(msg.get("category")), now)
         elif kind == "picks":
@@ -588,7 +602,22 @@ def create_app(config: AppConfig, paths: Paths, check_internet: bool | None = No
 
     async def voice(request: Request) -> Response:
         """A recorded presenter line or question reading (by id; an empty or fake file is not served)."""
-        target = server.game.presenter.audio.get(request.path_params["line"])
+        presenter = server.game.presenter
+        line_id = request.path_params["line"]
+        target = presenter.audio.get(line_id)
+        if target is None and line_id in presenter.spliced and presenter.splice is not None:
+            line, values = presenter.spliced[line_id]
+            cached = server.paths.data / "voz_cache" / (hashlib.sha1(line_id.encode()).hexdigest()[:16] + ".wav")
+            try:
+                if not cached.is_file():
+                    parts = presenter.splice.parts(line, values)
+                    if parts is None:
+                        raise ValueError("faltan trozos")
+                    await run_in_threadpool(assemble, parts, cached)
+            except (OSError, ValueError, wave.Error) as exc:
+                log.warning("No se pudo montar %s: %s", line_id, exc)
+                return Response(status_code=404)
+            return FileResponse(cached, media_type="audio/wav")
         if target is None or not is_real_audio(target):
             return Response(status_code=404)
         return FileResponse(target, media_type=AUDIO_TYPES.get(target.suffix.lower(), "audio/mpeg"))

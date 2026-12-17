@@ -19,6 +19,8 @@
 | `familygame/categories.py` | Lee los `.toml`, valida cada pregunta y recoge errores. |
 | `familygame/game/engine.py` | Máquina de estados de la partida. Sin E/S ni reloj: recibe `now`. |
 | `familygame/host/presenter.py` | La presentadora: lee `presentadora/frases.toml`, elige frases sin repetir y detecta el audio grabado. |
+| `familygame/host/splice.py` | Monta las frases con huecos uniendo trozos y valores grabados (variantes, portadoras, índice, ensamblado, manifiesto). |
+| `familygame/host/namevoice.py` | Genera en segundo plano los nombres de los jugadores que aún no tienen clips. |
 | `familygame/host/director.py` | Qué señal encaja en cada momento (revelación, marcador); funciones puras sobre datos simples. |
 | `familygame/game/players.py` | Jugadores, paleta con contraste y reglas de nombre. |
 | `familygame/game/picker.py` | Elección de pregunta sin repetir e historial entre partidas. |
@@ -137,12 +139,15 @@ No hay contraseñas: cualquiera en la misma wifi puede entrar mientras haya siti
 
 ## Presentadora
 
-Comenta la partida por la tele (bocadillo + voz del navegador, o audio grabado). Las señales, los
+Comenta la partida por la tele (bocadillo + audio grabado de Alicia; sin grabación no se lee, solo se muestra). Las señales, los
 huecos y el formato de `presentadora/frases.toml` están en `docs/presentadora.md`. El motor solo
 describe lo que ha pasado (`host/director.py` elige la señal) y deja la frase en la vista como
 `host`; la tele habla cuando cambia `seq`. Para las frases fijas con audio, la tele pide
 `/voz/{id}`: sirve el archivo al que apunta el campo `audio` de esa frase, solo si es una
-grabación real (`is_real_audio`); si no, la frase es un puntero y se usa la voz del navegador. Los ajustes `presenter` (frases) y
+grabación real (`is_real_audio`); si no, la frase es un puntero y no suena. Las frases con huecos se
+ensamblan con `splice.py` (trozos + valores, WAV en caché en `data/voz_cache/`); si falta una pieza no
+suenan. Si una lectura de pregunta no tiene grabación, la tele no envía `readingStart` y el servidor usa
+el plazo previsto. Los ajustes `presenter` (frases) y
 `presenterVoice` (voz) los cambia el anfitrión en cualquier fase. «Recargar» también relee las frases.
 Con `frases.toml` ausente o vacío, la partida va igual y ella se calla.
 

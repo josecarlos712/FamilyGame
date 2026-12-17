@@ -172,7 +172,9 @@ function presenterCues(prev, s) {
     readKey = qid;
     if (voiceOn && q.prompt && !q.specialist && st.narration !== "none") {
       if (repeat || q.repeat) voice.stop();
-      if (!repeat && voice.audible) {
+      // only Alicia's recordings are heard: without one the server must not wait for the reading
+      const heard = [q.lead, q.reading].some(voice.playable);
+      if (!repeat && voice.audible && heard) {
         readingSession = qid;
         net.sendLive({ t: "readingStart", readingId: qid });
       }

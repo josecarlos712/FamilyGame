@@ -47,27 +47,45 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   de origen y `reading_key` reutiliza las lecturas. Ver `docs/adaptaciones.md` y `tests/test_adaptations.py`.
 - F2 y F6 ya estaban integradas. Alicia usa `presentadora/frases.toml`, `host/presenter.py`,
   `web/js/voice.js` y `web/js/bubble.js`. Leer `docs/presentadora.md` antes de cambiar el tono.
-  Las frases con nombres siempre usan la voz del navegador. Evitar concordancias de género.
+  Evitar concordancias de género.
 - `tools/voz.py --sincronizar` actualiza las lecturas de preguntas. `tools/voz.py --csv` exporta
   pendientes para IndexTTS. Se desbloquea el audio con un clic en la tele.
 - **Grabaciones (dic 2026):** las 232 frases fijas de `frases.toml` tienen audio con la voz
   `familygame_narradora` (IndexTTS, post anti-static y recorte de extremos; unos 5 s de media). La
   receta completa y cómo regenerarlas está en `presentadora/voz/README.md`. La referencia `.wav`
   está ahí, pero excluida de git: es una locutora real, solo para uso en casa. Probado en
-  partida: la tele reproduce los clips y las frases con huecos siguen con la voz del navegador.
+  partida: la tele reproduce los clips.
+- **Sin voz del navegador (decisión del usuario):** `web/js/voice.js` solo reproduce grabaciones de
+  Alicia; lo que no tiene audio no se lee (solo bocadillo/pantalla). Sin lectura grabada la tele no
+  manda `readingStart` y el servidor usa el tiempo estimado.
+- **Frases con huecos a trozos** (`host/splice.py`, `tools/voz_cortar.py`, `host/namevoice.py`,
+  ver `presentadora/voz/README.md`): cada frase se grabó con rellenos («Marta», «Historia»…),
+  Whisper `small` los localiza y se cortan trozos fijos; los valores (categorías, números 1–20,
+  premios, nombres) se graban en portadoras por variante de posición. El servidor une todo en un
+  WAV (`data/voz_cache/`). Todo o nada. Estado (17/12, 03:20): 187/191 frases y 158 valores; 24
+  piezas fallaron (Whisper oye «7» por «siete», «historias», «avicina»; IndexTTS dice «Por qué mon»
+  por «Pokémon» o se come la palabra en portadoras cortas como «Geografía. Eso es.»). Pendiente:
+  comparación aproximada en `voz_cortar.py` (números, distancia de edición) y regrabar esas 24 con
+  otra semilla. El usuario oyó la muestra: trozos sueltos sonaban mal; recortados de frase
+  entera, bien.
+- **Nombres en vivo:** `[voz]` en `config.local.toml` (fuera de git). Al unirse, renombrar o empezar,
+  los nombres sin voz se generan en segundo plano si la GPU usa ≤ 3000 MiB. `tools/bots.py
+  --nombres Ana,Luis,Marta` para probar con nombres reales (ya grabados).
+- **Lecturas de preguntas:** `tools/voz_noche.py --hasta HH:MM --pausa HH:MM-HH:MM` las graba por
+  tandas, en turnos entre categorías, solo las limpias (6.322; 1.286 tienen cifras, siglas o
+  símbolos y esperan a un normalizador). La noche del 17/12 corrió hasta las 9:00 (log en
+  `data/voz_noche/`). Las lecturas sin grabar se quedan sin leer.
 - **Los MP3 son solo locales** (decisión del usuario: no se suben). En git siguen los punteros
   vacíos. En el checkout principal están marcados con `git update-index --skip-worktree` y los dos
   nuevos de `final/ceremonia/` en `.git/info/exclude`, así que `git status` no los muestra. En un
   worktree nuevo no hay audios: copiarlos desde el checkout principal para probarlos. Si un `pull`
   toca esos punteros, git se quejará: hay que quitar la marca, guardar los audios y volver a ponerlos.
-- Sin grabar: las 191 frases con huecos (`{nombre}`, `{categoria}`…) y las 7.608 lecturas de
-  preguntas. Montar frases a trozos (categorías pregrabadas, nombres al unirse) está por hacer.
 - Trampa: no marcar el guion con `|`/`||` para IndexTTS. Trocea cada frase y salen clips el doble
   de largos y llenos de silencio.
 
 ## Verificación y trampas
 
-- 256 pruebas pasan con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`.
+- 297 pruebas pasan con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`.
   `pytest.ini` restringe el descubrimiento a `tests/` para evitar carpetas de datos de Edge.
   Marcar pruebas de elección personal con `@pytest.mark.picks`. El resto salta esa fase.
 - Si el 8765 está ocupado por la partida real, la vista previa `familygame-prueba` arranca en el

@@ -2,8 +2,8 @@
 
 Guía para escribir (a mano, con IndexTTS o con una IA) todo lo que dice la presentadora: la
 entradilla de cada pregunta y sus comentarios, pullas y cotilleos durante la partida. Por ahora no
-tiene cuerpo: habla por la tele (voz del navegador, o audio grabado si existe) y su frase aparece en
-un bocadillo.
+tiene cuerpo: habla por la tele con su voz grabada y su frase aparece en un bocadillo. No hay voz del
+navegador: lo que no tiene grabación no se lee.
 
 ## Quién es
 
@@ -65,7 +65,9 @@ Una pulla buena se ríe con el jugador, no del jugador. Si dudas, ablándala.
    dice…», «Tendréis que adivinar…». Son fijas (sin huecos), así que se graban una vez. Si acaba en
    «…», hay un silencio de 0,7 s (`LEAD_PAUSE_MS` en el motor) antes de la pregunta; si no, uno
    mínimo. Señal `pregunta.muletilla`, audios en `audio/entradilla/muletilla/`.
-3. **Enunciado literal**: la tele lo lee tal cual (o como diga su `lecturas.toml`). Ella no lo reescribe.
+3. **Enunciado literal**: la tele lo lee tal cual (o como diga su `lecturas.toml`) si hay grabación;
+   ahora mismo no hay lecturas grabadas, así que las preguntas no suenan. Sin grabación la tele no
+   envía `readingStart` y el servidor usa el tiempo de lectura previsto. Ella no lo reescribe.
 
 **Preguntas de especialista:** en la ronda «Especialista» cada jugador contesta en su móvil una
 pregunta de su especialidad. Ella **nunca las lee en voz alta**: dice una frase de la señal
@@ -148,7 +150,7 @@ lugar del comentario habitual cuando encaja con lo que acaba de pasar.
 Entre recuerdos quedan al menos dos preguntas sin otro recuerdo. Cada situación se comenta una vez
 por persona o pareja. Se guardan los hechos y los recuerdos ya contados al guardar la partida,
 incluido el autoguardado. Una partida nueva empieza de cero. Las frases usan nombres públicos y
-hechos del marcador. La voz del navegador lee los huecos al vuelo.
+hechos del marcador. Los huecos se dicen con trozos grabados (ver «Audio grabado»).
 
 ## Formato de `presentadora/frases.toml`
 
@@ -200,27 +202,50 @@ presentadora/
   añades preguntas: mantiene los textos retocados y no borra nada (las de preguntas que ya no existen
   quedan al final de su archivo).
 
-## Audio grabado (IndexTTS, más adelante)
+## Audio grabado
+
+La tele solo reproduce las grabaciones de Alicia (voz `familygame_narradora`, IndexTTS). Lo que no
+tiene grabación **no se lee en voz alta**: solo aparece en el bocadillo o en pantalla. Vale para las
+frases de la presentadora, las lecturas de preguntas (ahora ninguna grabada) y las instrucciones u
+opciones de las mecánicas.
 
 - Mientras el archivo al que apunta `audio` no exista, o no sea una grabación de verdad, la frase es
-  solo un puntero y la tele usa la voz del navegador. El juego lo comprueba al cargar
+  solo un puntero y no suena. El juego lo comprueba al cargar
   (`is_real_audio` en `src/familygame/host/presenter.py`): mira la firma del archivo (MP3, OGG, WAV o
   FLAC) y que no sea diminuto, así que un archivo vacío o una nota de texto con ese nombre cuentan
-  como puntero: no se reproduce y se usa la voz del navegador. El servidor lo vuelve a comprobar cada
-  vez que la tele pide el audio, y si falla, la tele también vuelve a la voz del navegador.
+  como puntero. El servidor lo vuelve a comprobar cada vez que la tele pide el audio.
 - `--crear-vacios` deja un archivo vacío en cada ruta de diálogo (con `--preguntas`, también en las
   de preguntas) para ver la estructura y sustituirlos uno a uno por las grabaciones.
 - Para grabarlas: `.venv\Scripts\python tools\voz.py` da el resumen por situación;
   `--pendientes` lista texto y ruta de cada frase fija sin audio; `--csv voz.csv` las exporta
   (id;texto;ruta) para generarlas por lotes. Añade `--preguntas` para incluir las lecturas. Deja cada
   audio en su ruta y pulsa «Recargar».
-- Las frases **con huecos** siguen con la voz del navegador. Opciones para el futuro:
-  - grabar los nombres de los jugadores al unirse (un audio por nombre) y montar la frase en trozos
-    (por eso conviene que el hueco vaya al principio o al final);
-  - generar la frase completa al vuelo con IndexTTS durante la partida, si la GPU está libre.
-- El enunciado de las preguntas se podría grabar por clave de pregunta (`pregunta:<clave>`).
-- Escribe con eso en mente: cuanta más gracia tengan las frases sin nombre, más partida sonará con
-  la voz buena.
+- Las frases **con huecos** se dicen con **trozos**: cada frase se graba una vez con valores de
+  relleno (nombre «Marta», otro «Lucía», nombres «Marta y Lucía», categoría «Historia», racha «siete»,
+  ronda «dos», premio «El rayo»). Los tiempos por palabra de Whisper (`small`) localizan los rellenos y
+  el audio de alrededor se corta en fragmentos fijos en `presentadora/audio/trozos/<id de la frase>/`
+  (`meta.json` + `0.wav`, `1.wav`…). `meta.json` guarda el texto de la frase: si la editas, sus trozos
+  quedan obsoletos hasta volver a grabarla.
+- Los valores se graban dentro de frases portadoras cortas, en la misma variante de posición (`ini`,
+  `ini_coma`, `ini_fin`, `med`, `med_coma`, `med_fin`, y `lista_coma`/`lista_y` para listas de
+  nombres) y se cortan igual en `presentadora/audio/valores/<clase>/<variante>/<slug>.wav` (clases:
+  nombre, categoria, numero del 1 al 20 en letras, premio).
+- Al reproducir, el servidor une fragmentos y valores en un WAV (fundido de 12 ms, volumen del valor
+  igualado al del relleno) en caché en `data/voz_cache/`. Varios nombres («Ana y Luis») suenan
+  «Ana, Luis y Marta» desde clips `lista_coma` / `lista_y`. Todo o nada: si falta una pieza, la frase
+  no suena.
+- Código: `src/familygame/host/splice.py` (montaje), `src/familygame/host/namevoice.py` (nombres en
+  vivo) y `tools/voz_cortar.py` (alineado y corte; usa el python de ComfyUI por numpy y
+  openai-whisper). `tools\voz.py --trozos <carpeta> [--nombres "Ana,Luis"]` escribe `manifest.json` y
+  `guion.txt` con lo que falta.
+- Nombres en vivo: config `[voz]` (`nombres_en_vivo`, `tts`, `python_alineado`; las rutas reales van en
+  `config.local.toml`, fuera de git). Al unirse, renombrarse o empezar la partida, los nombres sin
+  clips se generan en segundo plano (espera de 8 s, un trabajo a la vez) solo si la GPU usa 3000 MiB o
+  menos; si no, las frases con ese nombre callan hasta una petición posterior. Los nombres pasan por
+  archivos, nunca por argumentos de línea de comandos (`data/voz_nombres/`).
+- Todas estas grabaciones son solo locales: `trozos/` y `valores/` están en `.gitignore` y los 232
+  MP3 de frases fijas se mantienen fuera de git con skip-worktree. El WAV de referencia no se publica.
+- Escribe con eso en mente: cuanta más gracia tengan las frases, más partida sonará con la voz buena.
 
 ## Generarlas con IA (en vivo o por lotes)
 

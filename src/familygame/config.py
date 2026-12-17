@@ -22,6 +22,15 @@ class TimingConfig:
 
 
 @dataclass
+class VoiceConfig:
+    """Live generation of player-name voice clips (needs the local TTS tool)."""
+
+    live_names: bool = False
+    tts: str = ""
+    aligned_python: str = ""
+
+
+@dataclass
 class AppConfig:
     """Whole application configuration."""
 
@@ -32,6 +41,7 @@ class AppConfig:
     max_players: int = 6
     remember_questions: bool = True
     timing: TimingConfig = field(default_factory=TimingConfig)
+    voice: VoiceConfig = field(default_factory=VoiceConfig)
 
 
 def _section(data: dict[str, Any], name: str) -> dict[str, Any]:
@@ -93,4 +103,8 @@ def load_config(path: Path) -> AppConfig:
     t.choose = pick(timing, "elegir_categoria", t.choose, float)
     t.reveal = pick(timing, "revelar", t.reveal, float)
     t.interlude = pick(timing, "intermedio", pick(timing, "tablero", t.interlude, float), float)
+    voz = _section(data, "voz")
+    cfg.voice.live_names = pick(voz, "nombres_en_vivo", False, bool)
+    cfg.voice.tts = pick(voz, "tts", "", str).strip()
+    cfg.voice.aligned_python = pick(voz, "python_alineado", "", str).strip()
     return cfg

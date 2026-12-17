@@ -12,3 +12,10 @@ musica/*
 
 # reference voice of a real announcer: home use only, never published
 presentadora/voz/*.wav
+
+# recordings of the announcer voice stitched from pieces: local only
+presentadora/audio/trozos/
+presentadora/audio/valores/
+
+# question readings: recordings are local only (lecturas.toml stay tracked)
+presentadora/audio/preguntas/**/*.mp3

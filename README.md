@@ -61,8 +61,10 @@ A mano: `.venv\Scripts\python src\main.py [--puerto 8765] [--sin-internet]`.
 ## Presentadora
 
 **Alicia**, la presentadora (cotilla y cariñosa, como en una cena de Navidad, con bromas aptas para toda la
-familia) habla en la tele con la voz del navegador y un bocadillo de texto: lee una frase de
-introducción y luego la pregunta tal cual, y comenta los resultados y el marcador.
+familia) habla en la tele con su voz grabada (IndexTTS) y un bocadillo de texto: dice una frase de
+introducción y luego la pregunta tal cual, y comenta los resultados y el marcador. No hay voz del
+navegador: lo que no tiene grabación no se lee en voz alta, solo aparece en el bocadillo o en pantalla
+(por ahora las preguntas y las instrucciones de las mecánicas no están grabadas).
 
 - El anfitrión tiene en la cabecera del móvil un botón 🗣/💬/🤐 (con voz / solo texto / apagada).
 - La tecla **M** en la tele la silencia.
@@ -70,9 +72,12 @@ introducción y luego la pregunta tal cual, y comenta los resultados y el marcad
 - Todas sus frases están en `presentadora/frases.toml`, agrupadas por situación; guía en
   [docs/presentadora.md](docs/presentadora.md). Para añadir una, copia una línea en su sección con
   una clave nueva y pulsa «Recargar preguntas».
-- Cada frase lleva un puntero `audio` a su futura grabación (IndexTTS), en
-  `presentadora/audio/<situación>/`. Mientras en esa ruta no haya un audio de verdad (no existe o está
-  vacío), no se reproduce y la tele usa la voz del navegador. `tools\voz.py` dice cuáles faltan.
+- Cada frase lleva un puntero `audio` a su grabación, en `presentadora/audio/<situación>/`. Mientras
+  en esa ruta no haya un audio de verdad (no existe o está vacío), la frase no suena. `tools\voz.py`
+  dice cuáles faltan.
+- Las frases con huecos (`{nombre}`…) se montan en el servidor con trozos grabados y los nombres de
+  los jugadores (ver `presentadora/voz/README.md`). Todas las grabaciones son solo locales (no van a
+  git).
 - Lo que lee en cada pregunta está aparte, por categorías: `presentadora/audio/preguntas/<categoria>/`
   (`lecturas.toml` y sus audios). `tools\voz.py --sincronizar` lo actualiza al añadir preguntas.
 
@@ -81,8 +86,8 @@ introducción y luego la pregunta tal cual, y comenta los resultados y el marcad
 En **Ritmo, categorías y mecánicas** puedes cambiar el tiempo, el premio por rapidez, las reglas,
 el avance, la lectura, el tamaño del texto y las animaciones. Sin límite se espera a todos o a que
 el anfitrión cierre las respuestas. La rapidez deja de dar puntos en ese modo.
-Pulsa una vez en la tele para activar la voz. Al leer opciones, Alicia respeta el orden de pantalla
-y omite los contenidos privados y los juegos de memoria. El anfitrión puede pedir que repita la
+Pulsa una vez en la tele para activar la voz. Alicia solo lee lo que tiene grabado: hoy, sus
+frases (las de huecos, a trozos), no los enunciados ni las opciones, que se ven en pantalla. El anfitrión puede pedir que repita la
 pregunta o pasar directamente a las respuestas.
 
 ### Director del concurso y recuerdos de Alicia

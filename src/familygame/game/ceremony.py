@@ -5,6 +5,19 @@ from itertools import combinations
 from math import isclose, isfinite
 from statistics import mean
 
+AWARD_TITLES = (
+    "El enciclopédico",
+    "El rayo",
+    "En racha",
+    "La remontada",
+    "El embaucador",
+    "Almas gemelas",
+    "El francotirador",
+    "El explorador",
+    "Memoria de elefante",
+    "Sin prisas",
+)  # in the order the awards are created
+
 
 class Ceremony:
     def __init__(self):
@@ -131,6 +144,8 @@ class Ceremony:
                 pairs[p1, p2].append(choices[p1] == choices[p2])
 
         awards = []
+        (enciclopedico, rayo, racha, remontada, embaucador, gemelas, francotirador, explorador, memoria,
+         prisas) = AWARD_TITLES
 
         def award(title, unit, values, highest=True):
             if not values:
@@ -144,16 +159,16 @@ class Ceremony:
             return {p: 100 * mean(scores) for p, scores in values.items()
                     if len(scores) >= minimum and any(scores)}
 
-        award("El enciclopédico", "% de aciertos", percent(attempts))
-        award("El rayo", "s por acierto", {p: mean(samples) for p, samples in timed.items()}, False)
-        award("En racha", "aciertos seguidos", {p: n for p, n in best_streak.items() if n})
-        award("La remontada", "puestos recuperados", {p: n for p, n in comeback.items() if n})
-        award("El embaucador", "votos conseguidos", {p: n for p, n in fooled.items() if n})
-        award("Almas gemelas", "% de coincidencias", percent(pairs, 2))
-        award("El francotirador", "% de precisión", percent(precision))
-        award("El explorador", "% de aciertos en mapas", percent(maps))
-        award("Memoria de elefante", "% de aciertos de observación", percent(observation))
-        award("Sin prisas", "aciertos en los últimos 3 s", {p: n for p, n in late.items() if n})
+        award(enciclopedico, "% de aciertos", percent(attempts))
+        award(rayo, "s por acierto", {p: mean(samples) for p, samples in timed.items()}, False)
+        award(racha, "aciertos seguidos", {p: n for p, n in best_streak.items() if n})
+        award(remontada, "puestos recuperados", {p: n for p, n in comeback.items() if n})
+        award(embaucador, "votos conseguidos", {p: n for p, n in fooled.items() if n})
+        award(gemelas, "% de coincidencias", percent(pairs, 2))
+        award(francotirador, "% de precisión", percent(precision))
+        award(explorador, "% de aciertos en mapas", percent(maps))
+        award(memoria, "% de aciertos de observación", percent(observation))
+        award(prisas, "aciertos en los últimos 3 s", {p: n for p, n in late.items() if n})
         return {"pages": max(1, (len(awards) + 3) // 4 + bool(chart) + (len(moments) + 2) // 3),
                 "awards": awards, "chart": chart, "moments": [
             {"title": title, **detail} for title, detail in moments.items()

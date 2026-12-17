@@ -61,5 +61,33 @@ Luego, con la GPU libre (unos 6,5 GB):
 
 Sale `salida\es_001.mp3`, `es_002.mp3`… en el orden del guion (unos 9 s por frase; 232 frases,
 unos 35 min). Cada uno se recorta (paso 7) y se guarda en la `ruta` de su fila; luego se pulsa
-«Recargar» en el lobby. Las frases con huecos (`{nombre}`…) no se graban: siguen
-con la voz del navegador.
+«Recargar» en el lobby. Las frases con huecos (`{nombre}`…) no se graban enteras: se montan con
+trozos (sección siguiente). Sin grabación no se lee nada: no hay voz del navegador.
+
+## Frases con huecos: trozos
+
+- Cada frase con huecos se graba una vez con valores de relleno (nombre «Marta», otro «Lucía», nombres
+  «Marta y Lucía», categoria «Historia», racha «siete», ronda «dos», premio «El rayo»). Whisper
+  (`small`) localiza los rellenos y el audio de alrededor se corta en fragmentos fijos en
+  `presentadora/audio/trozos/<id de la frase>/` (`meta.json` + `0.wav`, `1.wav`…; `meta.json` guarda el
+  texto, así que editar una frase deja sus trozos obsoletos hasta regrabarla). Los valores se graban
+  en frases portadoras cortas, en la misma variante de posición (`ini`, `ini_coma`, `ini_fin`, `med`,
+  `med_coma`, `med_fin`, `lista_coma`/`lista_y`) y se cortan en
+  `presentadora/audio/valores/<clase>/<variante>/<slug>.wav` (nombre, categoria, numero 1–20 en
+  letras, premio). El servidor une todo en un WAV (fundido de 12 ms) en `data/voz_cache/`. Todo o
+  nada: si falta una pieza, la frase no suena.
+- Regenerar:
+
+```powershell
+.venv\Scripts\python tools\voz.py --trozos <carpeta>
+tts.bat --voice familygame_narradora -f <carpeta>\guion.txt --lines -o <carpeta>\out
+<python de ComfyUI> tools\voz_cortar.py <carpeta>\manifest.json <carpeta>\out presentadora --informe informe.json
+```
+
+  Luego «Recargar» en el lobby. `voz_cortar.py` necesita el python de ComfyUI (numpy + openai-whisper).
+- Nombres en vivo: config `[voz]` (`nombres_en_vivo`, `tts`, `python_alineado`; rutas reales en
+  `config.local.toml`, fuera de git). Los nombres sin clips se generan en segundo plano (espera de
+  8 s, un trabajo a la vez) solo con la GPU en 3000 MiB o menos; si no, esas frases callan. Los
+  nombres van por archivos (`data/voz_nombres/`), nunca por argumentos.
+- Todo es local: `trozos/` y `valores/` están en `.gitignore`, los 232 MP3 fijos fuera de git con
+  skip-worktree y el WAV de referencia no se publica.

@@ -6,6 +6,9 @@ Uso:
     .venv\\Scripts\\python tools\\voz.py --pendientes    lo que aún no tiene audio real (texto y ruta)
     .venv\\Scripts\\python tools\\voz.py --csv voz.csv   lo pendiente en CSV (id;texto;ruta) para IndexTTS
     .venv\\Scripts\\python tools\\voz.py --crear-vacios  crea un archivo vacío en cada ruta que falte
+    .venv\\Scripts\\python tools\\voz.py --trozos DIR [--nombres "Ana,Luis"]
+                                                        escribe DIR/manifest.json y DIR/guion.txt: lo que hay que grabar
+                                                        para decir las frases con huecos a trozos (ver docs/presentadora.md)
     (añade --preguntas a --pendientes/--csv/--crear-vacios para incluir las lecturas de preguntas, que son miles)
 
 Diálogo: presentadora/frases.toml, audios en presentadora/audio/<situación>/...
@@ -13,7 +16,7 @@ Lecturas de preguntas: presentadora/audio/preguntas/<categoria>/lecturas.toml y 
 
 Una frase tiene audio cuando el archivo al que apunta su campo «audio» en presentadora/frases.toml
 existe y es una grabación de verdad (MP3, OGG, WAV o FLAC). Si no (no existe, está vacío o es otra
-cosa), es solo un puntero: no se reproduce y la tele usa la voz del navegador. Las frases con huecos ({nombre}...) no se graban: siempre van con esa voz.
+cosa), es solo un puntero: no se reproduce y la tele usa la voz del navegador. Las frases con huecos ({nombre}...) se dicen a trozos si están grabados (--trozos); si no, con esa voz.
 """
 
 from __future__ import annotations
@@ -30,6 +33,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from familygame.categories import load_library  # noqa: E402
 from familygame.host.presenter import Presenter  # noqa: E402
 from familygame.host.readings import sync_readings  # noqa: E402
+from familygame.host.splice import build_manifest, line_carrier  # noqa: E402
 from familygame.questions.base import Environment  # noqa: E402
 from familygame.questions.registry import load_question_types  # noqa: E402
 
@@ -52,6 +56,8 @@ def main() -> int:
     parser.add_argument("--sincronizar", action="store_true", help="crea o actualiza las lecturas de preguntas")
     parser.add_argument("--preguntas", action="store_true", help="incluye las lecturas de preguntas en la lista")
     parser.add_argument("--crear-vacios", action="store_true", help="crea archivos vacíos donde falte el audio")
+    parser.add_argument("--trozos", type=Path, help="escribe aquí manifest.json y guion.txt para grabar a trozos")
+    parser.add_argument("--nombres", default="", help="nombres de jugadores a grabar con --trozos (separados por comas)")
     args = parser.parse_args()
 
     if args.sincronizar:
@@ -60,6 +66,16 @@ def main() -> int:
     presenter = Presenter.load(FOLDER)
     for err in presenter.errors:
         print(f"⚠ {err}")
+    if args.trozos:
+        library = load_library(ROOT / "preguntas", load_question_types(ROOT / "question_types"),
+                               Environment(internet=True, google_maps_api_key=""))
+        res = build_manifest(presenter, library, args.nombres.split(","), args.trozos)
+        skipped = sum(1 for lines in presenter.cues.values() for line in lines
+                      if line.fields and line_carrier(line.text) is None)
+        print(f"{args.trozos}: {res['frases']} frases y {res['valores']} valores por grabar "
+              f"({res['grabadas']} de {res['lineas']} frases con huecos ya a trozos; "
+              f"{skipped} con huecos sin trozos posibles: siguen con la voz del navegador)")
+        return 0
     status = presenter.audio_status(FOLDER)
     pending = [(line, path) for line, path, real in status if line.fixed and not real]
     if args.preguntas:

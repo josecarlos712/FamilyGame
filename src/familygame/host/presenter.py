@@ -10,7 +10,8 @@ Lines live in ``presentadora/frases.toml`` (see ``docs/presentadora.md``). Each 
 audio file is there the pointer is just a name and the TV uses the browser voice. A plain
 string (``a1 = "Gira la ruleta."``) is also accepted and points to the default path. Lines may
 carry placeholders such as ``{nombre}``; a line is only used when every placeholder it needs
-has a value, and such lines always use the browser voice (a recording cannot say the name).
+has a value. Such lines use the browser voice unless every piece to splice them is recorded
+(``splice.py``).
 
 The literal reading of each question lives apart, one file per category with its recordings:
 ``audio/preguntas/<categoria>/lecturas.toml`` (see ``readings.py``).
@@ -20,6 +21,7 @@ Pure logic: no clock, an injected ``Random``.
 
 from __future__ import annotations
 
+import hashlib
 import logging
 import string
 import tomllib
@@ -29,8 +31,11 @@ from pathlib import Path
 from random import Random
 from typing import Any, Iterable
 
+from familygame.host.splice import SpliceIndex
+
 log = logging.getLogger(__name__)
 
+SPLICED_KEPT = 300  # spliced lines remembered so the server can assemble them on request
 RECENT = 40  # lines not repeated until this many others have been said
 AUDIO_EXTENSIONS = (".mp3", ".ogg", ".wav")
 MIN_AUDIO_BYTES = 512  # anything smaller is a placeholder, not a recording
@@ -169,6 +174,8 @@ class Presenter:
         self.recent: deque[str] = deque(maxlen=RECENT)
         self.readings: dict[str, Any] = {}  # question key -> Reading (see readings.py)
         self.errors: list[str] = []
+        self.splice: SpliceIndex | None = None  # recorded pieces of templated lines
+        self.spliced: dict[str, tuple[Line, dict[str, str]]] = {}  # spliced id -> (line, values)
 
     @classmethod
     def load(cls, folder: Path) -> Presenter:
@@ -195,6 +202,7 @@ class Presenter:
         }
         from familygame.host.readings import load_readings  # here to avoid an import cycle
 
+        presenter.splice = SpliceIndex(folder)
         presenter.readings, errors = load_readings(folder)
         presenter.errors.extend(errors)
         for reading in presenter.readings.values():
@@ -247,10 +255,19 @@ class Presenter:
             fresh = [line for line in usable if line.id not in self.recent] or usable
             line = self.rng.choice(fresh)
             self.recent.append(line.id)
+            line_id, audio = line.id, line.fixed and line.id in self.audio
+            if line.fields and self.splice is not None:
+                used = {k: given[k] for k in line.fields}
+                if self.splice.parts(line, used) is not None:
+                    digest = hashlib.sha1("|".join(sorted(f"{k}={v}" for k, v in used.items())).encode()).hexdigest()
+                    line_id, audio = f"{line.id}~{digest[:12]}", True
+                    self.spliced[line_id] = (line, used)
+                    while len(self.spliced) > SPLICED_KEPT:
+                        del self.spliced[next(iter(self.spliced))]
             return {
-                "id": line.id,
+                "id": line_id,
                 "cue": cue,
                 "text": line.text.format_map(_Values(given)),
-                "audio": line.fixed and line.id in self.audio,
+                "audio": audio,
             }
         return None

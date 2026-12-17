@@ -2,7 +2,7 @@
 
 Uso:
     .venv\\Scripts\\python tools\\bots.py [--puerto 8765] [--bots 2] [--jugadores 3]
-        [--mecanicas ruleta,moneda,rival,eleccion] [--rondas N] [--continuar 2]
+        [--mecanicas ruleta,moneda,rival,eleccion] [--rondas N] [--continuar 2] [--nombres Ana,Luis]
 
 El primer bot que entra es el anfitrión: activa solo las mecánicas indicadas y empieza la partida
 cuando hay `--jugadores` jugadores (bots + los que entren desde el navegador). Los bots giran la
@@ -21,6 +21,7 @@ import random
 
 import websockets
 
+BOT_NAMES: set[str] = set()  # names the bots joined with (to tell them from people)
 PENDING: set[asyncio.Task] = set()  # referencias para que no se recojan las tareas
 ALL = ["ruleta", "moneda", "rival", "eleccion"]
 COLORS = ["#4dabf7", "#51cf66", "#9c8cff", "#ffa94d", "#3bc9db"]
@@ -31,7 +32,9 @@ async def bot(n: int, args: argparse.Namespace) -> None:
     url = f"ws://localhost:{args.puerto}/ws/phone"
     async with websockets.connect(url, max_size=None) as ws:
         await ws.send(json.dumps({"t": "hello", "token": None}))
-        await ws.send(json.dumps({"t": "join", "name": f"Bot {n + 1}", "color": COLORS[n % 5],
+        name = args.nombres[n] if n < len(args.nombres) else f"Bot {n + 1}"
+        BOT_NAMES.add(name)
+        await ws.send(json.dumps({"t": "join", "name": name, "color": COLORS[n % 5],
                                   "avatar": {"kind": "icon", "value": "gato"}}))
         me = None
         configured = started = False
@@ -135,7 +138,7 @@ def can_continue(state: dict, player: str) -> bool:
             or (phase == "interlude" and state.get("waitingNext"))):
         return False
     chooser = state.get("nextChooser")
-    bots = {p["id"] for p in state.get("players", []) if p.get("name", "").startswith("Bot ")}
+    bots = {p["id"] for p in state.get("players", []) if p.get("name", "") in BOT_NAMES}
     return chooser == player or (chooser not in bots and state.get("hostId") == player)
 
 
@@ -189,7 +192,9 @@ async def main() -> None:
     p.add_argument("--mecanicas", default=",".join(ALL))
     p.add_argument("--rondas", type=int, default=0)
     p.add_argument("--continuar", type=float, default=2.0, help="segundos antes de pulsar Continuar")
+    p.add_argument("--nombres", default="", help="nombres de los bots separados por comas (si no, «Bot N»)")
     args = p.parse_args()
+    args.nombres = [n.strip() for n in args.nombres.split(",") if n.strip()]
     args.mecanicas = args.mecanicas.split(",")
     tasks = []
     for n in range(args.bots):

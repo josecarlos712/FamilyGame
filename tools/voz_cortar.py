@@ -1,0 +1,232 @@
+"""Cut TTS recordings into fixed fragments and slot-value clips (Whisper word timestamps).
+
+Runs with the ComfyUI python (numpy, openai-whisper, ffmpeg on PATH); does not import the game package.
+
+Usage:
+    voz_cortar.py <manifest.json> <carpeta con es_NNN.mp3> <carpeta presentadora> [--informe informe.json]
+
+Writes ``<presentadora>/audio/trozos/<linea>/{meta.json,N.wav}`` and
+``<presentadora>/audio/valores/<clase>/<variante>/<slug>.wav`` (mono, 16-bit, 44100 Hz).
+"""
+import argparse
+import json
+import re
+import shutil
+import subprocess
+import sys
+import unicodedata
+import wave
+from pathlib import Path
+
+import numpy as np
+
+SR = 44100
+KEEP = 0.12  # seconds of silence kept at the clip edges
+SILENCE = 10 ** (-45 / 20)
+MIN_FRAGMENT = 0.03
+TV_ALIASES = ("tv", "tele", "teve", "tb")
+
+
+def norm(w: str) -> str:
+    """Lowercase, accent-free, alphanumeric-only form of a word."""
+    w = unicodedata.normalize("NFD", w.lower())
+    return re.sub(r"[^a-z0-9]", "", "".join(c for c in w if unicodedata.category(c) != "Mn"))
+
+
+def load(path: Path) -> np.ndarray:
+    """Decode an audio file to mono 44100 Hz float32 in [-1, 1]."""
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-f", "s16le", "-ac", "1",
+                          "-ar", str(SR), "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+
+
+def write_wav(a: np.ndarray, path: Path) -> None:
+    """Write mono 16-bit PCM."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with wave.open(str(path), "wb") as o:
+        o.setnchannels(1)
+        o.setsampwidth(2)
+        o.setframerate(SR)
+        o.writeframes((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes())
+
+
+def rms(a: np.ndarray) -> float:
+    """RMS of a clip (tiny floor to avoid zero)."""
+    return float(np.sqrt(np.mean(a ** 2))) if len(a) else 1e-9
+
+
+def lead_start(a: np.ndarray) -> int:
+    """Sample index where audio starts, keeping KEEP seconds of leading silence."""
+    loud = np.flatnonzero(np.abs(a) > SILENCE)
+    return max(0, int(loud[0]) - int(KEEP * SR)) if len(loud) else 0
+
+
+def tail_end(a: np.ndarray) -> int:
+    """Sample index where audio ends, keeping KEEP seconds of trailing silence."""
+    loud = np.flatnonzero(np.abs(a) > SILENCE)
+    return min(len(a), int(loud[-1]) + 1 + int(KEEP * SR)) if len(loud) else len(a)
+
+
+def quiet(a: np.ndarray, t: float, win: float = 0.06) -> int:
+    """Sample index of the quietest 10 ms frame within ``win`` seconds of ``t``."""
+    hop = int(0.005 * SR)
+    lo, hi = max(0, int((t - win) * SR)), min(len(a), int((t + win) * SR))
+    best, best_e = min(len(a), int(t * SR)), 1e9
+    for i in range(lo, hi - 2 * hop, hop):
+        e = float(np.sqrt(np.mean(a[i:i + 2 * hop] ** 2)))
+        if e < best_e:
+            best, best_e = i + hop, e
+    return best
+
+
+def transcribe(model, path: Path, text: str) -> list[dict]:
+    """Word timestamps, retrying without prompt when < 60 % of the expected words match."""
+    want = {norm(w) for w in text.split()} - {""}
+    best: list[dict] = []
+    for prompt in (text, None):
+        r = model.transcribe(str(path), language="es", word_timestamps=True, initial_prompt=prompt,
+                             temperature=0)
+        merged: list[dict] = []
+        for s in r["segments"]:
+            for w in s["words"]:  # «TV» comes back as «te ve»
+                if merged and norm(merged[-1]["word"]) == "te" and norm(w["word"]) == "ve":
+                    merged[-1] = {"word": "TV", "start": merged[-1]["start"], "end": w["end"]}
+                else:
+                    merged.append(w)
+        best = merged
+        if len({norm(w["word"]) for w in best} & want) >= 0.6 * len(want):
+            break
+    return best
+
+
+def overlap(words: list[dict], text: str) -> float:
+    """Fraction of expected words present in the transcript."""
+    want = {norm(w) for w in text.split()} - {""}
+    got = {norm(w["word"]) for w in words}
+    return len(got & want) / len(want) if want else 1.0
+
+
+def find_span(words: list[dict], target: str, start_at: int = 0) -> tuple[int, int]:
+    """Indices (first, last) of the words matching ``target`` from ``start_at``; LookupError if none."""
+    tw = [norm(t) for t in target.split()]
+    gw = [norm(w["word"]) for w in words]
+
+    def same(g: str, t: str) -> bool:
+        return g == t or (t == "tv" and g in TV_ALIASES)
+
+    for i in range(start_at, len(gw) - len(tw) + 1):
+        if all(same(g, t) for g, t in zip(gw[i:i + len(tw)], tw)):
+            return i, i + len(tw) - 1
+    if len(tw) > 1:  # first and last tokens in order
+        for i in range(start_at, len(gw)):
+            if same(gw[i], tw[0]):
+                for j in range(i + 1, len(gw)):
+                    if same(gw[j], tw[-1]):
+                        return i, j
+    raise LookupError(f"no encuentro {target!r} en {[w['word'] for w in words]}")
+
+
+def cut_line(a: np.ndarray, words: list[dict], item: dict, dest: Path) -> None:
+    """Write the line dir (meta.json + fragments) for a ``frase`` item."""
+    spans, at = [], 0
+    for h in item["huecos"]:
+        i, j = find_span(words, h["palabras"], at)
+        s = 0 if i == 0 else quiet(a, words[i]["start"])
+        e = len(a) if j == len(words) - 1 else quiet(a, words[j]["end"])
+        spans.append((s, max(s, e)))
+        at = j + 1
+    pieces, cursor, frags = [], 0, []
+    for k, (h, (s, e)) in enumerate(zip(item["huecos"], spans)):
+        frags.append((cursor, s))
+        cursor = e
+    frags.append((cursor, len(a)))
+    # Trim silence on the outer edges of the first and last fragments.
+    if frags[0][1] > frags[0][0]:
+        seg = a[frags[0][0]:frags[0][1]]
+        frags[0] = (frags[0][0] + lead_start(seg), frags[0][1])
+    if frags[-1][1] > frags[-1][0]:
+        seg = a[frags[-1][0]:frags[-1][1]]
+        frags[-1] = (frags[-1][0], frags[-1][0] + tail_end(seg))
+    if dest.exists():
+        shutil.rmtree(dest)
+    dest.mkdir(parents=True)
+    n = 0
+    for k in range(len(frags)):
+        fs, fe = frags[k]
+        if fe - fs >= MIN_FRAGMENT * SR:
+            write_wav(a[fs:fe], dest / f"{n}.wav")
+            pieces.append({"trozo": f"{n}.wav"})
+            n += 1
+        if k < len(item["huecos"]):
+            h = item["huecos"][k]
+            s, e = spans[k]
+            pieces.append({"hueco": h["campo"], "clase": h["clase"], "variante": h["variante"],
+                           "rms": round(rms(a[s:e]), 4)})
+    (dest / "meta.json").write_text(
+        json.dumps({"texto": item["texto_linea"], "piezas": pieces}, ensure_ascii=False, indent=1),
+        encoding="utf-8")
+
+
+def cut_value(a: np.ndarray, words: list[dict], item: dict, dest: Path) -> None:
+    """Write the value clip for a ``valor`` item."""
+    i, j = find_span(words, item["palabras"])
+    var = item["variante"]
+    s = lead_start(a) if var.startswith("ini") else quiet(a, words[i]["start"])
+    if item.get("hasta_siguiente"):
+        e = quiet(a, words[j + 1]["start"]) if j + 1 < len(words) else len(a)
+    else:
+        e = tail_end(a) if var.endswith("_fin") else quiet(a, words[j]["end"])
+    if e <= s:
+        raise LookupError("empty cut")
+    write_wav(a[s:e], dest)
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("manifest", type=Path)
+    ap.add_argument("audios", type=Path)
+    ap.add_argument("presentadora", type=Path)
+    ap.add_argument("--informe", type=Path)
+    args = ap.parse_args()
+    try:
+        items = json.loads(args.manifest.read_text(encoding="utf-8"))["items"]
+    except (OSError, ValueError, KeyError) as e:
+        print(f"No puedo leer el manifiesto: {e}", file=sys.stderr)
+        return 1
+
+    import whisper
+    model = whisper.load_model("small")
+    audio = args.presentadora / "audio"
+    cut, failed, flagged = [], [], []
+    for item in items:
+        n = item["n"]
+        mp3 = args.audios / f"es_{n:03d}.mp3"
+        try:
+            a = load(mp3)
+            words = transcribe(model, mp3, item["texto"])
+            ov = overlap(words, item["texto"])
+            if item["tipo"] == "frase":
+                cut_line(a, words, item, audio / "trozos" / item["linea"])
+            else:
+                cut_value(a, words, item,
+                          audio / "valores" / item["clase"] / item["variante"] / f"{item['slug']}.wav")
+        except (LookupError, OSError, subprocess.CalledProcessError, ValueError, RuntimeError) as e:
+            failed.append({"n": n, "error": str(e)})
+            continue
+        cut.append(n)
+        if ov < 0.8:
+            flagged.append({"n": n, "solape": round(ov, 2),
+                            "transcripcion": " ".join(w["word"].strip() for w in words)})
+    report = {"cortados": cut, "fallidos": failed, "sospechosos": flagged}
+    print(f"Cortados: {len(cut)} | fallidos: {len(failed)} | sospechosos (<80 % palabras): {len(flagged)}")
+    for f in failed:
+        print(f"  FALLO {f['n']}: {f['error']}")
+    for f in flagged:
+        print(f"  SOSPECHOSO {f['n']} ({f['solape']}): {f['transcripcion']}")
+    if args.informe:
+        args.informe.write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

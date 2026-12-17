@@ -18,3 +18,10 @@ evitar_repetidas_entre_partidas = true   # recuerda lo ya preguntado en data/his
 elegir_categoria = 20   # segundos para elegir categoría (luego, al azar)
 revelar = 7             # segundos mostrando la solución
 intermedio = 4          # segundos del marcador entre preguntas antes de poder continuar
+
+[voz]
+# Voz de Alicia para los nombres de los jugadores, generada en segundo plano al entrar a la partida.
+# Necesita la GPU libre (menos de 3 GB en uso) y las herramientas locales de TTS. Vacío = desactivado.
+nombres_en_vivo = false
+tts = ""               # ruta de tts.bat
+python_alineado = ""   # python con las dependencias de tools/voz_cortar.py
