@@ -6,6 +6,7 @@ nombre = "La que se avecina"
 icono = "🏘️"
 color = "#f0b429"
 descripcion = "Mirador de Montepinar, Contubernio 49 y el vecindario"
+especialista = true
 
 # --- La serie --------------------------------------------------------------
 

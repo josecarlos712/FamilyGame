@@ -5,6 +5,7 @@ nombre = "Años 80 y 90"
 icono = "📼"
 color = "#fd7e14"
 descripcion = "Música, tele, cine, juguetes y tecnología de dos décadas"
+especialista = true
 
 [[pregunta]]
 tipo = "slider"

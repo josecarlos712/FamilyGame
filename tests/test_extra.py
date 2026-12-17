@@ -33,5 +33,5 @@ def test_extra_catalogue_respects_sources_and_plugin_contracts(root, registry, e
     assert totals["parejas"] >= 95
     assert totals["cronologia"] >= 35
     assert totals["clasifica"] >= 66
-    assert totals["conexion"] >= 60
-    assert totals["infiltrado"] >= 110
+    assert totals["conexion"] >= 53
+    assert totals["infiltrado"] >= 103
