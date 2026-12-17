@@ -136,7 +136,7 @@ def test_bad_audio_pointers_fall_back(tmp_path: Path) -> None:
 
 
 def test_real_frases_file_has_one_audio_per_line(root: Path) -> None:
-    p = Presenter.load(root / "presentadora")
+    p = Presenter.load(root / "presentadora" / "personalidades" / "tia-navidad", root / "presentadora")
     lines = [line for lines in p.cues.values() for line in lines]
     assert lines and len({line.audio for line in lines}) == len(lines)
 
@@ -301,11 +301,13 @@ ALLOWED = [  # longest prefix first
 ]
 
 
-def test_real_frases_file_is_valid() -> None:
-    folder = Path(__file__).resolve().parent.parent / "presentadora"
+@pytest.mark.parametrize("pid", ["tia-navidad", "travieso"])
+def test_real_frases_file_is_valid(pid: str) -> None:
+    root = Path(__file__).resolve().parent.parent / "presentadora"
+    folder = root / "personalidades" / pid
     if not (folder / "frases.toml").is_file():
-        pytest.skip("no hay presentadora/frases.toml")
-    p = Presenter.load(folder)
+        pytest.skip(f"no hay frases de {pid}")
+    p = Presenter.load(folder, root)
     assert p.errors == [] and p.count() > 0
     for cue, lines in p.cues.items():
         rule = next((fields for prefix, fields in ALLOWED
@@ -422,8 +424,78 @@ def test_real_category_intros_match_real_categories(registry, env, root: Path) -
     from familygame.categories import load_library
 
     ids = set(load_library(root / "preguntas", registry, env).categories)
-    cues = Presenter.load(root / "presentadora").cues
+    cues = Presenter.load(root / "presentadora" / "personalidades" / "tia-navidad", root / "presentadora").cues
     named = {c.split(".", 2)[2] for c in cues if c.startswith("pregunta.categoria.")}
     assert named and named <= ids, named - ids
     assert len(cues.get("pregunta.muletilla", [])) >= 10
     assert all(line.fixed for line in cues["pregunta.muletilla"])
+
+
+# ----- personalities ----------------------------------------------------------
+
+def _personality(root: Path, pid: str, name: str | None = None, body: str = '[a]\nx = "uno"\n') -> None:
+    folder = root / "personalidades" / pid
+    folder.mkdir(parents=True)
+    (folder / "frases.toml").write_text(body, encoding="utf-8")
+    if name:
+        (folder / "personalidad.toml").write_text(f'nombre = "{name}"\n', encoding="utf-8")
+
+
+def test_personalities_discovery(tmp_path: Path) -> None:
+    from familygame.host.presenter import personalities
+
+    assert personalities(tmp_path) == {}
+    _personality(tmp_path, "zeta", "Zeta")
+    _personality(tmp_path, "tia-navidad", "Tía Navidad")
+    _personality(tmp_path, "alfa")  # no personalidad.toml: the id is the name
+    (tmp_path / "personalidades" / "vacia").mkdir()  # no frases.toml: ignored
+    assert list(personalities(tmp_path).items()) == [
+        ("tia-navidad", "Tía Navidad"), ("alfa", "alfa"), ("zeta", "Zeta")]
+
+
+def test_set_settings_personality(registry: TypeRegistry) -> None:
+    game, (a, b) = new_game(registry, Presenter())
+    game.personalities = {"tia-navidad": "Tía Navidad", "travieso": "Travieso"}
+    game.set_settings(a, {"personality": "travieso"})
+    assert game.settings.personality == "travieso"
+    assert game.tv_view()["settings"]["personality"] == "travieso"
+    assert {"id": "travieso", "name": "Travieso"} in game.tv_view()["personalities"]
+    for bad in ("nadie", 3, None):
+        with pytest.raises(GameError, match="Personalidad no válida"):
+            game.set_settings(a, {"personality": bad})
+    game.start(a, Clock()())
+    with pytest.raises(GameError):
+        game.set_settings(a, {"personality": "tia-navidad"})
+
+
+def test_load_reads_readings_from_shared_root(tmp_path: Path) -> None:
+    _personality(tmp_path, "uno")
+    cat = tmp_path / "audio" / "preguntas" / "cine"
+    cat.mkdir(parents=True)
+    (cat / "lecturas.toml").write_text('[q1]\ntexto = "Hola"\n', encoding="utf-8")
+    own = Presenter.load(tmp_path / "personalidades" / "uno")
+    shared = Presenter.load(tmp_path / "personalidades" / "uno", tmp_path)
+    assert not own.readings and shared.readings
+    assert shared.splice is not None and shared.splice.values_root == tmp_path
+
+
+def test_real_personalities_share_lines_and_cover_every_cue() -> None:
+    import tomllib
+
+    from familygame.host.presenter import personalities
+
+    root = Path(__file__).resolve().parent.parent / "presentadora"
+    texts: dict[str, dict[str, str]] = {}
+    for pid in personalities(root):
+        p = Presenter.load(root / "personalidades" / pid, root)
+        texts[pid] = {line.id: line.text for lines in p.cues.values() for line in lines}
+        assert tomllib.loads((root / "personalidades" / pid / "personalidad.toml").read_text(encoding="utf-8"))["nombre"]
+    ids = list(texts)
+    assert "tia-navidad" in ids
+    for i, one in enumerate(ids):
+        for other in ids[i + 1:]:
+            for lid in texts[one].keys() & texts[other].keys():
+                assert texts[one][lid] == texts[other][lid], f"{lid}: distinto texto en {one} y {other}"
+    cues = {pid: {lid.rsplit(".", 1)[0] for lid in t} for pid, t in texts.items()}
+    for pid in ids:
+        assert cues["tia-navidad"] <= cues[pid], f"{pid} sin señales: {cues['tia-navidad'] - cues[pid]}"

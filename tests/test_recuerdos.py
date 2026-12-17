@@ -12,7 +12,7 @@ from familygame.host.presenter import Presenter, parse_lines
 
 
 def test_star_callback_survives_save_and_respects_pause(registry, root):
-    phrases = tomllib.loads((root / "presentadora" / "frases.toml").read_text(encoding="utf-8"))
+    phrases = tomllib.loads((root / "presentadora" / "personalidades" / "tia-navidad" / "frases.toml").read_text(encoding="utf-8"))
     cues, errors = parse_lines({"recuerdo": phrases["recuerdo"]})
     assert not errors
     game, (ana, luis) = new_game(registry, Presenter(cues))

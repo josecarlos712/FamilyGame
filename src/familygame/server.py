@@ -34,7 +34,7 @@ from familygame.config import AppConfig
 from familygame.game.engine import Game, GameError
 from familygame.game.picker import QuestionHistory
 from familygame.host.namevoice import NameVoice
-from familygame.host.presenter import Presenter, is_real_audio
+from familygame.host.presenter import Presenter, is_real_audio, personalities
 from familygame.host.splice import assemble
 from familygame.music import AUDIO_TYPES, MusicLibrary
 from familygame.questions.base import Environment
@@ -150,8 +150,12 @@ class GameServer:
             history=history,
             icons=self.icons,
             max_players=config.max_players,
-            presenter=Presenter.load(paths.presenter),
+            presenter=Presenter(),
         )
+        self.game.personalities = personalities(paths.presenter)
+        if self.game.settings.personality not in self.game.personalities:
+            self.game.settings.personality = next(iter(self.game.personalities), self.game.settings.personality)
+        self.game.presenter = self._load_presenter()
         self.namevoice = NameVoice(config.voice, paths.root, self.game.presenter)
         self.lock = asyncio.Lock()
         self.tvs: set[WebSocket] = set()
@@ -264,8 +268,13 @@ class GameServer:
         )
         self.env = env
         self.game.set_library(self.reviews.apply(load_library(self.paths.questions, self.registry, env)))
-        self.game.presenter = Presenter.load(self.paths.presenter)  # her lines can be edited too
+        self.game.presenter = self._load_presenter()  # her lines can be edited too
         self.namevoice.presenter = self.game.presenter
+
+    def _load_presenter(self) -> Presenter:
+        """The presenter of the chosen personality (readings and value clips are shared)."""
+        root = self.paths.presenter
+        return Presenter.load(root / "personalidades" / self.game.settings.personality, root)
 
     # ----------------------------------------------------------------- sending
 
@@ -397,6 +406,9 @@ class GameServer:
             if "track" in changes and (not isinstance(track, str) or not self.music.exists(track)):
                 raise GameError("Esa canción ya no está en la carpeta de música")
             game.set_settings(pid, changes, now)
+            if "personality" in changes:
+                game.presenter = self._load_presenter()
+                self.namevoice.presenter = game.presenter
             if isinstance(track, str):
                 self._played(track)
         elif kind in ("music", "musicFav"):  # the host's list of songs, and marking favourites

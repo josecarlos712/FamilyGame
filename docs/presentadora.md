@@ -28,6 +28,24 @@ segunda, el descaro.
   un milagro.
 - **De casa:** habla como se habla en una cocina de España, no como en un plató de doblaje.
 
+## Personalidades
+
+El anfitrión elige personalidad en el lobby («Sonido de la tele» → 🎭 Personalidad). Cada una vive en
+`presentadora/personalidades/<id>/` con su `personalidad.toml` (nombre), su `frases.toml` y su
+`audio/` (frases enteras y `trozos/`; local, fuera de git). Las lecturas de preguntas
+(`audio/preguntas/`) y los valores (`audio/valores/`) son comunes: misma voz.
+
+- **Tía Navidad** (`tia-navidad`): la Alicia descrita abajo, cotilla y cariñosa. Es la de por defecto.
+- **Presentador travieso** (`travieso`): misma voz y mismos límites (picante familiar, sin género
+  para los jugadores), pero sin azúcar: nada de «cariño», «corazón», abrazos ni ánimos. Pincha,
+  se ríe del marcador y de quien falla, disfruta del drama y no consuela. Se mete con **cómo
+  juega** cada uno, nunca con cómo es. Ejemplo: «{nombre} lleva {racha} fallos seguidos. Récord
+  personal, imagino.»
+
+Claves: una clave que existe en las dos personalidades debe tener el mismo texto y la misma
+grabación (lo comprueba un test). Por eso las frases rescatadas de tía Navidad conservan su clave
+(`aN`) y su audio copiado, y las nuevas usan claves `tN`: nunca heredan una grabación vieja.
+
 ## Voz y registro
 
 - Español de España, coloquial y natural. Nada de calcos del inglés ni de muletillas de IA («¡Vamos
@@ -85,7 +103,7 @@ Reglas de la entradilla:
 
 ## Momentos en los que habla
 
-Cada momento es una sección de `presentadora/frases.toml` (una *señal*). Si una señal no tiene
+Cada momento es una sección de `presentadora/personalidades/<id>/frases.toml` (una *señal*). Si una señal no tiene
 frases, el juego prueba con la siguiente más general, y si no hay ninguna, se calla.
 
 | Señal | Cuándo | Huecos disponibles |
@@ -152,7 +170,7 @@ por persona o pareja. Se guardan los hechos y los recuerdos ya contados al guard
 incluido el autoguardado. Una partida nueva empieza de cero. Las frases usan nombres públicos y
 hechos del marcador. Los huecos se dicen con trozos grabados (ver «Audio grabado»).
 
-## Formato de `presentadora/frases.toml`
+## Formato de `presentadora/personalidades/<id>/frases.toml`
 
 Todas las frases están en ese archivo, agrupadas por situación (inicio, categorías personales,
 turno, antes de la pregunta, ronda especialista, solución, marcador, desempate y final). El juego
@@ -223,7 +241,7 @@ opciones de las mecánicas.
 - Las frases **con huecos** se dicen con **trozos**: cada frase se graba una vez con valores de
   relleno (nombre «Marta», otro «Lucía», nombres «Marta y Lucía», categoría «Historia», racha «siete»,
   ronda «dos», premio «El rayo»). Los tiempos por palabra de Whisper (`small`) localizan los rellenos y
-  el audio de alrededor se corta en fragmentos fijos en `presentadora/audio/trozos/<id de la frase>/`
+  el audio de alrededor se corta en fragmentos fijos en `presentadora/personalidades/<id>/audio/trozos/<id de la frase>/`
   (`meta.json` + `0.wav`, `1.wav`…). `meta.json` guarda el texto de la frase: si la editas, sus trozos
   quedan obsoletos hasta volver a grabarla.
 - Los valores se graban dentro de frases portadoras cortas, en la misma variante de posición (`ini`,

@@ -18,7 +18,7 @@
 | `familygame/questions/registry.py` | Carga dinámica de `question_types/*/type.py`. |
 | `familygame/categories.py` | Lee los `.toml`, valida cada pregunta y recoge errores. |
 | `familygame/game/engine.py` | Máquina de estados de la partida. Sin E/S ni reloj: recibe `now`. |
-| `familygame/host/presenter.py` | La presentadora: lee `presentadora/frases.toml`, elige frases sin repetir y detecta el audio grabado. |
+| `familygame/host/presenter.py` | La presentadora: lee `presentadora/personalidades/<id>/frases.toml`, elige frases sin repetir y detecta el audio grabado. |
 | `familygame/host/splice.py` | Monta las frases con huecos uniendo trozos y valores grabados (variantes, portadoras, índice, ensamblado, manifiesto). |
 | `familygame/host/namevoice.py` | Genera en segundo plano los nombres de los jugadores que aún no tienen clips. |
 | `familygame/host/director.py` | Qué señal encaja en cada momento (revelación, marcador); funciones puras sobre datos simples. |
@@ -107,7 +107,7 @@ Mensajes JSON con un campo `t`.
 | `kick` | `player` | anfitrión |
 | `leave` | — | jugador |
 | `lobby` | — | anfitrión (termina y vuelve al lobby) |
-| `reload` | — | anfitrión (relee los `.toml` y `presentadora/frases.toml`) |
+| `reload` | — | anfitrión (relee los `.toml` y `presentadora/personalidades/<id>/frases.toml`) |
 
 ### Servidor → móvil
 
@@ -140,7 +140,7 @@ No hay contraseñas: cualquiera en la misma wifi puede entrar mientras haya siti
 ## Presentadora
 
 Comenta la partida por la tele (bocadillo + audio grabado de Alicia; sin grabación no se lee, solo se muestra). Las señales, los
-huecos y el formato de `presentadora/frases.toml` están en `docs/presentadora.md`. El motor solo
+huecos y el formato de `presentadora/personalidades/<id>/frases.toml` están en `docs/presentadora.md`. El motor solo
 describe lo que ha pasado (`host/director.py` elige la señal) y deja la frase en la vista como
 `host`; la tele habla cuando cambia `seq`. Para las frases fijas con audio, la tele pide
 `/voz/{id}`: sirve el archivo al que apunta el campo `audio` de esa frase, solo si es una

@@ -305,7 +305,7 @@ def main() -> int:
         parser.error(str(exc))
 
     folder = ROOT / "presentadora"
-    night = Night(hasta, pauses, args.tanda, args.tts, DATA, lambda: Presenter.load(folder).readings)
+    night = Night(hasta, pauses, args.tanda, args.tts, DATA, lambda: Presenter.load(folder / "personalidades" / "tia-navidad", folder).readings)
 
     if args.dry_run:
         now = datetime.now()

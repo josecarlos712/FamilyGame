@@ -735,6 +735,9 @@ function lobbyScreen() {
           h("span.cicon", "🔔"), h("span.cname", "Efectos de sonido")),
         h("label.crow", h("input", { type: "checkbox", checked: st.presenter, onchange: (e) => sendSound({ presenter: e.target.checked }) }),
           h("span.cicon", "👵"), h("span.cname", "Presentadora")),
+        h("label.crow", h("span.cicon", "🎭"), h("span.cname", "Personalidad"),
+          h("select", { onchange: (e) => sendSound({ personality: e.target.value }) },
+            (s.personalities || []).map((p) => h("option", { value: p.id, selected: p.id === st.personality }, p.name)))),
         h("label.crow", h("input", { type: "checkbox", checked: st.presenterVoice, disabled: !st.presenter, onchange: (e) => sendSound({ presenterVoice: e.target.checked }) }),
           h("span.cicon", "🗣️"), h("span.cname", "Voz de la presentadora")),
         stepper("Volumen", st.volume, 0, 100, 10, (v) => sendSound({ volume: v }), (v) => `${v}%`)) : null;

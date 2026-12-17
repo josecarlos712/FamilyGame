@@ -100,6 +100,7 @@ class Settings:
     sfx: bool = True
     presenter: bool = True  # her lines on the TV
     presenter_voice: bool = True  # and read aloud (False = text only)
+    personality: str = "tia-navidad"  # her personality (folder in presentadora/personalidades), lobby only
     volume: int = 70
     music_volume: int = 100  # background music level, on top of the master volume
     late_join: str = "zero"  # points of someone joining a running match: zero | average | fixed
@@ -125,6 +126,7 @@ class Settings:
             "sfx": self.sfx,
             "presenter": self.presenter,
             "presenterVoice": self.presenter_voice,
+            "personality": self.personality,
             "volume": self.volume,
             "musicVolume": self.music_volume,
             "lateJoin": self.late_join,
@@ -246,6 +248,7 @@ class Game:
     ) -> None:
         self.library = library
         self.presenter = presenter or Presenter()
+        self.personalities: dict[str, str] = {}  # id -> name, set by the server
         self.host_seq = 0
         self._index_types()
         self.timing = timing or TimingConfig()
@@ -626,6 +629,10 @@ class Game:
         for name in changes.keys() & ACCESS.keys():
             if changes[name] not in ACCESS[name]:
                 raise GameError("Opción de accesibilidad no válida")
+        if "personality" in changes:
+            if not isinstance(changes["personality"], str) or changes["personality"] not in self.personalities:
+                raise GameError("Personalidad no válida")
+            s.personality = changes["personality"]
         s.access.update({k: changes[k] for k in changes.keys() & ACCESS.keys()})
         if "director" in changes:
             if not isinstance(changes["director"], bool):
@@ -2321,6 +2328,7 @@ class Game:
             "players": self._players_public(),
             "hostId": self.host_id,
             "settings": self.settings.public(),
+            "personalities": [{"id": k, "name": v} for k, v in self.personalities.items()],
             "round": self._round_info(),
             "chooserId": self.chooser_id if self.phase == CHOOSING else None,
             "choice": dict(self.choice) if self.phase == CHOOSING and self.choice else None,

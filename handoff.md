@@ -59,6 +59,16 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   Alicia; lo que no tiene audio no se lee (solo bocadillo/pantalla). Sin lectura grabada la tele no
   manda `readingStart` y el servidor usa el tiempo estimado. La muletilla («Vamos a ver…») solo
   suena si la pregunta tiene lectura grabada (sola anunciaba una pregunta que nadie leía).
+- **Personalidades (17/12):** `presentadora/personalidades/<id>/` (`frases.toml`, `personalidad.toml`,
+  `audio/` local con frases y `trozos/`). Lecturas (`audio/preguntas`) y valores (`audio/valores`)
+  siguen comunes en `presentadora/`. El anfitrión elige en el lobby (🎭, `settings.personality`,
+  solo antes de empezar); el servidor recarga la presentadora (`Server._load_presenter`). Por
+  defecto `tia-navidad`. `travieso`: 264 frases rescatadas (misma clave `aN`, mismo texto, audio y
+  trozos copiados) y 156 nuevas `tN` **sin grabar** (en esa personalidad se ven en el bocadillo
+  pero no suenan). Regla con test: misma clave en dos personalidades = mismo texto.
+  Herramientas: `tools/voz.py --personalidad travieso`, `voz_cortar.py
+  --personalidad travieso`. Pendiente: grabar las 156 `tN` (fijas enteras, con huecos a trozos).
+  Trampa: el móvil puede tener `phone.js` viejo en caché; recargar.
 - **Frases con huecos a trozos** (`host/splice.py`, `tools/voz_cortar.py`, `host/namevoice.py`,
   ver `presentadora/voz/README.md`): cada frase se grabó con rellenos («Marta», «Historia»…),
   Whisper `small` los localiza y se cortan trozos fijos; los valores (categorías, números 1–20,

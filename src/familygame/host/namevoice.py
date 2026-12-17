@@ -141,7 +141,7 @@ class NameVoice:
         steps = [
             [self.config.tts, "--voice", VOICE, "-f", str(script), "--lines", "-o", str(out_dir)],
             [self.config.aligned_python, str(self.root / "tools" / "voz_cortar.py"), str(manifest), str(out_dir),
-             str(self._index().folder)],
+             str(self._index().values_root)],
         ]
         for cmd, timeout in zip(steps, (TTS_TIMEOUT, CUT_TIMEOUT)):
             result = self._run(cmd, timeout=timeout)

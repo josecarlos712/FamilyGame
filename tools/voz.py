@@ -11,10 +11,10 @@ Uso:
                                                         para decir las frases con huecos a trozos (ver docs/presentadora.md)
     (añade --preguntas a --pendientes/--csv/--crear-vacios para incluir las lecturas de preguntas, que son miles)
 
-Diálogo: presentadora/frases.toml, audios en presentadora/audio/<situación>/...
+Diálogo: presentadora/personalidades/<id>/frases.toml, audios en .../<id>/audio/<situación>/... (--personalidad)
 Lecturas de preguntas: presentadora/audio/preguntas/<categoria>/lecturas.toml y sus audios al lado.
 
-Una frase tiene audio cuando el archivo al que apunta su campo «audio» en presentadora/frases.toml
+Una frase tiene audio cuando el archivo al que apunta su campo «audio» en frases.toml
 existe y es una grabación de verdad (MP3, OGG, WAV o FLAC). Si no (no existe, está vacío o es otra
 cosa), es solo un puntero: no se reproduce y la tele usa la voz del navegador. Las frases con huecos ({nombre}...) se dicen a trozos si están grabados (--trozos); si no, con esa voz.
 """
@@ -58,12 +58,14 @@ def main() -> int:
     parser.add_argument("--crear-vacios", action="store_true", help="crea archivos vacíos donde falte el audio")
     parser.add_argument("--trozos", type=Path, help="escribe aquí manifest.json y guion.txt para grabar a trozos")
     parser.add_argument("--nombres", default="", help="nombres de jugadores a grabar con --trozos (separados por comas)")
+    parser.add_argument("--personalidad", default="tia-navidad", help="personalidad a revisar (carpeta de presentadora/personalidades)")
     args = parser.parse_args()
+    folder = FOLDER / "personalidades" / args.personalidad
 
     if args.sincronizar:
         sync()
         return 0
-    presenter = Presenter.load(FOLDER)
+    presenter = Presenter.load(folder, FOLDER)
     for err in presenter.errors:
         print(f"⚠ {err}")
     if args.trozos:
@@ -76,7 +78,7 @@ def main() -> int:
               f"({res['grabadas']} de {res['lineas']} frases con huecos ya a trozos; "
               f"{skipped} con huecos sin trozos posibles: siguen con la voz del navegador)")
         return 0
-    status = presenter.audio_status(FOLDER)
+    status = presenter.audio_status(folder)
     pending = [(line, path) for line, path, real in status if line.fixed and not real]
     if args.preguntas:
         pending += [(r, r.path) for r in presenter.readings.values() if not r.real]
@@ -102,7 +104,7 @@ def main() -> int:
         return 0
     if args.pendientes:
         for line, path in pending:
-            print(f"{line.id}\n  «{line.text}»\n  → {path.relative_to(FOLDER.resolve())}")
+            print(f"{line.id}\n  «{line.text}»\n  → {path.relative_to(folder.resolve())}")
         print(f"\n{len(pending)} frases fijas sin grabar")
         return 0
 

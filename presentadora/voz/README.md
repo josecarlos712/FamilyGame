@@ -1,6 +1,6 @@
 # Voz de Alicia: referencia y postproducción
 
-Cómo se generan las grabaciones de `presentadora/audio/`. La herramienta vive fuera del proyecto,
+Cómo se generan las grabaciones de `presentadora/personalidades/<id>/audio/` (y `presentadora/audio/` para lecturas y valores). La herramienta vive fuera del proyecto,
 en `D:\JoseCarlos\Programacion\Python\Claude\TTS` (`tts.bat`, `tts.py`, `dsp.py`, `voices.json`,
 `refs\catalog.json`). Este documento recoge la receta para poder rehacer los audios igual.
 
@@ -69,7 +69,7 @@ trozos (sección siguiente). Sin grabación no se lee nada: no hay voz del naveg
 - Cada frase con huecos se graba una vez con valores de relleno (nombre «Marta», otro «Lucía», nombres
   «Marta y Lucía», categoria «Historia», racha «siete», ronda «dos», premio «El rayo»). Whisper
   (`small`) localiza los rellenos y el audio de alrededor se corta en fragmentos fijos en
-  `presentadora/audio/trozos/<id de la frase>/` (`meta.json` + `0.wav`, `1.wav`…; `meta.json` guarda el
+  `presentadora/personalidades/<id>/audio/trozos/<id de la frase>/` (`meta.json` + `0.wav`, `1.wav`…; `meta.json` guarda el
   texto, así que editar una frase deja sus trozos obsoletos hasta regrabarla). Los valores se graban
   en frases portadoras cortas, en la misma variante de posición (`ini`, `ini_coma`, `ini_fin`, `med`,
   `med_coma`, `med_fin`, `lista_coma`/`lista_y`) y se cortan en

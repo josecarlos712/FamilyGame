@@ -141,8 +141,9 @@ def value_carrier(variante: str, spoken: str) -> str:
 class SpliceIndex:
     """What is recorded: the pieces of each line and the value clips, loaded into memory."""
 
-    def __init__(self, folder: Path) -> None:
+    def __init__(self, folder: Path, values_root: Path | None = None) -> None:
         self.folder = folder
+        self.values_root = folder if values_root is None else values_root
         self.metas: dict[str, dict[str, Any]] = {}
         self.values: set[tuple[str, str, str]] = set()
         self.rescan()
@@ -162,7 +163,7 @@ class SpliceIndex:
                 continue
             if ok:
                 metas[meta_file.parent.name] = meta
-        for wav in (self.folder / VALORES_DIR).glob("*/*/*.wav"):
+        for wav in (self.values_root / VALORES_DIR).glob("*/*/*.wav"):
             values.add((wav.parent.parent.name, wav.parent.name, wav.stem))
         self.metas, self.values = metas, values  # swapped at the end: a concurrent pick never sees half
 
@@ -212,7 +213,7 @@ class SpliceIndex:
                 found = value_key(clase, name)
                 if found is None or (clase, kind, found[1]) not in self.values:
                     return None
-                path = self.folder / VALORES_DIR / clase / kind / f"{found[1]}.wav"
+                path = self.values_root / VALORES_DIR / clase / kind / f"{found[1]}.wav"
                 result.append(("valor", path, float(piece["rms"])))
         return result
 

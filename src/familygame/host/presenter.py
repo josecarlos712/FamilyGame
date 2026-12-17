@@ -1,6 +1,7 @@
 """The presenter: picks what she says at each moment of the match.
 
-Lines live in ``presentadora/frases.toml`` (see ``docs/presentadora.md``). Each table is a
+Lines live in ``presentadora/personalidades/<id>/frases.toml``, one folder per personality with
+its own ``audio/`` (see ``docs/presentadora.md``). Each table is a
 *cue* (``[turno.ruleta]``) and each key inside it is one line with a stable id
 (``turno.ruleta.a1``)::
 
@@ -161,6 +162,25 @@ class _Values(dict):  # type: ignore[type-arg]
         return ""
 
 
+DEFAULT_PERSONALITY = "tia-navidad"
+
+
+def personalities(root: Path) -> dict[str, str]:
+    """Available personalities under ``root/personalidades``: ``{id: nombre}``, default first."""
+    found: dict[str, str] = {}
+    base = root / "personalidades"
+    for folder in sorted(base.iterdir()) if base.is_dir() else []:
+        if not (folder / "frases.toml").is_file():
+            continue
+        name = folder.name
+        try:
+            name = str(tomllib.loads((folder / "personalidad.toml").read_text(encoding="utf-8")).get("nombre") or name)
+        except (OSError, tomllib.TOMLDecodeError):
+            pass
+        found[folder.name] = name
+    return dict(sorted(found.items(), key=lambda kv: (kv[0] != DEFAULT_PERSONALITY, kv[0])))
+
+
 class Presenter:
     """Chooses lines for cues without repeating herself."""
 
@@ -178,11 +198,15 @@ class Presenter:
         self.spliced: dict[str, tuple[Line, dict[str, str]]] = {}  # spliced id -> (line, values)
 
     @classmethod
-    def load(cls, folder: Path) -> Presenter:
+    def load(cls, folder: Path, shared: Path | None = None) -> Presenter:
         """Read ``frases.toml`` (and the recorded audio list) from ``folder``.
+
+        ``shared`` (default ``folder``) holds what all personalities share: question readings
+        and value clips.
 
         A missing or broken file gives a silent presenter; problems go to the log.
         """
+        shared = folder if shared is None else shared
         file = folder / "frases.toml"
         presenter = cls()
         if not file.is_file():
@@ -202,8 +226,8 @@ class Presenter:
         }
         from familygame.host.readings import load_readings  # here to avoid an import cycle
 
-        presenter.splice = SpliceIndex(folder)
-        presenter.readings, errors = load_readings(folder)
+        presenter.splice = SpliceIndex(folder, shared)
+        presenter.readings, errors = load_readings(shared)
         presenter.errors.extend(errors)
         for reading in presenter.readings.values():
             if reading.real:

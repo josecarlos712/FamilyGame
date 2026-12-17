@@ -3,9 +3,9 @@
 Runs with the ComfyUI python (numpy, openai-whisper, ffmpeg on PATH); does not import the game package.
 
 Usage:
-    voz_cortar.py <manifest.json> <carpeta con es_NNN.mp3> <carpeta presentadora> [--informe informe.json]
+    voz_cortar.py <manifest.json> <carpeta con es_NNN.mp3> <carpeta presentadora> [--informe informe.json] [--personalidad id]
 
-Writes ``<presentadora>/audio/trozos/<linea>/{meta.json,N.wav}`` and
+Writes ``<presentadora>/personalidades/<id>/audio/trozos/<linea>/{meta.json,N.wav}`` and
 ``<presentadora>/audio/valores/<clase>/<variante>/<slug>.wav`` (mono, 16-bit, 44100 Hz).
 """
 import argparse
@@ -293,6 +293,7 @@ def main() -> int:
     ap.add_argument("audios", type=Path)
     ap.add_argument("presentadora", type=Path)
     ap.add_argument("--informe", type=Path)
+    ap.add_argument("--personalidad", default="tia-navidad", help="personalidad a la que van los trozos")
     args = ap.parse_args()
     try:
         items = json.loads(args.manifest.read_text(encoding="utf-8"))["items"]
@@ -302,7 +303,8 @@ def main() -> int:
 
     import whisper
     model = whisper.load_model("small")
-    audio = args.presentadora / "audio"
+    audio = args.presentadora / "audio"  # shared: values
+    trozos = args.presentadora / "personalidades" / args.personalidad / "audio" / "trozos"
     cut, failed, flagged = [], [], []
     for item in items:
         n = item["n"]
@@ -312,7 +314,7 @@ def main() -> int:
             words = transcribe(model, mp3, item["texto"])
             ov = overlap(words, item["texto"])
             if item["tipo"] == "frase":
-                cut_line(a, words, item, audio / "trozos" / item["linea"])
+                cut_line(a, words, item, trozos / item["linea"])
             else:
                 cut_value(a, words, item,
                           audio / "valores" / item["clase"] / item["variante"] / f"{item['slug']}.wav")

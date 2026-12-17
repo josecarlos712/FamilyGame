@@ -260,3 +260,13 @@ def test_assemble_breathes_before_a_value(tmp_path: Path) -> None:
         n = w.getnframes()
     expected = 2 * round(0.1 * splice.SAMPLE_RATE) + round(splice.VALUE_AIR * splice.SAMPLE_RATE) - splice.CROSSFADE
     assert n == expected
+
+
+def test_values_root_is_separate_from_the_personality_folder(tmp_path: Path) -> None:
+    shared, mine = tmp_path / "shared", tmp_path / "mine"
+    wav(shared / "audio" / "valores" / "nombre" / "med" / "ana.wav", 1000)
+    wav(mine / "audio" / "trozos" / "x" / "0.wav", 1000)
+    (mine / "audio" / "trozos" / "x" / "meta.json").write_text('{"texto": "t", "piezas": []}', encoding="utf-8")
+    idx = SpliceIndex(mine, shared)
+    assert idx.values == {("nombre", "med", "ana")} and idx.values_root == shared
+    assert SpliceIndex(mine).values == set() and SpliceIndex(mine).values_root == mine
