@@ -303,3 +303,10 @@ def test_host_picks_pauses_and_favourites_music(client: TestClient) -> None:
     assert server.music.last_track == "Tema_de_prueba.mp3"
     stored = (server.paths.data / "musica.json").read_text(encoding="utf-8")
     assert "Tema_de_prueba.mp3" in stored
+
+
+def test_static_files_are_revalidated(client: TestClient) -> None:
+    """A phone must not keep an old phone.js (new menu options would not show)."""
+    res = client.get("/static/js/phone.js")
+    assert res.status_code == 200
+    assert res.headers["cache-control"] == "no-cache"

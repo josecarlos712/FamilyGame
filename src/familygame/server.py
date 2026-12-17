@@ -74,6 +74,15 @@ class Paths:
                    root / "presentadora")
 
 
+class NoCacheStatic(StaticFiles):
+    """Static files the browser must revalidate (ETag) each time, so a phone never keeps an old script."""
+
+    def file_response(self, *args: Any, **kwargs: Any) -> Response:
+        response = super().file_response(*args, **kwargs)
+        response.headers["Cache-Control"] = "no-cache"
+        return response
+
+
 def lan_ip() -> str:
     """Best guess of this PC's address on the local network."""
     with contextlib.suppress(OSError):
@@ -681,7 +690,7 @@ def create_app(config: AppConfig, paths: Paths, check_internet: bool | None = No
             Route("/voz/{line}", voice),
             WebSocketRoute("/ws/phone", server.phone_socket),
             WebSocketRoute("/ws/tv", server.tv_socket),
-            Mount("/static", StaticFiles(directory=paths.web), name="static"),
+            Mount("/static", NoCacheStatic(directory=paths.web), name="static"),
         ],
         lifespan=lifespan,
     )
