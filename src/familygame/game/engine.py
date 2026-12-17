@@ -1257,11 +1257,14 @@ class Game:
             and (m != "moneda" or len(normal) >= 2)
             and (m == "eleccion" or chooser)
         ]
+        if self.settings.director and len(usable) > 1:
+            usable = [m for m in usable if m != self.director.last_mechanic]
         mechanic = self.rng.choice(usable) if usable else "eleccion"
         actor = chooser
         stats = None
         if mechanic == "eleccion":
-            offered = self.rng.sample(available, min(CHOICE_OFFER, len(available)))
+            offered = (self.director.offer(available, CHOICE_OFFER, self.rng) if self.settings.director
+                       else self.rng.sample(available, min(CHOICE_OFFER, len(available))))
         elif mechanic == "moneda":
             assert chooser
             offered = list(self._best_worst(chooser, normal))
@@ -1723,6 +1726,8 @@ class Game:
         if subject:
             self._score_subject(cur, hits, misses)
         if not cur.tiebreak:
+            if self.choice:
+                self.director.record_turn(self.choice["mechanic"], cur.category.id)
             if not cur.parts:
                 self.director.record(q, [r.correct for r in cur.results.values() if not r.exempt])
             self.ceremony.record(cur, self._ranks(), self._qs, {pid: p.points for pid, p in self.players.items()})

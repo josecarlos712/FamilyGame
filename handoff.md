@@ -46,9 +46,12 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   En obras, solo preguntas sobre el contenido. Pendientes de revisión los siete enunciados
   compartidos con categorías normales, el deslizador de Induráin, la pista de Ultrón, las dos
   preguntas del Miura y 12 test de La que se avecina sin barajar con la primera opción correcta.
-- 8.845 originales contando mapas y especialidades. Las 12 mecánicas suman 40 originales más
+- 8.925 originales contando mapas y especialidades. Las 12 mecánicas suman 120 originales más
   1.465 variantes en 11 categorías normales. Solo `load_library` genera variantes. `source_keys` reserva los hechos
   de origen y `reading_key` reutiliza las lecturas. Ver `docs/adaptaciones.md` y `tests/test_adaptations.py`.
+- Ampliación de 80 preguntas importada con el editor. Los textos de `docs/paquetes/` ya están
+  en el banco. Con director activo se alternan mecánicas de elección si hay alternativas y se
+  evitan las dos últimas categorías en elección propia cuando caben otras tres.
 - F2 y F6 ya estaban integradas. Alicia usa `presentadora/frases.toml`, `host/presenter.py`,
   `web/js/voice.js` y `web/js/bubble.js`. Leer `docs/presentadora.md` antes de cambiar el tono.
   Evitar concordancias de género.

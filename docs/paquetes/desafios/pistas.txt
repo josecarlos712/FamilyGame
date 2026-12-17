@@ -1,0 +1,61 @@
+tipo: pistas
+
+¿Qué objeto deja estas pistas?
+pistas:
+  Tiene filas, pero nadie hace cola.
+  Algunas de sus teclas no escriben letras.
+  Con la barra más larga puedes separar palabras.
++ Teclado
+- Calendario
+- Piano
+- Mando a distancia
+
+¿Qué palabra de cuatro letras buscamos?
+pistas:
+  Empieza por la misma letra que silla.
+  Así está una persona cuando no tiene compañía.
+  Si le quitas la primera letra, queda una ola.
++ Sola
+- Sala
+- Seda
+- Suma
+
+¿Qué número de dos cifras se esconde?
+pistas:
+  Es impar.
+  Sus cifras suman nueve.
+  Su cifra de las decenas es el doble de la cifra de las unidades más seis.
++ 81
+- 63
+- 27
+- 45
+
+¿Qué objeto puedes encontrar en estas situaciones?
+pistas:
+  Puede viajar en un bolsillo.
+  Solo funciona con las ranuras adecuadas.
+  Al girar el objeto puedes abrir una puerta.
++ Llave
+- Billete
+- Moneda
+- Anillo
+
+¿Qué palabra empieza por la letra misteriosa?
+pistas:
+  Aparece en NUDO, LUNA y CUNA.
+  Aparece dos veces en NUNCA.
+  Es la primera letra de NUDO.
++ Nido
+- Papel
+- Alfombra
+- Tijera
+
+¿Qué resultado completa la serie 2, 5, 11, 23?
+pistas:
+  Los saltos son cada vez mayores.
+  Cada salto dobla el anterior.
+  Después de sumar 12, toca sumar 24.
++ 47
+- 46
+- 35
+- 48

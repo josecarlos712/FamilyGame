@@ -1,0 +1,43 @@
+tipo: cronologia
+
+¿En qué orden ocurrieron estos hechos en el pueblo ficticio de Valdeluz?
+eventos:
+  1810 | Se levanta un puente de madera.
+  1823 | Una crecida destruye el puente de madera.
+  1824 | Un ferry sustituye al puente destruido.
+  1838 | Se jubila el ferry al abrirse el puente de piedra.
+
+Reconstruye la historia ficticia del primer cine de Villa Tinta.
+eventos:
+  1912 | El ayuntamiento funda la primera sala de cine.
+  1931 | La primera sala instala sonido.
+  1964 | La primera sala cierra tras un incendio.
+  2001 | La antigua sala reabre como teatro.
+
+Ordena la historia del bosque ficticio del Alto Pinar.
+eventos:
+  1876 | El pueblo planta los primeros pinos en la ladera.
+  1911 | Construyen una torre de madera entre los pinos maduros.
+  1932 | Una tormenta derriba aquella torre de madera.
+  1956 | Inauguran una torre de piedra en el mismo sitio.
+
+Ordena los sucesos de este relato ficticio sobre el faro del cabo de Bruma.
+eventos:
+  1880 | Se enciende por primera vez la lámpara de aceite.
+  1913 | La lámpara de aceite da paso a un foco eléctrico.
+  1976 | Un temporal rompe la lente del foco eléctrico.
+  1977 | Los técnicos prueban la lente de repuesto.
+
+Reconstruye la historia de la fábrica ficticia de papel de La Ribera.
+eventos:
+  1842 | La fábrica abre junto a un molino de agua.
+  1890 | El vapor reemplaza al agua como fuente de energía.
+  1927 | Una máquina eléctrica sustituye a la de vapor.
+  1985 | La fábrica cierra y se convierte en museo.
+
+Ordena los pasos de la historia del tren ficticio de Valle Claro.
+eventos:
+  1904 | Se abre la vía con un tren de vapor.
+  1949 | Una locomotora diésel sustituye a la de vapor.
+  1974 | Dejan de circular trenes diésel al electrificar la vía.
+  2009 | La línea eléctrica cierra y la vía se convierte en sendero.

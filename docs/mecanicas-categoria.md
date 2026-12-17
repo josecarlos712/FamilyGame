@@ -10,6 +10,10 @@ entre las mecánicas aplicables. Nadie sabe cuál le va a tocar.
 | `rival` | Amigo de tus enemigos | 😈 | otro jugador al azar | Ese jugador elige en su móvil la categoría para el del turno, entre todas las disponibles. |
 | `eleccion` | Elección propia | 🃏 | el jugador del turno | Elige una entre 3 categorías sorteadas. |
 
+Con el director activo se evita repetir la última mecánica si hay otra viable. La elección
+propia prioriza temas distintos de los dos últimos jugados sin reducir el número de opciones.
+La ruleta, la moneda y el rival mantienen sus reglas de selección.
+
 Aplicabilidad (si una no se puede usar, se sortea entre las demás):
 
 - `rival` necesita al menos otro jugador conectado.

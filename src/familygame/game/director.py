@@ -17,6 +17,19 @@ class ShowDirector:
     was_long: bool = False
     difficulty: int = 0
     struggled: bool = False
+    last_mechanic: str = ""
+    recent_categories: list[str] = field(default_factory=list)
+
+    def record_turn(self, mechanic: str, category: str) -> None:
+        self.last_mechanic = mechanic
+        self.recent_categories = [*self.recent_categories[-1:], category]
+
+    def offer(self, available: list[str], size: int, rng: Random) -> list[str]:
+        """Prefer new topics in a random offer, then reuse the least recent if necessary."""
+        pool = rng.sample(available, len(available))
+        recent = {cid: i for i, cid in enumerate(self.recent_categories)}
+        pool.sort(key=lambda cid: recent.get(cid, -1))
+        return pool[:size]
 
     def snapshot(self) -> dict:
         return asdict(self)

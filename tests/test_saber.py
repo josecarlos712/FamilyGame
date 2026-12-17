@@ -92,4 +92,4 @@ def test_banco_desafios(root, registry, env):
     assert not category.errors
     counts = Counter(question.type_id for question in category.questions)
     assert set(counts) == {"pistas", "cronologia", "parejas", "clasifica"}
-    assert min(counts.values()) >= 4
+    assert min(counts.values()) >= 10

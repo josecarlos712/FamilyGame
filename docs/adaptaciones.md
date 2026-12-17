@@ -1,30 +1,30 @@
 # Reparto de las preguntas del banco
 
 Al cargar el juego, 711 tests y 487 preguntas numéricas permiten crear 1.465 variantes.
-Una variante puede agrupar varias preguntas. Las doce mecánicas conservan también sus 40 preguntas
+Una variante puede agrupar varias preguntas. Las doce mecánicas conservan también sus 120 preguntas
 originales. Las cifras cambian al editar el banco.
 
 | Mecánica | Variantes | Con originales | Objetivo |
 | --- | ---: | ---: | ---: |
-| Memoria visual | 96 | 99 | 50 |
-| Señala | 96 | 99 | 50 |
-| Cronología | 168 | 172 | 150 |
-| Clasifica | 145 | 149 | 150 |
-| Audio | 101 | 104 | 100 |
-| Imagen oculta | 87 | 90 | 100 |
-| Mentiroso | 88 | 91 | 100 |
-| Parejas | 187 | 191 | 150 |
-| Conexión | 81 | 84 | 100 |
-| Infiltrado | 131 | 134 | 150 |
-| Pistas | 211 | 215 | 150 |
-| Votación | 74 | 77 | 100 |
+| Memoria visual | 96 | 103 | 50 |
+| Señala | 96 | 103 | 50 |
+| Cronología | 168 | 178 | 150 |
+| Clasifica | 145 | 155 | 150 |
+| Audio | 101 | 108 | 100 |
+| Imagen oculta | 87 | 94 | 100 |
+| Mentiroso | 88 | 101 | 100 |
+| Parejas | 187 | 197 | 150 |
+| Conexión | 81 | 94 | 100 |
+| Infiltrado | 131 | 144 | 150 |
+| Pistas | 211 | 221 | 150 |
+| Votación | 74 | 87 | 100 |
 
 El reparto por categoría es Geografía (233), Cine y TV (217), Arte (215), Historia (202),
 Deportes (196), Ciencia (157), Cultura (146) y Animales y naturaleza (99). La que se avecina,
 Años 80 y 90 y Tecnología ahora son especialidades y ya no generan variantes.
 
 El recuento incluye las variantes del [segundo catálogo](adaptaciones-extra.md), de `salon.py`
-y de `sensory.py`. Las doce mecánicas suman 1.505 versiones jugables antes de los rechazos.
+y de `sensory.py`. Las doce mecánicas suman 1.585 versiones jugables antes de los rechazos.
 
 ## Cómo funciona
 

@@ -14,8 +14,8 @@ MEDIA_TYPES = {"memoria", "oculta", "senala", "audio"}
 def test_local_media_category(registry, root, env):
     category = load_category_file(root / "preguntas/observacion.toml", registry, env)
     assert not category.errors and not category.unavailable
-    assert category.summary()["count"] == 12
-    assert Counter(question.type_id for question in category.questions) == dict.fromkeys(MEDIA_TYPES, 3)
+    assert category.summary()["count"] == 28
+    assert Counter(question.type_id for question in category.questions) == dict.fromkeys(MEDIA_TYPES, 7)
     assert all(not question.requires_internet for question in category.questions)
 
 

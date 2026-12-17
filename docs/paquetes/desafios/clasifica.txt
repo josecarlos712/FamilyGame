@@ -1,0 +1,73 @@
+tipo: clasifica
+
+¿Qué palabras llevan las cinco vocales distintas?
+izquierda: Cinco vocales distintas
+derecha: Falta alguna vocal
+grupo_izquierda:
+  Murciélago
+  Euforia
+  Abuelito
+grupo_derecha:
+  Mariposa
+  Cocodrilo
+  Elefante
+
+¿Qué sumas dan un número par?
+izquierda: Resultado par
+derecha: Resultado impar
+grupo_izquierda:
+  7 + 5
+  8 + 4
+  9 + 1
+grupo_derecha:
+  7 + 8
+  4 + 9
+  6 + 5
+
+¿En qué palabras se lee lo mismo de izquierda a derecha que al revés?
+izquierda: Se leen igual
+derecha: Cambian al invertirlas
+grupo_izquierda:
+  Radar
+  Reconocer
+  Ana
+grupo_derecha:
+  Raro
+  Cerca
+  Alba
+
+¿Dónde recae la fuerza de voz al pronunciar estas palabras?
+izquierda: En la última sílaba
+derecha: En la penúltima sílaba
+grupo_izquierda:
+  Reloj
+  Papel
+  Melón
+grupo_derecha:
+  Lápiz
+  Casa
+  Árbol
+
+¿Qué figuras tienen exactamente cuatro lados?
+izquierda: Cuatro lados
+derecha: Otro número de lados
+grupo_izquierda:
+  Rectángulo
+  Trapecio
+  Rombo
+grupo_derecha:
+  Pentágono
+  Octógono
+  Triángulo
+
+Clasifica cada palabra por lo que queda al quitarle su primera letra.
+izquierda: Queda una palabra
+derecha: No queda una palabra
+grupo_izquierda:
+  Grito
+  Clavar
+  Freno
+grupo_derecha:
+  Dragón
+  Cereza
+  Patata

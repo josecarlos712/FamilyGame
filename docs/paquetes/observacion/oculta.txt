@@ -1,0 +1,26 @@
+tipo: oculta
+
+¿Qué forma geométrica aparece al descubrir el centro de esta imagen?
+recurso: bandera-1.png
++ Un círculo
+- Un triángulo
+- Un rombo
+
+¿En qué orden aparecen los colores de esta bandera de izquierda a derecha?
+recurso: bandera-2.png
++ Azul, blanco y rojo
+- Rojo, blanco y azul
+- Blanco, rojo y azul
+
+¿Qué color ocupa la mitad inferior de la imagen que se está revelando?
+recurso: bandera-3.png
++ Amarillo
+- Azul
+- Blanco
+
+¿En qué dirección tendrías que recorrer esta bandera para pasar del azul al amarillo?
+recurso: bandera-3.png
++ De arriba abajo
+- De abajo arriba
+- De izquierda a derecha
+- De derecha a izquierda

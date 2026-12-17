@@ -72,3 +72,233 @@ tipo = "infiltrado"
 enunciado = "Una pista sobre algo que podría haber en un parque."
 palabra = "Columpio"
 variante = "Tobogán"
+
+# --- Añadidas con el editor el 2026-12-17 23:31 ---
+
+[[pregunta]]
+tipo = "votacion"
+enunciado = "¿Quién del grupo montaría un fuerte de mantas con instrucciones de evacuación?"
+
+[[pregunta]]
+tipo = "votacion"
+enunciado = "¿Quién del grupo acabaría poniéndole nombre a un robot aspirador?"
+
+[[pregunta]]
+tipo = "votacion"
+enunciado = "¿Quién del grupo podría inventarse un anuncio para vender un calcetín desparejado?"
+
+[[pregunta]]
+tipo = "votacion"
+enunciado = "¿Quién del grupo prepararía una lista de canciones para una excursión de diez minutos?"
+
+[[pregunta]]
+tipo = "votacion"
+enunciado = "¿Quién del grupo sería capaz de improvisar una visita guiada por la cocina?"
+
+[[pregunta]]
+tipo = "votacion"
+enunciado = "¿Quién del grupo dirigiría mejor una orquesta de cucharas y tapas de olla?"
+
+[[pregunta]]
+tipo = "votacion"
+enunciado = "¿Quién del grupo se acordaría de llevar un paraguas para toda la familia?"
+
+[[pregunta]]
+tipo = "votacion"
+enunciado = "¿Quién del grupo convertiría una caja de cartón en la atracción principal de una fiesta?"
+
+[[pregunta]]
+tipo = "votacion"
+enunciado = "¿Quién del grupo haría una foto de familia tan original que acabaría en el salón?"
+
+[[pregunta]]
+tipo = "votacion"
+enunciado = "¿Quién del grupo inventaría el mejor nombre para un perro que solo aparece en sueños?"
+
+[[pregunta]]
+tipo = "conexion"
+enunciado = "Elegid el mismo sitio para esconder una nota que se encuentre mañana."
+opciones = ["Bajo la almohada", "Dentro de un zapato", "En la nevera", "Entre las páginas de un libro"]
+
+[[pregunta]]
+tipo = "conexion"
+enunciado = "Elegid el mismo ruido para anunciar que la merienda está lista."
+opciones = ["Un timbre", "Tres palmadas", "Un redoble en la mesa", "Un silbido"]
+
+[[pregunta]]
+tipo = "conexion"
+enunciado = "Elegid la misma cosa para llevar a la Luna y enseñar cómo es vuestra casa."
+opciones = ["Una foto de familia", "El felpudo", "Una taza", "Un imán de la nevera"]
+
+[[pregunta]]
+tipo = "conexion"
+enunciado = "Elegid el mismo nombre para una mascota que se pasa el día durmiendo."
+opciones = ["Siesta", "Pelusa", "Sombra", "Bostezo"]
+
+[[pregunta]]
+tipo = "conexion"
+enunciado = "Elegid el mismo objeto para hacer de trofeo en un concurso de cocina."
+opciones = ["Un cucharón", "Un delantal", "Una manopla", "Una tapa de cazuela"]
+
+[[pregunta]]
+tipo = "conexion"
+enunciado = "Elegid el mismo sitio para ver llover."
+opciones = ["Bajo un porche", "Detrás de una ventana", "Dentro del coche", "Debajo de un paraguas"]
+
+[[pregunta]]
+tipo = "conexion"
+enunciado = "Elegid el mismo poder para un superhéroe que ayuda los domingos."
+opciones = ["Doblar la ropa al instante", "Encontrar calcetines perdidos", "Fregar los platos con la mirada", "Hacer la cama con un chasquido"]
+
+[[pregunta]]
+tipo = "conexion"
+enunciado = "Elegid el mismo ingrediente para bautizar una pizza que parece un jardín."
+opciones = ["Rúcula", "Albahaca", "Pimiento verde", "Brócoli"]
+
+[[pregunta]]
+tipo = "conexion"
+enunciado = "Elegid el mismo objeto para demostrar a un visitante del futuro que estamos de fiesta."
+opciones = ["Un gorro de papel", "Una vela de cumpleaños", "Un globo", "Un puñado de confeti"]
+
+[[pregunta]]
+tipo = "conexion"
+enunciado = "Elegid el mismo refugio para pasar la noche en un campamento imaginario."
+opciones = ["Una tienda de campaña", "Una cabaña en un árbol", "Una caravana", "Un refugio de montaña"]
+
+[[pregunta]]
+tipo = "mentiroso"
+enunciado = "En una carrera adelantas a la persona que va segunda. ¿En qué puesto quedas justo después?"
+verdad = "Segundo"
+alternativa = "Primero"
+equivalentes = "Segunda | 2 | 2.º | 2.ª | En segundo lugar"
+explicacion = "Ocupas el puesto de la persona a la que adelantas."
+
+[[pregunta]]
+tipo = "mentiroso"
+enunciado = "¿Qué letra aparece una sola vez en «limón» y también una sola vez en «pista», pero no aparece en «melón»?"
+verdad = "I"
+alternativa = "T"
+explicacion = "La i aparece en «limón» y «pista» y no figura en «melón»."
+
+[[pregunta]]
+tipo = "mentiroso"
+enunciado = "¿Qué número de dos cifras tiene ambas cifras iguales y da una suma de 14 al sumarlas?"
+verdad = "77"
+alternativa = "68"
+equivalentes = "Setenta y siete"
+explicacion = "7 + 7 = 14."
+
+[[pregunta]]
+tipo = "mentiroso"
+enunciado = "Entre las palabras «cine», «mesa», «faro» y «tina», ¿cuál deja el nombre de una nota musical al quitarle las dos últimas letras?"
+verdad = "Faro"
+alternativa = "Mesa"
+equivalentes = "La palabra faro"
+explicacion = "Al quitar «ro» de «faro» queda «fa»."
+
+[[pregunta]]
+tipo = "mentiroso"
+enunciado = "En el orden de izquierda a derecha, hay un libro azul entre uno rojo y uno verde. El rojo está a la izquierda del verde. ¿De qué color es el libro de la derecha?"
+verdad = "Verde"
+alternativa = "Azul"
+equivalentes = "El verde"
+explicacion = "El único orden posible es rojo, azul, verde."
+
+[[pregunta]]
+tipo = "mentiroso"
+enunciado = "Tengo cinco tarjetas. Reparto una a cada una de tres personas y luego una de ellas me devuelve la suya. ¿Cuántas tarjetas tengo al final?"
+verdad = "Tres"
+alternativa = "Dos"
+equivalentes = "3 | Tres tarjetas | 3 tarjetas"
+explicacion = "Te quedaban dos después de repartir y recuperas una."
+
+[[pregunta]]
+tipo = "mentiroso"
+enunciado = "¿Qué letra se lee al empezar «sal» y al terminar «mes»?"
+verdad = "S"
+alternativa = "M"
+equivalentes = "Ese | La ese"
+explicacion = "«Sal» empieza por s y «mes» termina por s."
+
+[[pregunta]]
+tipo = "mentiroso"
+enunciado = "Si ayer fue jueves, ¿qué día será pasado mañana?"
+verdad = "Domingo"
+alternativa = "Sábado"
+equivalentes = "El domingo"
+explicacion = "Hoy es viernes. Mañana será sábado y pasado mañana, domingo."
+
+[[pregunta]]
+tipo = "mentiroso"
+enunciado = "Una caja contiene exactamente una bola roja, una azul y una amarilla. Sacas la azul y metes una roja. ¿De qué color hay ahora dos bolas?"
+verdad = "Rojo"
+alternativa = "Amarillo"
+equivalentes = "Roja | Rojas | Rojos"
+explicacion = "La roja que ya había se junta con la que acabas de meter."
+
+[[pregunta]]
+tipo = "mentiroso"
+enunciado = "¿Qué palabra del enunciado «Leo con Ana» se lee igual de izquierda a derecha y de derecha a izquierda?"
+verdad = "Ana"
+alternativa = "Leo"
+explicacion = "A, n, a es la misma secuencia en ambas direcciones."
+
+[[pregunta]]
+tipo = "infiltrado"
+enunciado = "Dad una pista sobre algo que se usa en la cocina."
+palabra = "Colador"
+variante = "Rallador"
+
+[[pregunta]]
+tipo = "infiltrado"
+enunciado = "Dad una pista sobre algo que puede haber en una piscina."
+palabra = "Flotador"
+variante = "Manguitos"
+
+[[pregunta]]
+tipo = "infiltrado"
+enunciado = "Dad una pista sobre algo que ayuda a orientarse."
+palabra = "Brújula"
+variante = "Mapa"
+
+[[pregunta]]
+tipo = "infiltrado"
+enunciado = "Dad una pista sobre algo que se lleva al salir de casa."
+palabra = "Guantes"
+variante = "Bufanda"
+
+[[pregunta]]
+tipo = "infiltrado"
+enunciado = "Dad una pista sobre algo que se hace con hilos."
+palabra = "Punto"
+variante = "Ganchillo"
+
+[[pregunta]]
+tipo = "infiltrado"
+enunciado = "Dad una pista sobre algo que suele estar encima de una mesa."
+palabra = "Servilleta"
+variante = "Mantel"
+
+[[pregunta]]
+tipo = "infiltrado"
+enunciado = "Dad una pista sobre algo que se puede ver en la costa."
+palabra = "Faro"
+variante = "Boya"
+
+[[pregunta]]
+tipo = "infiltrado"
+enunciado = "Dad una pista sobre algo que puedes usar para iluminar."
+palabra = "Linterna"
+variante = "Farol"
+
+[[pregunta]]
+tipo = "infiltrado"
+enunciado = "Dad una pista sobre algo que se prepara para desayunar."
+palabra = "Tostada"
+variante = "Tortita"
+
+[[pregunta]]
+tipo = "infiltrado"
+enunciado = "Dad una pista sobre algo que puede sonar en un desfile."
+palabra = "Tambor"
+variante = "Platillos"

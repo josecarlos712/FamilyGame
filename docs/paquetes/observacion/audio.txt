@@ -1,0 +1,28 @@
+tipo: audio
+
+¿Cuántos tonos breves se oyen en total en esta secuencia?
+sonido: reloj
++ Cinco
+- Tres
+- Cuatro
+- Seis
+
+¿Cuántas parejas de dos notas, de grave a aguda, se oyen completas?
+sonido: timbre
++ Dos
+- Una
+- Tres
+- Cuatro
+
+¿Cómo cambia la altura del sonido mientras se oye este aviso?
+sonido: sirena
++ Sube y baja suavemente
+- Se queda siempre igual
+- Solo baja
+- Solo sube
+
+¿Qué notas en los huecos entre los golpes de este sonido?
+sonido: reloj
++ Todos duran aproximadamente lo mismo
+- Cada vez son más largos
+- Cada vez son más cortos

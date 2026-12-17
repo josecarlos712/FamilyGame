@@ -77,7 +77,7 @@ def test_social_category_and_editor(tmp_path):
     category = load_category_file(ROOT / "preguntas" / "en_familia.toml", TYPES, Environment(), 0)
     assert not category.errors
     assert Counter(q.type_id for q in category.questions) == {
-        "votacion": 3, "mentiroso": 3, "conexion": 3, "infiltrado": 3,
+        "votacion": 13, "mentiroso": 13, "conexion": 13, "infiltrado": 13,
     }
     editor = EditorService(EditorPaths(tmp_path, ROOT / "question_types", tmp_path))
     for kind, block in {

@@ -104,3 +104,155 @@ izquierda = "Apple"
 derecha = "Microsoft"
 grupo_izquierda = ["Apple II","Macintosh original","iMac"]
 grupo_derecha = ["Windows 3.0","Windows 95","MS-DOS"]
+
+# --- Añadidas con el editor el 2026-12-17 23:31 ---
+
+[[pregunta]]
+tipo = "clasifica"
+enunciado = "¿Qué palabras llevan las cinco vocales distintas?"
+izquierda = "Cinco vocales distintas"
+derecha = "Falta alguna vocal"
+grupo_izquierda = ["Murciélago", "Euforia", "Abuelito"]
+grupo_derecha = ["Mariposa", "Cocodrilo", "Elefante"]
+
+[[pregunta]]
+tipo = "clasifica"
+enunciado = "¿Qué sumas dan un número par?"
+izquierda = "Resultado par"
+derecha = "Resultado impar"
+grupo_izquierda = ["7 + 5", "8 + 4", "9 + 1"]
+grupo_derecha = ["7 + 8", "4 + 9", "6 + 5"]
+
+[[pregunta]]
+tipo = "clasifica"
+enunciado = "¿En qué palabras se lee lo mismo de izquierda a derecha que al revés?"
+izquierda = "Se leen igual"
+derecha = "Cambian al invertirlas"
+grupo_izquierda = ["Radar", "Reconocer", "Ana"]
+grupo_derecha = ["Raro", "Cerca", "Alba"]
+
+[[pregunta]]
+tipo = "clasifica"
+enunciado = "¿Dónde recae la fuerza de voz al pronunciar estas palabras?"
+izquierda = "En la última sílaba"
+derecha = "En la penúltima sílaba"
+grupo_izquierda = ["Reloj", "Papel", "Melón"]
+grupo_derecha = ["Lápiz", "Casa", "Árbol"]
+
+[[pregunta]]
+tipo = "clasifica"
+enunciado = "¿Qué figuras tienen exactamente cuatro lados?"
+izquierda = "Cuatro lados"
+derecha = "Otro número de lados"
+grupo_izquierda = ["Rectángulo", "Trapecio", "Rombo"]
+grupo_derecha = ["Pentágono", "Octógono", "Triángulo"]
+
+[[pregunta]]
+tipo = "clasifica"
+enunciado = "Clasifica cada palabra por lo que queda al quitarle su primera letra."
+izquierda = "Queda una palabra"
+derecha = "No queda una palabra"
+grupo_izquierda = ["Grito", "Clavar", "Freno"]
+grupo_derecha = ["Dragón", "Cereza", "Patata"]
+
+[[pregunta]]
+tipo = "cronologia"
+enunciado = "¿En qué orden ocurrieron estos hechos en el pueblo ficticio de Valdeluz?"
+eventos = [[1810, "Se levanta un puente de madera."], [1823, "Una crecida destruye el puente de madera."], [1824, "Un ferry sustituye al puente destruido."], [1838, "Se jubila el ferry al abrirse el puente de piedra."]]
+
+[[pregunta]]
+tipo = "cronologia"
+enunciado = "Reconstruye la historia ficticia del primer cine de Villa Tinta."
+eventos = [[1912, "El ayuntamiento funda la primera sala de cine."], [1931, "La primera sala instala sonido."], [1964, "La primera sala cierra tras un incendio."], [2001, "La antigua sala reabre como teatro."]]
+
+[[pregunta]]
+tipo = "cronologia"
+enunciado = "Ordena la historia del bosque ficticio del Alto Pinar."
+eventos = [[1876, "El pueblo planta los primeros pinos en la ladera."], [1911, "Construyen una torre de madera entre los pinos maduros."], [1932, "Una tormenta derriba aquella torre de madera."], [1956, "Inauguran una torre de piedra en el mismo sitio."]]
+
+[[pregunta]]
+tipo = "cronologia"
+enunciado = "Ordena los sucesos de este relato ficticio sobre el faro del cabo de Bruma."
+eventos = [[1880, "Se enciende por primera vez la lámpara de aceite."], [1913, "La lámpara de aceite da paso a un foco eléctrico."], [1976, "Un temporal rompe la lente del foco eléctrico."], [1977, "Los técnicos prueban la lente de repuesto."]]
+
+[[pregunta]]
+tipo = "cronologia"
+enunciado = "Reconstruye la historia de la fábrica ficticia de papel de La Ribera."
+eventos = [[1842, "La fábrica abre junto a un molino de agua."], [1890, "El vapor reemplaza al agua como fuente de energía."], [1927, "Una máquina eléctrica sustituye a la de vapor."], [1985, "La fábrica cierra y se convierte en museo."]]
+
+[[pregunta]]
+tipo = "cronologia"
+enunciado = "Ordena los pasos de la historia del tren ficticio de Valle Claro."
+eventos = [[1904, "Se abre la vía con un tren de vapor."], [1949, "Una locomotora diésel sustituye a la de vapor."], [1974, "Dejan de circular trenes diésel al electrificar la vía."], [2009, "La línea eléctrica cierra y la vía se convierte en sendero."]]
+
+[[pregunta]]
+tipo = "parejas"
+enunciado = "Empareja cada palabra con el resultado de leerla al revés."
+parejas = [["ROMA", "AMOR"], ["SACO", "OCAS"], ["RATA", "ATAR"], ["RAMO", "OMAR"]]
+
+[[pregunta]]
+tipo = "parejas"
+enunciado = "Empareja cada fragmento con el que completa una palabra."
+parejas = [["BICI", "CLETA"], ["SEMÁ", "FORO"], ["PARA", "GUAS"], ["SACA", "CORCHOS"]]
+
+[[pregunta]]
+tipo = "parejas"
+enunciado = "Une cada operación con su resultado."
+parejas = [["8 × 7", "56"], ["9 × 4", "36"], ["6 × 3", "18"], ["5 × 5", "25"]]
+
+[[pregunta]]
+tipo = "parejas"
+enunciado = "Une cada instrucción con la palabra que produce."
+parejas = [["Cambia P por G en PATO", "GATO"], ["Quita la primera A de AZAR", "ZAR"], ["Añade S delante de ALTO", "SALTO"], ["Cambia M por P en MESA", "PESA"]]
+
+[[pregunta]]
+tipo = "parejas"
+enunciado = "Empareja cada palabra aguda con la letra que le falta."
+parejas = [["CA_ÓN", "Ñ"], ["FAR_L", "O"], ["RE_OJ", "L"], ["MEN_", "Ú"]]
+
+[[pregunta]]
+tipo = "parejas"
+enunciado = "Une cada código con su mensaje. A vale 1, E vale 2, I vale 3, O vale 4 y U vale 5."
+parejas = [["S4L", "SOL"], ["L5N1", "LUNA"], ["C32L4", "CIELO"], ["N5B2", "NUBE"]]
+
+[[pregunta]]
+tipo = "pistas"
+enunciado = "¿Qué objeto deja estas pistas?"
+pistas = ["Tiene filas, pero nadie hace cola.", "Algunas de sus teclas no escriben letras.", "Con la barra más larga puedes separar palabras."]
+opciones = ["Teclado", "Calendario", "Piano", "Mando a distancia"]
+correcta = "Teclado"
+
+[[pregunta]]
+tipo = "pistas"
+enunciado = "¿Qué palabra de cuatro letras buscamos?"
+pistas = ["Empieza por la misma letra que silla.", "Así está una persona cuando no tiene compañía.", "Si le quitas la primera letra, queda una ola."]
+opciones = ["Sola", "Sala", "Seda", "Suma"]
+correcta = "Sola"
+
+[[pregunta]]
+tipo = "pistas"
+enunciado = "¿Qué número de dos cifras se esconde?"
+pistas = ["Es impar.", "Sus cifras suman nueve.", "Su cifra de las decenas es el doble de la cifra de las unidades más seis."]
+opciones = ["81", "63", "27", "45"]
+correcta = "81"
+
+[[pregunta]]
+tipo = "pistas"
+enunciado = "¿Qué objeto puedes encontrar en estas situaciones?"
+pistas = ["Puede viajar en un bolsillo.", "Solo funciona con las ranuras adecuadas.", "Al girar el objeto puedes abrir una puerta."]
+opciones = ["Llave", "Billete", "Moneda", "Anillo"]
+correcta = "Llave"
+
+[[pregunta]]
+tipo = "pistas"
+enunciado = "¿Qué palabra empieza por la letra misteriosa?"
+pistas = ["Aparece en NUDO, LUNA y CUNA.", "Aparece dos veces en NUNCA.", "Es la primera letra de NUDO."]
+opciones = ["Nido", "Papel", "Alfombra", "Tijera"]
+correcta = "Nido"
+
+[[pregunta]]
+tipo = "pistas"
+enunciado = "¿Qué resultado completa la serie 2, 5, 11, 23?"
+pistas = ["Los saltos son cada vez mayores.", "Cada salto dobla el anterior.", "Después de sumar 12, toca sumar 24."]
+opciones = ["47", "46", "35", "48"]
+correcta = "47"

@@ -111,3 +111,129 @@ enunciado = "¿Qué sonido está imitando la tele?"
 sonido = "reloj"
 opciones = ["Una sirena", "Un reloj", "Un timbre"]
 correcta = "Un reloj"
+
+# --- Añadidas con el editor el 2026-12-17 23:31 ---
+
+[[pregunta]]
+tipo = "audio"
+enunciado = "¿Cuántos tonos breves se oyen en total en esta secuencia?"
+opciones = ["Cinco", "Tres", "Cuatro", "Seis"]
+correcta = "Cinco"
+sonido = "reloj"
+
+[[pregunta]]
+tipo = "audio"
+enunciado = "¿Cuántas parejas de dos notas, de grave a aguda, se oyen completas?"
+opciones = ["Dos", "Una", "Tres", "Cuatro"]
+correcta = "Dos"
+sonido = "timbre"
+
+[[pregunta]]
+tipo = "audio"
+enunciado = "¿Cómo cambia la altura del sonido mientras se oye este aviso?"
+opciones = ["Sube y baja suavemente", "Se queda siempre igual", "Solo baja", "Solo sube"]
+correcta = "Sube y baja suavemente"
+sonido = "sirena"
+
+[[pregunta]]
+tipo = "audio"
+enunciado = "¿Qué notas en los huecos entre los golpes de este sonido?"
+opciones = ["Todos duran aproximadamente lo mismo", "Cada vez son más largos", "Cada vez son más cortos"]
+correcta = "Todos duran aproximadamente lo mismo"
+sonido = "reloj"
+
+[[pregunta]]
+tipo = "memoria"
+enunciado = "Mira cómo están colocados los objetos sobre el tablero."
+opciones = ["Un rectángulo amarillo", "Un plato blanco", "Una cuchara gris"]
+correcta = "Un rectángulo amarillo"
+recurso = "mesa-1.png"
+detalle = "¿Qué estaba justo entre la taza y la manzana?"
+observar = 6
+
+[[pregunta]]
+tipo = "memoria"
+enunciado = "Memoriza los colores y la posición de las tres frutas."
+opciones = ["Amarilla", "Roja", "Verde"]
+correcta = "Amarilla"
+recurso = "mesa-2.png"
+detalle = "¿De qué color era la fruta del centro?"
+observar = 6
+
+[[pregunta]]
+tipo = "memoria"
+enunciado = "Fíjate en lo que tapa el libro de arriba."
+opciones = ["Morado", "Verde", "Azul"]
+correcta = "Morado"
+recurso = "mesa-3.png"
+detalle = "¿Qué color tenía el borde exterior del libro de abajo?"
+observar = 6
+
+[[pregunta]]
+tipo = "memoria"
+enunciado = "Memoriza hacia dónde apuntan los detalles pequeños de la escena."
+opciones = ["Hacia la derecha", "Hacia la izquierda", "Dos a la derecha y una a la izquierda"]
+correcta = "Hacia la derecha"
+recurso = "mesa-2.png"
+detalle = "¿Hacia dónde apuntaban las hojas de las tres manzanas?"
+observar = 6
+
+[[pregunta]]
+tipo = "oculta"
+enunciado = "¿Qué forma geométrica aparece al descubrir el centro de esta imagen?"
+opciones = ["Un círculo", "Un triángulo", "Un rombo"]
+correcta = "Un círculo"
+recurso = "bandera-1.png"
+
+[[pregunta]]
+tipo = "oculta"
+enunciado = "¿En qué orden aparecen los colores de esta bandera de izquierda a derecha?"
+opciones = ["Azul, blanco y rojo", "Rojo, blanco y azul", "Blanco, rojo y azul"]
+correcta = "Azul, blanco y rojo"
+recurso = "bandera-2.png"
+
+[[pregunta]]
+tipo = "oculta"
+enunciado = "¿Qué color ocupa la mitad inferior de la imagen que se está revelando?"
+opciones = ["Amarillo", "Azul", "Blanco"]
+correcta = "Amarillo"
+recurso = "bandera-3.png"
+
+[[pregunta]]
+tipo = "oculta"
+enunciado = "¿En qué dirección tendrías que recorrer esta bandera para pasar del azul al amarillo?"
+opciones = ["De arriba abajo", "De abajo arriba", "De izquierda a derecha", "De derecha a izquierda"]
+correcta = "De arriba abajo"
+recurso = "bandera-3.png"
+
+[[pregunta]]
+tipo = "senala"
+enunciado = "Toca el centro de la figura situada más a la derecha."
+recurso = "formas-1.png"
+x = 0.733
+y = 0.708
+radio = 0.09
+
+[[pregunta]]
+tipo = "senala"
+enunciado = "Toca el centro de la figura que está más abajo de las tres."
+recurso = "formas-2.png"
+x = 0.253
+y = 0.612
+radio = 0.09
+
+[[pregunta]]
+tipo = "senala"
+enunciado = "Toca el centro de la figura que está más a la izquierda."
+recurso = "formas-3.png"
+x = 0.219
+y = 0.345
+radio = 0.09
+
+[[pregunta]]
+tipo = "senala"
+enunciado = "Toca el centro de la figura de cuatro lados."
+recurso = "formas-1.png"
+x = 0.617
+y = 0.501
+radio = 0.09

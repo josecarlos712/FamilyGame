@@ -11,6 +11,31 @@ from test_engine import Clock, new_game, play
 from test_picks import pgame, to_choosing
 
 
+def test_choice_rotates_recent_categories_without_shrinking_the_offer(registry):
+    game, ids = new_game(registry, cats=5)
+    clock = Clock()
+    game.start(ids[0], clock())
+    for _ in range(5):
+        assert len(set(game.offered)) == 3
+        assert not set(game.offered).intersection(game.director.recent_categories)
+        play(game, clock, dict.fromkeys(ids, 1))
+    director = ShowDirector(**game.director.snapshot())
+    oldest, newest = director.recent_categories
+    assert set(director.offer(["x", "y", oldest, newest], 3, game.rng)) == {"x", "y", oldest}
+    assert director.offer([newest], 3, game.rng) == [newest]
+
+
+def test_director_alternates_available_choice_mechanics(registry):
+    game, ids = new_game(registry)
+    game.settings.mechanics = ["eleccion", "rival"]
+    clock = Clock()
+    game.start(ids[0], clock())
+    for _ in range(6):
+        last = game.choice["mechanic"]
+        play(game, clock, dict.fromkeys(ids, 1))
+        assert game.choice["mechanic"] != last
+
+
 def test_format_first_even_with_hundreds_of_tests(registry):
     game, _ = new_game(registry, cats=1, per=400, slider=True)
     cat = game.library.categories["c0"]

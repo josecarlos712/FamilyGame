@@ -1,0 +1,25 @@
+tipo: senala
+
+Toca el centro de la figura situada más a la derecha.
+recurso: formas-1.png
+x: 0.733
+y: 0.708
+radio: 0.09
+
+Toca el centro de la figura que está más abajo de las tres.
+recurso: formas-2.png
+x: 0.253
+y: 0.612
+radio: 0.09
+
+Toca el centro de la figura que está más a la izquierda.
+recurso: formas-3.png
+x: 0.219
+y: 0.345
+radio: 0.09
+
+Toca el centro de la figura de cuatro lados.
+recurso: formas-1.png
+x: 0.617
+y: 0.501
+radio: 0.09

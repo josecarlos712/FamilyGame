@@ -1,0 +1,187 @@
+# En familia — 40 preguntas
+
+tipo: votacion
+
+¿Quién del grupo montaría un fuerte de mantas con instrucciones de evacuación?
+
+¿Quién del grupo acabaría poniéndole nombre a un robot aspirador?
+
+¿Quién del grupo podría inventarse un anuncio para vender un calcetín desparejado?
+
+¿Quién del grupo prepararía una lista de canciones para una excursión de diez minutos?
+
+¿Quién del grupo sería capaz de improvisar una visita guiada por la cocina?
+
+¿Quién del grupo dirigiría mejor una orquesta de cucharas y tapas de olla?
+
+¿Quién del grupo se acordaría de llevar un paraguas para toda la familia?
+
+¿Quién del grupo convertiría una caja de cartón en la atracción principal de una fiesta?
+
+¿Quién del grupo haría una foto de familia tan original que acabaría en el salón?
+
+¿Quién del grupo inventaría el mejor nombre para un perro que solo aparece en sueños?
+
+tipo: conexion
+
+Elegid el mismo sitio para esconder una nota que se encuentre mañana.
+- Bajo la almohada
+- Dentro de un zapato
+- En la nevera
+- Entre las páginas de un libro
+
+Elegid el mismo ruido para anunciar que la merienda está lista.
+- Un timbre
+- Tres palmadas
+- Un redoble en la mesa
+- Un silbido
+
+Elegid la misma cosa para llevar a la Luna y enseñar cómo es vuestra casa.
+- Una foto de familia
+- El felpudo
+- Una taza
+- Un imán de la nevera
+
+Elegid el mismo nombre para una mascota que se pasa el día durmiendo.
+- Siesta
+- Pelusa
+- Sombra
+- Bostezo
+
+Elegid el mismo objeto para hacer de trofeo en un concurso de cocina.
+- Un cucharón
+- Un delantal
+- Una manopla
+- Una tapa de cazuela
+
+Elegid el mismo sitio para ver llover.
+- Bajo un porche
+- Detrás de una ventana
+- Dentro del coche
+- Debajo de un paraguas
+
+Elegid el mismo poder para un superhéroe que ayuda los domingos.
+- Doblar la ropa al instante
+- Encontrar calcetines perdidos
+- Fregar los platos con la mirada
+- Hacer la cama con un chasquido
+
+Elegid el mismo ingrediente para bautizar una pizza que parece un jardín.
+- Rúcula
+- Albahaca
+- Pimiento verde
+- Brócoli
+
+Elegid el mismo objeto para demostrar a un visitante del futuro que estamos de fiesta.
+- Un gorro de papel
+- Una vela de cumpleaños
+- Un globo
+- Un puñado de confeti
+
+Elegid el mismo refugio para pasar la noche en un campamento imaginario.
+- Una tienda de campaña
+- Una cabaña en un árbol
+- Una caravana
+- Un refugio de montaña
+
+tipo: mentiroso
+
+En una carrera adelantas a la persona que va segunda. ¿En qué puesto quedas justo después?
+verdad: Segundo
+alternativa: Primero
+equivalentes: Segunda | 2 | 2.º | 2.ª | En segundo lugar
+explicacion: Ocupas el puesto de la persona a la que adelantas.
+
+¿Qué letra aparece una sola vez en «limón» y también una sola vez en «pista», pero no aparece en «melón»?
+verdad: I
+alternativa: T
+explicacion: La i aparece en «limón» y «pista» y no figura en «melón».
+
+¿Qué número de dos cifras tiene ambas cifras iguales y da una suma de 14 al sumarlas?
+verdad: 77
+alternativa: 68
+equivalentes: Setenta y siete
+explicacion: 7 + 7 = 14.
+
+Entre las palabras «cine», «mesa», «faro» y «tina», ¿cuál deja el nombre de una nota musical al quitarle las dos últimas letras?
+verdad: Faro
+alternativa: Mesa
+equivalentes: La palabra faro
+explicacion: Al quitar «ro» de «faro» queda «fa».
+
+En el orden de izquierda a derecha, hay un libro azul entre uno rojo y uno verde. El rojo está a la izquierda del verde. ¿De qué color es el libro de la derecha?
+verdad: Verde
+alternativa: Azul
+equivalentes: El verde
+explicacion: El único orden posible es rojo, azul, verde.
+
+Tengo cinco tarjetas. Reparto una a cada una de tres personas y luego una de ellas me devuelve la suya. ¿Cuántas tarjetas tengo al final?
+verdad: Tres
+alternativa: Dos
+equivalentes: 3 | Tres tarjetas | 3 tarjetas
+explicacion: Te quedaban dos después de repartir y recuperas una.
+
+¿Qué letra se lee al empezar «sal» y al terminar «mes»?
+verdad: S
+alternativa: M
+equivalentes: Ese | La ese
+explicacion: «Sal» empieza por s y «mes» termina por s.
+
+Si ayer fue jueves, ¿qué día será pasado mañana?
+verdad: Domingo
+alternativa: Sábado
+equivalentes: El domingo
+explicacion: Hoy es viernes. Mañana será sábado y pasado mañana, domingo.
+
+Una caja contiene exactamente una bola roja, una azul y una amarilla. Sacas la azul y metes una roja. ¿De qué color hay ahora dos bolas?
+verdad: Rojo
+alternativa: Amarillo
+equivalentes: Roja | Rojas | Rojos
+explicacion: La roja que ya había se junta con la que acabas de meter.
+
+¿Qué palabra del enunciado «Leo con Ana» se lee igual de izquierda a derecha y de derecha a izquierda?
+verdad: Ana
+alternativa: Leo
+explicacion: A, n, a es la misma secuencia en ambas direcciones.
+
+tipo: infiltrado
+
+Dad una pista sobre algo que se usa en la cocina.
+palabra: Colador
+variante: Rallador
+
+Dad una pista sobre algo que puede haber en una piscina.
+palabra: Flotador
+variante: Manguitos
+
+Dad una pista sobre algo que ayuda a orientarse.
+palabra: Brújula
+variante: Mapa
+
+Dad una pista sobre algo que se lleva al salir de casa.
+palabra: Guantes
+variante: Bufanda
+
+Dad una pista sobre algo que se hace con hilos.
+palabra: Punto
+variante: Ganchillo
+
+Dad una pista sobre algo que suele estar encima de una mesa.
+palabra: Servilleta
+variante: Mantel
+
+Dad una pista sobre algo que se puede ver en la costa.
+palabra: Faro
+variante: Boya
+
+Dad una pista sobre algo que puedes usar para iluminar.
+palabra: Linterna
+variante: Farol
+
+Dad una pista sobre algo que se prepara para desayunar.
+palabra: Tostada
+variante: Tortita
+
+Dad una pista sobre algo que puede sonar en un desfile.
+palabra: Tambor
+variante: Platillos

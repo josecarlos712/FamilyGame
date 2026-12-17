@@ -1,0 +1,43 @@
+tipo: parejas
+
+Empareja cada palabra con el resultado de leerla al revés.
+parejas:
+  ROMA | AMOR
+  SACO | OCAS
+  RATA | ATAR
+  RAMO | OMAR
+
+Empareja cada fragmento con el que completa una palabra.
+parejas:
+  BICI | CLETA
+  SEMÁ | FORO
+  PARA | GUAS
+  SACA | CORCHOS
+
+Une cada operación con su resultado.
+parejas:
+  8 × 7 | 56
+  9 × 4 | 36
+  6 × 3 | 18
+  5 × 5 | 25
+
+Une cada instrucción con la palabra que produce.
+parejas:
+  Cambia P por G en PATO | GATO
+  Quita la primera A de AZAR | ZAR
+  Añade S delante de ALTO | SALTO
+  Cambia M por P en MESA | PESA
+
+Empareja cada palabra aguda con la letra que le falta.
+parejas:
+  CA_ÓN | Ñ
+  FAR_L | O
+  RE_OJ | L
+  MEN_ | Ú
+
+Une cada código con su mensaje. A vale 1, E vale 2, I vale 3, O vale 4 y U vale 5.
+parejas:
+  S4L | SOL
+  L5N1 | LUNA
+  C32L4 | CIELO
+  N5B2 | NUBE

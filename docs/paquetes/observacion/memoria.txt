@@ -1,0 +1,33 @@
+tipo: memoria
+
+Mira cómo están colocados los objetos sobre el tablero.
+recurso: mesa-1.png
+detalle: ¿Qué estaba justo entre la taza y la manzana?
+observar: 6
++ Un rectángulo amarillo
+- Un plato blanco
+- Una cuchara gris
+
+Memoriza los colores y la posición de las tres frutas.
+recurso: mesa-2.png
+detalle: ¿De qué color era la fruta del centro?
+observar: 6
++ Amarilla
+- Roja
+- Verde
+
+Fíjate en lo que tapa el libro de arriba.
+recurso: mesa-3.png
+detalle: ¿Qué color tenía el borde exterior del libro de abajo?
+observar: 6
++ Morado
+- Verde
+- Azul
+
+Memoriza hacia dónde apuntan los detalles pequeños de la escena.
+recurso: mesa-2.png
+detalle: ¿Hacia dónde apuntaban las hojas de las tres manzanas?
+observar: 6
++ Hacia la derecha
+- Hacia la izquierda
+- Dos a la derecha y una a la izquierda
