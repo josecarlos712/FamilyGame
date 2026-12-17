@@ -1,0 +1,968 @@
+# Categoría especialista: solo sale en la ronda «Especialista» para quien la haya elegido.
+# Solo valen tipos que se juegan en el móvil (test, slider, rango, mapa…). Añade preguntas con el editor.
+[categoria]
+nombre = "Disney"
+icono = "🏰"
+color = "#1c7ed6"
+descripcion = "Clásicos, Pixar, princesas y canciones de Disney"
+especialista = true
+
+# Fuentes:
+# - https://es.wikipedia.org/wiki/Walt_Disney_Animation_Studios
+# - https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)
+# - https://en.wikipedia.org/wiki/The_Lion_King
+# - https://en.wikipedia.org/wiki/The_Great_Mouse_Detective
+# - https://es.wikipedia.org/wiki/Moana_(película_de_2016)
+# - https://disney.fandom.com/es/wiki/Maléfica
+# - https://disney.fandom.com/es/wiki/Profesor_Ratigan
+# - https://disney.fandom.com/es/wiki/Yzma
+# - https://disney.fandom.com/es/wiki/Hades
+# - https://disney.fandom.com/es/wiki/Jafar
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué escritor italiano creó la novela en la que se basa Pinocho?"
+opciones = ["Italo Calvino", "Gianni Rodari", "Umberto Eco", "Carlo Collodi"]
+correcta = "Carlo Collodi"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué usa Dumbo para volar?"
+opciones = ["Su cola", "Su trompa", "Sus orejas", "Un sombrero mágico"]
+correcta = "Sus orejas"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué cuento de Charles Perrault adapta Disney en 1950?"
+opciones = ["Rapunzel", "La Cenicienta", "Pinocho", "Peter Pan"]
+correcta = "La Cenicienta"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué escritor creó Alicia en el país de las maravillas?"
+opciones = ["Lewis Carroll", "J. M. Barrie", "Rudyard Kipling", "Roald Dahl"]
+correcta = "Lewis Carroll"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién gobierna el País de las Maravillas en la película de 1951?"
+opciones = ["La Reina Malvada", "La Reina de Picas", "La Reina de las Nieves", "La Reina de Corazones"]
+correcta = "La Reina de Corazones"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué raza es Dama, la protagonista de La dama y el vagabundo?"
+opciones = ["Caniche", "Labrador", "Cocker spaniel", "Collie"]
+correcta = "Cocker spaniel"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién escribió la obra de teatro de 1904 en la que se basa Peter Pan?"
+opciones = ["J. M. Barrie", "Lewis Carroll", "A. A. Milne", "Charles Dickens"]
+correcta = "J. M. Barrie"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué animal persigue al Capitán Garfio desde que se comió su mano?"
+opciones = ["Un tiburón", "Un pulpo", "Una serpiente", "Un cocodrilo"]
+correcta = "Un cocodrilo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Qué edad cumple Aurora cuando debe cumplirse la maldición de Maléfica?"
+min = 10
+max = 30
+paso = 1
+respuesta = 16
+tolerancia = 0
+inicio = 21
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué objeto se pincha Aurora en La bella durmiente?"
+opciones = ["Una aguja de coser", "El huso de una rueca", "Una rosa", "Una manzana envenenada"]
+correcta = "El huso de una rueca"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué se transforma Maléfica en el duelo final con el príncipe Felipe?"
+opciones = ["Un dragón", "Un cuervo gigante", "Una serpiente", "Un lobo"]
+correcta = "Un dragón"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Por qué maldice Maléfica a la princesa Aurora?"
+opciones = ["Porque Aurora rechazó su regalo", "Porque el rey la desterró", "Porque quería robar la corona", "Porque no la invitaron a su bautizo"]
+correcta = "Porque no la invitaron a su bautizo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la pareja de dálmatas protagonista de 101 dálmatas?"
+opciones = ["Dama y Golfo", "Bernardo y Bianca", "Pongo y Perdita", "Tod y Copper"]
+correcta = "Pongo y Perdita"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué escritora publicó en 1956 la novela en la que se basa 101 dálmatas?"
+opciones = ["Dodie Smith", "Enid Blyton", "P. L. Travers", "Margery Sharp"]
+correcta = "Dodie Smith"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué autor son los relatos de Mowgli en los que se basa El libro de la selva?"
+opciones = ["Edgar Rice Burroughs", "J. M. Barrie", "Rudyard Kipling", "Lewis Carroll"]
+correcta = "Rudyard Kipling"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad viven los gatos de Los Aristogatos?"
+opciones = ["Londres", "París", "Roma", "Nueva York"]
+correcta = "París"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué príncipe es el villano de Robin Hood (1973)?"
+opciones = ["El príncipe Juan", "El príncipe Felipe", "El príncipe Eric", "El príncipe Naveen"]
+correcta = "El príncipe Juan"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "En la secuela de Bernard y Bianca de 1990, ¿a qué país viajan para salvar al niño Cody?"
+opciones = ["Kenia", "Canadá", "India", "Australia"]
+correcta = "Australia"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué serie de novelas inspira The Black Cauldron (1985)?"
+opciones = ["Las crónicas de Narnia", "Terramar", "Las crónicas de Prydain", "La historia interminable"]
+correcta = "Las crónicas de Prydain"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué personaje literario se inspira el ratón detective Basil?"
+opciones = ["Hercule Poirot", "Sherlock Holmes", "Sam Spade", "Arsène Lupin"]
+correcta = "Sherlock Holmes"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué animal es en realidad el profesor Ratigan, aunque odie que se lo digan?"
+opciones = ["Una rata", "Un ratón", "Un murciélago", "Una comadreja"]
+correcta = "Una rata"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué animal es Fidget, el esbirro más atento del profesor Ratigan?"
+opciones = ["Un gato", "Un búho", "Un cuervo", "Un murciélago"]
+correcta = "Un murciélago"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad transcurre Oliver y su pandilla?"
+opciones = ["Londres", "Los Ángeles", "Nueva York", "Chicago"]
+correcta = "Nueva York"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "Oliver y su pandilla se inspira en Oliver Twist, de Dickens. ¿Qué animal es Oliver?"
+opciones = ["Un cachorro", "Un gatito", "Un ratón", "Un conejo"]
+correcta = "Un gatito"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué autor danés escribió el cuento original de La sirenita?"
+opciones = ["Hans Christian Andersen", "Charles Perrault", "Jacob Grimm", "Rudyard Kipling"]
+correcta = "Hans Christian Andersen"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué nombre usa Úrsula cuando se transforma en humana para conquistar al príncipe Eric?"
+opciones = ["Melissa", "Carlota", "Vanessa", "Morgana"]
+correcta = "Vanessa"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué se dedica Gastón en La bella y la bestia?"
+opciones = ["Es cazador", "Es leñador", "Es pescador", "Es herrero"]
+correcta = "Es cazador"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué forma tiene el bastón de Jafar, con el que hipnotiza a la gente?"
+opciones = ["Un halcón", "Un dragón", "Una cobra", "Un escorpión"]
+correcta = "Una cobra"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué colección de cuentos procede la historia de Aladdín?"
+opciones = ["El Decamerón", "Las mil y una noches", "Los cuentos de Canterbury", "El Panchatantra"]
+correcta = "Las mil y una noches"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué obra de Shakespeare inspira la trama de El rey león?"
+opciones = ["Hamlet", "Macbeth", "Otelo", "El rey Lear"]
+correcta = "Hamlet"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quiénes son los tres secuaces hienas de Scar?"
+opciones = ["Timón, Pumba y Zazu", "Rafiki, Sarabi y Sarafina", "Shenzi, Banzai y Ed", "Kovu, Zira y Nuka"]
+correcta = "Shenzi, Banzai y Ed"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Sobre qué ojo tiene Scar la cicatriz que le da nombre?"
+opciones = ["El derecho", "El izquierdo", "Ninguno, la tiene en la oreja", "Ninguno, la tiene en el hocico"]
+correcta = "El izquierdo"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el padre de Mufasa y Scar?"
+opciones = ["Ahadi", "Sarabi", "Zuberi", "Kopa"]
+correcta = "Ahadi"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué colono inglés conoce Pocahontas en la película de 1995?"
+opciones = ["John Rolfe", "Walter Raleigh", "Christopher Newport", "John Smith"]
+correcta = "John Smith"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué autor francés es la novela de 1831 que adapta El jorobado de Notre Dame?"
+opciones = ["Alexandre Dumas", "Julio Verne", "Victor Hugo", "Honoré de Balzac"]
+correcta = "Victor Hugo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué tiene Hades en lugar de pelo en Hércules?"
+opciones = ["Serpientes", "Llamas", "Humo negro", "Nada, es calvo"]
+correcta = "Llamas"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué dios es hijo Hércules en la película de Disney?"
+opciones = ["Zeus", "Poseidón", "Ares", "Apolo"]
+correcta = "Zeus"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué autor creó el personaje de Tarzán en el que se basa la película de 1999?"
+opciones = ["Rudyard Kipling", "Jack London", "Edgar Rice Burroughs", "Robert Louis Stevenson"]
+correcta = "Edgar Rice Burroughs"
+tiempo = 25
+dificultad = 2
+
+# - https://en.wikipedia.org/wiki/Saludos_Amigos
+# - https://en.wikipedia.org/wiki/The_Adventures_of_Ichabod_and_Mr._Toad
+# - https://en.wikipedia.org/wiki/Lilo_%26_Stitch
+# - https://en.wikipedia.org/wiki/Frozen_(2013_film)
+# - https://es.wikipedia.org/wiki/Moana_(película_de_2016)
+# - https://en.wikipedia.org/wiki/Encanto
+# - https://en.wikipedia.org/wiki/Big_Hero_6_(film)
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué personaje debutó en Saludos amigos (1942)?"
+opciones = ["Panchito Pistoles", "José Carioca", "Goofy", "Chip"]
+correcta = "José Carioca"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué personaje celebra su décimo aniversario en Los tres caballeros (1944)?"
+opciones = ["El Pato Donald", "Mickey Mouse", "Goofy", "Pluto"]
+correcta = "El Pato Donald"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué animal se convierte el emperador Kuzco por culpa de Yzma?"
+opciones = ["Una alpaca", "Una llama", "Un burro", "Un camello"]
+correcta = "Una llama"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "Según los productores, ¿cuál era el plan original de Yzma para acabar con Kuzco?"
+opciones = ["Convertirlo en pulga y enviarse a sí misma por correo", "Encerrarlo en una pirámide", "Hundirlo en un río", "Convertirlo en llama y venderlo"]
+correcta = "Convertirlo en pulga y enviarse a sí misma por correo"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año está ambientada Atlantis: el imperio perdido?"
+min = 1850
+max = 1990
+paso = 1
+respuesta = 1914
+tolerancia = 0
+inicio = 1900
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué profesión tiene Milo Thatch, el protagonista de Atlantis: el imperio perdido?"
+opciones = ["Arqueólogo", "Geólogo", "Lingüista", "Cartógrafo"]
+correcta = "Lingüista"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué novela de Robert Louis Stevenson adapta El planeta del tesoro?"
+opciones = ["Moby Dick", "Robinson Crusoe", "Viaje al centro de la Tierra", "La isla del tesoro"]
+correcta = "La isla del tesoro"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué animal convierten los Grandes Espíritus a Kenai como castigo?"
+opciones = ["Un lobo", "Un águila", "Un oso", "Un alce"]
+correcta = "Un oso"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el niño inventor y huérfano protagonista de Meet the Robinsons?"
+opciones = ["Wilbur", "Lewis", "Hiro", "Milo"]
+correcta = "Lewis"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué cree Bolt, el perro que ha vivido siempre en el plató de una serie?"
+opciones = ["Que tiene superpoderes", "Que es un lobo", "Que es humano", "Que puede viajar en el tiempo"]
+correcta = "Que tiene superpoderes"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad estadounidense se ambienta la película de 2009 basada en «El príncipe rana»?"
+opciones = ["Chicago", "Nueva York", "Nueva Orleans", "San Francisco"]
+correcta = "Nueva Orleans"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué le ocurre a Gothel cuando le cortan el pelo mágico a Rapunzel?"
+opciones = ["Se convierte en piedra", "Pierde la voz", "Se transforma en cuervo", "Envejece rápidamente"]
+correcta = "Envejece rápidamente"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué cuento de Hans Christian Andersen inspira Frozen?"
+opciones = ["El patito feo", "La reina de las nieves", "La sirenita", "La princesita y el guisante"]
+correcta = "La reina de las nieves"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el reno amigo de Kristoff en Frozen?"
+opciones = ["Sven", "Olaf", "Max", "Marshmallow"]
+correcta = "Sven"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "En Frozen II, ¿a qué lugar viajan Anna, Elsa y sus amigos para descubrir el origen de la magia de Elsa?"
+opciones = ["El Polo Norte", "Un volcán", "Un bosque encantado", "Un desierto"]
+correcta = "Un bosque encantado"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué tipo de robot es Baymax en Big Hero 6?"
+opciones = ["Un robot sanitario", "Un robot de cocina", "Un robot de seguridad", "Un robot militar"]
+correcta = "Un robot sanitario"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué animales son los protagonistas Judy Hopps y Nick Wilde en Zootopia?"
+opciones = ["Una gata y un perro", "Una ardilla y un lobo", "Una coneja y un zorro", "Una cierva y un tigre"]
+correcta = "Una coneja y un zorro"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué diosa debe devolver Moana el corazón robado?"
+opciones = ["Pele", "Hina", "Hine-nui-te-pō", "Te Fiti"]
+correcta = "Te Fiti"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la isla perdida que busca Moana en Moana 2?"
+opciones = ["Motunui", "Motufetu", "Lalotai", "Tefiti"]
+correcta = "Motufetu"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el último dragón que busca Raya?"
+opciones = ["Sisu", "Namaari", "Tuk Tuk", "Benja"]
+correcta = "Sisu"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la tierra que amenazan los Druun en Raya y el último dragón?"
+opciones = ["Arendelle", "Motunui", "Agrabah", "Kumandra"]
+correcta = "Kumandra"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué país se ambienta Encanto?"
+opciones = ["México", "Perú", "Colombia", "Cuba"]
+correcta = "Colombia"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la protagonista de Encanto, la única Madrigal sin don mágico?"
+opciones = ["Isabela", "Mirabel", "Luisa", "Dolores"]
+correcta = "Mirabel"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la protagonista de Wish: el poder de los deseos?"
+opciones = ["Amaya", "Valentina", "Nerea", "Asha"]
+correcta = "Asha"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año está ambientada la película Red (Turning Red)?"
+min = 1985
+max = 2015
+paso = 1
+respuesta = 2002
+tolerancia = 0
+inicio = 2008
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas hijas tiene el rey Tritón en La sirenita?"
+min = 3
+max = 12
+paso = 1
+respuesta = 7
+tolerancia = 0
+inicio = 5
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué especie de pez es Marlin, el padre de Nemo?"
+opciones = ["Pez payaso", "Pez cirujano", "Pez globo", "Pez ángel"]
+correcta = "Pez payaso"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el apellido de la familia de superhéroes de Los Increíbles?"
+opciones = ["Parker", "Pym", "Bird", "Parr"]
+correcta = "Parr"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuántos ojos tiene Mike Wazowski en Monstruos, S.A.?"
+opciones = ["Dos", "Tres", "Uno", "Cuatro"]
+correcta = "Uno"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué país viaja Carl Fredricksen con su casa llena de globos en Up?"
+opciones = ["Brasil", "Venezuela", "Perú", "Colombia"]
+correcta = "Venezuela"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "En Del revés, ¿cómo se llama la niña en cuya mente transcurre la película?"
+opciones = ["Riley", "Mia", "Mei", "Mérida"]
+correcta = "Riley"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué instrumento toca Joe Gardner, el protagonista de Soul?"
+opciones = ["El piano", "El saxofón", "La trompeta", "La batería"]
+correcta = "El piano"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hace el cazador con Blancanieves cuando la lleva al bosque?"
+opciones = ["La entrega a la Reina", "La esconde con los enanitos", "La lleva al castillo", "La deja libre"]
+correcta = "La deja libre"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde meten los enanitos a Blancanieves cuando cae dormida?"
+opciones = ["En una cama de flores", "En una torre", "En un ataúd de cristal", "En una cueva"]
+correcta = "En un ataúd de cristal"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo acaba la Reina Malvada, disfrazada de bruja, al final de la película?"
+opciones = ["La devora un dragón", "Cae por un barranco", "Queda encerrada en el espejo", "Se convierte en cuervo"]
+correcta = "Cae por un barranco"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos enanitos acogen a Blancanieves?"
+min = 3
+max = 12
+paso = 1
+respuesta = 7
+tolerancia = 0
+inicio = 5
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué animal es Sebastián, el consejero musical del rey Tritón?"
+opciones = ["Un pulpo", "Una tortuga", "Una langosta", "Un cangrejo"]
+correcta = "Un cangrejo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el perro del príncipe Eric?"
+opciones = ["Pluto", "Copper", "Max", "Rex"]
+correcta = "Max"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué objeto del rey Tritón quiere conseguir Úrsula?"
+opciones = ["Su corona", "Su tridente", "Su perla", "Su espada"]
+correcta = "Su tridente"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde encuentra Ariel un tenedor y una pipa al principio de La sirenita?"
+opciones = ["En un cementerio de barcos", "En una cueva de tesoros", "En un faro", "En una isla desierta"]
+correcta = "En un cementerio de barcos"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En cuántos días debe conseguir Ariel el beso del príncipe para no ser de Úrsula?"
+min = 1
+max = 10
+paso = 1
+respuesta = 3
+tolerancia = 0
+inicio = 6
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué animal es Rafiki en El rey león?"
+opciones = ["Un gorila", "Una suricata", "Un mandril", "Una hiena"]
+correcta = "Un mandril"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué ave es Zazu, el mayordomo de Mufasa?"
+opciones = ["Un loro", "Un cálao", "Un tucán", "Un búho"]
+correcta = "Un cálao"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué provoca la muerte de Mufasa?"
+opciones = ["Una estampida de ñus", "Una avalancha", "Un incendio", "Un ataque de hienas"]
+correcta = "Una estampida de ñus"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué lugar prohibido van Simba y Nala y se topan con las hienas?"
+opciones = ["A la Roca del Rey", "Al pozo de agua", "A la selva", "Al cementerio de elefantes"]
+correcta = "Al cementerio de elefantes"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el reino de Anna y Elsa?"
+opciones = ["Corona", "Rosas", "Arendelle", "Kumandra"]
+correcta = "Arendelle"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué criaturas mágicas conocen Anna y Kristoff, entre ellas el Gran Pabbie?"
+opciones = ["Elfos", "Trolls", "Gnomos", "Hadas"]
+correcta = "Trolls"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el gigante de nieve que protege el palacio de hielo de Elsa?"
+opciones = ["Marshmallow", "Olaf", "Sven", "Oaken"]
+correcta = "Marshmallow"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué piedra es el corazón de Te Fiti?"
+opciones = ["Un diamante", "Una perla", "Un rubí", "Una piedra pounamu"]
+correcta = "Una piedra pounamu"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué objeto mágico de Maui se pierde en el océano junto con el corazón?"
+opciones = ["Su bastón", "Su capa", "Su anzuelo", "Su tatuaje"]
+correcta = "Su anzuelo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la abuela de Moana, que mantiene vivo su sueño de navegar?"
+opciones = ["Sina", "Tala", "Nala", "Tui"]
+correcta = "Tala"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el ídolo musical de Miguel en Coco?"
+opciones = ["Ernesto de la Cruz", "Héctor", "Imelda", "Santiago de la Vega"]
+correcta = "Ernesto de la Cruz"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la tatarabuela de Miguel que prohibió la música en la familia?"
+opciones = ["Coco", "Elena", "Rosita", "Imelda"]
+correcta = "Imelda"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años tiene Miguel, el protagonista de Coco?"
+min = 6
+max = 18
+paso = 1
+respuesta = 12
+tolerancia = 0
+inicio = 9
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué juguete nuevo hace que Woody sienta envidia en el cumpleaños de Andy?"
+opciones = ["Rex", "Buzz Lightyear", "Slinky", "Hamm"]
+correcta = "Buzz Lightyear"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el vecino de Andy que se dedica a torturar juguetes?"
+opciones = ["Sid", "Al", "Lotso", "Zurg"]
+correcta = "Sid"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el verdadero nombre de Dumbo?"
+opciones = ["Jumbo Sr.", "Dumbo Jr.", "Jumbito", "Jumbo Jr."]
+correcta = "Jumbo Jr."
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Por qué trabaja Meg para Hades en Hércules?"
+opciones = ["Porque le debe dinero", "Porque es su hija", "Porque le vendió su alma", "Porque la hechizó"]
+correcta = "Porque le vendió su alma"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llaman las tres hadas buenas que ocultan a Aurora?"
+opciones = ["Campanilla, Flora y Fauna", "Flora, Fauna y Primavera", "Primavera, Verano y Otoño", "Cenicienta, Aurora y Bella"]
+correcta = "Flora, Fauna y Primavera"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es el secuaz torpe de Yzma?"
+opciones = ["Kronk", "Pacha", "Kuzco", "Iago"]
+correcta = "Kronk"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Para qué usa Gothel el pelo mágico de Rapunzel?"
+opciones = ["Para hacer pócimas", "Para tejer una capa", "Para curar a su hijo", "Para mantenerse joven"]
+correcta = "Para mantenerse joven"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué ocurre si cae el último pétalo de la rosa y la Bestia no ha ganado el amor de nadie?"
+opciones = ["Morirá", "Se convertirá en piedra", "Seguirá siendo una bestia para siempre", "Perderá su castillo"]
+correcta = "Seguirá siendo una bestia para siempre"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué país se ambienta Brave, la película de la princesa Mérida?"
+opciones = ["Irlanda", "Escocia", "Noruega", "Francia"]
+correcta = "Escocia"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué problema tiene Dory en Buscando a Nemo?"
+opciones = ["Tiene mala memoria", "Es ciega", "Es sorda", "Tiene miedo al agua"]
+correcta = "Tiene mala memoria"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué elemento es Ember en Elemental?"
+opciones = ["Agua", "Tierra", "Aire", "Fuego"]
+correcta = "Fuego"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué animal se transfiere la conciencia de Mabel en Hoppers?"
+opciones = ["En una nutria robot", "En un mapache robot", "En un castor robot", "En un zorro robot"]
+correcta = "En un castor robot"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años tiene Elio, el niño al que confunden con un embajador intergaláctico?"
+min = 6
+max = 16
+paso = 1
+respuesta = 11
+tolerancia = 0
+inicio = 9
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué familia adopta al iguanodón Aladar en Dinosaurio?"
+opciones = ["Una familia de lémures", "Una familia de gorilas", "Una familia de raptores", "Una manada de mamuts"]
+correcta = "Una familia de lémures"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "En El planeta del tesoro, ¿qué impulsa a las naves espaciales?"
+opciones = ["Motores nucleares", "Vapor", "Magia", "Velas solares"]
+correcta = "Velas solares"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "En Zootopia 2, ¿qué animal persiguen Judy y Nick?"
+opciones = ["Un zorro ártico", "Una nutria", "Una serpiente venenosa", "Un lince"]
+correcta = "Una serpiente venenosa"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué es Tadashi para Hiro en Big Hero 6?"
+opciones = ["Su padre", "Su hermano mayor", "Su profesor", "Su mejor amigo"]
+correcta = "Su hermano mayor"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A dónde viajan Ralph y Vanellope para comprar el volante de Sugar Rush?"
+opciones = ["A Internet", "A Tokio", "Al espacio", "A Silicon Valley"]
+correcta = "A Internet"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué reino vive Asha, la protagonista de Wish?"
+opciones = ["Arendelle", "Corona", "Kumandra", "Rosas"]
+correcta = "Rosas"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué cuento adapta el segmento «Mickey and the Beanstalk»?"
+opciones = ["Hansel y Gretel", "Caperucita Roja", "Jack y las habichuelas mágicas", "Ricitos de Oro"]
+correcta = "Jack y las habichuelas mágicas"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos dálmatas dan título a la película de Cruella de Vil?"
+min = 50
+max = 150
+paso = 1
+respuesta = 101
+tolerancia = 0
+inicio = 80
+dificultad = 1
+tiempo = 25
