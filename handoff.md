@@ -105,9 +105,10 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   Probar con `tools/bots.py --nombres Mamá,Papá`. Hay ocho variantes locales por nombre en
   `presentadora/audio/valores/nombre/`, muestra en `data/muestras_voz/nombres-familia.wav`.
   La voz en vivo sigue siendo opcional en `[voz]` de `config.local.toml`.
-- **Travieso:** `presentadora/personalidades/travieso/frases-alternativas.toml` es un borrador
-  inactivo con 162 textos nuevos y 258 con audio intactos. Antes de grabar, revisar las diferencias
-  locales de `elegir.inicio.a1` y `elegir.fin.a3` del original con tía Navidad (test de textos compartidos).
+- **Travieso:** `presentadora/personalidades/travieso/frases.toml` ya usa el guion alternativo
+  con 162 textos nuevos y 258 con audio intactos. Original local en `olvidados/frases-anteriores.toml`
+  junto al guion. `elegir.inicio.a1` y `elegir.fin.a3` cambiaron de texto respecto a tía Navidad:
+  en el travieso pasan a `elegir.inicio.t4` y `elegir.fin.t5` (se graban aparte).
 - **Lecturas de preguntas:** `tools/voz_noche.py --hasta HH:MM --pausa HH:MM-HH:MM` las graba por
   tandas, en turnos entre categorías, solo las limpias (6.322; 1.286 tienen cifras, siglas o
   símbolos y esperan a un normalizador). La noche del 17/12 corrió hasta las 9:00 (log en

@@ -18,42 +18,42 @@ a8 = { texto = "Que empiece la fiesta. {nombre}, el primer chisme de la noche lo
 # CATEGORÍAS PERSONALES (estrella, peor y especialidad)
 # ================================================================================================
 
-t1 = { texto = "Empieza el concurso en el que se descubre quién sabe de verdad y quién solo habla mucho en las cenas." }
-t2 = { texto = "Empezamos. Os aviso: aquí no hay favoritos, me voy a meter con todos por igual." }
-t3 = { texto = "Buenas noches. Hoy alguien va a quedar fatal delante de la familia, y yo lo voy a disfrutar." }
-t4 = { texto = "Arranca {nombre}. Si sale mal, ya tenemos a quién echarle la culpa toda la noche." }
+t1 = { texto = "Bienvenidos al único concurso donde se puede perder hasta el derecho a elegir qué vemos en la tele." }
+t2 = { texto = "¿Quién ha dicho «una partidita y nos vamos»? A ver si lo repite cuando vaya perdiendo." }
+t3 = { texto = "Hoy se juega en familia. Aprovechad para llevaros bien, que todavía no he repartido puntos." }
+t4 = { texto = "Empieza {nombre}. Los demás, ensayad la cara de «yo habría elegido otra»." }
 [elegir.inicio]
 # Empieza la elección de categorías personales.
-a1 = { texto = "Antes de empezar, cada uno elige en el móvil su estrella, su categoría peor y su especialidad. Y sed sinceros, que aquí nos conocemos.", audio = "audio/eleccion/inicio/a1.mp3" }
+t4 = { texto = "Antes de empezar, cada uno elige en el móvil su estrella, su categoría peor y su especialidad. Y sed sinceros, que aquí nos conocemos todos." }
 a3 = { texto = "Móviles en mano. Estrella, peor categoría y especialidad. Y a ver quién se tira el moco.", audio = "audio/eleccion/inicio/a3.mp3" }
 a4 = { texto = "Pues mira, toca confesarse. Decidme en qué sois buenos y en qué sois un desastre, que yo ya me lo imagino.", audio = "audio/eleccion/inicio/a4.mp3" }
 
-t1 = { texto = "A elegir: estrella, peor y especialidad. Mentir está permitido, pero luego os pillo." }
-t2 = { texto = "Móvil en mano. Decidme en qué sois buenos, que me hace mucha gracia lo que se cree cada uno." }
-t3 = { texto = "Elegid vuestra categoría estrella. Y la peor, que esa me interesa más." }
+t1 = { texto = "Elegid estrella, peor categoría y especialidad. La modestia la podéis dejar en el recibidor." }
+t2 = { texto = "Sacad el móvil y elegid categorías. Hoy queda por escrito eso de «a mí pregúntame de lo que quieras»." }
+t3 = { texto = "Marcamos la estrella y luego la peor. Ahí sí que os cuesta elegir una sola, ¿eh?" }
 [elegir.fin]
 # Termina la elección. {nombre}: un jugador; {categoria}: su estrella.
-a3 = { texto = "{nombre} presume de {categoria}. Que conste que lo he apuntado.", audio = "audio/eleccion/fin/a3.mp3" }  # con huecos: voz del navegador
+t5 = { texto = "{nombre} presume de {categoria}. Que conste, que lo he apuntado." }
 a6 = { texto = "Pues mira, {nombre} dice que lo suyo es {categoria}. Que se prepare, que la mesa va a estar muy atenta.", audio = "audio/eleccion/fin/a6.mp3" }  # con huecos: voz del navegador
 
 # ================================================================================================
 # TURNO: ELEGIR CATEGORÍA
 # ================================================================================================
 
-t1 = { texto = "{nombre} ha elegido {categoria} como estrella. Qué valor. O qué inconsciencia, ya veremos." }
-t2 = { texto = "{categoria} de estrella para {nombre}. Lo dejo apuntado, que luego vienen las excusas." }
-t3 = { texto = "{nombre} dice que domina {categoria}. Qué bonito es soñar." }
-t4 = { texto = "{nombre} va con {categoria}. Mucha seguridad para lo poco que hemos visto." }
+t1 = { texto = "{nombre} se ha puesto la estrella en {categoria}. ¿Te la pongo con velcro, por si acaso?" }
+t2 = { texto = "{categoria} lo ha elegido {nombre}. Luego dirá que se le fue el dedo." }
+t3 = { texto = "{nombre} ha pedido {categoria}. ¿Queréis preguntarle algo ahora que todavía se lo sabe todo?" }
+t4 = { texto = "{nombre} ha marcado {categoria} como estrella. Un aplauso por adelantado, que luego igual no procede." }
 [turno]
 # Toca elegir categoría (cualquier mecánica). {nombre}: quien elige; {otro}: quien actúa por él.
 a3 = { texto = "Siguiente turno. Aquí la concurrencia está atenta.", audio = "audio/turno/a3.mp3" }
 a5 = { texto = "Pues mira, vamos con el siguiente. Que no decaiga la conversación.", audio = "audio/turno/a5.mp3" }
 a7 = { texto = "Turno nuevo. Yo, mientras, sigo apuntando.", audio = "audio/turno/a7.mp3" }
 
-t1 = { texto = "A ver a quién le toca sufrir ahora." }
-t2 = { texto = "Te toca, {nombre}. Elige rápido, que la mesa se está quedando dormida." }
-t3 = { texto = "{nombre}, tú decides. Sin presión, solo te mira todo el mundo." }
-t4 = { texto = "Siguiente. Y a ver si esta vez alguien elige con un poco de cabeza." }
+t1 = { texto = "¿A quién le toca elegir y arrepentirse en ese orden?" }
+t2 = { texto = "Te toca, {nombre}. Si te hacen señas por debajo de la mesa, cobra por hacerles caso." }
+t3 = { texto = "{nombre}, elige tú. Los demás ya elegirán de qué se quejan." }
+t4 = { texto = "Adelante. Me encanta ese ratito en que todas las categorías parecen buena idea." }
 [turno.ruleta]
 # Elige la ruleta.
 a1 = { texto = "A girar la ruleta, que es como el bingo pero sin cartón.", audio = "audio/turno/ruleta/a1.mp3" }
@@ -61,9 +61,9 @@ a2 = { texto = "Que gire, que gire. Y que nadie sople, que se nota.", audio = "a
 a5 = { texto = "{nombre}, a la ruleta. Tú la empujas y ella decide, que es como tu familia.", audio = "audio/turno/ruleta/a5.mp3" }  # con huecos: voz del navegador
 a6 = { texto = "Dale vueltas, que ya veremos dónde para. Como el tío en las sobremesas.", audio = "audio/turno/ruleta/a6.mp3" }
 
-t1 = { texto = "La ruleta. Por fin alguien con más criterio que vosotros." }
-t2 = { texto = "Gira, {nombre}. Total, eligiendo tú tampoco te iba a ir mucho mejor." }
-t3 = { texto = "Ruleta. Rezar no sirve de nada, pero me hace gracia veros." }
+t1 = { texto = "Gira la ruleta. A ver dónde se os borra la sonrisa." }
+t2 = { texto = "Dale, {nombre}. Sopla si quieres, que yo haré como que influye." }
+t3 = { texto = "¡Ruleta! Quiero oír ese «ahí no, ahí no» de toda la vida." }
 [turno.moneda]
 # Cara o cruz.
 a1 = { texto = "Cara o cruz, como se decidía todo en mi pueblo.", audio = "audio/turno/moneda/a1.mp3" }
@@ -72,8 +72,8 @@ a4 = { texto = "Tira, {nombre}, que el destino está en el aire.", audio = "audi
 a6 = { texto = "Moneda al aire. Y que el que gane no presuma, que se va a enterar toda la mesa.", audio = "audio/turno/moneda/a6.mp3" }
 a7 = { texto = "Cara o cruz. Qué sencillo es todo cuando lo decide una moneda.", audio = "audio/turno/moneda/a7.mp3" }
 
-t1 = { texto = "La moneda. Dos opciones, y aun así alguien se va a quejar." }
-t2 = { texto = "{nombre}, moneda. Lanza y no la mires con esa cara, que no la vas a convencer." }
+t1 = { texto = "Al aire la moneda. Las reclamaciones, a la Casa de la Moneda." }
+t2 = { texto = "{nombre}, tira la moneda. Y nada de volver a tirar porque haya caído del lado que funciona mal." }
 [turno.eleccion]
 # Elección propia.
 a1 = { texto = "Aquí se elige a mano. Con calma, que no nos corre prisa. Bueno, un poco sí.", audio = "audio/turno/eleccion/a1.mp3" }
@@ -83,7 +83,7 @@ a4 = { texto = "Elige tú, {nombre}. Yo confío en ti, aunque no tengo motivos."
 a6 = { texto = "Una categoría, por favor. Y que no sea la misma de siempre, que te conozco.", audio = "audio/turno/eleccion/a6.mp3" }
 a7 = { texto = "Te toca, {nombre}. Cuidado con lo que eliges, que luego se comenta.", audio = "audio/turno/eleccion/a7.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "{nombre}, tienes el menú delante. Elige lo que quieras, que me voy a reír igual." }
+t1 = { texto = "{nombre}, elige a tu gusto. Tienes a toda la mesa intentando que sea al suyo." }
 [turno.rival]
 # Amigo de tus enemigos: {otro} elige por {nombre}.
 a5 = { texto = "{otro} elige y {nombre} sufre. Así funciona esta familia desde siempre.", audio = "audio/turno/rival/a5.mp3" }  # con huecos: voz del navegador
@@ -93,12 +93,12 @@ a8 = { texto = "Atención, que {otro} tiene la sartén por el mango con {nombre}
 # ANTES DE LA PREGUNTA (entradilla; luego lee el enunciado tal cual)
 # ================================================================================================
 
-t1 = { texto = "{nombre}, hoy no mandas tú. Elige {otro}, y se le ven ganas de venganza." }
-t2 = { texto = "{otro} elige por {nombre}. Esto va a ser muy divertido. Para mí." }
-t3 = { texto = "{otro}, tienes el poder. Úsalo mal, por favor, que es más entretenido." }
-t4 = { texto = "{otro} decide qué le toca a {nombre}. Ya podéis ir haciendo las paces." }
-t5 = { texto = "{nombre}, que te elige {otro}. Yo, de ti, me iba preparando." }
-t6 = { texto = "{otro}, no tengas piedad con {nombre}. Lo digo por el espectáculo." }
+t1 = { texto = "{nombre}, sonríe a {otro}, que te va a elegir categoría. Un poco más de interés, anda." }
+t2 = { texto = "Elige {otro} por {nombre}. Qué ocasión tan bonita para sacar un trapo sucio." }
+t3 = { texto = "{otro}, acuérdate de quién se comió la última croqueta. Ahora eliges tú." }
+t4 = { texto = "{otro}, elige para {nombre}. Lo que pase a partir de aquí se arregla en el grupo de la familia." }
+t5 = { texto = "{nombre}, tu categoría la decide {otro}. Buen momento para devolver ese táper que tienes en casa." }
+t6 = { texto = "{otro}, ¿qué le ponemos a {nombre}? Si dudas entre dos, mira con cuál protesta más." }
 [pregunta]
 # Entradilla genérica. {categoria}, {tipo}, {nombre} (quien eligió).
 a1 = { texto = "A ver esta, que tiene miga.", audio = "audio/entradilla/a1.mp3" }
@@ -109,13 +109,13 @@ a12 = { texto = "Ojo, que {nombre} ha escogido esta. Aquí no hay quien se escon
 a13 = { texto = "Silencio, que leo. Y a ver si hay suerte.", audio = "audio/entradilla/a13.mp3" }
 a14 = { texto = "Pregunta de {categoria}, cortesía de {nombre}. Luego no quiero quejas.", audio = "audio/entradilla/a14.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "Pregunta nueva. A ver quién hace el ridículo esta vez." }
-t2 = { texto = "Esta me la sé yo. Vosotros, ya veremos." }
-t3 = { texto = "Vamos con una de {categoria}. Ya estoy viendo caras de pánico." }
-t4 = { texto = "Atención, que esta separa a quien sabe de quien disimula." }
-t5 = { texto = "Pues esta es de {categoria}. Hay quien ya está sudando." }
-t6 = { texto = "Os leo la siguiente. Intentad no decepcionarme." }
-t7 = { texto = "Venga, a por ella. Que se note quién estudiaba y quién copiaba." }
+t1 = { texto = "A ver quién se la sabe después de oír la solución." }
+t2 = { texto = "Esta me la sé. También tengo la respuesta delante." }
+t3 = { texto = "Toca {categoria}. Qué silencio más repentino." }
+t4 = { texto = "Escuchad bien, que luego me cambiáis la pregunta en la sobremesa." }
+t5 = { texto = "¿Quién ha pedido {categoria}? Que luego nadie levanta la mano." }
+t6 = { texto = "Voy a leerla antes de que empecéis a corregirme." }
+t7 = { texto = "Atención a la pregunta. Las excusas, por orden de llegada." }
 [pregunta.muletilla]
 # Coletilla justo antes de leer el enunciado (siempre fija, sin huecos). Si acaba en «…»,
 # hay una pausa corta antes de la pregunta.
@@ -139,13 +139,13 @@ m14 = { texto = "Silencio en la mesa, que leo…", audio = "audio/entradilla/mul
 a1 = { texto = "Varias opciones y solo una buena. Tocad la que os parezca, que no muerde.", audio = "audio/entradilla/tipo/test/a1.mp3" }
 a3 = { texto = "Opciones en pantalla, dedo en el móvil. Más sencillo que pelar un huevo duro.", audio = "audio/entradilla/tipo/test/a3.mp3" }
 
-t1 = { texto = "Test de los de siempre: una buena entre varias. Con el dedo acierta cualquiera; con la cabeza, ya veremos." }
+t1 = { texto = "Una es la buena. Las otras las he puesto con malicia." }
 [pregunta.tipo.slider]
 # Entradilla para preguntas de tipo «slider». {tipo}, {categoria}, {nombre}.
 a1 = { texto = "Aquí toca adivinar una cifra. Moved la barrita hasta donde os diga el instinto.", audio = "audio/entradilla/tipo/slider/a1.mp3" }
 a2 = { texto = "Un número y un deslizador. Ojo con el dedo, que se resbala.", audio = "audio/entradilla/tipo/slider/a2.mp3" }
 
-t1 = { texto = "Adivinad la cifra. Cuanto más cerca, mejor. Y los que van a voleo, que se note poco." }
+t1 = { texto = "Afinad la cifra. «Un montón» no me vale." }
 [pregunta.tipo.rango]
 # Entradilla para preguntas de tipo «rango». {tipo}, {categoria}, {nombre}.
 a1 = { texto = "Dos extremos que ajustar. Ni muy ancho, que es hacer trampa, ni muy estrecho.", audio = "audio/entradilla/tipo/rango/a1.mp3" }
@@ -161,21 +161,21 @@ a3 = { texto = "A poner orden en la historia, que en mi casa ya cuesta bastante 
 [pregunta.tipo.mapa]
 # Entradilla para preguntas de tipo «mapa». {tipo}, {categoria}, {nombre}.
 
-t1 = { texto = "Hay un lugar que encontrar en el mapa. Por favor, que nadie lo ponga en mitad del mar." }
-t2 = { texto = "A buscar en el mapa. Hoy descubrimos quién no ha salido nunca del barrio." }
-t3 = { texto = "Un punto en el mundo. Ampliad, confirmad y no me hagáis pasar vergüenza." }
+t1 = { texto = "Buscad el sitio. El mapa se amplía, el mundo no." }
+t2 = { texto = "Toca mapa. ¿Quién se orienta sin decir «yo por aquí no»?" }
+t3 = { texto = "Ampliad antes de marcar, que un dedo tapa media Europa." }
 [pregunta.tipo.senala]
 # Entradilla para preguntas de tipo «senala». {tipo}, {categoria}, {nombre}.
 a1 = { texto = "Se trata de señalar en la imagen. Un toque y a confirmar, que no hay segunda oportunidad.", audio = "audio/entradilla/tipo/senala/a1.mp3" }
 a3 = { texto = "A señalar donde toca. Pulso firme, que se nota quién es de fiar.", audio = "audio/entradilla/tipo/senala/a3.mp3" }
 
-t1 = { texto = "Mirad la tele y tocad el punto en el móvil. Con puntería, no a lo loco." }
+t1 = { texto = "Mirad la tele y señalad en el móvil. ¡En el vuestro!" }
 [pregunta.tipo.memoria]
 # Entradilla para preguntas de tipo «memoria». {tipo}, {categoria}, {nombre}.
 a2 = { texto = "Mirad la tele con atención. Yo ya sé cómo acaba esto, ojalá os acordéis.", audio = "audio/entradilla/tipo/memoria/a2.mp3" }
 a3 = { texto = "Escena a la vista, memoria a prueba. Aquí se premia al que se fija.", audio = "audio/entradilla/tipo/memoria/a3.mp3" }
 
-t1 = { texto = "Fijaos bien en la escena, que luego desaparece. Ahí quiero ver a los que presumen de memoria." }
+t1 = { texto = "Mirad bien. Luego desaparece y empiezan las versiones de cada cual." }
 [pregunta.tipo.oculta]
 # Entradilla para preguntas de tipo «oculta». {tipo}, {categoria}, {nombre}.
 a1 = { texto = "La imagen se va descubriendo poco a poco. Contestad en cuanto la reconozcáis.", audio = "audio/entradilla/tipo/oculta/a1.mp3" }
@@ -193,13 +193,13 @@ a3 = { texto = "Abrid bien los oídos. Y no vale pedir que lo repitan.", audio =
 a1 = { texto = "Las pistas salen una a una. Cuantas menos necesitéis, más presumiréis.", audio = "audio/entradilla/tipo/pistas/a1.mp3" }
 a2 = { texto = "Os voy dando pistas con cuentagotas. Contestad cuando os atreváis.", audio = "audio/entradilla/tipo/pistas/a2.mp3" }
 
-t1 = { texto = "Pistas poco a poco. Quien necesite todas, que no lo diga muy alto." }
+t1 = { texto = "Os iré dando pistas. La respuesta ya sería mucho dar." }
 [pregunta.tipo.clasifica]
 # Entradilla para preguntas de tipo «clasifica». {tipo}, {categoria}, {nombre}.
 a2 = { texto = "A repartir en dos montones. Deslizad o tocad, y no os liéis.", audio = "audio/entradilla/tipo/clasifica/a2.mp3" }
 a3 = { texto = "Cada tarjeta a su sitio, que esto no es el cajón de los trastos.", audio = "audio/entradilla/tipo/clasifica/a3.mp3" }
 
-t1 = { texto = "Tarjetas en dos grupos. Fácil, ¿verdad? Eso dice todo el mundo antes de liarse." }
+t1 = { texto = "Dos grupos. A ver dónde acaba lo que os sobra." }
 [pregunta.tipo.parejas]
 # Entradilla para preguntas de tipo «parejas». {tipo}, {categoria}, {nombre}.
 a1 = { texto = "Hay que unir cada cosa con su pareja. Como en las bodas, pero con más acierto.", audio = "audio/entradilla/tipo/parejas/a1.mp3" }
@@ -217,25 +217,25 @@ a3 = { texto = "Conexión. Se premia coincidir, así que miraos a los ojos. Pero
 a1 = { texto = "Una persona elige en secreto y los demás adivinan. A ver cuánto os conocéis.", audio = "audio/entradilla/tipo/conoces/a1.mp3" }
 a2 = { texto = "Se trata de ver si conocéis a quien elige. Muchos años de cenas deberían servir.", audio = "audio/entradilla/tipo/conoces/a2.mp3" }
 
-t1 = { texto = "A adivinar lo que ha elegido. Si falláis, a lo mejor no os conocéis tanto como decís." }
+t1 = { texto = "Adivinad qué ha elegido. Convivir no da puntos por sí solo." }
 [pregunta.tipo.mentiroso]
 # Entradilla para preguntas de tipo «mentiroso». {tipo}, {categoria}, {nombre}.
 a1 = { texto = "Inventad una respuesta que cuele y luego votad la verdadera. Aquí se miente con permiso.", audio = "audio/entradilla/tipo/mentiroso/a1.mp3" }
 a3 = { texto = "Escribid algo creíble y luego a descubrir cuál es la buena. Yo ya sé quién miente mejor.", audio = "audio/entradilla/tipo/mentiroso/a3.mp3" }
 
-t1 = { texto = "Hoy se puede mentir. Por fin un juego en el que algunos tienen ventaja." }
+t1 = { texto = "Inventad algo creíble. Practicad con «ya estoy saliendo de casa»." }
 [pregunta.tipo.infiltrado]
 # Entradilla para preguntas de tipo «infiltrado». {tipo}, {categoria}, {nombre}.
 a1 = { texto = "Alguien tiene una palabra distinta. Dad una pista cada uno y descubrid al infiltrado.", audio = "audio/entradilla/tipo/infiltrado/a1.mp3" }
 a3 = { texto = "Una pista por cabeza y luego a votar al raro. Que se vea quién disimula mejor.", audio = "audio/entradilla/tipo/infiltrado/a3.mp3" }
 
-t1 = { texto = "Hay un impostor en la mesa. Y alguien lleva toda la noche con cara de culpable." }
+t1 = { texto = "Hay un infiltrado. Disimulad, que ya os estáis mirando." }
 [pregunta.tipo.votacion]
 # Entradilla para preguntas de tipo «votacion». {tipo}, {categoria}, {nombre}.
 a1 = { texto = "Aquí se vota a quién es más probable. Ojo, que luego se comenta.", audio = "audio/entradilla/tipo/votacion/a1.mp3" }
 a2 = { texto = "Votad a quien os parezca. Acertáis si coincidís con la mayoría, así que lo suyo es pensar en voz baja.", audio = "audio/entradilla/tipo/votacion/a2.mp3" }
 
-t1 = { texto = "Votad a quien veáis más capaz de la cosa. Sin miedo, que el rencor dura poco. A veces." }
+t1 = { texto = "Votad en el móvil. Las explicaciones, a la salida." }
 [pregunta.categoria.animales-y-naturaleza]
 # Entradilla para la categoría «animales_y_naturaleza». {categoria}, {tipo}, {nombre}.
 a1 = { texto = "Animales y naturaleza. Que cada uno saque su vena de documental.", audio = "audio/entradilla/categoria/animales-y-naturaleza/a1.mp3" }
@@ -274,8 +274,8 @@ a2 = { texto = "Toca deporte. Que se calienten los que ven los partidos con come
 [pregunta.categoria.desafios]
 # Entradilla para la categoría «desafios». {categoria}, {tipo}, {nombre}.
 
-t1 = { texto = "Desafíos. Aquí se viene a sufrir, y yo a mirar." }
-t2 = { texto = "Retos para todos. Que cunda el pánico, que tiene más gracia." }
+t1 = { texto = "Desafíos. Os pondría un ejemplo, pero tendría que hacerlo yo." }
+t2 = { texto = "Un reto. ¿Quién acaba de acordarse de poner la mesa?" }
 [pregunta.categoria.en-familia]
 # Entradilla para la categoría «en_familia». {categoria}, {tipo}, {nombre}.
 a1 = { texto = "En familia. Aquí os conozco a todos, así que ni intentéis disimular.", audio = "audio/entradilla/categoria/en-familia/a1.mp3" }
@@ -305,16 +305,16 @@ a2 = { texto = "Toca fijarse bien. Los que miran el móvil a escondidas, a su si
 # Entradilla para la categoría «tecnologia». {categoria}, {tipo}, {nombre}.
 a2 = { texto = "Toca aparatos y cables. Ni que fuera yo la que arregla el wifi.", audio = "audio/entradilla/categoria/tecnologia/a2.mp3" }
 
-t1 = { texto = "Tecnología. Ahora veremos quién arregla el wifi y quién solo lo reinicia." }
+t1 = { texto = "Tecnología. Aquí el truco de apagar y encender no vale." }
 [pregunta.estrella]
 # La categoría es la estrella de {nombre}.
 a1 = { texto = "Esta es la categoría estrella de {nombre}. {categoria}, ni más ni menos. Aquí no valen excusas.", audio = "audio/entradilla/estrella/a1.mp3" }  # con huecos: voz del navegador
 a3 = { texto = "{nombre} se la juega con {categoria}. La presión se corta con cuchillo.", audio = "audio/entradilla/estrella/a3.mp3" }  # con huecos: voz del navegador
 a4 = { texto = "Esto es de {categoria}, lo que {nombre} dice que domina. Ya veremos.", audio = "audio/entradilla/estrella/a4.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "{categoria}, la estrella de {nombre}. Como la falle, no se lo perdonamos." }
-t2 = { texto = "Categoría estrella de {nombre}: {categoria}. Todos mirando. Ninguna presión. Bueno, toda." }
-t3 = { texto = "{categoria}, y {nombre} se ha puesto de estrella. Ahora toca demostrarlo." }
+t1 = { texto = "{categoria}. Que enfoquen la estrella de {nombre}, por si se apaga." }
+t2 = { texto = "{nombre}, pediste {categoria}. Ahora sí que me interesa tu respuesta." }
+t3 = { texto = "{categoria}. Que conteste {nombre} antes de que se esconda la estrella." }
 [pregunta.peor]
 # La categoría es la peor de {nombre}.
 
@@ -322,12 +322,12 @@ t3 = { texto = "{categoria}, y {nombre} se ha puesto de estrella. Ahora toca dem
 # RONDA ESPECIALISTA (no lee el enunciado)
 # ================================================================================================
 
-t1 = { texto = "La peor categoría de {nombre}: {categoria}. Qué ganas tenía de ver esto." }
-t2 = { texto = "{categoria}, lo que peor lleva {nombre}. Poneos cómodos, que viene espectáculo." }
-t3 = { texto = "{categoria}, la patata caliente de {nombre}. Que se queme un poquito." }
-t4 = { texto = "{nombre} ya avisó de que {categoria} no era lo suyo. Ahora vamos a comprobar cuánto." }
-t5 = { texto = "Esta es de {categoria}, la peor de {nombre}. Yo ya tengo las palomitas." }
-t6 = { texto = "{nombre}, te toca {categoria}. Sí, esa. La que te da miedo." }
+t1 = { texto = "{nombre}, ¿te acuerdas de tu peor categoría? Pues toma, {categoria}." }
+t2 = { texto = "{categoria}. Mirad qué ilusión le ha hecho a {nombre}." }
+t3 = { texto = "{categoria}. ¿Quién le ha hecho esta faena a {nombre}?" }
+t4 = { texto = "{nombre}, te he traído {categoria}. Sin el tique de cambio." }
+t5 = { texto = "{categoria}, la pesadilla de {nombre}. Subid un poquito el volumen." }
+t6 = { texto = "{nombre}, ya puedes abrir los ojos. Sigue poniendo {categoria}." }
 [especialista]
 # Empieza la ronda especialista. {nombre}: alguien que descansa (puede faltar).
 a1 = { texto = "Ronda de especialistas. Cada uno contesta en su móvil una pregunta de lo suyo. Yo no las leo, que de eso no entiendo.", audio = "audio/especialista/a1.mp3" }
@@ -339,9 +339,9 @@ a4 = { texto = "Especialistas, a vuestros móviles. Esto es entre vosotros y vue
 # SOLUCIÓN
 # ================================================================================================
 
-t1 = { texto = "{nombre}, no tienes especialidad, así que esta ronda miras. Como siempre, vaya." }
-t2 = { texto = "{nombre} se queda sin pregunta. Aprovecha para pensar en qué eres especialista, que aún no lo sabemos." }
-t3 = { texto = "Para {nombre} no hay nada esta ronda. Siéntate y disfruta viendo sufrir a los demás." }
+t1 = { texto = "{nombre}, esta la ves desde la grada. El abucheo se hace con las dos manos." }
+t2 = { texto = "{nombre}, descansas por falta de especialidad. Te nombro especialista en vigilar que nadie copie." }
+t3 = { texto = "Esta te la saltas, {nombre}. Hoy te toca comentar la jugada desde el sofá." }
 [revelar.todos]
 # Aciertan todos.
 a1 = { texto = "Han acertado todos. Qué familia tan aplicada, a ver si es verdad.", audio = "audio/solucion/todos/a1.mp3" }
@@ -351,7 +351,7 @@ a5 = { texto = "Todos bien en {categoria}. Esto es sospechoso, y que conste que 
 a6 = { texto = "Pleno. Por una vez nadie podrá echarse la culpa.", audio = "audio/solucion/todos/a6.mp3" }
 a7 = { texto = "Vaya. Hasta el que lo dijo al azar. Qué cosas.", audio = "audio/solucion/todos/a7.mp3" }
 
-t1 = { texto = "Han acertado todos. O era facilísima, o alguien se ha chivado." }
+t1 = { texto = "¡Todos habéis acertado! ¿Quién ha dicho la respuesta en alto y por qué me estáis mirando así?" }
 [revelar.nadie]
 # No acierta nadie.
 a3 = { texto = "Pues mira, todos fallan. Al menos es un reparto equitativo.", audio = "audio/solucion/nadie/a3.mp3" }
@@ -360,9 +360,9 @@ a5 = { texto = "Esto lo eligió {nombre}, y ha salido un desastre colectivo. Que
 a6 = { texto = "Cero. Peor que el bizcocho de mi cuñada.", audio = "audio/solucion/nadie/a6.mp3" }
 a8 = { texto = "Todos a cero. Y {nombre} que lo ha elegido, qué detalle.", audio = "audio/solucion/nadie/a8.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "Nadie. Ni uno. Qué nivel, familia, qué nivel." }
-t2 = { texto = "Cero aciertos. Yo os haría repetir curso." }
-t3 = { texto = "Ni uno acierta en {categoria}. Que alguien se apunte a clases, por favor." }
+t1 = { texto = "Hay una respuesta correcta y habéis conseguido esquivarla entre todos." }
+t2 = { texto = "Ni un acierto. ¿Os habéis puesto de acuerdo o ha salido así de bonito?" }
+t3 = { texto = "En {categoria}, cero aciertos. Si os juntáis para hacer un equipo, sacáis lo mismo." }
 [revelar.solo]
 # Solo acierta {nombre}.
 a1 = { texto = "Solo {nombre} ha acertado. Los demás, a tomar nota.", audio = "audio/solucion/solo/a1.mp3" }  # con huecos: voz del navegador
@@ -371,18 +371,18 @@ a5 = { texto = "Una única persona acierta, y {nombre} se lleva el aplauso.", au
 a6 = { texto = "Que quede claro: solo {nombre} sabía esto. Los demás, disimulad.", audio = "audio/solucion/solo/a6.mp3" }  # con huecos: voz del navegador
 a7 = { texto = "Pues mira, {nombre} se lleva los puntos y deja a la mesa con cara de póker.", audio = "audio/solucion/solo/a7.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "{nombre} acierta y los demás miran al techo. Muy bonito el techo, por cierto." }
-t2 = { texto = "{nombre}, te lo tenías muy calladito. Los demás, quedaos con esa cara." }
+t1 = { texto = "Solo ha acertado {nombre}. ¿Qué tal se vive ahí, con tanto sitio?" }
+t2 = { texto = "{nombre}, explica cómo lo has hecho. Y si ha sido de chiripa, invéntate algo que quede bien." }
 [revelar.solo_falla]
 # Solo falla {nombre}.
 a3 = { texto = "Solo ha fallado {nombre}. Yo no digo nada, pero toda la mesa lo mira.", audio = "audio/solucion/solo_falla/a3.mp3" }  # con huecos: voz del navegador
 a6 = { texto = "Una sola persona se ha equivocado. Adivinad quién. No, no digo el nombre. Bueno, {nombre}.", audio = "audio/solucion/solo_falla/a6.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "Todos aciertan menos {nombre}. Esto lo vamos a recordar durante mucho tiempo." }
-t2 = { texto = "{nombre}, la única persona que ha fallado. Mirad bien, que esto no se ve todos los días. O sí." }
-t3 = { texto = "Qué mala suerte, {nombre}. Bueno, suerte… vamos a llamarlo suerte." }
-t4 = { texto = "{nombre} se queda fuera mientras el resto lo celebra. Y lo celebran a tu costa." }
-t5 = { texto = "{nombre}, que lo sabía todo el mundo. Todo. El mundo." }
+t1 = { texto = "Pleno familiar, con la colaboración especial de {nombre} para estropearlo." }
+t2 = { texto = "{nombre}, te han dejado la respuesta mala para ti y has ido a por ella." }
+t3 = { texto = "Solo ha fallado {nombre}. ¿Quién iba a decir que llevar la contraria también se podía hacer por móvil?" }
+t4 = { texto = "{nombre}, te has quedado a un acierto de que acertáramos todos. Precisamente el tuyo." }
+t5 = { texto = "¿Quién ha fallado? Os doy una pista, empieza por {nombre} y acaba ahí mismo." }
 [revelar.lider_falla]
 # El líder ({nombre}) falla.
 a2 = { texto = "{nombre} se cae del pedestal. Qué cosas, el poder se sube a la cabeza.", audio = "audio/solucion/lider_falla/a2.mp3" }  # con huecos: voz del navegador
@@ -390,19 +390,19 @@ a3 = { texto = "No es por meter cizaña, pero {nombre} ha fallado. Y llevaba la 
 a4 = { texto = "{nombre} iba en cabeza y ha patinado. Lo que yo digo: quien mucho presume…", audio = "audio/solucion/lider_falla/a4.mp3" }  # con huecos: voz del navegador
 a5 = { texto = "Se tambalea el trono. {nombre} falla y la mesa respira.", audio = "audio/solucion/lider_falla/a5.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "Ha fallado quien iba en cabeza. Por fin un poco de justicia." }
-t2 = { texto = "Quien manda ha tropezado. Qué momento tan bonito." }
-t3 = { texto = "{nombre}, la ventaja no es para siempre. Y hoy se te está notando." }
+t1 = { texto = "Falla quien va en cabeza. He oído un «uy» que sonaba muchísimo a «bien»." }
+t2 = { texto = "¡Ha fallado la cabeza de la tabla! De pronto a todo el mundo le interesa el marcador." }
+t3 = { texto = "{nombre}, ¿oyes ese ruido al fallar? Son los de detrás arrimando la silla." }
 [revelar.ultimo_acierta]
 # El último ({nombre}) acierta.
 a3 = { texto = "Pues mira, la cola da guerra. Que nadie se confíe.", audio = "audio/solucion/ultimo_acierta/a3.mp3" }
 a5 = { texto = "{nombre} sube puntos y sube la moral. Que se enteren los de arriba.", audio = "audio/solucion/ultimo_acierta/a5.mp3" }  # con huecos: voz del navegador
 a6 = { texto = "Cuando menos se espera, salta la liebre. Y esta vez salta desde abajo.", audio = "audio/solucion/ultimo_acierta/a6.mp3" }
 
-t1 = { texto = "Acierta quien iba a la cola. Los de arriba, a temblar." }
-t2 = { texto = "{nombre} acierta desde el fondo. Hasta un reloj parado da bien la hora dos veces al día." }
-t3 = { texto = "Mira quién se despierta. {nombre} acierta, y nadie se lo esperaba. Ni {nombre}." }
-t4 = { texto = "Eso es, {nombre}. Que no se acostumbren a mandar siempre los mismos." }
+t1 = { texto = "Acierto desde el último puesto. ¿Por qué se ha dejado de reír la primera fila?" }
+t2 = { texto = "{nombre} acierta desde la cola. A ver quién se da la vuelta ahora para hacer la gracia." }
+t3 = { texto = "¡Acierto de {nombre}! Mirad la cara de sorpresa que se le ha quedado a {nombre}." }
+t4 = { texto = "{nombre}, has acertado. Los de arriba dicen que les da igual, pero han vuelto a mirar los puntos." }
 [revelar.elige_y_falla]
 # Quien eligió la categoría ({nombre}) falla.
 a1 = { texto = "Eligió y falló. La vida da muchas vueltas.", audio = "audio/solucion/elige_y_falla/a1.mp3" }
@@ -410,9 +410,9 @@ a2 = { texto = "{nombre}, tú escogiste {categoria}, y {categoria} te ha traicio
 a4 = { texto = "Eso pasa por querer escoger. Anda que si llega a ser al azar.", audio = "audio/solucion/elige_y_falla/a4.mp3" }
 a6 = { texto = "Quien elige, arriesga. Y {nombre} ha arriesgado de más.", audio = "audio/solucion/elige_y_falla/a6.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "{nombre}, elegir y fallar, todo en uno. Qué eficiencia." }
-t2 = { texto = "{nombre}, la categoría la elegiste tú. Nadie te obligó. Nadie." }
-t3 = { texto = "{nombre} eligió {categoria} y fue un drama. Gracias por el espectáculo." }
+t1 = { texto = "{nombre}, ¿quieres elegir también la respuesta correcta? Porque la categoría la has elegido de maravilla." }
+t2 = { texto = "{nombre}, ¿a quién le echamos la culpa? Ah, que elegías tú." }
+t3 = { texto = "{nombre} pidió {categoria} y falló. ¿Te lo envuelvo para llevar o te lo comes aquí?" }
 [revelar.rapido]
 # {nombre} acierta el más rápido.
 a1 = { texto = "{nombre} ha contestado más rápido que mi cuñado a un brindis.", audio = "audio/solucion/rapido/a1.mp3" }  # con huecos: voz del navegador
@@ -422,26 +422,26 @@ a4 = { texto = "{nombre} ha llegado antes que nadie. Lo anoto en la lista de sos
 a6 = { texto = "El dedo más rápido de la mesa. Que no se le suba a la cabeza.", audio = "audio/solucion/rapido/a6.mp3" }
 a7 = { texto = "{nombre} ni lo ha pensado. O lo sabía, o tiene muy buena suerte.", audio = "audio/solucion/rapido/a7.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "Qué ritmo, {nombre}. Ojalá pensaras tan rápido como pulsas." }
+t1 = { texto = "{nombre}, ¿has leído la pregunta o le has dado a quitar el anuncio?" }
 [revelar.solitario.bien]
 # Solo juega una persona y acierta.
 a4 = { texto = "Pues mira, {nombre} acierta. Y sin nadie que le haga sombra.", audio = "audio/solucion/solitario/bien/a4.mp3" }  # con huecos: voz del navegador
 a6 = { texto = "Acertada. Qué tranquilidad, sin primos que se queden con los méritos.", audio = "audio/solucion/solitario/bien/a6.mp3" }
 
-t1 = { texto = "Bien, {nombre}. Claro que sin nadie con quien competir, así cualquiera." }
-t2 = { texto = "Acierto. Qué fácil es ganar cuando no hay rivales." }
-t3 = { texto = "Un punto más. Te aplaudiría, pero no hay nadie para verlo." }
-t4 = { texto = "{nombre}, vas bien. No te lo creas mucho, que juegas sin rivales." }
+t1 = { texto = "¡Acierto de {nombre}! Y el público, que también eres tú, se viene arriba." }
+t2 = { texto = "Has acertado. La oposición no ha presentado recurso porque no ha venido." }
+t3 = { texto = "Una más y encima te llevas todos los aplausos. A ver, da dos palmadas." }
+t4 = { texto = "{nombre}, aciertas y amplías la ventaja sobre la silla de al lado." }
 [revelar.solitario.mal]
 # Solo juega una persona y falla.
 a1 = { texto = "Fallo. Y ni un primo al que echarle la culpa.", audio = "audio/solucion/solitario/mal/a1.mp3" }
 
-t1 = { texto = "{nombre}, sin competencia y aun así. Tiene mérito." }
-t2 = { texto = "Fallada. Menos mal que no te ve nadie. Bueno, yo sí." }
-t3 = { texto = "Otra vez será. O no, que ya te voy conociendo." }
-t4 = { texto = "No ha sido. Y aquí no hay nadie más a quien echarle la culpa." }
-t5 = { texto = "{nombre}, fallar jugando sin rivales es todo un arte." }
-t6 = { texto = "Nada, no hay acierto. Tranquilidad, que solo lo voy a contar en la cena." }
+t1 = { texto = "{nombre}, ¿de quién has copiado para fallar si estás jugando a solas?" }
+t2 = { texto = "Has fallado. Puedes mirar al sofá con indignación, que no te va a llevar la contraria." }
+t3 = { texto = "Has fallado y, si quieres una segunda opinión, te la doy. Has fallado." }
+t4 = { texto = "Fallo por unanimidad. Qué bien os organizáis cuando solo hay una persona." }
+t5 = { texto = "{nombre}, qué ocasión de echarle la culpa al de al lado y qué mal momento para jugar a solas." }
+t6 = { texto = "Has fallado. Si me preguntas, yo diría que te ha distraído el público." }
 [revelar.conoces.bien]
 # «¿Lo conoces?»: la familia conoce a {nombre}.
 a1 = { texto = "A {nombre} se le conoce bien. Esta familia tiene memoria, qué miedo.", audio = "audio/solucion/conoces/bien/a1.mp3" }  # con huecos: voz del navegador
@@ -449,9 +449,9 @@ a3 = { texto = "Casi todos aciertan con {nombre}. Se nota que hay años de cenas
 a4 = { texto = "Qué bien os conocéis. Ya sabéis demasiado unos de otros.", audio = "audio/solucion/conoces/bien/a4.mp3" }
 a7 = { texto = "Pues mira, con {nombre} no se despista nadie. Todos lo han clavado.", audio = "audio/solucion/conoces/bien/a7.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "{nombre} es un libro abierto. Y con letra grande." }
-t2 = { texto = "{nombre}, eres tan previsible que da hasta un poco de pena." }
-t3 = { texto = "Aciertos por todas partes. Aquí nadie tiene secretos, y eso es peligrosísimo." }
+t1 = { texto = "{nombre}, te han leído el pensamiento. Se ve que tenías la letra bien grande." }
+t2 = { texto = "{nombre}, te han calado. Para la próxima pon cara de estar eligiendo otra cosa." }
+t3 = { texto = "¡Pero si os lo sabíais! ¿Cuánto tiempo lleváis ensayando esta conversación sin hablar?" }
 [revelar.conoces.mal]
 # «¿Lo conoces?»: nadie conoce a {nombre}.
 a1 = { texto = "{nombre} es un misterio para toda la mesa. Qué intriga.", audio = "audio/solucion/conoces/mal/a1.mp3" }  # con huecos: voz del navegador
@@ -459,9 +459,9 @@ a5 = { texto = "{nombre} ha sorprendido a todos. Eso me gusta, que hay vida inte
 a6 = { texto = "Nadie lo ha visto venir. Y mira que llevo años observando.", audio = "audio/solucion/conoces/mal/a6.mp3" }
 a7 = { texto = "Pues mira, esto no lo esperaba. {nombre}, eres un enigma.", audio = "audio/solucion/conoces/mal/a7.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "{nombre}, ni tu familia sabe lo que piensas. A lo mejor ni tú." }
-t2 = { texto = "Fallos por todas partes. {nombre}, a ver si hablas más en la mesa." }
-t3 = { texto = "Qué poco os conocéis. Tantos años juntos para esto." }
+t1 = { texto = "{nombre}, entre lo que tú eliges y lo que creen que eliges hay dos familias distintas." }
+t2 = { texto = "{nombre}, yo revisaría la lista de regalos. Por aquí se hacen una idea muy rara de tus gustos." }
+t3 = { texto = "¿Vivís en la misma casa o coincidís de vez en cuando en el pasillo?" }
 [revelar.anulada]
 # Pregunta anulada.
 a1 = { texto = "Pregunta anulada. Aquí no ha pasado nada, circulen.", audio = "audio/solucion/anulada/a1.mp3" }
@@ -471,7 +471,7 @@ a5 = { texto = "Anulada, y sin rencores. {nombre}, tú a lo tuyo.", audio = "aud
 a6 = { texto = "Qué cosas. Se queda en nada y a otra cosa.", audio = "audio/solucion/anulada/a6.mp3" }
 a7 = { texto = "No puntúa. Pero el susto, ese ya no nos lo quita nadie.", audio = "audio/solucion/anulada/a7.mp3" }
 
-t1 = { texto = "Se ha torcido la pregunta. La damos por no puesta, y los que iban a fallar respiran." }
+t1 = { texto = "Pregunta anulada. Ahora sí, ya podéis decir todos que os la sabíais." }
 [revelar.mixto]
 # Unos aciertan y otros no (comodín).
 a1 = { texto = "Pues eso. Ha habido de todo, como en una boda.", audio = "audio/solucion/mixto/a1.mp3" }
@@ -483,9 +483,9 @@ a7 = { texto = "Pues eso, de {categoria} cada uno sabe lo que sabe.", audio = "a
 # MARCADOR ENTRE PREGUNTAS
 # ================================================================================================
 
-t1 = { texto = "Resultados variados. Unos saben y otros hacen bulto." }
-t2 = { texto = "Unos aciertan, otros dudan. Y yo me lo paso en grande." }
-t3 = { texto = "Qué reparto más curioso. Hay quien debería repasar." }
+t1 = { texto = "Por aquí se reparten puntos y por allí se está pidiendo que vuelva a leer la pregunta." }
+t2 = { texto = "Han acertado unos cuantos. Los demás estaban a punto de cambiar la respuesta, como de costumbre." }
+t3 = { texto = "Media mesa quiere ver los puntos y la otra media quiere ver el reglamento." }
 [intermedio.fin_ronda]
 # Acaba la ronda.
 a1 = { texto = "Fin de ronda. A ver cómo está el marcador, que ya hay quien suda.", audio = "audio/marcador/fin_ronda/a1.mp3" }
@@ -494,9 +494,9 @@ a4 = { texto = "Terminamos la ronda {ronda}. {nombre} manda, de momento.", audio
 a7 = { texto = "Ronda hecha. Yo ya sé quién va bien y quién no, pero me callo. Un rato.", audio = "audio/marcador/fin_ronda/a7.mp3" }
 a8 = { texto = "Fin de ronda {ronda}. {nombre} lidera, y la mesa lo mira de reojo.", audio = "audio/marcador/fin_ronda/a8.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "Ronda cerrada. Mirad el marcador, que alguien se va a llevar un disgusto." }
-t2 = { texto = "Ronda {ronda}. Va en cabeza {nombre}. Disfrútalo, que estas cosas duran poco." }
-t3 = { texto = "Pausa para el marcador. Los de abajo pueden mirar hacia otro lado." }
+t1 = { texto = "Se acabó la ronda. Que nadie se levante a por agua justo ahora que salen los puntos." }
+t2 = { texto = "Termina la ronda {ronda} y manda {nombre}. Se admiten felicitaciones, aunque sean entre dientes." }
+t3 = { texto = "Vamos a ver el marcador. Según cómo salga, esto era un concurso o solo estábamos pasando el rato." }
 [intermedio.lider_nuevo]
 # {nombre} pasa a liderar.
 a1 = { texto = "Cambio en cabeza. Qué intriga, qué traiciones.", audio = "audio/marcador/lider_nuevo/a1.mp3" }
@@ -504,9 +504,9 @@ a2 = { texto = "Hay nuevo mandamás. Que se entere el anterior.", audio = "audio
 a4 = { texto = "{nombre} le quita el puesto a {otro}. Qué cosas, a veces hay que ceder.", audio = "audio/marcador/lider_nuevo/a4.mp3" }  # con huecos: voz del navegador
 a6 = { texto = "Se cambia de líder. La corona siempre acaba cambiando de manos.", audio = "audio/marcador/lider_nuevo/a6.mp3" }
 
-t1 = { texto = "{nombre} adelanta a {otro}. {otro}, esa cara lo dice todo." }
-t2 = { texto = "{otro}, ya no mandas. {nombre} se sienta en el trono y no piensa levantarse." }
-t3 = { texto = "{nombre} sube, {otro} baja. Ley de vida." }
+t1 = { texto = "{nombre} le quita el primer puesto a {otro}. ¿Quieres que te guarde el sitio, {otro}?" }
+t2 = { texto = "{otro}, te piden las llaves del primer puesto. Se muda {nombre}." }
+t3 = { texto = "{nombre} se pone en cabeza por delante de {otro}. ¡Y sin poner el intermitente!" }
 [intermedio.cierra]
 # {nombre} cierra una categoría.
 a1 = { texto = "Alguien ha cerrado una categoría. Qué orden, qué disciplina.", audio = "audio/marcador/cierra/a1.mp3" }
@@ -514,9 +514,9 @@ a3 = { texto = "{nombre} ha cerrado {categoria}. Qué manera de apretar.", audio
 a6 = { texto = "Categoría cerrada, y con ella una tarea menos.", audio = "audio/marcador/cierra/a6.mp3" }
 a7 = { texto = "{nombre} termina {categoria}. Que lo anoten en el árbol genealógico.", audio = "audio/marcador/cierra/a7.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "Una categoría completa. Hay quien ni la habría empezado." }
-t2 = { texto = "{nombre}, {categoria} cerrada. Deja algo para los demás, que da pena." }
-t3 = { texto = "{nombre} ha dejado {categoria} sin nada que hacer. Qué manera de presumir." }
+t1 = { texto = "Categoría cerrada. Quien se estuviera reservando para el final, que se vaya reservando para otra." }
+t2 = { texto = "{nombre}, ya has cerrado {categoria}. ¿Te ha dado tiempo a despedirte o estabas contando los puntos?" }
+t3 = { texto = "{nombre} cierra {categoria}. Los demás podéis dejar de fingir que justo esa era la que queríais." }
 [intermedio.racha]
 # {nombre} lleva 3+ aciertos seguidos.
 a2 = { texto = "Esto no es normal. Yo no digo nada, pero algo hay.", audio = "audio/marcador/racha/a2.mp3" }
@@ -524,20 +524,20 @@ a3 = { texto = "{nombre} lleva {racha} seguidas. Yo no digo nada, pero eso no es
 a4 = { texto = "{racha} aciertos de {nombre}. Esto pide revisión de móvil.", audio = "audio/marcador/racha/a4.mp3" }  # con huecos: voz del navegador
 a6 = { texto = "No hay quien pare a {nombre}. Lleva {racha} y sigue sumando.", audio = "audio/marcador/racha/a6.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "Qué racha. Que alguien le pare los pies, por favor, que ya aburre." }
-t2 = { texto = "{nombre}, {racha} seguidas. Aquí hay mano negra y la voy a encontrar." }
-t3 = { texto = "Una racha así se cuenta en las cenas. Sobre todo si luego se rompe." }
-t4 = { texto = "{nombre} lleva {racha} seguidas. Que alguien le mire el móvil." }
+t1 = { texto = "¡Otra más! A este paso voy a tener que leer las preguntas tapando la solución con la mano." }
+t2 = { texto = "{nombre}, llevas {racha} aciertos seguidos. Por darle emoción, ¿te importaría mirar al techo un rato?" }
+t3 = { texto = "Esto ya es una racha en condiciones. Qué ganas de ver la siguiente pregunta." }
+t4 = { texto = "Van {racha} aciertos de {nombre} sin respirar. En la mesa ya hay quien pide que se baraje otra vez." }
 [intermedio.mala_racha]
 # {nombre} lleva 3+ fallos seguidos.
 
-t1 = { texto = "Qué mala racha. A estas alturas, más que mala suerte, es un estilo." }
-t2 = { texto = "Qué sufrimiento. Y lo mejor es que todavía no ha terminado." }
-t3 = { texto = "{nombre} lleva {racha} fallos seguidos. Récord personal, imagino." }
-t4 = { texto = "{racha} seguidas sin acertar, {nombre}. A este paso te damos un premio especial." }
-t5 = { texto = "{nombre}, {racha} fallos. Que alguien le traiga una enciclopedia." }
-t6 = { texto = "{nombre}, una racha así no la pasa cualquiera. Hay que tener talento para fallar tanto." }
-t7 = { texto = "Mala racha. Pero tranquilidad, que yo sigo contando." }
+t1 = { texto = "Un fallo detrás de otro. Hay que ver lo juntitos que vienen cuando les da por venir." }
+t2 = { texto = "Uy, otro. Yo iba a cambiar de tema, pero me lo estáis poniendo dificilísimo." }
+t3 = { texto = "{nombre} lleva {racha} fallos seguidos. Voy a dejar de decir «uy» porque ya no cuela." }
+t4 = { texto = "Van {racha} fallos, {nombre}. ¿Estás esperando a que te haga descuento por cantidad?" }
+t5 = { texto = "{nombre}, {racha} fallos del tirón. ¿Te guardo el siguiente o te lo sirvo ya?" }
+t6 = { texto = "{nombre}, si lo que querías era despistar a tus rivales, ya puedes parar." }
+t7 = { texto = "Otro fallo para la colección. ¿Los tienes todos o te falta alguno para cambiar?" }
 [intermedio.remontada]
 # {nombre} sube 2+ puestos.
 a1 = { texto = "Qué remontada. Esto es una película.", audio = "audio/marcador/remontada/a1.mp3" }
@@ -546,18 +546,18 @@ a4 = { texto = "Pues mira, {nombre} escala sin parar. Ahora que no se le suba a 
 a6 = { texto = "Mirad cómo sube {nombre}. Con calma, pero sin pausa.", audio = "audio/marcador/remontada/a6.mp3" }  # con huecos: voz del navegador
 a7 = { texto = "{nombre} adelanta a medio mundo. Que se vayan preparando los de arriba.", audio = "audio/marcador/remontada/a7.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "Qué subida. Los de arriba ya no duermen tranquilos." }
-t2 = { texto = "{nombre}, mira tú por dónde, sabías jugar. Quién lo iba a decir." }
+t1 = { texto = "¡Qué remontada! Hace dos preguntas os daba pena y ahora queréis que le revise el móvil." }
+t2 = { texto = "{nombre}, ¿no decías que jugabas por pasar el rato? Pues te estás pasando a todo el mundo." }
 [intermedio.caida]
 # {nombre} baja 2+ puestos.
 a6 = { texto = "No es por meter cizaña, pero {nombre} se ha deslizado por el marcador.", audio = "audio/marcador/caida/a6.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "Qué caída. Eso ha sonado desde aquí." }
-t2 = { texto = "Alguien se hunde en la tabla. Y a mí me encanta verlo." }
-t3 = { texto = "{nombre} baja unos cuantos puestos. Vista desde abajo, la tabla es preciosa." }
-t4 = { texto = "Qué batacazo, {nombre}. Si quieres, lo repetimos a cámara lenta." }
-t5 = { texto = "{nombre}, cómo has bajado. Ni el ascensor de un rascacielos." }
-t6 = { texto = "{nombre} cede puestos. Generosidad pura, eso hay que reconocerlo." }
+t1 = { texto = "¡Uy, qué bajón! ¿Le habéis dado al botón de bajar todas las plantas?" }
+t2 = { texto = "Se han perdido varios puestos. Quien los encuentre que se los quede, que para eso ha acertado." }
+t3 = { texto = "{nombre} pierde varios puestos. ¿Le digo al ascensor que espere o vas a seguir bajando?" }
+t4 = { texto = "Se te han caído unos puestos, {nombre}. No mires al suelo, que ya se los han repartido." }
+t5 = { texto = "{nombre}, ¿tanta prisa tenías por ver cómo iban los de abajo?" }
+t6 = { texto = "{nombre} ha cedido varios puestos. Con lo que cuesta que te dejen pasar en esta casa." }
 [intermedio.empate]
 # Empate en cabeza.
 a1 = { texto = "Empate en cabeza. Esto se pone fenomenal.", audio = "audio/marcador/empate/a1.mp3" }
@@ -566,19 +566,19 @@ a5 = { texto = "Pues mira, {nombre} y {otro} van de la mano. A ver quién suelta
 a6 = { texto = "Empate arriba. La mesa contiene la respiración.", audio = "audio/marcador/empate/a6.mp3" }
 a7 = { texto = "{nombre} y {otro}, cabeza con cabeza. Qué intriga, qué nervios.", audio = "audio/marcador/empate/a7.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "Dos a la par arriba. Y se nota que nadie piensa ceder." }
-t2 = { texto = "{nombre} y {otro}, a la par. Esto acaba en drama, y yo en primera fila." }
+t1 = { texto = "Empate en cabeza. Qué bonito compartir cuando no queda más remedio." }
+t2 = { texto = "{nombre} y {otro} comparten el primer puesto. Les he dejado un solo reposabrazos." }
 [intermedio.ultimo]
 # Pulla a quien va último ({nombre}).
 a8 = { texto = "La cola del marcador tiene encanto. Dicen.", audio = "audio/marcador/ultimo/a8.mp3" }
 
-t1 = { texto = "A la cola otra vez. Ya ni sorprende." }
-t2 = { texto = "En la parte baja de la tabla hay sitio de sobra. Y alguien lo está aprovechando bien." }
-t3 = { texto = "Alguien va a la cola otra vez. Ya tiene hasta su sitio reservado." }
-t4 = { texto = "{nombre}, tranquilidad. Alguien tiene que ir en el último puesto, y se te da de maravilla." }
-t5 = { texto = "{nombre}, desde abajo se ve todo el marcador. Aprovecha las vistas." }
-t6 = { texto = "{nombre}, a ver si esta ronda cambia la suerte. Porque el talento, de momento, no." }
-t7 = { texto = "{nombre}, aún se puede remontar. No digo que vaya a pasar, digo que se puede." }
+t1 = { texto = "Se vuelve a repetir el último puesto. Por lo menos ahí no tengo que cambiar el cartelito." }
+t2 = { texto = "Al fondo de la tabla hay alguien esperando a que demos la vuelta a la tele." }
+t3 = { texto = "Otra vez a la cola. A la décima te sellan el cartón y te regalan un café." }
+t4 = { texto = "{nombre}, ¿qué tal se oye desde ahí abajo? ¿Te repito los puntos o bastante tienes?" }
+t5 = { texto = "{nombre}, te he puesto una rayita debajo para que se sepa dónde acaba la clasificación." }
+t6 = { texto = "{nombre}, por detrás no te adelanta nadie. Esa parte la tienes dominada." }
+t7 = { texto = "{nombre}, te toca cerrar la clasificación. Cuando subas, apaga la luz." }
 [intermedio.lider]
 # Comentario sobre el líder ({nombre}).
 a2 = { texto = "{nombre} manda, pero ojo, que la mesa tiene hambre.", audio = "audio/marcador/lider/a2.mp3" }  # con huecos: voz del navegador
@@ -587,8 +587,8 @@ a5 = { texto = "No te confíes, {nombre}. En mi casa el que iba primero acababa 
 a6 = { texto = "El marcador manda y {nombre} lo disfruta. Mientras dure.", audio = "audio/marcador/lider/a6.mp3" }  # con huecos: voz del navegador
 a7 = { texto = "Qué bien se está arriba, ¿verdad, {nombre}? Pues no te acostumbres.", audio = "audio/marcador/lider/a7.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "Quien va en cabeza, que no se emocione. Que caer desde arriba duele más." }
-t2 = { texto = "{nombre}, mira atrás de vez en cuando. Vienen a por ti, y tienen hambre." }
+t1 = { texto = "Quien va en cabeza ya ha preguntado dos veces cuánto falta para acabar." }
+t2 = { texto = "{nombre}, vas en cabeza. Es el momento de proponer que lo dejemos aquí." }
 [intermedio.cotilleo]
 # Comodín del marcador.
 a1 = { texto = "No es por meter cizaña, pero el marcador está muy interesante.", audio = "audio/marcador/cotilleo/a1.mp3" }
@@ -601,9 +601,9 @@ a6 = { texto = "Cotilleo del día. Por aquí hay quien no está tan en calma com
 # DESEMPATE
 # ================================================================================================
 
-t1 = { texto = "Qué cosas veo en la tabla. No digo nada, pero me río por dentro." }
-t2 = { texto = "{nombre}, ¿sabes que se comenta que vas mejor de lo que dices? Mentira, nadie lo comenta." }
-t3 = { texto = "Qué marcador. Si lo cuento por ahí, me piden pruebas." }
+t1 = { texto = "He visto a alguien contar los puntos de los demás con mucho más cariño que los suyos." }
+t2 = { texto = "{nombre}, me han preguntado si te estoy soplando las respuestas. Con lo que me divierto cuando fallas." }
+t3 = { texto = "Aquí hay quien decía que no llevaba la cuenta y me acaba de corregir una suma." }
 [desempate]
 # Hay empate al final: {nombres}.
 a1 = { texto = "Empate. Esto no se puede quedar así, que no dormiría nadie.", audio = "audio/desempate/a1.mp3" }
@@ -613,8 +613,8 @@ a6 = { texto = "Empate, familia. Esto es como discutir quién friega los platos.
 a7 = { texto = "Ni uno ni otro. Pues vamos a por la de desempate, que me estoy divirtiendo.", audio = "audio/desempate/a7.mp3" }
 a8 = { texto = "Atención, {nombres}: hay desempate, y yo ya no me muevo del sitio.", audio = "audio/desempate/a8.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "Empate. Hay que desempatar, que yo quiero emoción hasta el último segundo." }
-t2 = { texto = "Qué tensión. Una pregunta más y alguien se va a casa con un disgusto." }
+t1 = { texto = "Empate. Podríamos repartir la gloria, pero tengo una pregunta y muy mala idea." }
+t2 = { texto = "Vamos a desempatar. Quien ha propuesto compartir el premio ya me ha dado una pista de cómo lo lleva." }
 [desempate.pregunta]
 # Entradilla de la pregunta de desempate.
 a1 = { texto = "Pregunta de desempate. Aquí se juega todo, y yo con las uñas.", audio = "audio/desempate/pregunta/a1.mp3" }
@@ -628,7 +628,7 @@ a7 = { texto = "Una más y se acabó. O eso espero, que mi paciencia tiene lími
 # FINAL
 # ================================================================================================
 
-t1 = { texto = "Última oportunidad. Concentración, y que gane quien menos tiemble." }
+t1 = { texto = "Esta decide. ¿A que ahora sí queréis que la lea despacito?" }
 [final.ganador]
 # Gana {nombre}.
 a1 = { texto = "Se acabó la partida. Un aplauso, familia, que aquí ha habido nivel.", audio = "audio/final/ganador/a1.mp3" }
@@ -637,9 +637,9 @@ a3 = { texto = "Se acabó. {nombre} se lleva la gloria y el turrón.", audio = "
 a4 = { texto = "Madre mía, {nombre}, qué final. Os dije que esto acabaría así. Bueno, no lo dije.", audio = "audio/final/ganador/a4.mp3" }  # con huecos: voz del navegador
 a5 = { texto = "Fin de la partida. Que {nombre} no presuma demasiado en la cena de Nochevieja.", audio = "audio/final/ganador/a5.mp3" }  # con huecos: voz del navegador
 
-t1 = { texto = "Un aplauso para {nombre}. Los demás, también, aunque sea por educación." }
-t2 = { texto = "{nombre} gana. Enhorabuena. Ahora prepárate, que los demás van a pedir la revancha." }
-t3 = { texto = "{nombre}, qué manera de ganar. Lo vamos a tener que oír hasta el año que viene." }
+t1 = { texto = "¡Ha ganado {nombre}! Un aplauso, que estoy oyendo más suspiros que palmas." }
+t2 = { texto = "{nombre} se lleva la victoria. El resto se lleva clarísimo qué pregunta habría que anular." }
+t3 = { texto = "¡Enhorabuena, {nombre}! Ya tienes tema de conversación para todas las comidas familiares de aquí a Navidad." }
 [final.empate]
 # Empate final: {nombres}.
 a3 = { texto = "Empate final. Esto es como repartir el último trozo de roscón.", audio = "audio/final/empate/a3.mp3" }
@@ -650,29 +650,29 @@ a7 = { texto = "Fin de la partida. Ganan varios, que es lo más familiar que hay
 
 # Recuerdos de la partida. Todos tienen huecos y se leen con la voz del navegador.
 
-t1 = { texto = "Se acabó con empate. Nadie gana y todos pierden un poco. Qué final más justo." }
-t2 = { texto = "{nombres} comparten la victoria. A ver cuánto tardáis en discutir quién ganó de verdad." }
+t1 = { texto = "¡Empate final! Os habéis quedado sin poder decir «te he ganado» por muy poquito." }
+t2 = { texto = "Ganan {nombres}. Ahora viene lo difícil, salir en la misma foto sin ponerse delante." }
 [recuerdo.estrella_recuperada]
 a1 = { texto = "Antes se te resistió tu estrella de {categoria}, {nombre}. Ahora sí.", audio = "audio/recuerdo/estrella_recuperada/a1.mp3" }
 a3 = { texto = "{nombre}, por fin enciendes tu estrella de {categoria}. Como la del árbol cuando das con el enchufe.", audio = "audio/recuerdo/estrella_recuperada/a3.mp3" }
 a4 = { texto = "Antes te la jugó {categoria}, {nombre}. Esta vez te has cobrado el favor.", audio = "audio/recuerdo/estrella_recuperada/a4.mp3" }
 
-t1 = { texto = "{nombre}, tu estrella de {categoria} por fin da señales de vida. Ya era hora." }
-t2 = { texto = "{nombre}, tu fallo en {categoria} me tenía en vilo. Mentira, me estaba riendo." }
+t1 = { texto = "{nombre}, vuelve a brillar tu estrella de {categoria}. ¿Ves como no hacía falta devolverla?" }
+t2 = { texto = "{nombre}, esta de {categoria} sí. ¿Borro la de antes o la dejamos para las risas?" }
 [recuerdo.racha_rota]
 a1 = { texto = "{nombre}, llevabas {racha} aciertos seguidos. Ya me parecía a mí que nos ibas a dejar sin preguntas.", audio = "audio/recuerdo/racha_rota/a1.mp3" }
 a2 = { texto = "Se acabó la racha de {nombre}. {racha} aciertos seguidos, que se dice pronto.", audio = "audio/recuerdo/racha_rota/a2.mp3" }
 a5 = { texto = "A la próxima empezamos otra cuenta, {nombre}. La de hoy se queda en {racha} aciertos seguidos.", audio = "audio/recuerdo/racha_rota/a5.mp3" }
 
-t1 = { texto = "Llevabas {racha} seguidas, {nombre}. Ya decía yo que era demasiado bonito." }
-t2 = { texto = "{nombre}, {racha} aciertos seguidos y ahora esto. Lo bueno dura poco." }
+t1 = { texto = "Llevabas {racha} seguidas, {nombre}. ¿Has oído el suspiro de alivio del resto?" }
+t2 = { texto = "{nombre}, tras {racha} aciertos se acabó la racha. Ya podéis soltar el aire." }
 [recuerdo.bache_superado]
 a5 = { texto = "Ya iba yo por {racha} fallos seguidos, {nombre}. Gracias por ahorrarme seguir contando.", audio = "audio/recuerdo/bache_superado/a5.mp3" }
 
-t1 = { texto = "{nombre}, {racha} fallos de un tirón y por fin una. Ya iba a llamar a un especialista." }
-t2 = { texto = "Después de {racha} fallos seguidos, {nombre} acierta. Que alguien apunte la fecha." }
-t3 = { texto = "Se acabaron los fallos seguidos de {nombre}. Ya empezaba a preocuparme. Un poco." }
-t4 = { texto = "{nombre}, {racha} seguidas que se te escapan y esta la clavas. Por fin." }
+t1 = { texto = "{nombre}, después de {racha} fallos, ¡un acierto! Casi te lo marco mal por costumbre." }
+t2 = { texto = "Tras {racha} fallos seguidos, {nombre} acierta. Voy a tener que estrenar la otra parte del guion." }
+t3 = { texto = "¡Acierto de {nombre}! Se acabó la racha de fallos justo cuando le iba a poner música." }
+t4 = { texto = "{nombre}, {racha} fallos y por fin aciertas. ¿A que hace un ruido mucho más bonito?" }
 [recuerdo.remontada]
 a1 = { texto = "Hace un rato, {nombre} iba en el último puesto. Mirad ahora quién va en cabeza.", audio = "audio/recuerdo/remontada/a1.mp3" }
 a2 = { texto = "{nombre}, del último puesto al primero. A ver quién se atreve ahora a dar nada por hecho.", audio = "audio/recuerdo/remontada/a2.mp3" }
