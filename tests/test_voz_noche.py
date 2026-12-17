@@ -144,3 +144,16 @@ def test_run_stops_after_three_empty_batches_and_waits_for_gpu(tmp_path: Path) -
     night.hasta = D(23, 30)
     night.run()
     assert clock[0] >= D(23, 2)  # waited 2 x 60 s for the GPU
+
+
+def test_only_read_aloud_drops_specialist_and_orphan_readings(tmp_path: Path) -> None:
+    rs = {r.key: r for r in (reading("a", 1, tmp_path), reading("a", 2, tmp_path), reading("esp", 1, tmp_path))}
+    kept = vn.only_read_aloud(rs, {"a:1"})
+    assert list(kept) == ["a:1"]
+
+
+def test_read_aloud_keys_skip_specialist_categories() -> None:
+    keys = vn.read_aloud_keys()
+    cats = {k.split(":", 1)[0] for k in keys}
+    assert "historia" in cats
+    assert "tecnologia" not in cats and "la-que-se-avecina" not in cats

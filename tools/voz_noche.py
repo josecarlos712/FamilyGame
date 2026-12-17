@@ -27,8 +27,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
+from familygame.categories import load_library  # noqa: E402
 from familygame.host.presenter import Presenter  # noqa: E402
 from familygame.host.readings import Reading  # noqa: E402
+from familygame.questions.base import Environment  # noqa: E402
+from familygame.questions.registry import load_question_types  # noqa: E402
 
 log = logging.getLogger("voz_noche")
 
@@ -114,6 +117,26 @@ def next_stop(now: datetime, hasta: datetime, pauses: list[tuple[tuple[int, int]
     """Next moment GPU work must stop: the start of the next pause or ``hasta``."""
     starts = [s for s, _ in pause_windows(now, pauses) if s > now]
     return min([hasta, *starts])
+
+
+def read_aloud_keys() -> set[str]:
+    """Reading keys of the questions the presenter reads aloud: those of non-specialist categories.
+
+    Specialist questions are answered on the phone and never read, and readings of questions that
+    left the game stay in the files as orphans: recording either would waste GPU time.
+    """
+    registry = load_question_types(ROOT / "question_types")
+    library = load_library(ROOT / "preguntas", registry, Environment(internet=True, google_maps_api_key=""))
+    return {
+        q.reading_key
+        for cat in library.categories.values() if not cat.specialist
+        for q in [*cat.questions, *(q for q, _ in cat.unavailable)]
+    }
+
+
+def only_read_aloud(readings: dict[str, Reading], keys: set[str]) -> dict[str, Reading]:
+    """Keep the readings whose question is read aloud in the game."""
+    return {k: r for k, r in readings.items() if r.key in keys}
 
 
 def load_pending(readings: dict[str, Reading], fails: dict[str, int]) -> tuple[list[Reading], int]:
@@ -305,12 +328,19 @@ def main() -> int:
         parser.error(str(exc))
 
     folder = ROOT / "presentadora"
-    night = Night(hasta, pauses, args.tanda, args.tts, DATA, lambda: Presenter.load(folder / "personalidades" / "tia-navidad", folder).readings)
+    keys = read_aloud_keys()
+    night = Night(hasta, pauses, args.tanda, args.tts, DATA,
+                  lambda: only_read_aloud(Presenter.load(folder / "personalidades" / "tia-navidad", folder).readings, keys))
 
     if args.dry_run:
         now = datetime.now()
+        everything = Presenter.load(folder / "personalidades" / "tia-navidad", folder).readings
+        unused = sum(1 for r in everything.values() if not r.real and r.key not in keys)
         pending, excluded = load_pending(night.get_readings(), night.fails())
-        print(f"Pendientes limpias: {len(pending)} · excluidas (números/siglas/símbolos): {excluded}")
+        print(f"Pendientes limpias: {len(pending)} · excluidas (números/siglas/símbolos): {excluded}"
+              f" · sin grabar por no leerse (especialidades o retiradas): {unused}")
+        for cat, n in sorted(Counter(category(r) for r in pending).items()):
+            print(f"  {cat:24} {n:5}")
         print("Primeras 10:")
         for r in pending[:10]:
             print(f"  [{category(r)}] {r.text}")
