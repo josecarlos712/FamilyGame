@@ -138,7 +138,7 @@ def can_continue(state: dict, player: str) -> bool:
             or (phase == "interlude" and state.get("waitingNext"))):
         return False
     chooser = state.get("nextChooser")
-    bots = {p["id"] for p in state.get("players", []) if p.get("name", "") in BOT_NAMES}
+    bots = {p["id"] for p in state.get("players", []) if p.get("name", "") in BOT_NAMES or p.get("name", "").startswith("Bot ")}
     return chooser == player or (chooser not in bots and state.get("hostId") == player)
 
 
