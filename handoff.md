@@ -68,6 +68,8 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   pero no suenan). Regla con test: misma clave en dos personalidades = mismo texto.
   Herramientas: `tools/voz.py --personalidad travieso`, `voz_cortar.py
   --personalidad travieso`. Pendiente: grabar las 162 `tN` (fijas enteras, con huecos a trozos).
+  IndexTTS no alarga vocales a demanda («ruletaaaa», `<slow>`, sílabas, «aaa» aparte: 6 tomas, ninguna
+  convenció; muestras en `data/muestras_voz/ruleta/`). Descartado meter la cancioncilla.
   `/static` va con `no-cache` (antes el móvil guardaba un `phone.js` viejo y no salía el selector).
 - **Frases con huecos a trozos** (`host/splice.py`, `tools/voz_cortar.py`, `host/namevoice.py`,
   ver `presentadora/voz/README.md`): cada frase se grabó con rellenos («Marta», «Historia»…),
