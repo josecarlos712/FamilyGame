@@ -84,6 +84,23 @@ def quiet(a: np.ndarray, t: float, win: float = 0.06) -> int:
     return best
 
 
+PAUSE = 10 ** (-33 / 20)  # a breath between sentences sits around -40 dBFS, speech around -20
+
+
+def first_pause(a: np.ndarray, lo: int, hi: int, min_len: float = 0.3) -> int | None:
+    """Start of the first quiet run of ``min_len`` seconds in ``a[lo:hi]`` (10 ms frames), or None."""
+    hop = int(0.01 * SR)
+    need, run = int(min_len / 0.01), 0
+    for k in range(lo, hi - hop, hop):
+        if np.sqrt(np.mean(a[k:k + hop] ** 2)) < PAUSE:
+            run += 1
+            if run >= need:
+                return k + hop - run * hop
+        else:
+            run = 0
+    return None
+
+
 def transcribe(model, path: Path, text: str) -> list[dict]:
     """Word timestamps, retrying without prompt when < 60 % of the expected words match."""
     want = {norm(w) for w in text.split()} - {""}
@@ -179,6 +196,14 @@ def cut_value(a: np.ndarray, words: list[dict], item: dict, dest: Path) -> None:
     s = lead_start(a) if var.startswith("ini") else quiet(a, words[i]["start"])
     if item.get("hasta_siguiente"):
         e = quiet(a, words[j + 1]["start"]) if j + 1 < len(words) else len(a)
+    elif var.endswith("_fin") and j + 1 < len(words):  # «Geografía. Eso es.»: stop in the gap, not at the end
+        gap_start, gap_end = words[j]["end"], max(words[j]["end"], words[j + 1]["start"])
+        e = quiet(a, (gap_start + gap_end) / 2, win=max(0.02, (gap_end - gap_start) / 2))
+        e = s + tail_end(a[s:e])
+        # Whisper may place the word end late: stop at the full stop's pause (from where the voice starts)
+        pause = first_pause(a, s + int((KEEP + 0.1) * SR), e)
+        if pause is not None:
+            e = min(e, pause + int(KEEP * SR))
     else:
         e = tail_end(a) if var.endswith("_fin") else quiet(a, words[j]["end"])
     if e <= s:

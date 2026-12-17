@@ -66,7 +66,10 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   grabación (232 enteras, 191 a trozos) y no falta ningún valor del manifiesto. Las piezas que
   fallan se regraban solas, una toma por frase, y solo se repiten las que vuelven a fallar, con otra
   `--seed` (con una sola línea `tts.bat` nombra el MP3 con fecha: renombrarlo a `es_001.mp3`).
-  `voz_cortar.py` acepta cifras de Whisper («7» = «siete»). Fallos típicos de IndexTTS: se come la
+  `voz_cortar.py` acepta cifras de Whisper («7» = «siete»). Los valores `ini_fin` («Geografía. Eso
+  es.») se cortan en la pausa del punto (primer tramo ≥ 0,3 s bajo −33 dB), porque Whisper alarga
+  el final de la palabra; antes se colaba el «Eso es». Trampa: `data/voz_cache/` se indexa por el id
+  de la frase, no por el contenido de las piezas; si recortas piezas, vacíala. Fallos típicos de IndexTTS: se come la
   palabra en portadoras cortas o dice «Por qué mon» por «Pokémon». El usuario oyó la muestra: trozos sueltos sonaban mal; recortados de frase
   entera, bien.
 - **Nombres en vivo:** `[voz]` en `config.local.toml` (fuera de git). Al unirse, renombrar o empezar,
