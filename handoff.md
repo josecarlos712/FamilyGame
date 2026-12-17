@@ -57,7 +57,8 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   partida: la tele reproduce los clips.
 - **Sin voz del navegador (decisión del usuario):** `web/js/voice.js` solo reproduce grabaciones de
   Alicia; lo que no tiene audio no se lee (solo bocadillo/pantalla). Sin lectura grabada la tele no
-  manda `readingStart` y el servidor usa el tiempo estimado.
+  manda `readingStart` y el servidor usa el tiempo estimado. La muletilla («Vamos a ver…») solo
+  suena si la pregunta tiene lectura grabada (sola anunciaba una pregunta que nadie leía).
 - **Frases con huecos a trozos** (`host/splice.py`, `tools/voz_cortar.py`, `host/namevoice.py`,
   ver `presentadora/voz/README.md`): cada frase se grabó con rellenos («Marta», «Historia»…),
   Whisper `small` los localiza y se cortan trozos fijos; los valores (categorías, números 1–20,

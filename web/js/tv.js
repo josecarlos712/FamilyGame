@@ -173,13 +173,14 @@ function presenterCues(prev, s) {
     if (voiceOn && q.prompt && !q.specialist && st.narration !== "none") {
       if (repeat || q.repeat) voice.stop();
       // only Alicia's recordings are heard: without one the server must not wait for the reading
-      const heard = [q.lead, q.reading].some(voice.playable);
+      const heard = voice.playable(q.reading);
       if (!repeat && voice.audible && heard) {
         readingSession = qid;
         net.sendLive({ t: "readingStart", readingId: qid });
       }
-      // a stock lead-in ("Vamos a ver…"), a breath, then the question itself
-      if (q.lead && !q.repeat) { voice.queue(q.lead); voice.queue({ pause: q.lead.gap || 600 }); }
+      // a stock lead-in ("Vamos a ver…"), a breath, then the question itself; the lead-in alone,
+      // with no recorded reading after it, would announce a question nobody reads
+      if (heard && q.lead && !q.repeat) { voice.queue(q.lead); voice.queue({ pause: q.lead.gap || 600 }); }
       voice.queue(q.reading || q.prompt);
       q.spokenOptions?.forEach((option, i) => voice.queue(OPTION_LETTERS[i] + ". " + option));
       promptPending = true;
