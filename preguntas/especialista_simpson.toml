@@ -1,0 +1,989 @@
+# Categoría especialista: solo sale en la ronda «Especialista» para quien la haya elegido.
+# Solo valen tipos que se juegan en el móvil (test, slider, rango, mapa…). Añade preguntas con el editor.
+[categoria]
+nombre = "Los Simpson"
+icono = "🍩"
+color = "#fcc419"
+descripcion = "Springfield, la familia Simpson y sus vecinos"
+especialista = true
+
+# Fuentes:
+# - https://simpsons.fandom.com/es (Homer, Bart, Lisa, Marge, Sr. Burns, Moe, Apu, Krusty, Ned, Skinner, Milhouse, Smithers, Abraham, Itchy y Scratchy, Taberna de Moe, Kwik-E-Mart...)
+# - https://en.wikipedia.org/wiki/Homer_Simpson
+# - https://en.wikipedia.org/wiki/Bart_Simpson
+# - https://en.wikipedia.org/wiki/Lisa_Simpson
+# - https://en.wikipedia.org/wiki/Springfield_(The_Simpsons)
+# - https://en.wikipedia.org/wiki/The_Simpsons_Movie
+# - https://en.wikipedia.org/wiki/Simpsons_Roasting_on_an_Open_Fire
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué instrumento toca Lisa Simpson?"
+opciones = ["La trompeta", "El saxofón", "El violín", "El piano"]
+correcta = "El saxofón"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el apellido de soltera de Marge?"
+opciones = ["Bouvier", "Van Houten", "Flanders", "Krabappel"]
+correcta = "Bouvier"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llaman las hermanas gemelas de Marge?"
+opciones = ["Edna y Agnes", "Maude y Helen", "Ruth y Luann", "Patty y Selma"]
+correcta = "Patty y Selma"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la madre de Homer?"
+opciones = ["Agnes", "Jacqueline", "Mona", "Luann"]
+correcta = "Mona"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué sector de la central nuclear trabaja Homer?"
+opciones = ["4-B", "7-G", "9-A", "12-C"]
+correcta = "7-G"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué raza es el perro de la familia Simpson?"
+opciones = ["Galgo", "Bulldog", "Pastor alemán", "Labrador"]
+correcta = "Galgo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo llegó el perro a la familia Simpson?"
+opciones = ["Se lo regaló Ned Flanders", "Lo encontró Lisa en la calle", "Lo ganó Bart en una rifa", "Homer lo recogió tras perder una carrera de galgos"]
+correcta = "Homer lo recogió tras perder una carrera de galgos"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué color es Bola de Nieve II, el gato de la familia?"
+opciones = ["Blanco", "Gris", "Negro", "Naranja"]
+correcta = "Negro"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué palabra inglesa, que significa «travieso», es un anagrama de Bart?"
+opciones = ["Bad", "Brat", "Boy", "Bold"]
+correcta = "Brat"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué tatuaje se hace Bart en el primer episodio de la serie?"
+opciones = ["«Mother»", "«Homer»", "«Krusty»", "«Springfield»"]
+correcta = "«Mother»"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué trabaja Homer a escondidas en el primer episodio para pagar los regalos?"
+opciones = ["De repartidor de pizzas", "De camarero en la taberna de Moe", "De vigilante nocturno", "De Papá Noel en un centro comercial"]
+correcta = "De Papá Noel en un centro comercial"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué regalo pide Lisa en su carta a Papá Noel en el primer episodio?"
+opciones = ["Un saxofón", "Un gatito", "Un poni", "Una bicicleta"]
+correcta = "Un poni"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál fue la primera palabra de Lisa?"
+opciones = ["Mamá", "Bart", "Saxofón", "Poni"]
+correcta = "Bart"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál fue la primera palabra de Maggie?"
+opciones = ["Papá", "Mamá", "Bart", "Lisa"]
+correcta = "Papá"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llaman los hijos de Ned Flanders?"
+opciones = ["Nelson y Ralph", "Martin y Milhouse", "Jimbo y Dolph", "Rod y Todd"]
+correcta = "Rod y Todd"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la esposa de Ned Flanders?"
+opciones = ["Helen", "Ruth", "Maude", "Agnes"]
+correcta = "Maude"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué vende la tienda de Ned Flanders, el Leftorium?"
+opciones = ["Biblias y velas", "Artículos para zurdos", "Material escolar", "Discos de vinilo"]
+correcta = "Artículos para zurdos"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es la coletilla más famosa del Sr. Burns?"
+opciones = ["«Excelente»", "«Perfecto»", "«Maravilloso»", "«Magnífico»"]
+correcta = "«Excelente»"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el nombre de pila del Sr. Burns?"
+opciones = ["Montgomery", "Waylon", "Clancy", "Charles"]
+correcta = "Charles"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el fiel ayudante del Sr. Burns?"
+opciones = ["Seymour Skinner", "Kent Brockman", "Waylon Smithers", "Lenny Leonard"]
+correcta = "Waylon Smithers"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué local llama el Sr. Burns por error cuando marca el teléfono de Smithers?"
+opciones = ["Al Kwik-E-Mart", "A la taberna de Moe", "A la comisaría", "A casa de Homer"]
+correcta = "A la taberna de Moe"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hace Bart para divertirse a costa de Moe?"
+opciones = ["Llamadas de broma a la taberna", "Pintar grafitis en su local", "Esconder sus botellas", "Cambiar los carteles del bar"]
+correcta = "Llamadas de broma a la taberna"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué cerveza es la favorita de Homer?"
+opciones = ["Fudd", "Tubor", "Garrapata Roja", "Duff"]
+correcta = "Duff"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el apellido real de Krusty el Payaso?"
+opciones = ["Szyslak", "Terwilliger", "Krustofski", "Van Houten"]
+correcta = "Krustofski"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién descubre que Actor Secundario Bob incriminó a Krusty en un atraco?"
+opciones = ["Lisa", "Bart", "Homer", "El jefe Wiggum"]
+correcta = "Bart"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es el ayudante de Krusty que acabó en la cárcel por incriminarlo?"
+opciones = ["Actor Secundario Bob", "Barney", "Otto", "Troy McClure"]
+correcta = "Actor Secundario Bob"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años tiene Bart?"
+min = 5
+max = 16
+paso = 1
+respuesta = 10
+tolerancia = 0
+inicio = 8
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años tiene Lisa?"
+min = 3
+max = 14
+paso = 1
+respuesta = 8
+tolerancia = 0
+inicio = 11
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos hijos tienen Apu y Manjula tras el parto múltiple?"
+min = 2
+max = 14
+paso = 1
+respuesta = 8
+tolerancia = 0
+inicio = 5
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas horas seguidas llegó a trabajar Apu en el Kwik-E-Mart hasta creerse un colibrí?"
+min = 40
+max = 150
+paso = 1
+respuesta = 92
+tolerancia = 5
+inicio = 60
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuál es el número de la casa de los Simpson en Evergreen Terrace?"
+min = 500
+max = 1000
+paso = 1
+respuesta = 742
+tolerancia = 0
+inicio = 850
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué dos animales protagonizan el dibujo violento favorito de Bart y Lisa?"
+opciones = ["Un perro y un conejo", "Un ratón y un gato", "Un lobo y un cordero", "Un pájaro y un gato"]
+correcta = "Un ratón y un gato"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama en España la serie de dibujos de Itchy & Scratchy?"
+opciones = ["Rasca y Pica", "Tom y Jerry", "Tomy y Daly", "Pim y Pam"]
+correcta = "Rasca y Pica"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama en España el parque de atracciones de Itchy & Scratchy?"
+opciones = ["Krustylandia", "Springfield Park", "Pica Land", "Rascapicalandia"]
+correcta = "Rascapicalandia"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué ocurre al final de la visita de los Simpson al parque de Rasca y Pica?"
+opciones = ["Se queda sin luz toda la atracción", "Krusty cierra el parque", "Los robots del parque se vuelven contra los visitantes", "Bart destruye la montaña rusa"]
+correcta = "Los robots del parque se vuelven contra los visitantes"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué personaje nuevo, un perro extremo, se incorpora a Rasca y Pica para subir la audiencia?"
+opciones = ["Rocky", "Poochie", "Scooter", "Buddy"]
+correcta = "Poochie"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hace Maggie tras ver un episodio de Rasca y Pica?"
+opciones = ["Golpear a Homer en la cabeza", "Tirar la tele al suelo", "Perseguir al gato con un martillo", "Esconder el chupete de Bart"]
+correcta = "Golpear a Homer en la cabeza"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién fue el verdadero creador de Itchy, según el episodio «El día que murió la violencia»?"
+opciones = ["Roger Meyers Jr.", "Krusty el Payaso", "Poochie Smith", "Chester J. Lampwick"]
+correcta = "Chester J. Lampwick"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el cómic favorito de Bart?"
+opciones = ["Captain Kwik", "Bartman", "Radioactive Man", "Super Springfield"]
+correcta = "Radioactive Man"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama en España la tienda de Apu?"
+opciones = ["La Bodega", "El Badulaque", "El Kwik-E-Mart de Apu", "El Chiringuito"]
+correcta = "El Badulaque"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la esposa de Apu?"
+opciones = ["Manjula", "Maya", "Selma", "Brandine"]
+correcta = "Manjula"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién finge ser la esposa de Apu para evitar su boda concertada?"
+opciones = ["Selma", "Maude", "Edna", "Marge"]
+correcta = "Marge"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién asalta con más frecuencia el Kwik-E-Mart?"
+opciones = ["Fat Tony", "Cletus", "Snake", "Jimbo"]
+correcta = "Snake"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el mejor amigo de Bart?"
+opciones = ["Nelson", "Milhouse", "Martin", "Ralph"]
+correcta = "Milhouse"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se hizo Bart amigo de Milhouse en su primer día de colegio?"
+opciones = ["Haciéndole reír con ruidos de pedos", "Compartiendo su bocadillo", "Defendiéndolo de Nelson", "Prestándole su monopatín"]
+correcta = "Haciéndole reír con ruidos de pedos"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quiénes son los matones que acompañan a Nelson en el colegio?"
+opciones = ["Otto, Lou y Eddie", "Martin, Ralph y Todd", "Snake, Lenny y Carl", "Jimbo, Dolph y Kearney"]
+correcta = "Jimbo, Dolph y Kearney"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el segundo nombre de Nelson Muntz?"
+opciones = ["Washington", "Lincoln", "Mandela", "Jefferson"]
+correcta = "Mandela"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De quién es hijo Ralph Wiggum?"
+opciones = ["Del alcalde Quimby", "Del jefe de policía de Springfield", "Del director Skinner", "Del doctor Hibbert"]
+correcta = "Del jefe de policía de Springfield"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el verdadero nombre del director Skinner?"
+opciones = ["Armin Tamzarian", "Walter Tamzarian", "Seymour Szyslak", "Armando Quimby"]
+correcta = "Armin Tamzarian"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la madre del director Skinner?"
+opciones = ["Mona", "Jacqueline", "Edna", "Agnes"]
+correcta = "Agnes"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué guerra sirvió el director Skinner?"
+opciones = ["En la de Corea", "En la del Golfo", "En la de Vietnam", "En la Segunda Guerra Mundial"]
+correcta = "En la de Vietnam"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se apellida la profesora de cuarto grado de Bart?"
+opciones = ["Hoover", "Krabappel", "Prince", "Lovejoy"]
+correcta = "Krabappel"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es la mascota de la Escuela Primaria de Springfield?"
+opciones = ["El puma", "El águila", "El oso", "El lobo"]
+correcta = "El puma"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué se dedica Otto, el conductor del autobús escolar?"
+opciones = ["Es aficionado a la ópera", "Es campeón de bolos", "Es un exmilitar", "Es fan del heavy metal y toca la guitarra"]
+correcta = "Es fan del heavy metal y toca la guitarra"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llaman los dos policías que ayudan al jefe Wiggum?"
+opciones = ["Lenny y Carl", "Sam y Larry", "Eddie y Lou", "Jimbo y Dolph"]
+correcta = "Eddie y Lou"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hace Homer cuando Smithers se va de vacaciones?"
+opciones = ["Dirige la central nuclear", "Lo sustituye como ayudante del Sr. Burns", "Se hace policía", "Abre su propia empresa"]
+correcta = "Lo sustituye como ayudante del Sr. Burns"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué plan trama el Sr. Burns para vender más electricidad a Springfield?"
+opciones = ["Tapar el sol con una enorme esfera", "Cortar la luz en toda la ciudad", "Cerrar los pozos de agua", "Comprar el canal de televisión"]
+correcta = "Tapar el sol con una enorme esfera"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año nació Homer según su carnet de conducir en «Duffless»?"
+min = 1940
+max = 1975
+paso = 1
+respuesta = 1956
+tolerancia = 0
+inicio = 1966
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos millones de dólares gana Lampwick en el juicio contra Roger Meyers Jr.?"
+min = 100
+max = 1500
+paso = 1
+respuesta = 800
+tolerancia = 50
+inicio = 400
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos bebés nacen de golpe en la familia de Shelbyville que supera a Apu?"
+min = 3
+max = 15
+paso = 1
+respuesta = 9
+tolerancia = 0
+inicio = 6
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el fundador de Springfield?"
+opciones = ["Shelbyville Manhattan", "Jebediah Springfield", "Hans Springfield", "Montgomery Springfield"]
+correcta = "Jebediah Springfield"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál era el verdadero nombre del fundador de Springfield, que en realidad era un pirata?"
+opciones = ["Hans Sprungfeld", "Jebediah Burns", "Jacques Sprungfeld", "Ethan Springer"]
+correcta = "Hans Sprungfeld"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué buscaban los colonos que fundaron Springfield cuando salieron de Maryland?"
+opciones = ["El Dorado", "La Nueva Jerusalén", "La Fuente de la Juventud", "La Nueva Sodoma"]
+correcta = "La Nueva Sodoma"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la ciudad rival de Springfield?"
+opciones = ["Capital City", "Ogdenville", "Shelbyville", "Brockway"]
+correcta = "Shelbyville"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Por qué se separaron de Jebediah los fundadores de Shelbyville?"
+opciones = ["No querían pagar impuestos", "Querían poder casarse con sus primas", "Discutieron por la bandera", "Buscaban oro en otro valle"]
+correcta = "Querían poder casarse con sus primas"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué fábrica fue la primera del mundo que se instaló en Springfield en su época de esplendor?"
+opciones = ["La del Aquacar", "La de bicicletas voladoras", "La de gomas de borrar", "La de máquinas de coser"]
+correcta = "La del Aquacar"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué le ocurre a algunos peces del río de Springfield por la central nuclear?"
+opciones = ["Les crecen patas", "Se vuelven fluorescentes", "Les sale una cola doble", "Les sale un ojo de más"]
+correcta = "Les sale un ojo de más"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué queda reducido el cometa que amenazaba Springfield al cruzar su atmósfera contaminada?"
+opciones = ["A una nube de humo", "A una piedra del tamaño de un coche", "A una roca del tamaño de la cabeza de un chihuahua", "A un puñado de arena"]
+correcta = "A una roca del tamaño de la cabeza de un chihuahua"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué estado dice Ned Flanders en la película que limita con el de Springfield?"
+opciones = ["Texas", "Nevada", "Florida", "Alaska"]
+correcta = "Nevada"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué cubre a Springfield en la película de los Simpson?"
+opciones = ["Una enorme cúpula de cristal", "Una nube tóxica", "Un muro de hormigón", "Una gran tormenta de nieve"]
+correcta = "Una enorme cúpula de cristal"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo llama Homer al cerdo que adopta en la película?"
+opciones = ["Porky", "Bacon", "Oink", "Plopper"]
+correcta = "Plopper"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hace Homer en la película que provoca el desastre de Springfield?"
+opciones = ["Vierte residuos de la central", "Deja abierta una compuerta", "Tira al lago el silo con los excrementos del cerdo", "Prende fuego al vertedero"]
+correcta = "Tira al lago el silo con los excrementos del cerdo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A dónde huye la familia Simpson en la película?"
+opciones = ["A Canadá", "A Alaska", "A México", "A Hawái"]
+correcta = "A Alaska"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es el novio de Lisa en la película?"
+opciones = ["Colin", "Ralph", "Nelson", "Martin"]
+correcta = "Colin"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A quién busca Bart como figura paterna en la película?"
+opciones = ["Al abuelo Simpson", "A Moe", "A Krusty", "A Ned Flanders"]
+correcta = "A Ned Flanders"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué político elige la solución de la cúpula en la película?"
+opciones = ["El alcalde Quimby", "El presidente Bill Clinton", "El presidente Arnold Schwarzenegger", "El gobernador de Springfield"]
+correcta = "El presidente Arnold Schwarzenegger"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué banda toca en el lago de Springfield al principio de la película?"
+opciones = ["Metallica", "Green Day", "Foo Fighters", "Linkin Park"]
+correcta = "Green Day"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Sobre qué graba Marge su mensaje para Homer en la película?"
+opciones = ["Sobre el vídeo de su boda", "Sobre una cinta de Krusty", "Sobre un disco de Lisa", "Sobre el contestador"]
+correcta = "Sobre el vídeo de su boda"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién ayuda a Homer en Alaska a darse cuenta de su egoísmo?"
+opciones = ["Un oso polar", "Un camionero", "Un cazador de focas", "Un chamán inuit"]
+correcta = "Un chamán inuit"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué anuncia Tom Hanks en televisión para el lugar donde estaba Springfield?"
+opciones = ["Un parque nacional", "Un enorme centro comercial", "Un nuevo Gran Cañón", "Un lago artificial"]
+correcta = "Un nuevo Gran Cañón"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué roba Homer a la estatua gigante Lard Lad en un episodio de Halloween?"
+opciones = ["Una rosquilla", "Un cartel", "Un casco", "Una hamburguesa"]
+correcta = "Una rosquilla"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hacía Marge al comienzo de los primeros episodios de Halloween?"
+opciones = ["Presentar los disfraces", "Cantar una canción", "Contar un cuento a Maggie", "Advertir a los padres de que el episodio daba miedo"]
+correcta = "Advertir a los padres de que el episodio daba miedo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el segmento de Halloween en el que Homer cae a un mundo en 3D?"
+opciones = ["Homer en el espacio", "Homer cuadrado", "Homer³", "Homer virtual"]
+correcta = "Homer³"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué pasa en un episodio de Halloween cuando se mezcla el ADN del perro y el gato de los Simpson?"
+opciones = ["Sale un perro gigante", "Sale un animal con las dos cabezas y otro con los dos traseros", "Sale un gato con alas", "Sale un animal con ocho patas"]
+correcta = "Sale un animal con las dos cabezas y otro con los dos traseros"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuál es el cociente intelectual del profesor Frink?"
+min = 100
+max = 250
+paso = 1
+respuesta = 197
+tolerancia = 3
+inicio = 150
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuál es el cociente intelectual de Martin Prince?"
+min = 120
+max = 260
+paso = 1
+respuesta = 216
+tolerancia = 3
+inicio = 170
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuál es el cociente intelectual de Milhouse en «Bart, el genio»?"
+min = 80
+max = 180
+paso = 1
+respuesta = 129
+tolerancia = 3
+inicio = 100
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuál es el cociente intelectual del doctor Hibbert?"
+min = 100
+max = 220
+paso = 1
+respuesta = 155
+tolerancia = 3
+inicio = 125
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas soluciones presenta el director de la EPA al presidente en la película?"
+min = 1
+max = 8
+paso = 1
+respuesta = 5
+tolerancia = 0
+inicio = 2
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Qué número de solución elige al azar el presidente en la película?"
+min = 0
+max = 6
+paso = 1
+respuesta = 3
+tolerancia = 0
+inicio = 5
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué se dedicaba Ned Flanders antes de abrir el Leftorium?"
+opciones = ["A la banca", "A la industria farmacéutica", "A la enseñanza", "A la hostelería"]
+correcta = "A la industria farmacéutica"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué es Moe además de ser el dueño de la taberna?"
+opciones = ["Un cirujano sin licencia", "Un bombero voluntario", "Un entrenador de boxeo", "Un notario"]
+correcta = "Un cirujano sin licencia"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con quién va Marge al baile de graduación en lugar de ir con Homer?"
+opciones = ["Con Moe", "Con Ned Flanders", "Con Seymour Skinner", "Con Artie Ziff"]
+correcta = "Con Artie Ziff"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué respondía el reverendo Lovejoy a Ned cuando le llamaba constantemente?"
+opciones = ["«Reza más»", "«Llama mañana»", "«Lee la Biblia»", "«Habla con Marge»"]
+correcta = "«Lee la Biblia»"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué rasgo tiene el doctor Hibbert que resulta inoportuno con los pacientes?"
+opciones = ["Se duerme en consulta", "Se ríe en los peores momentos", "Siempre pide dinero", "Habla en verso"]
+correcta = "Se ríe en los peores momentos"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo va vestido el presentador del canal hispano de Springfield, el Hombre Abeja?"
+opciones = ["De abejorro", "De luchador", "De mariachi", "De torero"]
+correcta = "De abejorro"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con quién se casa el actor Troy McClure en un episodio?"
+opciones = ["Con Patty", "Con Marge", "Con Edna", "Con Selma"]
+correcta = "Con Selma"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el abogado inepto que suele defender a los Simpson?"
+opciones = ["Rainier Wolfcastle", "Julius Hibbert", "Lionel Hutz", "Joe Quimby"]
+correcta = "Lionel Hutz"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién dirige la mafia de Springfield?"
+opciones = ["Don Vittorio", "Tony el Gordo", "Snake", "Luigi"]
+correcta = "Tony el Gordo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se apellida el alcalde de Springfield?"
+opciones = ["Quimby", "Wiggum", "Skinner", "Lovejoy"]
+correcta = "Quimby"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál era la frase más característica de Bart en la versión española?"
+opciones = ["«Ay, caramba»", "«Cómete mis calcetines»", "«Yo no fui»", "«Multiplícate por cero»"]
+correcta = "«Multiplícate por cero»"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué falso nombre adopta Homer en «Homer to the Max»?"
+opciones = ["Max Steel", "Mike Power", "Max Power", "Max Simpson"]
+correcta = "Max Power"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién empieza un negocio rival de quitanieves a Homer en «El Sr. Quitanieves»?"
+opciones = ["Moe", "Barney", "Lenny", "Ned Flanders"]
+correcta = "Barney"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué le arrebata a Homer el éxito de Barney en el negocio de quitanieves?"
+opciones = ["La llave de la ciudad", "Su cartera de clientes", "Su camioneta", "Su empleo en la central"]
+correcta = "La llave de la ciudad"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué cantante aparece en los anuncios del negocio de quitanieves de Barney?"
+opciones = ["Cher", "Madonna", "Shakira", "Linda Ronstadt"]
+correcta = "Linda Ronstadt"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quiénes son los compañeros de Homer en el sector 7-G que van con él a la taberna?"
+opciones = ["Eddie y Lou", "Sam y Larry", "Lenny y Carl", "Jimbo y Dolph"]
+correcta = "Lenny y Carl"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién era el ídolo de jazz de Lisa?"
+opciones = ["Louis Armstrong", "Murphy Encías Sangrantes", "Miles Davis", "Duke Ellington"]
+correcta = "Murphy Encías Sangrantes"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Por qué se llama Murphy «Encías Sangrantes»?"
+opciones = ["Porque nunca va al dentista", "Porque pierde los dientes tocando", "Por un puñetazo de joven", "Porque mastica tabaco"]
+correcta = "Porque nunca va al dentista"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué religión se convierte Lisa?"
+opciones = ["Al hinduismo", "Al judaísmo", "Al islam", "Al budismo"]
+correcta = "Al budismo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué grita siempre Duffman en sus anuncios?"
+opciones = ["«¡Salud!»", "«¡Hip, hip, hurra!»", "«¡Oh, yeah!»", "«¡Duff, duff!»"]
+correcta = "«¡Oh, yeah!»"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es la cerveza competidora de Duff en Springfield?"
+opciones = ["Budd", "Fudd", "Tubor", "Garrapata Roja"]
+correcta = "Fudd"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el campamento de verano de Krusty donde Bart se desilusiona?"
+opciones = ["Kamp Krusty", "Camp Springfield", "Krusty Land", "Camp Bozo"]
+correcta = "Kamp Krusty"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la esposa de Cletus, que además es su hermana?"
+opciones = ["Maude", "Brandine", "Luann", "Helen"]
+correcta = "Brandine"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos miembros tiene la familia Simpson, sin contar las mascotas?"
+min = 3
+max = 10
+paso = 1
+respuesta = 5
+tolerancia = 0
+inicio = 7
+dificultad = 1
+tiempo = 25

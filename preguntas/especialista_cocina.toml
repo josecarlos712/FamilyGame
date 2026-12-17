@@ -1,0 +1,1101 @@
+# Categoría especialista: solo sale en la ronda «Especialista» para quien la haya elegido.
+# Solo valen tipos que se juegan en el móvil (test, slider, rango, mapa…). Añade preguntas con el editor.
+[categoria]
+nombre = "Cocina"
+icono = "🍳"
+color = "#f08c00"
+descripcion = "Recetas, ingredientes, técnicas y platos del mundo"
+especialista = true
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué ingrediente da el color amarillo a la paella valenciana tradicional?"
+opciones = ["Azafrán", "Cúrcuma", "Pimentón", "Curry"]
+correcta = "Azafrán"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué salsa fría se hace con yema, aceite, vinagre o limón y sal?"
+opciones = ["Mayonesa", "Bechamel", "Holandesa", "Alioli"]
+correcta = "Mayonesa"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué tres ingredientes lleva la bechamel además de la sal?"
+opciones = ["Mantequilla, harina y leche", "Huevo, aceite y limón", "Nata, queso y harina", "Leche, huevo y azúcar"]
+correcta = "Mantequilla, harina y leche"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significa cocinar la pasta «al dente»?"
+opciones = ["Que quede ligeramente firme", "Que quede muy blanda", "Que se cueza sin sal", "Que se fría después"]
+correcta = "Que quede ligeramente firme"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hongo se usa para hacer subir el pan?"
+opciones = ["Levadura", "Moho", "Champiñón", "Trufa"]
+correcta = "Levadura"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué país es originario el sushi tal como se conoce hoy?"
+opciones = ["Japón", "China", "Corea", "Tailandia"]
+correcta = "Japón"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué técnica cuece un alimento en bolsa al vacío a baja temperatura?"
+opciones = ["Sous vide", "Flambeado", "Confitado", "Escalfado"]
+correcta = "Sous vide"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué es «escalfar» un huevo?"
+opciones = ["Cocerlo sin cáscara en agua caliente", "Freírlo con mucho aceite", "Batirlo con leche", "Hornearlo"]
+correcta = "Cocerlo sin cáscara en agua caliente"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué legumbre es la base del hummus?"
+opciones = ["Garbanzo", "Lenteja", "Alubia", "Guisante"]
+correcta = "Garbanzo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué queso se usa en la pizza margarita clásica?"
+opciones = ["Mozzarella", "Parmesano", "Gorgonzola", "Manchego"]
+correcta = "Mozzarella"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿A cuántos grados hierve el agua a nivel del mar?"
+min = 50
+max = 150
+paso = 1
+respuesta = 100
+tolerancia = 0
+inicio = 80
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué reacción dora la carne al sellarla?"
+opciones = ["Reacción de Maillard", "Fermentación", "Emulsión", "Caramelización del agua"]
+correcta = "Reacción de Maillard"
+tiempo = 25
+dificultad = 3
+
+# Fuentes:
+# - https://es.wikipedia.org/wiki/Gazpacho
+# - https://es.wikipedia.org/wiki/Tortilla_de_patatas
+# - https://es.wikipedia.org/wiki/Salmorejo
+# - https://es.wikipedia.org/wiki/Fabada_asturiana
+# - https://es.wikipedia.org/wiki/Cocido_madrileño
+# - https://es.wikipedia.org/wiki/Crema_catalana
+# - https://es.wikipedia.org/wiki/Tarta_de_Santiago
+# - https://es.wikipedia.org/wiki/Pulpo_a_feira
+# - https://es.wikipedia.org/wiki/Ferran_Adrià
+# - https://es.wikipedia.org/wiki/El_Bulli
+# - https://es.wikipedia.org/wiki/Juan_Mari_Arzak
+# - https://es.wikipedia.org/wiki/Dabiz_Muñoz
+# - https://es.wikipedia.org/wiki/Joan_Roca
+# - https://es.wikipedia.org/wiki/Carme_Ruscalleda
+# - https://es.wikipedia.org/wiki/Karlos_Arguiñano
+# - https://es.wikipedia.org/wiki/Jamón_ibérico
+# - https://es.wikipedia.org/wiki/Queso_manchego
+# - https://es.wikipedia.org/wiki/Denominación_de_origen_protegida
+# - https://es.wikipedia.org/wiki/Turrón
+# - https://es.wikipedia.org/wiki/Torrija
+# - https://es.wikipedia.org/wiki/Pisto
+# - https://es.wikipedia.org/wiki/Sofrito
+# - https://es.wikipedia.org/wiki/Mise_en_place
+# - https://es.wikipedia.org/wiki/Carbonara
+# - https://es.wikipedia.org/wiki/Risotto
+# - https://es.wikipedia.org/wiki/Roux
+# - https://es.wikipedia.org/wiki/Pesto
+# - https://es.wikipedia.org/wiki/Ramen
+# - https://es.wikipedia.org/wiki/Tempura
+# - https://es.wikipedia.org/wiki/Wok
+# - https://es.wikipedia.org/wiki/Ceviche
+# - https://es.wikipedia.org/wiki/Croissant
+# - https://es.wikipedia.org/wiki/Guacamole
+# - https://es.wikipedia.org/wiki/Baño_maría
+# - https://es.wikipedia.org/wiki/Crepe
+# - https://es.wikipedia.org/wiki/Kimchi
+# - https://es.wikipedia.org/wiki/Macaron
+# - https://es.wikipedia.org/wiki/Albóndiga
+# - https://es.wikipedia.org/wiki/Alioli
+# - https://es.wikipedia.org/wiki/Pimentón_de_la_Vera
+# - https://es.wikipedia.org/wiki/Azafrán
+# - https://es.wikipedia.org/wiki/Aceite_de_oliva
+# - https://es.wikipedia.org/wiki/Paella
+# - https://es.wikipedia.org/wiki/Pizza
+# - https://es.wikipedia.org/wiki/Sushi
+# - https://es.wikipedia.org/wiki/Empanada
+# - https://es.wikipedia.org/wiki/Guía_Michelin
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué ciudad es originario el salmorejo?"
+opciones = ["Sevilla", "Córdoba", "Málaga", "Granada"]
+correcta = "Córdoba"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué pan cordobés se usa tradicionalmente en el salmorejo?"
+opciones = ["Telera", "Baguette", "Pan de molde", "Regañá"]
+correcta = "Telera"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué se suele decorar un salmorejo?"
+opciones = ["Queso y nueces", "Atún y aceitunas", "Gambas y limón", "Jamón y huevo duro"]
+correcta = "Jamón y huevo duro"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué palabra latina, que significa «calderero», deriva «gazpacho»?"
+opciones = ["Gasparus", "Pactum", "Caccabaceus", "Gazaphylacium"]
+correcta = "Caccabaceus"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué ingrediente de origen americano no se añadió al gazpacho hasta el siglo XIX?"
+opciones = ["Pepino", "Tomate", "Ajo", "Pan"]
+correcta = "Tomate"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estas sopas frías es una variante del gazpacho?"
+opciones = ["Ajoblanco", "Vichyssoise", "Borsch", "Minestrone"]
+correcta = "Ajoblanco"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué ingrediente adicional es el más habitual en la tortilla de patatas?"
+opciones = ["Pimiento", "Chorizo", "Jamón", "Cebolla"]
+correcta = "Cebolla"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué localidad extremeña se documenta la tortilla de patatas en 1798?"
+opciones = ["Zafra", "Almendralejo", "Villanueva de la Serena", "Don Benito"]
+correcta = "Villanueva de la Serena"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué idioma procede la palabra «papa»?"
+opciones = ["Náhuatl", "Quechua", "Guaraní", "Taíno"]
+correcta = "Quechua"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué embutidos lleva la fabada asturiana?"
+opciones = ["Chorizo y morcilla", "Salchichón y sobrasada", "Butifarra y longaniza", "Fuet y lomo"]
+correcta = "Chorizo y morcilla"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llaman en asturiano las fabas de la fabada?"
+opciones = ["Fabinas", "Favas", "Frixuelos", "Fabes"]
+correcta = "Fabes"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama cada uno de los servicios en que se presenta el cocido madrileño?"
+opciones = ["Remojos", "Pucheros", "Vuelcos", "Turnos"]
+correcta = "Vuelcos"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué se come primero en un cocido madrileño clásico?"
+opciones = ["Los garbanzos", "El caldo", "Las carnes", "El postre"]
+correcta = "El caldo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué festividad se come tradicionalmente la crema catalana?"
+opciones = ["San José", "Sant Jordi", "La Mercè", "Nochebuena"]
+correcta = "San José"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se carameliza el azúcar de la crema catalana?"
+opciones = ["En horno con vapor", "En el microondas", "En baño maría", "Con soplete o pala de hierro caliente"]
+correcta = "Con soplete o pala de hierro caliente"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué se aromatiza la leche de la crema catalana?"
+opciones = ["Vainilla y coco", "Café y anís", "Canela y piel de limón", "Cardamomo y lima"]
+correcta = "Canela y piel de limón"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el ingrediente principal de la tarta de Santiago?"
+opciones = ["Avellana", "Almendra", "Nuez", "Coco"]
+correcta = "Almendra"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué silueta se marca con azúcar glas sobre la tarta de Santiago?"
+opciones = ["La cruz de Santiago", "Un lazo", "Una estrella de ocho puntas", "Una flor de lis"]
+correcta = "La cruz de Santiago"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué tipo de olla se cuece tradicionalmente el pulpo á feira?"
+opciones = ["De barro", "De hierro fundido", "De acero esmaltado", "De cobre"]
+correcta = "De cobre"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama en gallego a las pulperas?"
+opciones = ["Mariscadoras", "Bateeiras", "Polbeiras", "Rederas"]
+correcta = "Polbeiras"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significa «á feira» en «polbo á feira»?"
+opciones = ["A la brasa", "A la feria", "Al horno", "Al ajillo"]
+correcta = "A la feria"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "Según una teoría, ¿de qué comarca leonesa viene la receta del pulpo á feira?"
+opciones = ["La Maragatería", "El Bierzo", "La Cepeda", "Babia"]
+correcta = "La Maragatería"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año nació Ferran Adrià?"
+min = 1940
+max = 1990
+paso = 1
+respuesta = 1962
+tolerancia = 0
+inicio = 1975
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año cerró El Bulli como restaurante?"
+min = 2000
+max = 2020
+paso = 1
+respuesta = 2011
+tolerancia = 0
+inicio = 2015
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año consiguió El Bulli su tercera estrella Michelin?"
+min = 1985
+max = 2005
+paso = 1
+respuesta = 1997
+tolerancia = 0
+inicio = 1991
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo definió Ferran Adrià su cocina, rechazando la etiqueta de «molecular»?"
+opciones = ["Cocina fusión", "Cocina deconstruida", "Cocina minimalista", "Cocina rústica"]
+correcta = "Cocina deconstruida"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué chef británico se asocia, junto a Adrià, con la gastronomía molecular?"
+opciones = ["Heston Blumenthal", "Gordon Ramsay", "Jamie Oliver", "Marco Pierre White"]
+correcta = "Heston Blumenthal"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué localidad gerundense estaba El Bulli?"
+opciones = ["Cadaqués", "Lloret de Mar", "Palamós", "Rosas"]
+correcta = "Rosas"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué animales tomó nombre El Bulli?"
+opciones = ["De unos toros", "De unos burros", "De unos bulldogs", "De unas gaviotas"]
+correcta = "De unos bulldogs"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué nacionalidad era el matrimonio que fundó El Bulli?"
+opciones = ["Suiza", "Alemana", "Francesa", "Británica"]
+correcta = "Alemana"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué lista fue El Bulli elegido mejor restaurante del mundo cinco veces?"
+opciones = ["The World's 50 Best Restaurants", "Guía Repsol", "Time Out", "Gault Millau"]
+correcta = "The World's 50 Best Restaurants"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué movimiento culinario impulsó Juan Mari Arzak?"
+opciones = ["Cocina molecular", "Cocina canaria", "Cocina andaluza", "Nueva Cocina Vasca"]
+correcta = "Nueva Cocina Vasca"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad nació Juan Mari Arzak?"
+opciones = ["Bilbao", "Vitoria", "San Sebastián", "Pamplona"]
+correcta = "San Sebastián"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué localidad guipuzcoana está el restaurante de Karlos Arguiñano?"
+opciones = ["Getaria", "Zarauz", "Hondarribia", "Éibar"]
+correcta = "Zarauz"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el restaurante de tres estrellas Michelin de Dabiz Muñoz?"
+opciones = ["DiverXO", "Mugaritz", "Quique Dacosta", "Akelarre"]
+correcta = "DiverXO"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué restaurante de pasta y dumplings abrió Dabiz Muñoz en 2022?"
+opciones = ["StreetXO", "DiverXO", "Ten con Ten", "RavioXO"]
+correcta = "RavioXO"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué restaurante gerundense dirige Joan Roca junto a su familia?"
+opciones = ["Sant Pau", "Arzak", "El Celler de Can Roca", "El Bulli"]
+correcta = "El Celler de Can Roca"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué técnica popularizó Joan Roca en la cocina del siglo XXI?"
+opciones = ["La fritura al vacío", "La cocción al vacío a baja temperatura", "El ahumado en frío", "La cocción en horno de leña"]
+correcta = "La cocción al vacío a baja temperatura"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad extranjera abrió Carme Ruscalleda un restaurante Sant Pau?"
+opciones = ["Tokio", "Nueva York", "París", "Londres"]
+correcta = "Tokio"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué localidad barcelonesa está el restaurante Sant Pau de Carme Ruscalleda?"
+opciones = ["Sitges", "Mataró", "Calella", "Sant Pol de Mar"]
+correcta = "Sant Pol de Mar"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué negocio familiar empezó Carme Ruscalleda?"
+opciones = ["Una panadería", "Una pastelería", "Una charcutería", "Una pescadería"]
+correcta = "Una charcutería"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el máximo de estrellas que concede la guía Michelin?"
+opciones = ["Cuatro", "Tres", "Cinco", "Seis"]
+correcta = "Tres"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué raza de cerdo se permite cruzar al ibérico para hacer jamón ibérico?"
+opciones = ["Duroc", "Landrace", "Pietrain", "Large White"]
+correcta = "Duroc"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué come el cerdo ibérico durante la montanera?"
+opciones = ["Castañas", "Trigo", "Maíz", "Bellota"]
+correcta = "Bellota"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el periodo en que el cerdo ibérico se alimenta de bellota en la dehesa?"
+opciones = ["Vendimia", "Zafra", "Montanera", "Matanza"]
+correcta = "Montanera"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con leche de qué animal se elabora el queso manchego?"
+opciones = ["Vaca", "Oveja", "Cabra", "Búfala"]
+correcta = "Oveja"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué obra de Cervantes vincula el queso con La Mancha?"
+opciones = ["El Quijote", "La Galatea", "Novelas ejemplares", "Persiles"]
+correcta = "El Quijote"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estas provincias no está en la DOP Queso Manchego?"
+opciones = ["Albacete", "Cuenca", "Toledo", "Guadalajara"]
+correcta = "Guadalajara"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significan las siglas DOP?"
+opciones = ["Dieta Orgánica Protegida", "Designación Oficial de Producto", "Denominación de Origen Protegida", "Distintivo de Origen Popular"]
+correcta = "Denominación de Origen Protegida"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué organismo gestiona el registro oficial de las DOP en la Unión Europea?"
+opciones = ["Naciones Unidas", "La Comisión Europea", "La OMS", "La FAO"]
+correcta = "La Comisión Europea"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año nació Juan Mari Arzak?"
+min = 1920
+max = 1965
+paso = 1
+respuesta = 1942
+tolerancia = 0
+inicio = 1950
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año consiguió Arzak su tercera estrella Michelin?"
+min = 1975
+max = 2000
+paso = 1
+respuesta = 1989
+tolerancia = 0
+inicio = 1980
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año nació Karlos Arguiñano?"
+min = 1930
+max = 1970
+paso = 1
+respuesta = 1948
+tolerancia = 0
+inicio = 1958
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año abrió Dabiz Muñoz el restaurante DiverXO?"
+min = 1995
+max = 2015
+paso = 1
+respuesta = 2007
+tolerancia = 0
+inicio = 2003
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año recibió DiverXO su tercera estrella Michelin?"
+min = 2005
+max = 2020
+paso = 1
+respuesta = 2013
+tolerancia = 0
+inicio = 2009
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué lleva el auténtico pisto manchego, según la tradición?"
+opciones = ["Calabacín y berenjena", "Solo pimientos verdes y tomates", "Cebolla y patata", "Pimiento rojo y cebolla"]
+correcta = "Solo pimientos verdes y tomates"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la base de cebolla, tomate y ajo fritos lentamente?"
+opciones = ["Sofrito", "Escabeche", "Adobo", "Majado"]
+correcta = "Sofrito"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué es la «mise en place» en una cocina?"
+opciones = ["Emplatar el plato final", "Limpiar la cocina al acabar", "Hacer el pedido a los proveedores", "Dejar listos los ingredientes y utensilios antes de cocinar"]
+correcta = "Dejar listos los ingredientes y utensilios antes de cocinar"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué región italiana es la carbonara?"
+opciones = ["Toscana", "Campania", "Lacio", "Piamonte"]
+correcta = "Lacio"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué carne lleva la carbonara original?"
+opciones = ["Jamón de York", "Guanciale", "Pollo", "Chorizo"]
+correcta = "Guanciale"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué queso lleva la carbonara original?"
+opciones = ["Pecorino romano", "Mozzarella", "Gorgonzola", "Ricotta"]
+correcta = "Pecorino romano"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se cocina el arroz del risotto?"
+opciones = ["Hirviéndolo en mucha agua", "Friéndolo en aceite", "Al horno sin líquido", "Añadiéndole el caldo poco a poco"]
+correcta = "Añadiéndole el caldo poco a poco"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué queso suele llevar el risotto?"
+opciones = ["Gouda", "Emmental", "Parmesano", "Camembert"]
+correcta = "Parmesano"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué se compone un roux?"
+opciones = ["Huevo y aceite", "Harina y grasa", "Leche y azúcar", "Caldo y vino"]
+correcta = "Harina y grasa"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué región de Italia es originario el pesto?"
+opciones = ["Liguria", "Sicilia", "Umbría", "Véneto"]
+correcta = "Liguria"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el ingrediente principal del pesto genovés?"
+opciones = ["Perejil", "Espinaca", "Rúcula", "Albahaca"]
+correcta = "Albahaca"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significa el verbo genovés «pestare», del que viene «pesto»?"
+opciones = ["Cortar", "Hervir", "Machacar", "Mezclar"]
+correcta = "Machacar"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llamaba el ramen en Japón hasta 1951?"
+opciones = ["Udon", "Shina soba", "Tonkotsu", "Okonomiyaki"]
+correcta = "Shina soba"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quiénes introdujeron la tempura en Japón en el siglo XVI?"
+opciones = ["Los portugueses", "Los españoles", "Los holandeses", "Los chinos"]
+correcta = "Los portugueses"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué zona del mundo es típica la sartén llamada wok?"
+opciones = ["África", "Escandinavia", "Sudamérica", "Asia oriental"]
+correcta = "Asia oriental"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué país considera el ceviche su plato bandera?"
+opciones = ["México", "Chile", "Perú", "Ecuador"]
+correcta = "Perú"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué se marina el pescado crudo del ceviche?"
+opciones = ["Con leche", "Con cítricos", "Con cerveza", "Con vinagre de arroz"]
+correcta = "Con cítricos"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significa «croissant» en francés?"
+opciones = ["Luna creciente", "Cuerno de oro", "Pan de mantequilla", "Media tostada"]
+correcta = "Luna creciente"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué utensilio se prepara tradicionalmente el guacamole?"
+opciones = ["Comal", "Cazuela de barro", "Tabla de madera", "Molcajete"]
+correcta = "Molcajete"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Para qué se añade zumo de limón al guacamole?"
+opciones = ["Para espesarlo", "Para que sepa a menta", "Para evitar que el aguacate se oxide", "Para que dure sin nevera"]
+correcta = "Para evitar que el aguacate se oxide"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué consiste cocinar al baño maría?"
+opciones = ["En freír en poco aceite", "En calentar un recipiente sumergido en otro con agua caliente", "En cocer a presión", "En asar sobre brasas"]
+correcta = "En calentar un recipiente sumergido en otro con agua caliente"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué palabra latina, que significa «crespo», viene «crepe»?"
+opciones = ["Crispus", "Crepare", "Crepitus", "Crassus"]
+correcta = "Crispus"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué verdura es la base del kimchi coreano?"
+opciones = ["La zanahoria", "El nabo", "La calabaza", "La col asiática"]
+correcta = "La col asiática"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué harina lleva el macaron francés?"
+opciones = ["De trigo", "De coco", "De almendra", "De avellana"]
+correcta = "De almendra"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significa literalmente la palabra árabe de la que viene «albóndiga»?"
+opciones = ["Bola de pan", "Avellana", "Carne picada", "Piedra"]
+correcta = "Avellana"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significa «alioli» en catalán?"
+opciones = ["Ajo y aceite", "Ajo y limón", "Aceite y huevo", "Aceite y sal"]
+correcta = "Ajo y aceite"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significa «paella» en valenciano?"
+opciones = ["Arroz", "Fiesta", "Fuego", "Sartén"]
+correcta = "Sartén"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué ciudad italiana es originaria la pizza?"
+opciones = ["Roma", "Milán", "Nápoles", "Turín"]
+correcta = "Nápoles"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué se aliña el arroz del sushi?"
+opciones = ["Con aceite de sésamo", "Con vinagre de arroz", "Con salsa de soja", "Con sake"]
+correcta = "Con vinagre de arroz"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama en España la empanada pequeña, semicircular y frita?"
+opciones = ["Empanadilla", "Croqueta", "Buñuelo", "Rosquilla"]
+correcta = "Empanadilla"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué da el sabor ahumado al pimentón de la Vera?"
+opciones = ["Tostarlo en sartén", "Curarlo con sal", "Fermentarlo en barrica", "El secado de los pimientos al humo"]
+correcta = "El secado de los pimientos al humo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué parte de la flor del Crocus sativus es el azafrán?"
+opciones = ["Los pétalos", "La raíz", "Los estigmas", "Las semillas"]
+correcta = "Los estigmas"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué país encabeza tradicionalmente la producción mundial de azafrán?"
+opciones = ["España", "Irán", "India", "Grecia"]
+correcta = "Irán"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama en España la instalación donde se extrae el aceite de oliva?"
+opciones = ["Almazara", "Bodega", "Alambique", "Tahona"]
+correcta = "Almazara"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué país produce casi la mitad del aceite de oliva del mundo?"
+opciones = ["Italia", "Grecia", "Túnez", "España"]
+correcta = "España"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama popularmente al turrón de Alicante?"
+opciones = ["Turrón blando", "Turrón crujiente", "Turrón duro", "Turrón imperial"]
+correcta = "Turrón duro"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué localidad es el turrón blando, con la almendra molida?"
+opciones = ["Alicante", "Jijona", "Agramunt", "Casinos"]
+correcta = "Jijona"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué dos ingredientes se elabora la masa base del turrón?"
+opciones = ["Miel y almendras", "Azúcar y avellanas", "Chocolate y leche", "Nata y nueces"]
+correcta = "Miel y almendras"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién recogió la primera receta conocida parecida a la torrija?"
+opciones = ["Escoffier", "Taillevent", "Carême", "Apicio"]
+correcta = "Apicio"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la torrija en Francia?"
+opciones = ["Pain d'épices", "Brioche", "Pain perdu", "Pain au chocolat"]
+correcta = "Pain perdu"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué especia aromatiza tradicionalmente la torrija?"
+opciones = ["Pimienta", "Canela", "Comino", "Orégano"]
+correcta = "Canela"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año nació Joan Roca?"
+min = 1945
+max = 1985
+paso = 1
+respuesta = 1964
+tolerancia = 0
+inicio = 1975
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año abrió Carme Ruscalleda el restaurante Sant Pau?"
+min = 1975
+max = 2000
+paso = 1
+respuesta = 1988
+tolerancia = 0
+inicio = 1980
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año abrió Carme Ruscalleda su restaurante Sant Pau de Tokio?"
+min = 1995
+max = 2015
+paso = 1
+respuesta = 2004
+tolerancia = 0
+inicio = 2009
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año logró Sant Pau su tercera estrella Michelin?"
+min = 1995
+max = 2015
+paso = 1
+respuesta = 2006
+tolerancia = 0
+inicio = 2000
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se documenta la primera tortilla de patatas en Villanueva de la Serena?"
+min = 1700
+max = 1900
+paso = 1
+respuesta = 1798
+tolerancia = 5
+inicio = 1750
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año aparece la primera referencia escrita a la fabada, en El Comercio de Gijón?"
+min = 1800
+max = 1950
+paso = 1
+respuesta = 1884
+tolerancia = 5
+inicio = 1920
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se declaró la paella bien de interés cultural?"
+min = 2010
+max = 2025
+paso = 1
+respuesta = 2021
+tolerancia = 0
+inicio = 2015
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se registró en la UE la DOP del pimentón de la Vera?"
+min = 1995
+max = 2020
+paso = 1
+respuesta = 2007
+tolerancia = 0
+inicio = 2012
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas flores de azafrán hacen falta para un kilo de especia?"
+min = 50000
+max = 600000
+paso = 5000
+respuesta = 250000
+tolerancia = 25000
+inicio = 100000
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año inscribió Corea del Sur el kimchi en la lista de Patrimonio Inmaterial de la Unesco?"
+min = 2005
+max = 2020
+paso = 1
+respuesta = 2013
+tolerancia = 0
+inicio = 2009
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿A cuántos grados se fríe la tempura?"
+min = 120
+max = 240
+paso = 1
+respuesta = 180
+tolerancia = 10
+inicio = 150
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años tuvo Karlos Arguiñano una estrella Michelin, de 1982 a 1998?"
+min = 5
+max = 30
+paso = 1
+respuesta = 16
+tolerancia = 0
+inicio = 10
+dificultad = 3
+tiempo = 25

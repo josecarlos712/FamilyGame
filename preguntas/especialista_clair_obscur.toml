@@ -1,0 +1,993 @@
+# Categoría especialista: solo sale en la ronda «Especialista» para quien la haya elegido.
+# Solo valen tipos que se juegan en el móvil (test, slider, rango, mapa…). Añade preguntas con el editor.
+[categoria]
+nombre = "Clair Obscur: Expedition 33"
+icono = "🎨"
+color = "#b197fc"
+descripcion = "La Pintora, la Expedición 33 y el mundo de Lumière"
+especialista = true
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la figura que cada año pinta un número en el Monolito?"
+opciones = ["La Escultora", "La Pintora", "La Retratista", "La Cartógrafa"]
+correcta = "La Pintora"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué les ocurre a quienes tienen la edad pintada en el Monolito o más?"
+opciones = ["Se vuelven estatuas", "Pierden la memoria", "Desaparecen, borrados de la existencia", "Quedan atrapados en un cuadro"]
+correcta = "Desaparecen, borrados de la existencia"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el borrado anual de personas que provoca la Pintora?"
+opciones = ["Gommage", "Effacement", "Silence", "Vernissage"]
+correcta = "Gommage"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la ciudad de la que parte la Expedición 33?"
+opciones = ["Lutèce", "Lumière", "Belle Rive", "Montmartre"]
+correcta = "Lumière"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué personaje lleva un brazo mecánico y protagoniza el prólogo?"
+opciones = ["Verso", "Monoco", "Gustave", "Renoir"]
+correcta = "Gustave"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué relación tiene Maelle con Gustave al empezar?"
+opciones = ["Es su hermana adoptiva", "Es su prometida", "Es su maestra", "Es su compañera de armas desde niña"]
+correcta = "Es su hermana adoptiva"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué pueblo del Continente pertenecen Monoco y Noco?"
+opciones = ["Grandis", "Nevrones", "Gestrales", "Axones"]
+correcta = "Gestrales"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué criatura mítica y gigante transporta a la expedición por el Continente?"
+opciones = ["Monoco", "Noco", "Golgra", "Esquie"]
+correcta = "Esquie"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué instrumento toca Verso en su concierto?"
+opciones = ["Violín", "Guitarra", "Violonchelo", "Piano"]
+correcta = "Piano"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué arma utiliza Sciel?"
+opciones = ["Un martillo", "Una guadaña", "Un arco", "Una pistola"]
+correcta = "Una guadaña"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué arma empuña Maelle?"
+opciones = ["Un hacha", "Una lanza", "Un estoque de esgrima", "Un cañón"]
+correcta = "Un estoque de esgrima"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el papel de combate de Lune?"
+opciones = ["Arquera", "Escudera", "Domadora", "Maga"]
+correcta = "Maga"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estos NO es un elemento de las manchas (Stains) de Lune?"
+opciones = ["Hielo", "Viento", "Fuego", "Tierra"]
+correcta = "Viento"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué personaje usa cartas mágicas para aplicar Foretell a los enemigos?"
+opciones = ["Lune", "Maelle", "Sciel", "Monoco"]
+correcta = "Sciel"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué personaje cambia de postura (Stance) para alterar su daño y su defensa?"
+opciones = ["Gustave", "Verso", "Monoco", "Maelle"]
+correcta = "Maelle"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué recoge Monoco de los Nevrones derrotados para aprender sus habilidades?"
+opciones = ["Sus máscaras", "Sus cuernos", "Sus colas", "Sus pies"]
+correcta = "Sus pies"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llaman los símbolos de Chroma grabados en la piel que dan ventajas en combate?"
+opciones = ["Pictos", "Runas", "Glifos", "Sellos"]
+correcta = "Pictos"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el efecto pasivo que aporta cada Picto?"
+opciones = ["Gradient", "Foretell", "Lumina", "Overcharge"]
+correcta = "Lumina"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la energía vital de las criaturas, que sirve también de moneda con los mercaderes gestrales?"
+opciones = ["Lumina", "Pigmento", "Esencia", "Chroma"]
+correcta = "Chroma"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién desarrolló el Lumina Converter, con ayuda de Lune?"
+opciones = ["Gustave", "Verso", "Sciel", "Renoir"]
+correcta = "Gustave"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué juego popular francés da nombre a los enemigos esféricos llamados Pétank?"
+opciones = ["El ajedrez", "Los bolos", "La petanca", "El dominó"]
+correcta = "La petanca"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué arma con forma de pan, solo en Nueva Partida+, mata al personaje al empezar el combate?"
+opciones = ["Baguette", "Croissant", "Brioche", "Bagel"]
+correcta = "Baguette"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde renacen los Gestrales cuando mueren?"
+opciones = ["En el Indigo Tree", "En el Sacred River", "En la Isle of the Eyes", "En The Fountain"]
+correcta = "En el Sacred River"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la jefa de los Gestrales?"
+opciones = ["Noco", "Sirène", "Blanche", "Golgra"]
+correcta = "Golgra"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué Gestral es mercader y mentor de Monoco?"
+opciones = ["Noco", "Golgra", "Esquie", "Simon"]
+correcta = "Noco"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué seres con aspecto de búho resuelven sus disputas con retos de poesía?"
+opciones = ["Los Gestrales", "Los Grandis", "Los Nevrones", "Los Axones"]
+correcta = "Los Grandis"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién creó los Nevrones para romper el estancamiento entre sus padres?"
+opciones = ["Aline", "Verso", "Sophie", "Clea"]
+correcta = "Clea"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estos es un Axón?"
+opciones = ["Sirène", "Évêque", "Goblu", "Portier"]
+correcta = "Sirène"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué Axón lleva una pequeña ciudad a la espalda en Vieja Lumière?"
+opciones = ["The Reacher", "Sirène", "The Hauler", "Visages"]
+correcta = "The Hauler"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué misterioso ser sin rostro ayuda a Maelle y mejora las armas en el campamento?"
+opciones = ["El Conservador", "Noco", "Golgra", "Simon"]
+correcta = "El Conservador"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué relación tiene Verso con Renoir?"
+opciones = ["Es su hermano", "Es su hijo", "Es su sobrino", "Es su discípulo"]
+correcta = "Es su hijo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es la joven enmascarada de las visiones de Maelle?"
+opciones = ["Clea", "Sophie", "Alicia", "Julie"]
+correcta = "Alicia"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién resulta ser la Pintora?"
+opciones = ["Aline, la madre de Verso", "Clea, su hermana", "Emma, la consejera", "Sophie, la ex de Gustave"]
+correcta = "Aline, la madre de Verso"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué es Sophie para Gustave en el prólogo?"
+opciones = ["Su hermana", "Su expareja", "Su madre", "Su aprendiza"]
+correcta = "Su expareja"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué se dedicaba Sciel antes de unirse a la expedición?"
+opciones = ["Era panadera", "Era médica", "Era agricultora y después maestra", "Era soldado"]
+correcta = "Era agricultora y después maestra"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es la profesión de Gustave en Lumière?"
+opciones = ["Médico", "Ingeniero", "Panadero", "Pintor"]
+correcta = "Ingeniero"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué jefe hay que derrotar al final del Acto I en Stone Wave Cliffs?"
+opciones = ["Goblu", "Évêque", "Lampmaster", "Grosse Tête"]
+correcta = "Lampmaster"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién mata a Gustave al final del Acto I?"
+opciones = ["Verso", "Simon", "Clea", "Renoir"]
+correcta = "Renoir"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué personaje da nombre al Acto II?"
+opciones = ["Lune", "Verso", "Gustave", "Monoco"]
+correcta = "Verso"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la primera expedición que salió de Lumière?"
+opciones = ["Expedición 1", "Expedición 100", "Expedición Cero", "Expedición Alfa"]
+correcta = "Expedición Cero"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué miembro de la Expedición Cero, enamorado de Clea, es un superjefe opcional?"
+opciones = ["Julie", "Sprong", "Blanche", "Simon"]
+correcta = "Simon"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué apellido tiene la familia de pintores de la que forman parte Aline y Renoir?"
+opciones = ["Delacroix", "Dessendre", "Dumont", "Desmarais"]
+correcta = "Dessendre"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad real vivía la familia Dessendre a principios del siglo XX?"
+opciones = ["Londres", "Lyon", "Viena", "París"]
+correcta = "París"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la facción rival de los Dessendre?"
+opciones = ["Los Escritores", "Los Cronistas", "Los Poetas", "Los Editores"]
+correcta = "Los Escritores"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué desgracia provoca la muerte del Verso real?"
+opciones = ["Un naufragio", "Un derrumbe", "Un incendio en la mansión familiar", "Un duelo"]
+correcta = "Un incendio en la mansión familiar"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Entre qué dos personajes eliges en la decisión final?"
+opciones = ["Gustave y Lune", "Renoir y Aline", "Sciel y Monoco", "Alicia y Verso"]
+correcta = "Alicia y Verso"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué se inspiró el pequeño Verso al crear a Esquie?"
+opciones = ["En su peluche favorito", "En su perro", "En un cuadro de su madre", "En un muñeco de nieve"]
+correcta = "En su peluche favorito"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué color se vuelve el pelo de Maelle al recuperar sus recuerdos?"
+opciones = ["Negro", "Azul", "Blanco", "Rubio"]
+correcta = "Blanco"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué llevan las personas que van a desaparecer en el Gommage?"
+opciones = ["Máscaras blancas", "Capas negras", "Pañuelos azules", "Guirnaldas de flores rojas y blancas"]
+correcta = "Guirnaldas de flores rojas y blancas"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué cubre los campos de Vieja Lumière?"
+opciones = ["Flores rojas", "Espadas luminosas clavadas en el suelo", "Relojes rotos", "Espejos"]
+correcta = "Espadas luminosas clavadas en el suelo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué enorme atracción hay a la entrada de Stone Wave Cliffs?"
+opciones = ["Un faro", "Un puente colgante", "Un tren", "Una noria"]
+correcta = "Una noria"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué región es un océano suspendido donde se puede caminar y respirar como en tierra?"
+opciones = ["Flying Waters", "Stone Wave Cliffs", "Yellow Harvest", "Frozen Hearts"]
+correcta = "Flying Waters"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué costa desembarca la Expedición 33 antes de ser casi aniquilada?"
+opciones = ["Spring Meadows", "Dark Shores", "Flying Waters", "Stone Wave Cliffs"]
+correcta = "Dark Shores"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué región empieza el Acto I en el Continente?"
+opciones = ["Yellow Harvest", "Falling Leaves", "Frozen Hearts", "Spring Meadows"]
+correcta = "Spring Meadows"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué personaje protagoniza el Acto III?"
+opciones = ["Maelle", "Lune", "Sciel", "Esquie"]
+correcta = "Maelle"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué jefe hay que vencer para que el Conservador mejore armas en el campamento?"
+opciones = ["Évêque", "Goblu", "Grosse Tête", "Lampmaster"]
+correcta = "Goblu"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años llevaban en Lumière desde la Fractura al salir la Expedición 33?"
+min = 40
+max = 100
+paso = 1
+respuesta = 67
+tolerancia = 0
+inicio = 50
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Qué edad tiene Gustave al comenzar el juego?"
+min = 20
+max = 50
+paso = 1
+respuesta = 32
+tolerancia = 0
+inicio = 40
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Qué edad tiene Maelle al comenzar el juego?"
+min = 10
+max = 30
+paso = 1
+respuesta = 16
+tolerancia = 0
+inicio = 22
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿A qué edad se quedó huérfana Maelle, por el Gommage de sus padres?"
+min = 1
+max = 10
+paso = 1
+respuesta = 3
+tolerancia = 0
+inicio = 6
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas fases tiene la Endless Tower?"
+min = 3
+max = 20
+paso = 1
+respuesta = 11
+tolerancia = 0
+inicio = 6
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Qué número mostraba el Monolito el primer año tras la Fractura?"
+min = 70
+max = 120
+paso = 1
+respuesta = 100
+tolerancia = 0
+inicio = 80
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos personajes jugables tiene el juego?"
+min = 2
+max = 10
+paso = 1
+respuesta = 6
+tolerancia = 0
+inicio = 4
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos Axones se encuentran durante la aventura?"
+min = 1
+max = 8
+paso = 1
+respuesta = 4
+tolerancia = 0
+inicio = 7
+dificultad = 2
+tiempo = 25
+
+# Fuentes:
+# - https://clair-obscur.fandom.com/wiki/Journal
+# - https://clair-obscur.fandom.com/wiki/Gustave
+# - https://clair-obscur.fandom.com/wiki/Sciel
+# - https://clair-obscur.fandom.com/wiki/Lune
+# - https://clair-obscur.fandom.com/wiki/Esquie
+# - https://clair-obscur.fandom.com/wiki/Grandis
+# - https://clair-obscur.fandom.com/wiki/Axon
+# - https://clair-obscur.fandom.com/wiki/Simon
+# - https://clair-obscur.fandom.com/wiki/Expedition_Zero
+# - https://clair-obscur.fandom.com/wiki/Lost_Gestrals
+# - https://clair-obscur.fandom.com/wiki/Falling_Leaves
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué proyecto de cultivo colaboraron Gustave, Sophie y Sciel?"
+opciones = ["Aquafarm 3", "La Cúpula de Protección", "Yellow Harvest", "El Conservatorio"]
+correcta = "Aquafarm 3"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién fue pareja de Emma y es hermano mayor de Lune?"
+opciones = ["Tristan", "Pierre", "Simon", "Sol"]
+correcta = "Sol"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "Tras la muerte de su marido, ¿quién llevó a Sciel inconsciente hasta el muelle de Lumière sin que ella lo supiera?"
+opciones = ["Monoco", "Verso", "Esquie", "Noco"]
+correcta = "Esquie"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo llamó Stella, la hermana de Lune, al perro de la familia?"
+opciones = ["Truffe", "Patte", "Pétank", "Moustache"]
+correcta = "Patte"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Encima de qué negocio vivía el Verso pintado de niño, donde desayunaba cada mañana?"
+opciones = ["Una librería", "Una panadería", "Una relojería", "Un teatro"]
+correcta = "Una panadería"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué Axón derrotó Simon mucho antes de la Expedición 33?"
+opciones = ["The Hauler", "The Reacher", "Sirène", "Visages"]
+correcta = "The Hauler"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde quedó atrapado Simon tras perder contra el Curador?"
+opciones = ["Dark Shores", "Falling Leaves", "Frozen Hearts", "The Abyss"]
+correcta = "The Abyss"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué miembro de la familia Dessendre representa el Axón Sirène?"
+opciones = ["Clea", "Alicia", "Aline", "Renoir"]
+correcta = "Aline"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué rasgo del pequeño ser que es el verdadero Reacher alude a una herida de Alicia?"
+opciones = ["Tiene cuatro brazos", "Lleva una máscara de búho", "Tiene un solo ojo", "No tiene piernas"]
+correcta = "Tiene un solo ojo"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué armas lucha el Mask Keeper, igual que Verso?"
+opciones = ["Arco y flechas", "Espada y daga", "Guadaña doble", "Estoque y escudo"]
+correcta = "Espada y daga"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué encargo de Clea se negó a cumplir Blanche, una Noir inacabada, por compasión?"
+opciones = ["Matar a los Nevrones inacabados", "Vigilar el Monolith", "Cuidar de Esquie", "Robar Pictos a la expedición"]
+correcta = "Matar a los Nevrones inacabados"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué están encerradas las expediciones que entraron en Falling Leaves, la zona opcional donde siempre es otoño?"
+opciones = ["Hielo", "Cristal", "Pintura", "Resina"]
+correcta = "Resina"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién te da un Catalizador de Chroma en el prólogo si registras varios cubos de basura?"
+opciones = ["Mathilde, la panadera", "Emma", "Sophie", "El Hombre del Cubo de Basura"]
+correcta = "El Hombre del Cubo de Basura"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo llama Maelle a la Expedición 33 tras la masacre al desembarcar?"
+opciones = ["La Expedición Fantasma", "La Expedición Perdida", "La Expedición del Desastre", "La Expedición Maldita"]
+correcta = "La Expedición del Desastre"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el juramento de los expedicionarios de Lumière?"
+opciones = ["«Por Lumière hasta el final»", "«Cuando uno cae, continuamos»", "«Ninguno vuelve solo»", "«La Pintora no nos detendrá»"]
+correcta = "«Cuando uno cae, continuamos»"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Por qué sospechó Julie de Verso en la Expedición Cero?"
+opciones = ["Lo vio sobrevivir a una herida mortal", "Lo vio hablar con la Pintora", "Se negó a combatir", "Había robado un Picto"]
+correcta = "Lo vio sobrevivir a una herida mortal"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A quién ayudó la Clea real al entrar en el Lienzo?"
+opciones = ["A Renoir", "A Verso", "A Simon", "A Alicia"]
+correcta = "A Renoir"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde le gustaba ir a Maelle en Lumière para tirar piedras con Gustave?"
+opciones = ["Al puerto", "A la Torre Torcida", "Al Conservatorio", "A los Jardines Colgantes"]
+correcta = "A los Jardines Colgantes"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué le regalaron sus alumnos a Sciel al despedirse?"
+opciones = ["Una bufanda", "Un collar de flores", "Pulseras", "Un dibujo"]
+correcta = "Pulseras"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quiénes construyeron la prótesis eléctrica del brazo de Gustave?"
+opciones = ["Lune", "Sus aprendices", "Sophie", "Renoir"]
+correcta = "Sus aprendices"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Por qué rompieron Gustave y Sophie?"
+opciones = ["Ella quería ser expedicionaria", "No coincidían en tener hijos sin futuro", "Él se fue de Lumière", "Por celos de Lune"]
+correcta = "No coincidían en tener hijos sin futuro"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué piedra mágica busca Esquie al principio, creyendo que la tiene su vecino François?"
+opciones = ["Florrie", "Dorrie", "Soarrie", "Morrie"]
+correcta = "Florrie"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué piedra de Esquie le permite volar llevando a la expedición?"
+opciones = ["Florrie", "Dorrie", "Morrie", "Soarrie"]
+correcta = "Soarrie"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se desbloquea el inventario secreto de un mercader gestral?"
+opciones = ["Pagándole el doble", "Recitándole un poema", "Ganándole en un duelo", "Llevándole un Picto raro"]
+correcta = "Ganándole en un duelo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué construyó Golgra, además de ser la mejor luchadora, para practicar escalada?"
+opciones = ["Un faro junto al mar", "Un puente hasta Lumière", "La Ascensión Gestral, estructuras cada vez más altas", "Una torre de cristal"]
+correcta = "La Ascensión Gestral, estructuras cada vez más altas"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estos edificios de la Aldea Gestral está sin terminar?"
+opciones = ["El teatro", "El casino", "La arena", "El bazar"]
+correcta = "El casino"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién creó el Sacred River para que los gestrales tuvieran nuevos comienzos, según Monoco?"
+opciones = ["Verso Dessendre, de niño", "Aline", "Renoir", "Esquie"]
+correcta = "Verso Dessendre, de niño"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué estrategia fracasó a la Expedición 44, según su diario?"
+opciones = ["Cruzar el océano en balsas", "Negociar con los gestrales", "Escalar el Monolith", "Disfrazarse de Nevrones"]
+correcta = "Disfrazarse de Nevrones"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se hacía llamar la Expedición 47?"
+opciones = ["Los Lobos", "La Brigada Dorada", "Los Cuervos", "La Brigada Borracha"]
+correcta = "La Brigada Borracha"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué comida de Esquie sentó fatal a la Expedición 66?"
+opciones = ["Bayas", "Pescado crudo", "Setas", "Algas"]
+correcta = "Setas"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué usó la Expedición 40 para volar hacia el Monolith antes de chocar con la barrera?"
+opciones = ["Globos", "Planeadores", "Submarinos", "Cohetes"]
+correcta = "Planeadores"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué intentó potenciar sus Pictos la Expedición 55 en Sirène, sin éxito?"
+opciones = ["Con música", "Con fuego", "Con veneno", "Con redes"]
+correcta = "Con música"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué le pasó a la Expedición 59 tras comer carne de Nevron?"
+opciones = ["Se pusieron enfermos", "Ganaron fuerza", "Se volvieron invisibles", "Perdieron la memoria"]
+correcta = "Se pusieron enfermos"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo sabes si el jefe opcional Clair Obscur va a usar ataques de Clair o de Obscur?"
+opciones = ["Por el color de su máscara", "Por la hora del día", "Por la música", "Por el brillo de sus armas"]
+correcta = "Por el brillo de sus armas"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cada cuántos años celebraban los Grandis, antes de la Fractura, sus Juegos de Oratoria?"
+min = 1
+max = 10
+paso = 1
+respuesta = 4
+tolerancia = 0
+inicio = 6
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En cuántas tribus se dividían los Grandis antes de la Fractura?"
+min = 1
+max = 8
+paso = 1
+respuesta = 3
+tolerancia = 0
+inicio = 5
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas horas llegó a durar un debate de los Grandis en los Juegos de Oratoria?"
+min = 12
+max = 144
+paso = 1
+respuesta = 96
+tolerancia = 0
+inicio = 48
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Qué edad tenían las dos parejas de gemelos cuya desaparición reveló el Gommage?"
+min = 50
+max = 99
+paso = 1
+respuesta = 85
+tolerancia = 0
+inicio = 65
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años pasaron sin enviar a nadie al Continente tras la Expedición Cero?"
+min = 3
+max = 40
+paso = 1
+respuesta = 15
+tolerancia = 0
+inicio = 25
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos gestrales perdidos hay repartidos por el Continente?"
+min = 3
+max = 15
+paso = 1
+respuesta = 9
+tolerancia = 0
+inicio = 6
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas decoraciones de pared hay que girar en el comedor del Manor para resolver su puzle secreto?"
+min = 2
+max = 10
+paso = 1
+respuesta = 4
+tolerancia = 0
+inicio = 7
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años tiene Sophie cuando llega su Gommage?"
+min = 20
+max = 45
+paso = 1
+respuesta = 33
+tolerancia = 0
+inicio = 25
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué expedición murieron los padres de Lune?"
+min = 40
+max = 55
+paso = 1
+respuesta = 46
+tolerancia = 0
+inicio = 50
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas piedras mágicas tiene Esquie?"
+min = 2
+max = 9
+paso = 1
+respuesta = 4
+tolerancia = 0
+inicio = 6
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas cajas de esquejes trajo Pierre a Sciel, además de un ramo de flores?"
+min = 5
+max = 40
+paso = 1
+respuesta = 15
+tolerancia = 0
+inicio = 25
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas variantes de color tienen los enemigos esféricos Pétank?"
+min = 2
+max = 10
+paso = 1
+respuesta = 6
+tolerancia = 0
+inicio = 4
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año del Monolito se conocieron Lune y Sciel en la Torre Torcida?"
+min = 35
+max = 70
+paso = 1
+respuesta = 45
+tolerancia = 0
+inicio = 55
+dificultad = 3
+tiempo = 25

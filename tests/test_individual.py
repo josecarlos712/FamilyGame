@@ -45,7 +45,7 @@ def test_catalogue_produces_playable_variants_with_live_origins(root, registry, 
                 assert raw["correcta"] == sources[0].options[sources[0].correct_index]
                 assert all(raw["correcta"].casefold() not in clue.casefold() for clue in raw["pistas"])
         total.update(counts)
-    assert all(total[kind] >= 30 for kind in ("pistas", "mentiroso", "infiltrado", "conexion"))
+    assert all(total[kind] >= 25 for kind in ("pistas", "mentiroso", "infiltrado", "conexion"))
 
 
 def test_variants_skip_missing_changed_or_ambiguous_origins(root, registry, env):

@@ -1,26 +1,47 @@
 # Especialidades
 
-Se añaden 36 preguntas, doce en cada categoría. Todas son test autónomos para el móvil y dan 25 segundos.
+Las categorías con `especialista = true` solo salen en la ronda «Especialista», para quien las elija.
+Solo admiten tipos que se juegan en el móvil (test, slider, rango, mapa…).
 
-## Fuentes contrastadas
+| Categoría | Archivo | Preguntas |
+|---|---|---|
+| La que se avecina | `la_que_se_avecina.toml` | 216 |
+| Años 80 y 90 | `anos_80_90.toml` | 199 |
+| Tecnología | `tecnologia.toml` | 254 |
+| Sistema solar | `especialista_astronomia.toml` | 111 |
+| Clair Obscur: Expedition 33 | `especialista_clair_obscur.toml` | 111 |
+| Fórmula 1 | `especialista_formula1.toml` | 109 |
+| Cocina | `especialista_cocina.toml` | 120 |
+| Marvel | `especialista_marvel.toml` | 115 |
+| Disney | `especialista_disney.toml` | 113 |
+| Minecraft | `especialista_minecraft.toml` | 110 |
+| Los Simpson | `especialista_simpson.toml` | 114 |
+| Música española | `especialista_musica_espanola.toml` | 113 |
+| Anime | `especialista_anime.toml` | 112 |
+| Coches | `especialista_coches.toml` | 109 |
 
-- Sistema solar, orden de planetas, tamaño de Júpiter y Plutón como planeta enano. [NASA, planetas](https://science.nasa.gov/solar-system/planets/) y [datos del sistema solar](https://science.nasa.gov/solar-system/solar-system-facts/).
-- Historia de Madrid y Barça, fundaciones, directivas y anuncio. [Real Madrid, 1902-1910](https://www.realmadrid.com/static/sobre-el-real-madrid/historia/futbol/1902-1910/), [Barça, nacimiento](https://www.fcbarcelona.es/es/ficha/643865/1899-09-nacimiento-y-supervivencia) y [anuncio](https://www.fcbarcelona.es/es/club/noticias/4153324/125-years-since-the-ad-in-los-deportes). Los colores se contrastaron en el [dossier del museo](https://media4.fcbarcelona.com/media/asset_publics/resources/000/130/080/original/CAS_BARCA_EDUCA_dossier_PROFES.v1415275029.pdf).
-- Cine y Goyas, dirección y premios concretos. Fichas oficiales de [Volver](https://www.premiosgoya.com/pelicula/volver/), [Mar adentro](https://www.premiosgoya.com/pelicula/mar-adentro/), [Belle époque](https://www.premiosgoya.com/pelicula/belle-epoque/) y [El laberinto del fauno](https://www.premiosgoya.com/pelicula/el-laberinto-del-fauno/).
+Cine y Goyas, Historia de Madrid y Barça y Pokémon se retiraron a `preguntas/_olvidados/`.
+Las tres primeras dejaron de ser categorías normales: ya no salen en rondas normales ni generan
+adaptaciones (pistas, conexión, infiltrado…). Sus lecturas grabadas por Alicia quedan sin uso.
 
-Son tres primeros paquetes temáticos. El de fútbol se concentra en las fundaciones de dos clubes y el de astronomía en el orden planetario. Conviene ampliarlos con más hechos antes de sesiones muy repetidas.
+## Fuentes
 
-## Revisión de Pokémon
+Cada archivo lleva sus fuentes en un comentario `# Fuentes:` antes de las preguntas (Wikipedia en
+español e inglés y wikis fandom). Se investigaron con subagentes en diciembre de 2026.
 
-Las diez respuestas existentes se corresponden con la documentación consultada. No se ha modificado el archivo.
+## Criterios
 
-- Mew 151, Gengar Fantasma/Veneno y Chikorita Planta de Johto. [Pokédex oficial](https://www.pokemon.com/pokedex/), [lista de Kanto](https://pokeidb.com/es-419/pokedex/generation/1), [Chikorita](https://www.wikidex.net/wiki/Chikorita).
-- Pikachu con Piedra Trueno y Eevee con Piedra Agua hacia Vaporeon. [Piedra Trueno](https://www.wikidex.net/wiki/Piedra_Trueno), [Vaporeon](https://www.wikidex.net/wiki/Vaporeon).
-- Inmunidad de Fantasma a Normal y 17 tipos en cuarta generación. [Tipos e historia](https://www.wikidex.net/wiki/Tipo).
-- Líder Brock en Ciudad Plateada, Ho-Oh en Oro y Aerodactyl del Ámbar Viejo. [Brock](https://www.wikidex.net/wiki/Brock), [Ho-Oh](https://www.wikidex.net/wiki/Ho-Oh), [Ámbar Viejo](https://www.wikidex.net/wiki/%C3%81mbar_viejo).
-
-El enunciado de inmunidad se interpreta como relación básica de tipos. Hay habilidades y movimientos que pueden introducir excepciones en combate.
+- Todas las especialidades tienen al menos 100 preguntas (lo comprueba `tests/test_specialist_bank.py`).
+- En especialidades de una obra (series, películas, juegos), solo contenido: lore, personajes,
+  argumentos y detalles ocultos. Nada de estudio, actores, directores, estrenos, ventas ni premios.
+- Por revisar: algunos nombres en español no tienen traducción oficial comprobada (lugares de
+  Clair Obscur, títulos de episodios de Los Simpson). Wikipedia limitó peticiones (error 429) y
+  parte de los datos salen solo de la Wikipedia en inglés.
 
 ## Validación
 
-El test de los paquetes carga los plugins reales, exige que todas las preguntas sean autónomas y revisa sus bloques con EditorService.review en un banco temporal vacío, para evitar que la detección de duplicados rechace las propias preguntas ya guardadas.
+
+El test de los paquetes carga los plugins reales y exige al menos 100 preguntas autónomas por
+especialidad. Para Sistema solar también revisa las preguntas de tipo test con `EditorService.review`
+en un banco temporal vacío, para evitar que la detección de duplicados rechace las propias
+preguntas ya guardadas.

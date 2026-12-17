@@ -1,0 +1,996 @@
+# Categoría especialista: solo sale en la ronda «Especialista» para quien la haya elegido.
+# Solo valen tipos que se juegan en el móvil (test, slider, rango, mapa…). Añade preguntas con el editor.
+[categoria]
+nombre = "Coches"
+icono = "🚗"
+color = "#495057"
+descripcion = "Marcas, modelos, motores e historia del automóvil"
+especialista = true
+
+# Fuentes:
+# - https://es.wikipedia.org/wiki/SEAT_600
+# - https://es.wikipedia.org/wiki/SEAT_Ibiza
+# - https://es.wikipedia.org/wiki/Ford_Modelo_T
+# - https://es.wikipedia.org/wiki/Historia_de_la_automoci%C3%B3n
+# - https://es.wikipedia.org/wiki/Mini_(autom%C3%B3vil)
+# - https://es.wikipedia.org/wiki/Citro%C3%ABn_2_CV
+# - https://es.wikipedia.org/wiki/Renault_4
+# - https://es.wikipedia.org/wiki/Volkswagen_Tipo_1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Bajo licencia de qué marca se fabricó el SEAT 600?"
+opciones = ["Fiat", "Renault", "Citroën", "Volkswagen"]
+correcta = "Fiat"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año salió de fábrica el primer SEAT 600?"
+min = 1950
+max = 1965
+paso = 1
+respuesta = 1957
+tolerancia = 0
+inicio = 1960
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año terminó la producción del SEAT 600?"
+min = 1965
+max = 1980
+paso = 1
+respuesta = 1973
+tolerancia = 0
+inicio = 1969
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué coche se despidió con la pancarta «Naciste príncipe y mueres rey»?"
+opciones = ["SEAT 124", "Citroën 2CV", "Renault 4", "SEAT 600"]
+correcta = "SEAT 600"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estos era un apodo popular del SEAT 600?"
+opciones = ["Ombligo", "Chivoleta", "Escarabajo", "Cuatro latas"]
+correcta = "Ombligo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad estaba la fábrica donde se produjo el SEAT 600?"
+opciones = ["Pamplona", "Barcelona", "Valladolid", "Madrid"]
+correcta = "Barcelona"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién diseñó el Fiat 600 original en el que se basa el SEAT 600?"
+opciones = ["Alec Issigonis", "Ferdinand Porsche", "Dante Giacosa", "Flaminio Bertoni"]
+correcta = "Dante Giacosa"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se abrían las puertas delanteras de los primeros SEAT 600?"
+opciones = ["Hacia delante", "Hacia arriba", "Deslizándose", "Hacia atrás"]
+correcta = "Hacia atrás"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué estudio de diseño italiano dibujó el primer SEAT Ibiza?"
+opciones = ["Italdesign Giugiaro", "Pininfarina", "Bertone", "Zagato"]
+correcta = "Italdesign Giugiaro"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué empresa se encargó del motor del primer SEAT Ibiza?"
+opciones = ["Ferrari", "Porsche Engineering", "Fiat", "Mercedes-AMG"]
+correcta = "Porsche Engineering"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se presentó el SEAT Ibiza en el Salón de París?"
+min = 1975
+max = 1995
+paso = 1
+respuesta = 1984
+tolerancia = 0
+inicio = 1990
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llamó el sedán derivado del SEAT Ibiza?"
+opciones = ["Sevilla", "Granada", "Cádiz", "Córdoba"]
+correcta = "Córdoba"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué modelo de SEAT fue el primero en llevar nombre de ciudad española?"
+opciones = ["Ronda", "Marbella", "Toledo", "Córdoba"]
+correcta = "Ronda"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llamó el prototipo con el que se presentó el Ibiza de 2008 en Ginebra?"
+opciones = ["Tempestad", "Bocanegra", "Cupra", "Flecha"]
+correcta = "Bocanegra"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significa KdF en el nombre original del Escarabajo, KdF-Wagen?"
+opciones = ["Coche para la familia", "Fábrica de Fráncfort", "Fuerza a través de la alegría", "Kilómetros del futuro"]
+correcta = "Fuerza a través de la alegría"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Hasta qué año se produjo el Escarabajo original en México?"
+min = 1985
+max = 2010
+paso = 1
+respuesta = 1999
+tolerancia = 0
+inicio = 2005
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos millones de Escarabajos se fabricaron, aproximadamente?"
+min = 10
+max = 40
+paso = 1
+respuesta = 21
+tolerancia = 1
+inicio = 30
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde llevaba el motor el Volkswagen Escarabajo?"
+opciones = ["Delante", "Detrás", "En el centro", "Bajo el asiento"]
+correcta = "Detrás"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo llaman en México al Escarabajo?"
+opciones = ["Fusca", "Cucaracha", "Vocho", "Pulga"]
+correcta = "Vocho"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se presentó al público el Ford Modelo T?"
+min = 1890
+max = 1930
+paso = 1
+respuesta = 1908
+tolerancia = 0
+inicio = 1900
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuál era la velocidad máxima del Ford Modelo T en km/h?"
+min = 30
+max = 130
+paso = 1
+respuesta = 71
+tolerancia = 5
+inicio = 100
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuántas marchas hacia delante tenía la caja de cambios del Ford Modelo T?"
+opciones = ["Tres", "Dos", "Cuatro", "Cinco"]
+correcta = "Dos"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién construyó en 1901 el primer coche con cadena de montaje, antes que Ford?"
+opciones = ["Karl Benz", "Louis Renault", "Ransom Olds", "Enzo Ferrari"]
+correcta = "Ransom Olds"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año hizo Nicolas Cugnot su Fardier, el primer vehículo a vapor?"
+min = 1700
+max = 1850
+paso = 1
+respuesta = 1769
+tolerancia = 0
+inicio = 1800
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año construyó Karl Benz su Patent-Motorwagen en Mannheim?"
+min = 1860
+max = 1920
+paso = 1
+respuesta = 1886
+tolerancia = 0
+inicio = 1900
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Entre qué ciudades hizo Bertha Benz el primer viaje largo en automóvil en 1888?"
+opciones = ["Berlín y Hamburgo", "Mannheim y Pforzheim", "Stuttgart y Múnich", "París y Lyon"]
+correcta = "Mannheim y Pforzheim"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde se compraba la gasolina en los primeros coches de Benz?"
+opciones = ["En herrerías", "En estancos", "En farmacias", "En panaderías"]
+correcta = "En farmacias"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién patentó en 1860 el primer motor de combustión interna?"
+opciones = ["Nikolaus Otto", "Rudolf Diesel", "Henry Ford", "Étienne Lenoir"]
+correcta = "Étienne Lenoir"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año construyó Nikolaus Otto el primer motor práctico de cuatro tiempos?"
+min = 1840
+max = 1910
+paso = 1
+respuesta = 1876
+tolerancia = 0
+inicio = 1890
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué vehículo de vapor condujo Richard Trevithick en 1801?"
+opciones = ["Fardier", "Puffing Devil", "Rocket", "Hippomobile"]
+correcta = "Puffing Devil"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién diseñó el Mini original?"
+opciones = ["Dante Giacosa", "Ferdinand Porsche", "Alec Issigonis", "Colin Chapman"]
+correcta = "Alec Issigonis"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año comenzó a producirse el Mini original?"
+min = 1950
+max = 1970
+paso = 1
+respuesta = 1959
+tolerancia = 0
+inicio = 1965
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué crisis de 1956, que racionó la gasolina en Reino Unido, impulsó el Mini?"
+opciones = ["La crisis de Suez", "La crisis del petróleo", "La guerra de Corea", "La crisis del 29"]
+correcta = "La crisis de Suez"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué coche quedó primero en la votación del Automóvil del Siglo, por delante del Mini?"
+opciones = ["Citroën 2CV", "Ford Modelo T", "Volkswagen Escarabajo", "Porsche 911"]
+correcta = "Ford Modelo T"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué famoso rally ganó tres veces el Mini Cooper?"
+opciones = ["Rally Dakar", "Rally de Suecia", "Rally de Monte Carlo", "Rally de Cerdeña"]
+correcta = "Rally de Monte Carlo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significan las siglas «CV» en el nombre del Citroën 2CV?"
+opciones = ["Cilindros en V", "Coche de ventas", "Control de velocidad", "Caballos fiscales"]
+correcta = "Caballos fiscales"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año comenzó a producirse el Citroën 2CV?"
+min = 1930
+max = 1970
+paso = 1
+respuesta = 1948
+tolerancia = 0
+inicio = 1955
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué debía poder transportar el 2CV por un campo arado sin romperlo?"
+opciones = ["Un jarrón", "Una cesta de huevos", "Un barril de vino", "Una caja de cristal"]
+correcta = "Una cesta de huevos"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué lema publicitario resumía el concepto del 2CV?"
+opciones = ["El coche del pueblo", "El rey de la carretera", "El paraguas rodante", "Pequeño pero matón"]
+correcta = "El paraguas rodante"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué fabricante de neumáticos compró Citroën en 1937?"
+opciones = ["Pirelli", "Bridgestone", "Goodyear", "Michelin"]
+correcta = "Michelin"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué coche competía originalmente el Renault 4?"
+opciones = ["Citroën 2CV", "Volkswagen Escarabajo", "Fiat 500", "Mini"]
+correcta = "Citroën 2CV"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se empezó a fabricar el Renault 4?"
+min = 1950
+max = 1975
+paso = 1
+respuesta = 1961
+tolerancia = 0
+inicio = 1968
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué coche supera en ventas históricas al Renault 4 entre los franceses?"
+opciones = ["Renault Clio", "Citroën 2CV", "Peugeot 206", "Peugeot 205"]
+correcta = "Peugeot 206"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se fundó Lamborghini?"
+min = 1945
+max = 1985
+paso = 1
+respuesta = 1963
+tolerancia = 0
+inicio = 1970
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué fabricaba Ferruccio Lamborghini antes de hacer coches deportivos?"
+opciones = ["Tractores", "Motos", "Aviones", "Frigoríficos"]
+correcta = "Tractores"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué marca discutió Ferruccio Lamborghini por el embrague de su coche?"
+opciones = ["Maserati", "Ferrari", "Alfa Romeo", "Bugatti"]
+correcta = "Ferrari"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué animal aparece en el logotipo de Lamborghini?"
+opciones = ["Un caballo", "Un león", "Un toro", "Una serpiente"]
+correcta = "Un toro"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál fue el primer superdeportivo de Lamborghini?"
+opciones = ["Urraco", "Countach", "Espada", "Miura"]
+correcta = "Miura"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué toro, que mató a Manolete, dio nombre a un Lamborghini?"
+opciones = ["Islero", "Murciélago", "Diablo", "Aventador"]
+correcta = "Islero"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el orden de los cuatro tiempos de un motor de gasolina?"
+opciones = ["Admisión, compresión, explosión, escape", "Compresión, admisión, escape, explosión", "Escape, admisión, explosión, compresión", "Explosión, escape, admisión, compresión"]
+correcta = "Admisión, compresión, explosión, escape"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué tiempo del motor de cuatro tiempos se obtiene trabajo?"
+opciones = ["En la admisión", "En la explosión", "En la compresión", "En el escape"]
+correcta = "En la explosión"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas vueltas completas da el cigüeñal en un ciclo de cuatro tiempos?"
+min = 0
+max = 6
+paso = 1
+respuesta = 2
+tolerancia = 0
+inicio = 4
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué pieza provoca la chispa en un motor de gasolina?"
+opciones = ["El inyector", "El alternador", "El radiador", "La bujía"]
+correcta = "La bujía"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se enciende el combustible en un motor diésel?"
+opciones = ["Se autoinflama por presión y temperatura", "Con una bujía", "Con una batería", "Con un mechero interno"]
+correcta = "Se autoinflama por presión y temperatura"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde tiene su sede la empresa Tesla?"
+opciones = ["Detroit", "Austin (Texas)", "Los Ángeles", "Seattle"]
+correcta = "Austin (Texas)"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se fundó Tesla?"
+min = 1990
+max = 2015
+paso = 1
+respuesta = 2003
+tolerancia = 0
+inicio = 2008
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué inventor serbio rinde homenaje el nombre de Tesla?"
+opciones = ["Thomas Edison", "Alexander Graham Bell", "Guglielmo Marconi", "Nikola Tesla"]
+correcta = "Nikola Tesla"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quiénes fundaron Tesla Motors originalmente?"
+opciones = ["Martin Eberhard y Marc Tarpenning", "Elon Musk en solitario", "Henry Ford y Thomas Edison", "Larry Page y Sergey Brin"]
+correcta = "Martin Eberhard y Marc Tarpenning"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué fabricaba Toyota antes de dedicarse a los coches?"
+opciones = ["Bicicletas", "Telares automáticos", "Relojes", "Motos de nieve"]
+correcta = "Telares automáticos"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año fundó Kiichiro Toyoda la compañía Toyota?"
+min = 1910
+max = 1960
+paso = 1
+respuesta = 1933
+tolerancia = 0
+inicio = 1945
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál era el apellido de la familia fundadora de Toyota?"
+opciones = ["Tanaka", "Suzuki", "Honda", "Toyoda"]
+correcta = "Toyoda"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué modelo de Toyota popularizó los coches híbridos?"
+opciones = ["Prius", "Corolla", "Yaris", "Hilux"]
+correcta = "Prius"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué combustible usa el Toyota Mirai?"
+opciones = ["Gasolina", "Hidrógeno", "Biodiésel", "Gas natural"]
+correcta = "Hidrógeno"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es la marca de lujo de Toyota?"
+opciones = ["Infiniti", "Acura", "Lexus", "Genesis"]
+correcta = "Lexus"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad sueca tiene su sede Volvo Cars?"
+opciones = ["Estocolmo", "Malmö", "Uppsala", "Gotemburgo"]
+correcta = "Gotemburgo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se fundó Volvo?"
+min = 1900
+max = 1950
+paso = 1
+respuesta = 1927
+tolerancia = 0
+inicio = 1935
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significa «Volvo» en latín?"
+opciones = ["Vuelo", "Ruedo", "Camino", "Fuerza"]
+correcta = "Ruedo"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llamó el primer coche de serie de Volvo?"
+opciones = ["PV444", "Amazon", "ÖV4", "P1800"]
+correcta = "ÖV4"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué empresa sueca de rodamientos estuvo en los orígenes de Volvo?"
+opciones = ["Ericsson", "Electrolux", "Saab", "SKF"]
+correcta = "SKF"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué marca china compró Volvo Cars a Ford en 2010?"
+opciones = ["Geely", "BYD", "Chery", "SAIC"]
+correcta = "Geely"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad italiana está la sede de Ferrari?"
+opciones = ["Turín", "Maranello", "Milán", "Módena"]
+correcta = "Maranello"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año fundó Enzo Ferrari la Scuderia Ferrari?"
+min = 1900
+max = 1960
+paso = 1
+respuesta = 1929
+tolerancia = 0
+inicio = 1940
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con coches de qué marca competía la Scuderia Ferrari al principio?"
+opciones = ["Maserati", "Lancia", "Bugatti", "Alfa Romeo"]
+correcta = "Alfa Romeo"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál fue el primer coche deportivo de Ferrari, de 1947?"
+opciones = ["125 S", "250 GTO", "Testarossa", "F40"]
+correcta = "125 S"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué tipo de motor llevaba el Ferrari 125 S?"
+opciones = ["V8 de 3 litros", "V12 de 1,5 litros", "Cuatro cilindros en línea", "Bóxer de seis cilindros"]
+correcta = "V12 de 1,5 litros"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se presentó el Porsche 911 (primera generación en serie)?"
+min = 1950
+max = 1980
+paso = 1
+respuesta = 1964
+tolerancia = 0
+inicio = 1970
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué tipo de motor lleva el Porsche 911?"
+opciones = ["V8", "Cuatro en línea", "V12", "Bóxer de seis cilindros"]
+correcta = "Bóxer de seis cilindros"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué marca obligó a Porsche a cambiar el nombre 901 por 911?"
+opciones = ["Peugeot", "Renault", "Citroën", "Fiat"]
+correcta = "Peugeot"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué modelo sustituyó el Porsche 911?"
+opciones = ["Porsche 914", "Porsche 356", "Porsche 924", "Porsche 928"]
+correcta = "Porsche 356"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué competición dio nombre a la denominación «Carrera» de Porsche?"
+opciones = ["La Mille Miglia", "Las 24 Horas de Le Mans", "La Carrera Panamericana", "La Targa Florio"]
+correcta = "La Carrera Panamericana"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde llevaba el motor el Porsche 911 clásico?"
+opciones = ["Delante", "En el centro", "En el maletero delantero", "Detrás del eje trasero"]
+correcta = "Detrás del eje trasero"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llamó el primer superdeportivo de Lamborghini diseñado por Marcello Gandini?"
+opciones = ["Miura", "Espada", "Jarama", "Urraco"]
+correcta = "Miura"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde está la sede de Lamborghini?"
+opciones = ["Maranello", "Sant'Agata Bolognese", "Turín", "Módena"]
+correcta = "Sant'Agata Bolognese"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál fue el primer Lamborghini fabricado?"
+opciones = ["Miura", "Countach", "350 GT", "Diablo"]
+correcta = "350 GT"
+tiempo = 25
+dificultad = 3
+
+# - https://es.wikipedia.org/wiki/Audi
+# - https://es.wikipedia.org/wiki/DMC_DeLorean
+# - https://es.wikipedia.org/wiki/Herbie
+# - https://es.wikipedia.org/wiki/Knight_Rider
+# - https://es.wikipedia.org/wiki/Batm%C3%B3vil
+# - https://es.wikipedia.org/wiki/SEAT_124
+# - https://es.wikipedia.org/wiki/Volvo_Cars
+# - https://es.wikipedia.org/wiki/Ferrari
+# - https://es.wikipedia.org/wiki/Porsche_911
+# - https://es.wikipedia.org/wiki/Lamborghini
+# - https://es.wikipedia.org/wiki/Toyota
+# - https://es.wikipedia.org/wiki/Tesla,_Inc.
+# - https://es.wikipedia.org/wiki/Motor_de_cuatro_tiempos
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué representan los cuatro aros del logotipo de Audi?"
+opciones = ["La unión de cuatro marcas", "Las cuatro ruedas", "Los cuatro tiempos del motor", "Las cuatro generaciones de la familia"]
+correcta = "La unión de cuatro marcas"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estas marcas formó parte de Auto Union junto a Audi?"
+opciones = ["Opel", "DKW", "BMW", "Mercedes"]
+correcta = "DKW"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significa «Audi» en latín?"
+opciones = ["Corre", "Luz", "Escucha", "Hierro"]
+correcta = "Escucha"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué apellido del fundador de Audi se tradujo al latín para crear el nombre?"
+opciones = ["Benz", "Porsche", "Opel", "Horch"]
+correcta = "Horch"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se fundó la empresa Audi en Zwickau?"
+min = 1880
+max = 1940
+paso = 1
+respuesta = 1909
+tolerancia = 0
+inicio = 1920
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad alemana está la sede de Audi?"
+opciones = ["Wolfsburgo", "Ingolstadt", "Stuttgart", "Múnich"]
+correcta = "Ingolstadt"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué característica tienen las puertas del DeLorean DMC-12?"
+opciones = ["Son correderas", "Se abren hacia atrás", "Alas de gaviota", "Son de tijera"]
+correcta = "Alas de gaviota"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué material eran los paneles del DeLorean sin pintar?"
+opciones = ["Aluminio", "Fibra de carbono", "Cobre", "Acero inoxidable"]
+correcta = "Acero inoxidable"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué película famosa aparece el DeLorean como máquina del tiempo?"
+opciones = ["Regreso al futuro", "Terminator", "Blade Runner", "Mad Max"]
+correcta = "Regreso al futuro"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué país se fabricó el DeLorean?"
+opciones = ["Estados Unidos", "Irlanda del Norte (Reino Unido)", "Francia", "Canadá"]
+correcta = "Irlanda del Norte (Reino Unido)"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué famoso fundador de Lotus rediseñó el DeLorean?"
+opciones = ["Enzo Ferrari", "Alec Issigonis", "Colin Chapman", "Ferruccio Lamborghini"]
+correcta = "Colin Chapman"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año empezó oficialmente la producción del DeLorean?"
+min = 1970
+max = 1990
+paso = 1
+respuesta = 1981
+tolerancia = 0
+inicio = 1976
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué modelo de coche es Herbie, el coche de Disney?"
+opciones = ["Volkswagen Escarabajo", "Mini", "Citroën 2CV", "Fiat 500"]
+correcta = "Volkswagen Escarabajo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué número lleva pintado Herbie?"
+opciones = ["7", "53", "23", "88"]
+correcta = "53"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se titula la primera película de Herbie, de 1968, en inglés?"
+opciones = ["Herbie Rides Again", "Fully Loaded", "The Love Bug", "Beetle Race"]
+correcta = "The Love Bug"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama en España la serie Knight Rider?"
+opciones = ["El auto increíble", "Super Coche", "El coche mágico", "El coche fantástico"]
+correcta = "El coche fantástico"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué modelo de coche se usó para encarnar a KITT?"
+opciones = ["Pontiac Firebird Trans-Am", "Chevrolet Camaro", "Ford Mustang", "Dodge Charger"]
+correcta = "Pontiac Firebird Trans-Am"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significan las siglas KITT?"
+opciones = ["Knight Intelligent Turbo Transport", "Knight Industries Two Thousand", "Kinetic Intelligent Tech Team", "Knight Industrial Tech Two"]
+correcta = "Knight Industries Two Thousand"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué actor protagonizó El coche fantástico?"
+opciones = ["Chuck Norris", "Patrick Swayze", "David Hasselhoff", "Tom Selleck"]
+correcta = "David Hasselhoff"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama en España el coche de Batman?"
+opciones = ["Batimóvil", "Baticoche", "Batmotor", "Batmóvil"]
+correcta = "Batmóvil"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué color era el primer Batmóvil de los cómics de 1939?"
+opciones = ["Rojo", "Negro", "Azul", "Verde"]
+correcta = "Rojo"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se empezó a producir el SEAT 124?"
+min = 1960
+max = 1980
+paso = 1
+respuesta = 1968
+tolerancia = 0
+inicio = 1974
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué modelo de Fiat deriva el SEAT 124?"
+opciones = ["Fiat 500", "Fiat 850", "Fiat 124", "Fiat Uno"]
+correcta = "Fiat 124"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué modelo de SEAT sustituyó al 124 en su segmento?"
+opciones = ["Panda", "Fura", "Málaga", "Ritmo"]
+correcta = "Ritmo"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad se fabricaba también el SEAT 124, además de en Barcelona?"
+opciones = ["Pamplona", "Valencia", "Martorell", "Zaragoza"]
+correcta = "Pamplona"
+tiempo = 25
+dificultad = 3

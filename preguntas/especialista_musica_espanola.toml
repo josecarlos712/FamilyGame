@@ -1,0 +1,1022 @@
+# Categoría especialista: solo sale en la ronda «Especialista» para quien la haya elegido.
+# Solo valen tipos que se juegan en el móvil (test, slider, rango, mapa…). Añade preguntas con el editor.
+[categoria]
+nombre = "Música española"
+icono = "🎸"
+color = "#e64980"
+descripcion = "Grupos, cantantes y canciones de España"
+especialista = true
+
+# Fuentes:
+# - https://es.wikipedia.org/wiki/Festival_de_la_Canción_de_Eurovisión_(España)
+# - https://es.wikipedia.org/wiki/Operación_Triunfo_(España)
+# - https://es.wikipedia.org/wiki/Mecano_(banda)
+# - https://es.wikipedia.org/wiki/Héroes_del_Silencio
+# - https://es.wikipedia.org/wiki/Camarón_de_la_Isla
+# - https://es.wikipedia.org/wiki/Rosalía_(cantante)
+# - https://es.wikipedia.org/wiki/Alejandro_Sanz
+# - https://es.wikipedia.org/wiki/Dúo_Dinámico
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué canción ganó España su primer Eurovisión, en 1968?"
+opciones = ["Vivo cantando", "Eres tú", "La, la, la", "Hablemos del amor"]
+correcta = "La, la, la"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién ganó Eurovisión 1969 para España con «Vivo cantando»?"
+opciones = ["Salomé", "Massiel", "Karina", "Rocío Jurado"]
+correcta = "Salomé"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se celebró Eurovisión en el Teatro Real de Madrid?"
+min = 1960
+max = 1980
+paso = 1
+respuesta = 1969
+tolerancia = 0
+inicio = 1974
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuántos países ganaron a la vez Eurovisión 1969, en un empate sin precedentes?"
+opciones = ["Dos", "Tres", "Cinco", "Cuatro"]
+correcta = "Cuatro"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué pintor hizo el cartel promocional de Eurovisión 1969 en Madrid?"
+opciones = ["Joan Miró", "Salvador Dalí", "Pablo Picasso", "Antoni Tàpies"]
+correcta = "Salvador Dalí"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué grupo interpretó «Eres tú» en Eurovisión 1973?"
+opciones = ["Los Pekenikes", "Mocedades", "Los Bravos", "Los Brincos"]
+correcta = "Mocedades"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué puesto consiguió «Eres tú» en Eurovisión 1973?"
+opciones = ["Primero", "Tercero", "Cuarto", "Segundo"]
+correcta = "Segundo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué cantante logró el tercer puesto en Eurovisión 2022 con «SloMo»?"
+opciones = ["Chanel", "Blanca Paloma", "Rigoberta Bandini", "Aitana"]
+correcta = "Chanel"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el festival de Benidorm que elige desde 2022 al representante de España en Eurovisión?"
+opciones = ["Operación Triunfo", "Destino Eurovisión", "Benidorm Fest", "Pasaporte a Dublín"]
+correcta = "Benidorm Fest"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué canción representó Nebulossa a España en Eurovisión 2024?"
+opciones = ["Glam", "La Colmena", "Zorra", "Anoche"]
+correcta = "Zorra"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué programa salió Rosa López, representante de España en Eurovisión 2002?"
+opciones = ["Operación Triunfo", "Gran Hermano", "Lluvia de estrellas", "Menudas estrellas"]
+correcta = "Operación Triunfo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién representó a España en su debut en Eurovisión, en 1961, con «Estando contigo»?"
+opciones = ["Lola Flores", "Rocío Jurado", "Concha Piquer", "Conchita Bautista"]
+correcta = "Conchita Bautista"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año debutó España en el Festival de Eurovisión?"
+min = 1955
+max = 1970
+paso = 1
+respuesta = 1961
+tolerancia = 0
+inicio = 1966
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llamó la preselección de 1971 que ganó Karina, con Rocío Jurado y Nino Bravo entre los participantes?"
+opciones = ["Salvemos Eurovisión", "Pasaporte a Dublín", "Destino Eurovisión", "Misión Eurovisión"]
+correcta = "Pasaporte a Dublín"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué canción compitió Julio Iglesias en Eurovisión 1970?"
+opciones = ["La vida sigue igual", "Gwendolyne", "Abrázame", "Hey"]
+correcta = "Gwendolyne"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué canción compitió Raphael en Eurovisión 1967?"
+opciones = ["Yo soy aquel", "Digan lo que digan", "Estando contigo", "Hablemos del amor"]
+correcta = "Hablemos del amor"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué puesto logró Anabel Conde con «Vuelve conmigo» en Eurovisión 1995?"
+opciones = ["Segundo", "Primero", "Tercero", "Quinto"]
+correcta = "Segundo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué país completó el «Big Five» en 2011 junto a España, Alemania, Francia y Reino Unido?"
+opciones = ["Suecia", "Países Bajos", "Italia", "Grecia"]
+correcta = "Italia"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "Hasta 2025, ¿cuántas veces ha ganado España el Festival de Eurovisión?"
+opciones = ["Una", "Tres", "Dos", "Cuatro"]
+correcta = "Dos"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué idioma quiso Serrat cantar «La, la, la» en Eurovisión 1968, lo que acabó con su participación?"
+opciones = ["Catalán", "Gallego", "Euskera", "Inglés"]
+correcta = "Catalán"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué dúo compuso «La, la, la», la canción ganadora de Eurovisión 1968?"
+opciones = ["Los del Río", "Sergio y Estíbaliz", "Pimpinela", "Dúo Dinámico"]
+correcta = "Dúo Dinámico"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Qué puesto logró Nebulossa en la final de Eurovisión 2024?"
+min = 1
+max = 26
+paso = 1
+respuesta = 22
+tolerancia = 0
+inicio = 12
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué cadena se emitió la primera edición de Operación Triunfo, en 2001?"
+opciones = ["Antena 3", "La 1 de TVE", "Telecinco", "Cuatro"]
+correcta = "La 1 de TVE"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién ganó la primera edición de Operación Triunfo?"
+opciones = ["David Bisbal", "Rosa López", "Chenoa", "David Bustamante"]
+correcta = "Rosa López"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año empezó la primera edición de Operación Triunfo?"
+min = 1995
+max = 2010
+paso = 1
+respuesta = 2001
+tolerancia = 0
+inicio = 2005
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué concursante de OT representó a España en Eurovisión 2019?"
+opciones = ["Blas Cantó", "Manel Navarro", "Barei", "Miki Núñez"]
+correcta = "Miki Núñez"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se formó el Dúo Dinámico?"
+min = 1950
+max = 1970
+paso = 1
+respuesta = 1958
+tolerancia = 0
+inicio = 1963
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué nacionalidad era Mike Kennedy, el cantante de Los Bravos?"
+opciones = ["Alemana", "Británica", "Estadounidense", "Francesa"]
+correcta = "Alemana"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se publicó «Black Is Black», de Los Bravos?"
+min = 1960
+max = 1975
+paso = 1
+respuesta = 1966
+tolerancia = 0
+inicio = 1970
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se conocía a Los Brincos por su éxito en los años 60?"
+opciones = ["Los Rolling españoles", "Los Beach Boys de Madrid", "Los Beatles españoles", "Los Kinks de Castilla"]
+correcta = "Los Beatles españoles"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué apodo se dio a conocer Miguel Ríos en los años 60?"
+opciones = ["Miguelito, el Rey del Rock", "Mike Ríos, el Rey del Beat", "Mike Ríos, el Rey del Twist", "El Elvis granadino"]
+correcta = "Mike Ríos, el Rey del Twist"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se editó «Rock and Ríos», el doble directo de Miguel Ríos?"
+min = 1975
+max = 1995
+paso = 1
+respuesta = 1982
+tolerancia = 0
+inicio = 1987
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estas canciones es de Nino Bravo?"
+opciones = ["Un beso y una flor", "Resistiré", "Eres tú", "Devuélveme a mi chica"]
+correcta = "Un beso y una flor"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿A qué edad murió Nino Bravo en un accidente de tráfico en 1973?"
+min = 20
+max = 45
+paso = 1
+respuesta = 28
+tolerancia = 0
+inicio = 34
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué papel protagonizó Camilo Sesto en la ópera rock «Jesucristo Superstar» de 1975?"
+opciones = ["Judas", "Pilatos", "Herodes", "Jesús"]
+correcta = "Jesús"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año falleció Camilo Sesto?"
+min = 2010
+max = 2025
+paso = 1
+respuesta = 2019
+tolerancia = 0
+inicio = 2014
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué puesto jugó Julio Iglesias en el juvenil del Real Madrid?"
+opciones = ["Delantero", "Portero", "Defensa", "Centrocampista"]
+correcta = "Portero"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué canción ganó Julio Iglesias el Festival de Benidorm de 1968?"
+opciones = ["Gwendolyne", "La vida sigue igual", "Hey", "Abrázame"]
+correcta = "La vida sigue igual"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se apoda a Serrat por su barrio natal?"
+opciones = ["El nano de Gràcia", "El xicot del Raval", "El pelao de Sants", "El noi del Poble-sec"]
+correcta = "El noi del Poble-sec"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Por qué le pusieron «Camarón» a José Monje?"
+opciones = ["Por su delgadez, su pelo rubio y su piel blanca", "Por su afición a la pesca", "Por trabajar en una marisquería", "Por su gusto por el marisco"]
+correcta = "Por su delgadez, su pelo rubio y su piel blanca"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué disco de Camarón de 1979 revolucionó el flamenco con sonidos de jazz y rock?"
+opciones = ["Soy gitano", "Potro de rabia y miel", "La leyenda del tiempo", "Fuente y caudal"]
+correcta = "La leyenda del tiempo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año murió Camarón de la Isla?"
+min = 1980
+max = 2005
+paso = 1
+respuesta = 1992
+tolerancia = 0
+inicio = 1998
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué rumba de Paco de Lucía está en su disco «Fuente y caudal»?"
+opciones = ["Almoraima", "Siroco", "Entre dos aguas", "Zyryab"]
+correcta = "Entre dos aguas"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se publicó «Fuente y caudal», de Paco de Lucía?"
+min = 1965
+max = 1985
+paso = 1
+respuesta = 1973
+tolerancia = 0
+inicio = 1978
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad gaditana nació Paco de Lucía?"
+opciones = ["Algeciras", "San Fernando", "Jerez de la Frontera", "Chipiona"]
+correcta = "Algeciras"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué localidad gaditana era Rocío Jurado?"
+opciones = ["Jerez de la Frontera", "Sanlúcar de Barrameda", "Algeciras", "Chipiona"]
+correcta = "Chipiona"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué apodo tenía Lola Flores?"
+opciones = ["La Fenicia", "La Faraona", "La Monumental", "La Emperatriz"]
+correcta = "La Faraona"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estas canciones popularizó Lola Flores?"
+opciones = ["Mi carro", "A tu vera", "Y viva España", "Libre"]
+correcta = "A tu vera"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad nació Lola Flores?"
+opciones = ["Sevilla", "Chipiona", "Granada", "Jerez de la Frontera"]
+correcta = "Jerez de la Frontera"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué éxito de Manolo Escobar es de 1971?"
+opciones = ["La minifalda", "Mi carro", "El Porompompero", "Y viva España"]
+correcta = "La minifalda"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué provincia era Manolo Escobar?"
+opciones = ["Murcia", "Granada", "Almería", "Jaén"]
+correcta = "Almería"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién era la cantante de Mecano?"
+opciones = ["Rosana", "Ana Belén", "Ana Torroja", "Alaska"]
+correcta = "Ana Torroja"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se editó «Hoy no me puedo levantar», de Mecano?"
+min = 1975
+max = 1990
+paso = 1
+respuesta = 1981
+tolerancia = 0
+inicio = 1986
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estas canciones es de Mecano?"
+opciones = ["Cruz de navajas", "Libre", "Entre dos tierras", "Corazón partío"]
+correcta = "Cruz de navajas"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Hasta qué año estuvo activo Mecano antes de su fugaz regreso de 1998?"
+min = 1985
+max = 2000
+paso = 1
+respuesta = 1992
+tolerancia = 0
+inicio = 1996
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué ciudad es Héroes del Silencio?"
+opciones = ["Bilbao", "Madrid", "Valencia", "Zaragoza"]
+correcta = "Zaragoza"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién era el cantante de Héroes del Silencio?"
+opciones = ["Fito Cabrales", "Enrique Bunbury", "Robe Iniesta", "Dani Martín"]
+correcta = "Enrique Bunbury"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estas canciones es de Héroes del Silencio?"
+opciones = ["Cuando los ángeles lloran", "Entre dos tierras", "Persiana americana", "De música ligera"]
+correcta = "Entre dos tierras"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se separó Héroes del Silencio, antes de su gira de reunión de 2007?"
+min = 1990
+max = 2005
+paso = 1
+respuesta = 1996
+tolerancia = 0
+inicio = 2001
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos conciertos dieron Héroes del Silencio en la gira Avalancha (1995-1996)?"
+min = 50
+max = 300
+paso = 1
+respuesta = 152
+tolerancia = 10
+inicio = 220
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué película procede el nombre «Hombres G»?"
+opciones = ["Los intocables", "Bonnie y Clyde", "Chicago", "G-Men"]
+correcta = "G-Men"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es el cantante y bajista de Hombres G?"
+opciones = ["David Summers", "Dani Martín", "Fito Cabrales", "Carlos Goñi"]
+correcta = "David Summers"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué otro título tiene «Devuélveme a mi chica», de Hombres G?"
+opciones = ["Lo noto", "Venezia", "Sufre mamón", "Marta tiene un marcapasos"]
+correcta = "Sufre mamón"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se publicó el primer álbum de Hombres G?"
+min = 1980
+max = 1995
+paso = 1
+respuesta = 1985
+tolerancia = 0
+inicio = 1990
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué álbum de 1984 llevó a Alaska y Dinarama al estrellato?"
+opciones = ["Salto mortal", "Naturaleza muerta", "Deseo carnal", "Una temporada en el infierno"]
+correcta = "Deseo carnal"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llamó el movimiento cultural madrileño de los 80 que encabezaron Alaska y Dinarama y Mecano?"
+opciones = ["La movida madrileña", "La nova cançó", "El rock radical vasco", "La nueva ola"]
+correcta = "La movida madrileña"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año formaron Alaska y Nacho Canut el dúo Fangoria?"
+min = 1980
+max = 2000
+paso = 1
+respuesta = 1989
+tolerancia = 0
+inicio = 1994
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estas canciones es de Alaska y Dinarama?"
+opciones = ["Malamente", "Aserejé", "Zapatillas", "A quién le importa"]
+correcta = "A quién le importa"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué país nació Miguel Bosé?"
+opciones = ["España", "Panamá", "Italia", "México"]
+correcta = "Panamá"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué nombre artístico publicó su primer disco Alejandro Sanz, en 1989?"
+opciones = ["Alejandro Sanz", "Alejandro Magno", "Alex Pizarro", "Alejo Sánchez"]
+correcta = "Alejandro Magno"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué canción pertenece al disco «Más» (1997), de Alejandro Sanz?"
+opciones = ["Looking for Paradise", "Deja que te bese", "Hoy no me puedo levantar", "Corazón partío"]
+correcta = "Corazón partío"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se publicó «Más», de Alejandro Sanz?"
+min = 1990
+max = 2005
+paso = 1
+respuesta = 1997
+tolerancia = 0
+inicio = 2002
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién fue la cantante original de La Oreja de Van Gogh?"
+opciones = ["Amaia Montero", "Leire Martínez", "Chenoa", "Edurne"]
+correcta = "Amaia Montero"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué ciudad es La Oreja de Van Gogh?"
+opciones = ["Bilbao", "Vitoria", "San Sebastián", "Pamplona"]
+correcta = "San Sebastián"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el primer álbum de La Oreja de Van Gogh, de 1998?"
+opciones = ["Guapa", "Cometas por el cielo", "Dile al sol", "Lo que te conté mientras te hacías la dormida"]
+correcta = "Dile al sol"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año dejó Amaia Montero La Oreja de Van Gogh?"
+min = 2000
+max = 2015
+paso = 1
+respuesta = 2007
+tolerancia = 0
+inicio = 2011
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién sustituyó a Amaia Montero en La Oreja de Van Gogh en 2008?"
+opciones = ["Leire Martínez", "Edurne", "Soraya Arnelas", "Ruth Lorenzo"]
+correcta = "Leire Martínez"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué ciudad es Estopa?"
+opciones = ["Badalona", "L'Hospitalet", "Sabadell", "Cornellá de Llobregat"]
+correcta = "Cornellá de Llobregat"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De dónde sale el nombre del grupo Estopa?"
+opciones = ["De un apodo de su abuelo", "Del grito «¡Dale estopa!» de un encargado de fábrica", "De un bar de su barrio", "De una canción de Los Chichos"]
+correcta = "Del grito «¡Dale estopa!» de un encargado de fábrica"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál fue uno de los primeros sencillos del disco debut de Estopa?"
+opciones = ["Fuente de energía", "La raja de tu falda", "Cuando amanece", "Pastillas de freno"]
+correcta = "La raja de tu falda"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué estilo musical mezclan los hermanos de Estopa con el pop rock?"
+opciones = ["Sevillanas", "Bulerías", "Fandangos", "Rumba catalana"]
+correcta = "Rumba catalana"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad extremeña nació Extremoduro?"
+opciones = ["Plasencia", "Mérida", "Badajoz", "Cáceres"]
+correcta = "Plasencia"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué apodo tiene Iñaki Antón, el guitarrista de Extremoduro?"
+opciones = ["Zosi", "Polako", "Uoho", "Txus"]
+correcta = "Uoho"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál era la banda anterior de Fito Cabrales antes de Fito & Fitipaldis?"
+opciones = ["Extremoduro", "Marea", "Platero y Tú", "Barricada"]
+correcta = "Platero y Tú"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año creó Fito Cabrales Fito & Fitipaldis?"
+min = 1990
+max = 2005
+paso = 1
+respuesta = 1997
+tolerancia = 0
+inicio = 2001
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año empezó Bunbury su carrera en solitario, tras separarse Héroes del Silencio?"
+min = 1990
+max = 2005
+paso = 1
+respuesta = 1997
+tolerancia = 0
+inicio = 2002
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué ciudad es el grupo Amaral?"
+opciones = ["Zaragoza", "Valencia", "Logroño", "Pamplona"]
+correcta = "Zaragoza"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estas canciones es de Amaral?"
+opciones = ["Dile al sol", "La playa", "Entre dos tierras", "Sin ti no soy nada"]
+correcta = "Sin ti no soy nada"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué canción hizo mundialmente famosas a Las Ketchup en 2002?"
+opciones = ["Kusha las payas", "Aserejé", "Hijas del Tomate", "Los de la fila"]
+correcta = "Aserejé"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué ciudad son las hermanas de Las Ketchup?"
+opciones = ["Sevilla", "Córdoba", "Cádiz", "Málaga"]
+correcta = "Córdoba"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué clásico del hip hop parodia en parte «Aserejé»?"
+opciones = ["Fight the Power", "Walk This Way", "Planet Rock", "Rapper's Delight"]
+correcta = "Rapper's Delight"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año triunfó «Aserejé», de Las Ketchup?"
+min = 1995
+max = 2012
+paso = 1
+respuesta = 2002
+tolerancia = 0
+inicio = 2008
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué ciudad es Pablo Alborán?"
+opciones = ["Málaga", "Sevilla", "Cádiz", "Granada"]
+correcta = "Málaga"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál fue el primer sencillo de Pablo Alborán, de 2010?"
+opciones = ["Perdóname", "Tanto", "Solamente tú", "Quédate"]
+correcta = "Solamente tú"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se publicó el primer álbum de Pablo Alborán?"
+min = 2005
+max = 2020
+paso = 1
+respuesta = 2011
+tolerancia = 0
+inicio = 2015
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién era el líder y cantante de El Canto del Loco?"
+opciones = ["David Otero", "David Summers", "Dani Martín", "Pablo Alborán"]
+correcta = "Dani Martín"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año anunció El Canto del Loco su separación?"
+min = 2000
+max = 2020
+paso = 1
+respuesta = 2010
+tolerancia = 0
+inicio = 2014
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué disco de 2018 incluye «Malamente», de Rosalía?"
+opciones = ["El mal querer", "Motomami", "Los Ángeles", "Spoiler"]
+correcta = "El mal querer"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué cantante colombiano grabó Rosalía «Con altura»?"
+opciones = ["Maluma", "Juanes", "Sebastián Yatra", "J Balvin"]
+correcta = "J Balvin"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estas canciones es del disco «Motomami»?"
+opciones = ["Malamente", "Saoko", "Con altura", "Pienso en tu mirá"]
+correcta = "Saoko"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se publicó «Motomami», de Rosalía?"
+min = 2015
+max = 2026
+paso = 1
+respuesta = 2022
+tolerancia = 0
+inicio = 2018
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué rapero fue coautor de «Malamente», de Rosalía?"
+opciones = ["Rels B", "C. Tangana", "Kase.O", "Natos"]
+correcta = "C. Tangana"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué hit de 2017 se coronó C. Tangana?"
+opciones = ["Bien duro", "No te pegas", "Llorando en la limo", "Mala mujer"]
+correcta = "Mala mujer"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué documental dirigió C. Tangana en 2024?"
+opciones = ["La guitarra flamenca de Yerai Cortés", "El madrileño", "Ídolo", "Los almendros"]
+correcta = "La guitarra flamenca de Yerai Cortés"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué canción se dio a conocer Rigoberta Bandini en el Benidorm Fest 2022?"
+opciones = ["Zorra", "SloMo", "Ay mamá", "Yo solo quiero amor"]
+correcta = "Ay mamá"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué dúo hizo Aitana con Ana Guerra tras Operación Triunfo 2017?"
+opciones = ["Arde", "Mon amour", "Lo malo", "Formentera"]
+correcta = "Lo malo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué país nació Chanel, la representante de España en Eurovisión 2022?"
+opciones = ["Cuba", "Argentina", "México", "Colombia"]
+correcta = "Cuba"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué historia dio nombre a La Oreja de Van Gogh?"
+opciones = ["Un cuadro colgado en su local de ensayo", "Un sueño del batería", "Una canción de Pearl Jam", "La mutilación de la oreja del pintor"]
+correcta = "La mutilación de la oreja del pintor"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué gritaba el público al terminar la actuación, según la leyenda del nombre de Los Bravos?"
+opciones = ["¡Otra!", "¡Bravo!", "¡Olé!", "¡Guapo!"]
+correcta = "¡Bravo!"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué alude el nombre del dúo Nebulossa?"
+opciones = ["A una discoteca de Alicante", "A las nebulosas que mencionaban en un observatorio astronómico", "A un cuadro de Dalí", "A una canción de Mecano"]
+correcta = "A las nebulosas que mencionaban en un observatorio astronómico"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué trata «Hoy no me puedo levantar», de Mecano?"
+opciones = ["De un amor imposible", "De una pesadilla", "De un día de lluvia", "De las sensaciones tras un fin de semana de juerga"]
+correcta = "De las sensaciones tras un fin de semana de juerga"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué apodo recibió Raphael de niño?"
+opciones = ["El Ruiseñor de Linares", "El Gorrión de Jaén", "El Canario de Alcoy", "La Alondra de Madrid"]
+correcta = "El Ruiseñor de Linares"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué disco de Estopa incluye «Pastillas de freno», recuerdo de su etapa en la fábrica?"
+opciones = ["Destrangis", "Allenrok", "¿La calle es tuya?", "Estopa"]
+correcta = "¿La calle es tuya?"
+tiempo = 25
+dificultad = 3

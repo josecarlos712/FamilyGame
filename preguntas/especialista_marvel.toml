@@ -1,0 +1,978 @@
+# Categoría especialista: solo sale en la ronda «Especialista» para quien la haya elegido.
+# Solo valen tipos que se juegan en el móvil (test, slider, rango, mapa…). Añade preguntas con el editor.
+[categoria]
+nombre = "Marvel"
+icono = "🦸"
+color = "#c92a2a"
+descripcion = "Superhéroes, cómics y películas del universo Marvel"
+especialista = true
+
+# Fuentes:
+# - https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe
+# - https://en.wikipedia.org/wiki/Iron_Man_(2008_film)
+# - https://en.wikipedia.org/wiki/The_Avengers_(2012_film)
+# - https://en.wikipedia.org/wiki/Avengers:_Endgame
+# - https://en.wikipedia.org/wiki/Black_Panther_(film)
+# - https://en.wikipedia.org/wiki/Captain_America:_The_First_Avenger
+# - https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)
+# - https://en.wikipedia.org/wiki/Thor_(film)
+# - https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)
+# - https://en.wikipedia.org/wiki/Ant-Man_(film)
+# - https://en.wikipedia.org/wiki/Captain_Marvel_(film)
+# - https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál fue la primera película del Universo Cinematográfico de Marvel?"
+opciones = ["Iron Man", "Los Vengadores", "Thor", "El increíble Hulk"]
+correcta = "Iron Man"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hermano de Thor quiere subyugar la Tierra en Los Vengadores (2012)?"
+opciones = ["Balder", "Loki", "Heimdall", "Tyr"]
+correcta = "Loki"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué película del UCM debutó Black Panther antes de tener la suya?"
+opciones = ["Vengadores: La era de Ultrón", "Doctor Strange", "Vengadores: Infinity War", "Capitán América: Civil War"]
+correcta = "Capitán América: Civil War"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué objeto ansía Cráneo Rojo en El primer vengador como fuente de energía?"
+opciones = ["El Teseracto", "El Orbe", "La Gema del Alma", "El Éter"]
+correcta = "El Teseracto"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué doctor permite alistarse a Steve Rogers en el programa del supersoldado?"
+opciones = ["Arnim Zola", "Howard Stark", "Bruce Banner", "Abraham Erskine"]
+correcta = "Abraham Erskine"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué grupo de ladrones espaciales secuestra a Peter Quill siendo niño?"
+opciones = ["Los Devastadores (Ravagers)", "Los Kree", "Los Skrulls", "La Orden Negra"]
+correcta = "Los Devastadores (Ravagers)"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el líder de los Devastadores que se llevó a Peter Quill?"
+opciones = ["Taserface", "Stakar Ogord", "Yondu Udonta", "Korath"]
+correcta = "Yondu Udonta"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el nombre del fanático kree que persigue el Orbe en Guardianes de la Galaxia?"
+opciones = ["Thanos", "Ronan el Acusador", "Korath el Perseguidor", "Nébula"]
+correcta = "Ronan el Acusador"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año secuestran a Peter Quill en Guardianes de la Galaxia?"
+min = 1970
+max = 2000
+paso = 1
+respuesta = 1988
+tolerancia = 0
+inicio = 1980
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué dos creadores dieron vida a Spider-Man?"
+opciones = ["Stan Lee y Steve Ditko", "Stan Lee y Jack Kirby", "Joe Simon y Jack Kirby", "Steve Ditko y Jim Starlin"]
+correcta = "Stan Lee y Steve Ditko"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué cómic apareció por primera vez Spider-Man?"
+opciones = ["The Amazing Spider-Man #1", "Amazing Fantasy #15", "Tales of Suspense #39", "Strange Tales #110"]
+correcta = "Amazing Fantasy #15"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué serie de cómics debutó Iron Man en 1962?"
+opciones = ["Journey into Mystery", "Strange Tales", "Tales of Suspense", "Fantastic Four"]
+correcta = "Tales of Suspense"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año tuvo Iron Man su propia colección, Iron Man #1?"
+min = 1950
+max = 1990
+paso = 1
+respuesta = 1968
+tolerancia = 0
+inicio = 1960
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quiénes crearon al Capitán América?"
+opciones = ["Stan Lee y Steve Ditko", "Stan Lee y Jack Kirby", "Jim Starlin y Rob Liefeld", "Joe Simon y Jack Kirby"]
+correcta = "Joe Simon y Jack Kirby"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año apareció por primera vez el Capitán América en los cómics?"
+min = 1930
+max = 1960
+paso = 1
+respuesta = 1940
+tolerancia = 0
+inicio = 1950
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el joven compañero del Capitán América durante la Segunda Guerra Mundial?"
+opciones = ["Bucky Barnes", "Sam Wilson", "Rick Jones", "Peggy Carter"]
+correcta = "Bucky Barnes"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el gran enemigo del Capitán América, un agente nazi de rostro rojo?"
+opciones = ["Barón Zemo", "Cráneo Rojo", "Doctor Muerte", "Mandarín"]
+correcta = "Cráneo Rojo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué cómic debutó Thor en 1962?"
+opciones = ["Tales of Suspense #39", "The Avengers #1", "Journey into Mystery #83", "Strange Tales #110"]
+correcta = "Journey into Mystery #83"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año recibió Thor su propia colección, Thor #126?"
+min = 1955
+max = 1985
+paso = 1
+respuesta = 1966
+tolerancia = 0
+inicio = 1975
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué dios de la mitología está basado Thor?"
+opciones = ["Un dios griego del Olimpo", "Un dios egipcio del sol", "Un dios romano de la guerra", "El dios germánico del trueno"]
+correcta = "El dios germánico del trueno"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué autor trabajó con Jack Kirby como creador de los X-Men?"
+opciones = ["Stan Lee", "Chris Claremont", "Jim Starlin", "Steve Ditko"]
+correcta = "Stan Lee"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué guionista relanzó los X-Men en 1975 y los convirtió en un gran éxito?"
+opciones = ["Stan Lee", "Chris Claremont", "Frank Miller", "Jim Starlin"]
+correcta = "Chris Claremont"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué equipo fue el primer grupo de superhéroes creado por Stan Lee y Jack Kirby?"
+opciones = ["Los Vengadores", "La Patrulla-X", "Los 4 Fantásticos", "Los Guardianes de la Galaxia"]
+correcta = "Los 4 Fantásticos"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué cómic debutó Lobezno en 1974?"
+opciones = ["The X-Men #1", "Fantastic Four #48", "The Avengers #16", "The Incredible Hulk #180"]
+correcta = "The Incredible Hulk #180"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el nombre real de Lobezno?"
+opciones = ["James \"Logan\" Howlett", "Victor Creed", "Remy LeBeau", "Scott Summers"]
+correcta = "James \"Logan\" Howlett"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué metal indestructible recubre el esqueleto de Lobezno?"
+opciones = ["Vibranium", "Adamantium", "Uru", "Titanio"]
+correcta = "Adamantium"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué programa fue sometido Lobezno a la fuerza al injerto de adamantium?"
+opciones = ["Proyecto Renacimiento", "Iniciativa Vengadores", "Arma X", "Programa Hydra"]
+correcta = "Arma X"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué creador de Thanos escribió también la saga del Guantelete del Infinito?"
+opciones = ["Chris Claremont", "Rob Liefeld", "Steve Ditko", "Jim Starlin"]
+correcta = "Jim Starlin"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué luna procede Thanos?"
+opciones = ["Titán", "Asgard", "Xandar", "Sakaar"]
+correcta = "Titán"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es la hija adoptiva de Thanos creada por Jim Starlin?"
+opciones = ["Nébula", "Gamora", "Mantis", "Wanda"]
+correcta = "Gamora"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué colección de cómics debutó Black Widow como enemiga de Iron Man?"
+opciones = ["Journey into Mystery", "The Avengers", "Tales of Suspense", "Fantastic Four"]
+correcta = "Tales of Suspense"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué cargo ostenta Doctor Strange, protector de la Tierra frente a amenazas místicas?"
+opciones = ["Rey de Asgard", "Guardián del Tiempo", "Maestro del Multiverso", "Hechicero Supremo"]
+correcta = "Hechicero Supremo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué artista creó a Doctor Strange junto a Stan Lee?"
+opciones = ["Steve Ditko", "Jack Kirby", "Don Heck", "Rob Liefeld"]
+correcta = "Steve Ditko"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quiénes crearon a Deadpool?"
+opciones = ["Stan Lee y Jack Kirby", "Rob Liefeld y Fabian Nicieza", "Chris Claremont y Jim Lee", "Jim Starlin y Steve Englehart"]
+correcta = "Rob Liefeld y Fabian Nicieza"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el archienemigo de los 4 Fantásticos?"
+opciones = ["Galactus", "Magneto", "Doctor Muerte", "Kingpin"]
+correcta = "Doctor Muerte"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es la identidad civil del Duende Verde original?"
+opciones = ["Harry Osborn", "Otto Octavius", "Eddie Brock", "Norman Osborn"]
+correcta = "Norman Osborn"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué cómic debutó Silver Surfer, el heraldo plateado?"
+opciones = ["Fantastic Four #48", "Strange Tales #110", "Tales of Suspense #39", "Amazing Fantasy #15"]
+correcta = "Fantastic Four #48"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué planeta alienígena queda atrapado Thor en Ragnarok?"
+opciones = ["Xandar", "Vormir", "Sakaar", "Titán"]
+correcta = "Sakaar"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el padre de Shang-Chi, líder de los Diez Anillos?"
+opciones = ["Xialing", "Zhang", "Wenwu", "Fu Manchu"]
+correcta = "Wenwu"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la raza monstruosa enemiga de los Eternos?"
+opciones = ["Los Desviantes", "Los Skrulls", "Los Chitauri", "Los Kree"]
+correcta = "Los Desviantes"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué raza amenaza los Nueve Reinos en Thor: El mundo oscuro?"
+opciones = ["Los Gigantes de Hielo", "Los Chitauri", "Los Elfos Oscuros", "Los Kree"]
+correcta = "Los Elfos Oscuros"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué película del UCM debutó Tom Holland como Spider-Man?"
+opciones = ["Spider-Man: Homecoming", "Vengadores: Infinity War", "Doctor Strange", "Capitán América: Civil War"]
+correcta = "Capitán América: Civil War"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué inteligencia artificial crean Tony Stark y Bruce Banner en La era de Ultrón?"
+opciones = ["Ultrón", "Visión", "J.A.R.V.I.S.", "Skynet"]
+correcta = "Ultrón"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué misterio descubre Peter Quill en Guardianes de la Galaxia Vol. 2?"
+opciones = ["Dónde está su madre", "Cómo se creó el Orbe", "Quién es Thanos", "Quién es su padre"]
+correcta = "Quién es su padre"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el villano científico de Guardianes de la Galaxia Vol. 3?"
+opciones = ["El Alto Evolucionador", "Ronan el Acusador", "Kang el Conquistador", "Gorr el Carnicero de Dioses"]
+correcta = "El Alto Evolucionador"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué Guardián está en peligro de muerte en Guardianes de la Galaxia Vol. 3?"
+opciones = ["Groot", "Rocket", "Drax", "Mantis"]
+correcta = "Rocket"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde transcurre la excursión escolar de Peter Parker en Lejos de casa?"
+opciones = ["Asia", "Nueva York", "Wakanda", "Europa"]
+correcta = "Europa"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A quién pide ayuda Peter Parker para que el mundo olvide que es Spider-Man en No Way Home?"
+opciones = ["Doctor Strange", "Nick Fury", "Tony Stark", "Wong"]
+correcta = "Doctor Strange"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué dos actores anteriores de Spider-Man regresan en No Way Home?"
+opciones = ["Tobey Maguire y Tom Hardy", "Tobey Maguire y Andrew Garfield", "Andrew Garfield y Shameik Moore", "Tom Holland y Jake Gyllenhaal"]
+correcta = "Tobey Maguire y Andrew Garfield"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué joven capaz de viajar por el multiverso protege Strange en El multiverso de la locura?"
+opciones = ["Kamala Khan", "Shuri", "Cassie Lang", "America Chavez"]
+correcta = "America Chavez"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién empuña a Mjölnir como la Poderosa Thor en Love and Thunder?"
+opciones = ["Valquiria", "Jane Foster", "Sif", "Lady Loki"]
+correcta = "Jane Foster"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué personaje de Black Panther: Wakanda Forever toma el manto de Pantera Negra?"
+opciones = ["Okoye", "Nakia", "Shuri", "Ramonda"]
+correcta = "Shuri"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué dimensión viajan Scott y Hope en Quantumania?"
+opciones = ["El Reino Cuántico", "El Multiverso Oscuro", "El Reino de Hela", "La Dimensión Espejo"]
+correcta = "El Reino Cuántico"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué localidad ficticia de Nueva Jersey transcurre WandaVision?"
+opciones = ["Riverdale", "Eastport", "Springfield", "Westview"]
+correcta = "Westview"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué serie de Marvel Studios fue la primera en estrenarse en Disney+ dentro del UCM?"
+opciones = ["WandaVision", "Loki", "Falcon y el Soldado de Invierno", "Hawkeye"]
+correcta = "WandaVision"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué personaje recibe el escudo del Capitán América al inicio de Falcon y el Soldado de Invierno?"
+opciones = ["Bucky Barnes", "Sam Wilson", "John Walker", "Steve Rogers"]
+correcta = "Sam Wilson"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es el villano principal de Spider-Man: Un nuevo universo?"
+opciones = ["Duende Verde", "Doctor Octopus", "Venom", "Kingpin"]
+correcta = "Kingpin"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad de Nepal se encuentra el templo Kamar-Taj de Doctor Strange?"
+opciones = ["Pokhara", "Katmandú", "Lhasa", "Bombay"]
+correcta = "Katmandú"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué se dedicaba Stephen Strange antes de convertirse en hechicero?"
+opciones = ["Arquitecto", "Piloto de pruebas", "Científico militar", "Neurocirujano"]
+correcta = "Neurocirujano"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el traje con el que Darren Cross compite contra Ant-Man?"
+opciones = ["Iron Monger", "Yellowjacket", "Whiplash", "Mysterio"]
+correcta = "Yellowjacket"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué año está ambientada Capitana Marvel (2019)?"
+opciones = ["1985", "2005", "1977", "1995"]
+correcta = "1995"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el planeta capital del Imperio Kree donde empieza Capitana Marvel?"
+opciones = ["Hala", "Sakaar", "Xandar", "Morag"]
+correcta = "Hala"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué organización quiere destruir el universo de Wade Wilson en Deadpool y Lobezno?"
+opciones = ["La AVT (Autoridad de Variación Temporal)", "Hydra", "S.H.I.E.L.D.", "Los Diez Anillos"]
+correcta = "La AVT (Autoridad de Variación Temporal)"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué personaje debutó como enemigo de Iron Man antes de unirse a los Vengadores en el número 16?"
+opciones = ["Quicksilver", "Ojo de Halcón", "La Bruja Escarlata", "Ant-Man"]
+correcta = "Ojo de Halcón"
+tiempo = 25
+dificultad = 3
+
+# Preguntas de contenido (personajes, objetos, lugares, argumentos). Fuentes adicionales:
+# - https://en.wikipedia.org/wiki/Infinity_Gems , Wakanda , Asgard_(Marvel_Comics) , Cyclops_(Marvel_Comics) , Rogue_(Marvel_Comics)
+# - https://en.wikipedia.org/wiki/Jean_Grey , Galactus , Doctor_Octopus , Venom_(character) , Ultron , Kang_the_Conqueror
+# - https://en.wikipedia.org/wiki/Scarlet_Witch , Quicksilver_(Marvel_Comics) , Gwen_Stacy , Mary_Jane_Watson , Miles_Morales , Mister_Fantastic
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué agencia de espionaje recluta a los Vengadores en la película de 2012?"
+opciones = ["S.H.I.E.L.D.", "Hydra", "La AVT", "Los Diez Anillos"]
+correcta = "S.H.I.E.L.D."
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el mejor amigo militar de Tony Stark en la primera película de Iron Man?"
+opciones = ["Happy Hogan", "Rhodey (James Rhodes)", "Pepper Potts", "Obadiah Stane"]
+correcta = "Rhodey (James Rhodes)"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué misil presenta Tony Stark en Afganistán antes de ser capturado?"
+opciones = ["Titán", "Centinela", "Jericho", "Mjölnir"]
+correcta = "Jericho"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué evento organiza Howard Stark al que acude Steve Rogers en El primer vengador?"
+opciones = ["La Stark Expo", "La Gala de Wakanda", "La Feria Oscorp", "La Cumbre de Asgard"]
+correcta = "La Stark Expo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde encuentran congelado a Steve Rogers junto a su escudo en la actualidad?"
+opciones = ["En la Antártida", "En el Ártico", "En Siberia", "En Groenlandia"]
+correcta = "En el Ártico"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué organización dirige Johann Schmidt, Cráneo Rojo, en la Segunda Guerra Mundial?"
+opciones = ["S.H.I.E.L.D.", "Los Diez Anillos", "Hydra", "Los Devastadores"]
+correcta = "Hydra"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el reino de Thor, capital de uno de los Nueve Reinos?"
+opciones = ["Jotunheim", "Midgard", "Sakaar", "Asgard"]
+correcta = "Asgard"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el reino de los Gigantes de Hielo?"
+opciones = ["Jotunheim", "Asgard", "Vanaheim", "Nidavellir"]
+correcta = "Jotunheim"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quiénes forman los Tres Guerreros, compañeros de Thor?"
+opciones = ["Heimdall, Sif y Balder", "Volstagg, Fandral y Hogun", "Korg, Miek y Hogun", "Fandral, Tyr y Volstagg"]
+correcta = "Volstagg, Fandral y Hogun"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la amiga de la infancia y guerrera de Thor en Asgard?"
+opciones = ["Hela", "Valquiria", "Sif", "Frigga"]
+correcta = "Sif"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el martillo mágico de Thor?"
+opciones = ["Stormbreaker", "Gungnir", "Jarnbjorn", "Mjölnir"]
+correcta = "Mjölnir"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué objeto de los Gigantes de Hielo roba Loki que Odín custodia en Asgard?"
+opciones = ["El Cofre de los Inviernos Ancestrales", "El Teseracto", "El Orbe", "La Gema del Tiempo"]
+correcta = "El Cofre de los Inviernos Ancestrales"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el apellido de Loki en los cómics?"
+opciones = ["Odinson", "Laufeyson", "Borson", "Thorsson"]
+correcta = "Laufeyson"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el templo de Nepal donde Strange aprende artes místicas?"
+opciones = ["Kaer Morhen", "Shangri-La", "Kamar-Taj", "K'un-Lun"]
+correcta = "Kamar-Taj"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es la maestra de Kamar-Taj que enseña a Stephen Strange?"
+opciones = ["Wong", "Mordo", "Kaecilius", "La Anciana (el Anciano)"]
+correcta = "La Anciana (el Anciano)"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la cirujana amiga de Stephen Strange?"
+opciones = ["Christine Palmer", "Pepper Potts", "Jane Foster", "Betty Ross"]
+correcta = "Christine Palmer"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la hija de Hank Pym?"
+opciones = ["Cassie Lang", "Hope van Dyne", "Janet van Dyne", "Maggie"]
+correcta = "Hope van Dyne"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué se dedicaba Scott Lang, un ladrón de buen corazón, antes de ser Ant-Man?"
+opciones = ["Era policía", "Era piloto", "Era ingeniero militar", "Era ladrón"]
+correcta = "Era ladrón"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué raza alienígena de cambiaformas está en guerra con los Kree?"
+opciones = ["Los Skrulls", "Los Chitauri", "Los Desviantes", "Los Devastadores"]
+correcta = "Los Skrulls"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el mentor y comandante de Vers en Capitana Marvel?"
+opciones = ["Korath", "Yon-Rogg", "Ronan", "Ego"]
+correcta = "Yon-Rogg"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué inteligencia artificial gobierna a los Kree?"
+opciones = ["Ultrón", "J.A.R.V.I.S.", "La Inteligencia Suprema", "Skynet"]
+correcta = "La Inteligencia Suprema"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el planeta capital del Imperio Nova en Guardianes de la Galaxia?"
+opciones = ["Hala", "Morag", "Sakaar", "Xandar"]
+correcta = "Xandar"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué planeta abandonado roba Peter Quill el Orbe al inicio de Guardianes de la Galaxia?"
+opciones = ["Morag", "Xandar", "Vormir", "Titán"]
+correcta = "Morag"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué es lo que quiere hacer Killmonger con los recursos de Wakanda?"
+opciones = ["Venderlos a Hydra", "Iniciar una revolución mundial", "Destruir Wakanda", "Crear un ejército chitauri"]
+correcta = "Iniciar una revolución mundial"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién se convierte en rey de Wakanda tras la muerte de su padre en Black Panther?"
+opciones = ["Killmonger", "M'Baku", "T'Challa", "Shuri"]
+correcta = "T'Challa"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué zona del mundo está situada Wakanda?"
+opciones = ["África occidental", "Sudamérica", "Asia central", "África oriental"]
+correcta = "África oriental"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién fundó la Patrulla-X?"
+opciones = ["El Profesor X", "Magneto", "Cíclope", "Lobezno"]
+correcta = "El Profesor X"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué dispara Cíclope por los ojos y solo controla con gafas especiales?"
+opciones = ["Fuego", "Rayos de energía", "Rayos de hielo", "Ondas psíquicas"]
+correcta = "Rayos de energía"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué poder tiene Pícara (Rogue)?"
+opciones = ["Controlar el clima", "Volverse intangible", "Absorber poderes y recuerdos con el contacto", "Leer la mente"]
+correcta = "Absorber poderes y recuerdos con el contacto"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué alias usó Jean Grey en sus primeros años con la Patrulla-X?"
+opciones = ["Ms. Marvel", "Chica Araña", "Mujer Invisible", "Marvel Girl"]
+correcta = "Marvel Girl"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llamaba la Hermandad de Magneto en la que debutaron la Bruja Escarlata y Mercurio?"
+opciones = ["Hermandad de Mutantes Diabólicos", "Los Doce", "Hermandad Oscura", "Brigada Sentinel"]
+correcta = "Hermandad de Mutantes Diabólicos"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué parentesco une a la Bruja Escarlata y a Mercurio?"
+opciones = ["Son primos", "Son hermanos gemelos", "Son padre e hija", "No tienen parentesco"]
+correcta = "Son hermanos gemelos"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama en realidad Mister Fantástico, líder de los 4 Fantásticos?"
+opciones = ["Ben Grimm", "Johnny Storm", "Reed Richards", "Victor von Doom"]
+correcta = "Reed Richards"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué se alimenta Galactus para mantener su fuerza vital?"
+opciones = ["De estrellas", "De la energía de las Gemas", "De almas de dioses", "De planetas"]
+correcta = "De planetas"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué lleva fusionado a su cuerpo Doctor Octopus?"
+opciones = ["Cuatro tentáculos mecánicos", "Un casco telepático", "Un traje simbiótico", "Un par de alas"]
+correcta = "Cuatro tentáculos mecánicos"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién mata a Gwen Stacy en «La noche en que murió Gwen Stacy»?"
+opciones = ["Doctor Octopus", "Venom", "El Duende Verde", "El Buitre"]
+correcta = "El Duende Verde"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el segundo Spider-Man del universo Ultimate de los cómics?"
+opciones = ["Miles Morales", "Ben Reilly", "Miguel O'Hara", "Peter B. Parker"]
+correcta = "Miles Morales"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién creó a Ultrón en los cómics?"
+opciones = ["Tony Stark", "Hank Pym", "Bruce Banner", "Reed Richards"]
+correcta = "Hank Pym"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué identidad debutó Kang el Conquistador en los cómics?"
+opciones = ["Immortus", "Hierofante", "Rama-Tut", "Centurión Escarlata"]
+correcta = "Rama-Tut"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué prima de Bruce Banner se convierte también en Hulka?"
+opciones = ["Betty Ross", "Natasha Romanoff", "Carol Danvers", "Jennifer Walters"]
+correcta = "Jennifer Walters"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué héroe fundó los Vengadores en los cómics junto a Iron Man, Thor, Ant-Man y la Avispa?"
+opciones = ["Hulk", "Capitán América", "Spider-Man", "Lobezno"]
+correcta = "Hulk"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué país era espía Natasha Romanoff antes de unirse a los Vengadores?"
+opciones = ["Estados Unidos", "Rusia", "Wakanda", "Reino Unido"]
+correcta = "Rusia"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hizo Thanos al final de Infinity War?"
+opciones = ["Destruyó la Tierra", "Mató solo a los Vengadores", "Eliminó a la mitad de la vida del universo", "Robó el escudo del Capitán América"]
+correcta = "Eliminó a la mitad de la vida del universo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué amenaza la vida de Tony Stark en Iron Man 2?"
+opciones = ["Un veneno de Hydra", "Radiación gamma", "Un virus Extremis", "La tecnología de su propio traje"]
+correcta = "La tecnología de su propio traje"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la hermana de Shang-Chi?"
+opciones = ["Wenwu", "Xialing", "Nakia", "Shuri"]
+correcta = "Xialing"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué plan tiene Gorr, el Carnicero de Dioses, en Love and Thunder?"
+opciones = ["Eliminar a todos los dioses", "Conquistar Wakanda", "Destruir las Gemas", "Resucitar a Hela"]
+correcta = "Eliminar a todos los dioses"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué villano se enfrentan Scott y Hope en el Reino Cuántico?"
+opciones = ["Ultrón", "Kang el Conquistador", "Gorr", "Thanos"]
+correcta = "Kang el Conquistador"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas Gemas del Infinito principales existen en los cómics?"
+min = 1
+max = 12
+paso = 1
+respuesta = 6
+tolerancia = 0
+inicio = 3
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos héroes reúne Nick Fury en la película de Los Vengadores (2012)?"
+min = 2
+max = 12
+paso = 1
+respuesta = 6
+tolerancia = 0
+inicio = 9
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año de la Segunda Guerra Mundial roba Schmidt el Teseracto en Noruega (El primer vengador)?"
+min = 1938
+max = 1948
+paso = 1
+respuesta = 1942
+tolerancia = 0
+inicio = 1944
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año dimite Hank Pym de S.H.I.E.L.D. en Ant-Man?"
+min = 1975
+max = 2005
+paso = 1
+respuesta = 1989
+tolerancia = 0
+inicio = 1980
+dificultad = 3
+tiempo = 25
+

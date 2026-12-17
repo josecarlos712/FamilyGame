@@ -118,12 +118,13 @@ respuestas destacadas. [Criterios de la ceremonia](docs/ceremonia.md).
 
 ### Especialidades
 
-Cada jugador puede elegir Pokémon, el sistema solar, la historia de Madrid y Barça o cine y Goyas.
-Son 46 preguntas en total. [Temas y fuentes](docs/especialistas.md).
+Cada jugador puede elegir entre 14 especialidades (La que se avecina, Años 80 y 90, Tecnología, Sistema solar,
+Clair Obscur, Fórmula 1, Cocina, Marvel, Disney, Minecraft, Los Simpson, Música española, Anime y Coches),
+todas con más de 100 preguntas y 1.906 en total. [Temas y fuentes](docs/especialistas.md).
 
 ### Variantes de las preguntas
 
-El juego aprovecha el banco de tests y fechas para ofrecer [1.730 variantes en doce mecánicas](docs/adaptaciones.md).
+El juego aprovecha el banco de tests y fechas para ofrecer [1.465 variantes en doce mecánicas](docs/adaptaciones.md).
 Si sale una variante, se reservan sus preguntas de origen para que no vuelvan a salir en esa partida.
 El menú muestra por separado las preguntas originales y sus variantes.
 

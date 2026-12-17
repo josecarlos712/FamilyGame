@@ -1,31 +1,30 @@
 # Reparto de las preguntas del banco
 
-Al cargar el juego, 875 tests y 505 preguntas numéricas permiten crear 1.730 variantes.
+Al cargar el juego, 711 tests y 487 preguntas numéricas permiten crear 1.465 variantes.
 Una variante puede agrupar varias preguntas. Las doce mecánicas conservan también sus 40 preguntas
 originales. Las cifras cambian al editar el banco.
 
 | Mecánica | Variantes | Con originales | Objetivo |
 | --- | ---: | ---: | ---: |
-| Memoria visual | 132 | 135 | 50 |
-| Señala | 132 | 135 | 50 |
-| Cronología | 172 | 176 | 150 |
-| Clasifica | 147 | 151 | 150 |
-| Audio | 107 | 110 | 100 |
-| Imagen oculta | 121 | 124 | 100 |
-| Mentiroso | 119 | 122 | 100 |
-| Parejas | 198 | 202 | 150 |
-| Conexión | 98 | 101 | 100 |
-| Infiltrado | 152 | 155 | 150 |
-| Pistas | 254 | 258 | 150 |
-| Votación | 98 | 101 | 100 |
+| Memoria visual | 96 | 99 | 50 |
+| Señala | 96 | 99 | 50 |
+| Cronología | 168 | 172 | 150 |
+| Clasifica | 145 | 149 | 150 |
+| Audio | 101 | 104 | 100 |
+| Imagen oculta | 87 | 90 | 100 |
+| Mentiroso | 88 | 91 | 100 |
+| Parejas | 187 | 191 | 150 |
+| Conexión | 81 | 84 | 100 |
+| Infiltrado | 131 | 134 | 150 |
+| Pistas | 211 | 215 | 150 |
+| Votación | 74 | 77 | 100 |
 
 El reparto por categoría es Geografía (233), Cine y TV (217), Arte (215), Historia (202),
-Deportes (196), Ciencia (157), Cultura (146), La que se avecina (108), Animales y naturaleza (99),
-Años 80 y 90 (94) y Tecnología (63). Las especialidades se mantienen aparte.
+Deportes (196), Ciencia (157), Cultura (146) y Animales y naturaleza (99). La que se avecina,
+Años 80 y 90 y Tecnología ahora son especialidades y ya no generan variantes.
 
-El [segundo catálogo](adaptaciones-extra.md) aporta 720 variantes. Hay otras 65 votaciones
-en `salon.py` y 89 variantes en `sensory.py` con pictogramas y campanadas. Las doce mecánicas
-suman 1.770 versiones jugables antes de los rechazos.
+El recuento incluye las variantes del [segundo catálogo](adaptaciones-extra.md), de `salon.py`
+y de `sensory.py`. Las doce mecánicas suman 1.505 versiones jugables antes de los rechazos.
 
 ## Cómo funciona
 

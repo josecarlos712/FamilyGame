@@ -1,0 +1,1024 @@
+# Categoría especialista: solo sale en la ronda «Especialista» para quien la haya elegido.
+# Solo valen tipos que se juegan en el móvil (test, slider, rango, mapa…). Añade preguntas con el editor.
+[categoria]
+nombre = "Minecraft"
+icono = "⛏️"
+color = "#2f9e44"
+descripcion = "Bloques, criaturas, recetas y dimensiones"
+especialista = true
+
+# Fuentes:
+# - https://minecraft.wiki/ (Creeper, Enderman, Wither, Ender Dragon, Warden, Netherite, Beacon, Elytra, Mob Vote, Java Edition version history, Notch, Mojang Studios, A Minecraft Movie, MineCon)
+# - https://es.wikipedia.org/wiki/Minecraft
+# - https://minecraft.fandom.com/es/wiki/Minecraft_Wiki
+
+# Fuentes:
+# - https://minecraft.wiki/ (Creeper, Enderman, Wither, Ender Dragon, Warden, Netherite, Beacon, Elytra, Mob Vote, Java Edition version history, Notch, Mojang Studios, A Minecraft Movie, MineCon)
+# - https://es.wikipedia.org/wiki/Minecraft
+# - https://minecraft.fandom.com/es/wiki/Minecraft_Wiki
+
+# Fuentes:
+# - https://minecraft.wiki/ (Creeper, Enderman, Wither, Ender Dragon, Warden, Netherite, Beacon, Elytra, Mob Vote, Java Edition version history, Notch, Mojang Studios, A Minecraft Movie, MineCon)
+# - https://es.wikipedia.org/wiki/Minecraft
+# - https://minecraft.fandom.com/es/wiki/Minecraft_Wiki
+
+# Fuentes:
+# - https://minecraft.wiki/ (Creeper, Enderman, Wither, Ender Dragon, Warden, Netherite, Beacon, Elytra, Mob Vote, Java Edition version history, Notch, Mojang Studios, A Minecraft Movie, MineCon)
+# - https://es.wikipedia.org/wiki/Minecraft
+# - https://minecraft.fandom.com/es/wiki/Minecraft_Wiki
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué objeto suelta un enderman al morir?"
+opciones = ["Perla de ender", "Polvo de blaze", "Hueso", "Pólvora"]
+correcta = "Perla de ender"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué ocurre si un rayo cae cerca de un creeper?"
+opciones = ["Desaparece", "Se vuelve invisible", "Se transforma en un zombi", "Se convierte en un creeper cargado"]
+correcta = "Se convierte en un creeper cargado"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hay que hacer para enfadar a un enderman sin atacarlo?"
+opciones = ["Saltar cerca de él", "Dormir en una cama", "Mirarle a los ojos", "Pescar a su lado"]
+correcta = "Mirarle a los ojos"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué se necesita para invocar al Wither?"
+opciones = ["Bloques de hierro y una calabaza tallada", "Arena de almas y tres cráneos de esqueleto Wither", "Obsidiana y cristales del End", "Bloques de nieve y una calabaza tallada"]
+correcta = "Arena de almas y tres cráneos de esqueleto Wither"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué suelta siempre el Wither al morir?"
+opciones = ["Huevo de dragón", "Estrella del Nether", "Élitros", "Tótem de inmortalidad"]
+correcta = "Estrella del Nether"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué bloque único se consigue al derrotar al Enderdragón?"
+opciones = ["Huevo de dragón", "Cristal del End", "Estrella del Nether", "Obsidiana llorosa"]
+correcta = "Huevo de dragón"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo detecta a sus presas el Warden, que es ciego?"
+opciones = ["Con visión nocturna", "Por la luz de las antorchas", "Por el calor corporal", "Por vibraciones y olfato"]
+correcta = "Por vibraciones y olfato"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué bioma aparece el Warden?"
+opciones = ["Cuevas frondosas", "Picos de hielo", "Oscuridad profunda", "Cerezal"]
+correcta = "Oscuridad profunda"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué enemigo aparece por la noche si llevas varios días sin dormir?"
+opciones = ["Lepisma", "Devastador", "Fantasma", "Vex"]
+correcta = "Fantasma"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué se construye un gólem de hierro?"
+opciones = ["Nueve lingotes de hierro en cuadrado", "Cuatro bloques de hierro y una calabaza tallada", "Dos bloques de hierro y un cráneo", "Cuatro lingotes de hierro y una antorcha"]
+correcta = "Cuatro bloques de hierro y una calabaza tallada"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué estructura del Nether aparecen los blaze?"
+opciones = ["Fortaleza del Nether", "Bastión en ruinas", "Ciudad del End", "Monumento oceánico"]
+correcta = "Fortaleza del Nether"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hace que los piglin no ataquen al jugador?"
+opciones = ["Llevar una calabaza tallada en la cabeza", "Ir montado en un barco", "Ir siempre agachado", "Llevar al menos una pieza de armadura de oro"]
+correcta = "Llevar al menos una pieza de armadura de oro"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué bioma del Nether viven los hoglin?"
+opciones = ["Picos de hielo", "Cuevas frondosas", "Cerezal", "Bosque carmesí"]
+correcta = "Bosque carmesí"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué criatura del Nether puede caminar sobre la lava?"
+opciones = ["Hoglin", "Blaze", "Lavagante", "Piglin"]
+correcta = "Lavagante"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué criatura sale de los bloques infestados?"
+opciones = ["Slime", "Lepisma", "Vex", "Araña de las cuevas"]
+correcta = "Lepisma"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué bioma aparecen slimes en la superficie?"
+opciones = ["Pantano", "Desierto", "Tundra", "Sabana"]
+correcta = "Pantano"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué arma rara puede soltar un ahogado?"
+opciones = ["Tridente", "Maza", "Ballesta", "Hacha de diamante"]
+correcta = "Tridente"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué le ocurre a un aldeano si le cae un rayo cerca?"
+opciones = ["Se convierte en zombi", "Se convierte en gólem", "Se vuelve inmortal", "Se convierte en bruja"]
+correcta = "Se convierte en bruja"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué suelta siempre un evocador al morir?"
+opciones = ["Perla de ender", "Estrella del Nether", "Tótem de inmortalidad", "Élitros"]
+correcta = "Tótem de inmortalidad"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué se reproducen las tortugas?"
+opciones = ["Pescado crudo", "Hierba marina", "Trigo", "Algas secas"]
+correcta = "Hierba marina"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué alimento es tóxico para los loros?"
+opciones = ["Semillas de trigo", "Galleta", "Pan", "Manzana"]
+correcta = "Galleta"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué estructura se encuentran los shulker?"
+opciones = ["Ciudad del End", "Ciudad antigua", "Bastión en ruinas", "Mansión del bosque"]
+correcta = "Ciudad del End"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué bioma viven los ocelotes?"
+opciones = ["Tundra", "Desierto", "Pantano", "Jungla"]
+correcta = "Jungla"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hay que darle a un gato salvaje para domesticarlo?"
+opciones = ["Huesos", "Carne podrida", "Pescado crudo", "Trigo"]
+correcta = "Pescado crudo"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué se le puede poner encima a una llama para decorarla?"
+opciones = ["Un casco", "Un cartel", "Una alfombra", "Un escudo"]
+correcta = "Una alfombra"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué criatura ganó la votación de Minecraft Live 2021?"
+opciones = ["Glare", "Allay", "Gólem de cobre", "Sniffer"]
+correcta = "Allay"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué criatura ganó la votación de Minecraft Live 2023?"
+opciones = ["Armadillo", "Cangrejo", "Pingüino", "Moobloom"]
+correcta = "Armadillo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué criatura ganó la votación de Minecraft Live 2020?"
+opciones = ["Iceologer", "Moobloom", "Allay", "Calamar luminoso"]
+correcta = "Calamar luminoso"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se conoce a Markus Persson, creador de Minecraft?"
+opciones = ["Jeb", "Dinnerbone", "Steve", "Notch"]
+correcta = "Notch"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llamó el juego en sus inicios, antes de ser Minecraft?"
+opciones = ["Block Craft", "Mine World", "Cave Game", "Cube Land"]
+correcta = "Cave Game"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué pasa si pones a una oveja una etiqueta con el nombre «jeb_»?"
+opciones = ["Se vuelve invisible", "Su lana cambia de color constantemente", "Suelta diamantes", "Se convierte en lobo"]
+correcta = "Su lana cambia de color constantemente"
+tiempo = 30
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién compuso la mayor parte de la música original de Minecraft?"
+opciones = ["C418", "Jeb", "Hans Zimmer", "Notch"]
+correcta = "C418"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué juego sin publicar procede el personaje de Steve?"
+opciones = ["Zombie Town", "Cave Game", "Dungeon Craft", "Block Hunter"]
+correcta = "Zombie Town"
+tiempo = 30
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué es Herobrine?"
+opciones = ["Un jefe del Nether", "Un aldeano especial", "El hermano de Alex", "Una leyenda de la comunidad que nunca ha estado en el juego"]
+correcta = "Una leyenda de la comunidad que nunca ha estado en el juego"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué actor interpreta a Steve en la película de 2025?"
+opciones = ["Jason Momoa", "Jared Hess", "Jack Black", "Ryan Reynolds"]
+correcta = "Jack Black"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién dirigió la película de Minecraft de 2025?"
+opciones = ["Taika Waititi", "Jared Hess", "Jon Favreau", "Chris McKay"]
+correcta = "Jared Hess"
+tiempo = 30
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad se celebró la primera MineCon, en 2011?"
+opciones = ["París", "Las Vegas", "Orlando", "Estocolmo"]
+correcta = "Las Vegas"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En cuál de estas consolas salió antes Minecraft?"
+opciones = ["Xbox 360", "PlayStation 3", "PlayStation Vita", "Nintendo Switch"]
+correcta = "Xbox 360"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué puesto ocupa Minecraft en ventas entre los videojuegos?"
+opciones = ["El segundo más vendido", "El más vendido solo en móviles", "Ninguno: no se sabe", "El más vendido de la historia"]
+correcta = "El más vendido de la historia"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el modo en el que, si mueres, no puedes volver a jugar ese mundo?"
+opciones = ["Aventura", "Espectador", "Extremo", "Supervivencia"]
+correcta = "Extremo"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué modo permite volar y atravesar bloques sin interactuar con el mundo?"
+opciones = ["Creativo", "Aventura", "Espectador", "Extremo"]
+correcta = "Espectador"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué tamaño horizontal tiene un chunk?"
+opciones = ["8 × 8 bloques", "16 × 16 bloques", "32 × 32 bloques", "64 × 64 bloques"]
+correcta = "16 × 16 bloques"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuántos bloques de distancia, como máximo, hay en cada dirección desde el centro del mundo?"
+opciones = ["30 millones", "3 millones", "300 millones", "30 000"]
+correcta = "30 millones"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué bloque se hace el marco de un portal al Nether?"
+opciones = ["Roca", "Bedrock", "Ladrillo del Nether", "Obsidiana"]
+correcta = "Obsidiana"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué herramienta mínima hace falta para obtener obsidiana?"
+opciones = ["Pico de hierro", "Pico de piedra", "Pico de oro", "Pico de diamante"]
+correcta = "Pico de diamante"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué bloque brillante se necesita para fabricar un nexo de reaparición?"
+opciones = ["Piedra luminosa", "Linterna marina", "Obsidiana llorosa", "Bloque de redstone"]
+correcta = "Obsidiana llorosa"
+tiempo = 30
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué se recarga un nexo de reaparición?"
+opciones = ["Polvo de redstone", "Piedra luminosa", "Perlas de ender", "Lingotes de oro"]
+correcta = "Piedra luminosa"
+tiempo = 30
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué se fabrica un lingote de netherita?"
+opciones = ["Cuatro fragmentos de netherita y cuatro lingotes de oro", "Cuatro fragmentos de netherita y cuatro diamantes", "Un diamante y ocho lingotes de oro", "Nueve fragmentos de netherita"]
+correcta = "Cuatro fragmentos de netherita y cuatro lingotes de oro"
+tiempo = 30
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué mineral se obtienen los fragmentos de netherita?"
+opciones = ["Escombros ancestrales", "Cuarzo del Nether", "Pepitas de oro", "Piedra luminosa"]
+correcta = "Escombros ancestrales"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Para qué se usa la mesa de herrería?"
+opciones = ["Para reparar herramientas", "Para fundir minerales", "Para fabricar pociones", "Para mejorar equipo con plantillas, por ejemplo a netherita"]
+correcta = "Para mejorar equipo con plantillas, por ejemplo a netherita"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué herramienta mínima se necesita para minar diamantes?"
+opciones = ["Pico de piedra", "Pico de madera", "Pico de hierro", "Pico de oro"]
+correcta = "Pico de hierro"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué encantamiento hace que un mineral suelte el propio bloque?"
+opciones = ["Fortuna", "Toque de seda", "Eficiencia", "Reparación"]
+correcta = "Toque de seda"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hace el encantamiento Reparación?"
+opciones = ["Evita que se rompa nunca", "Repara el objeto con la experiencia que recoges", "Duplica su daño", "Lo hace flotar"]
+correcta = "Repara el objeto con la experiencia que recoges"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hace el encantamiento Paso helado en las botas?"
+opciones = ["Convierte el agua bajo tus pies en hielo", "Te protege de la lava", "Te permite volar", "Te hace inmune a las caídas"]
+correcta = "Convierte el agua bajo tus pies en hielo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el nivel máximo de Filo que da la mesa de encantamientos?"
+opciones = ["III", "IV", "VI", "V"]
+correcta = "V"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué objeto se necesita para fabricar un faro?"
+opciones = ["Perla de ender", "Corazón del mar", "Estrella del Nether", "Cristal del End"]
+correcta = "Estrella del Nether"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estos bloques NO sirve para la pirámide de un faro?"
+opciones = ["Bloque de hierro", "Bloque de oro", "Bloque de redstone", "Bloque de esmeralda"]
+correcta = "Bloque de redstone"
+tiempo = 30
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde se encuentran los élitros?"
+opciones = ["En los monumentos oceánicos", "En las naves del End", "En las mansiones del bosque", "En las fortalezas del Nether"]
+correcta = "En las naves del End"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué se repara un élitro en un yunque?"
+opciones = ["Membrana de fantasma", "Cuero", "Lingotes de hierro", "Escamas de tortuga"]
+correcta = "Membrana de fantasma"
+tiempo = 30
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué dos materiales se necesitan para fabricar TNT?"
+opciones = ["Pólvora y roca", "Carbón y arena", "Redstone y grava", "Pólvora y arena"]
+correcta = "Pólvora y arena"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué ingredientes lleva una tarta?"
+opciones = ["Leche, miel, huevo y cacao", "Agua, azúcar, trigo y manzana", "Leche, azúcar, zanahoria y trigo", "Leche, azúcar, huevo y trigo"]
+correcta = "Leche, azúcar, huevo y trigo"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué se necesita para fabricar un tocadiscos?"
+opciones = ["Tablones y un lingote de oro", "Roca y redstone", "Tablones y un diamante", "Hierro y un disco"]
+correcta = "Tablones y un diamante"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué se necesita para fabricar una brújula?"
+opciones = ["Lingotes de oro y redstone", "Lingotes de hierro y polvo de redstone", "Hierro y una perla de ender", "Diamantes y lapislázuli"]
+correcta = "Lingotes de hierro y polvo de redstone"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué se fabrican las antorchas?"
+opciones = ["Carbón o carbón vegetal y un palo", "Madera y piedra luminosa", "Polvo de blaze y un palo", "Redstone y un palo"]
+correcta = "Carbón o carbón vegetal y un palo"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué se necesita para fabricar un escudo?"
+opciones = ["Tablones y un lingote de hierro", "Tablones y un diamante", "Roca y cuero", "Lingotes de hierro solamente"]
+correcta = "Tablones y un lingote de hierro"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué se necesita para fabricar un ojo de ender?"
+opciones = ["Una perla de ender y un diamante", "Una esmeralda y polvo de blaze", "Dos perlas de ender", "Una perla de ender y polvo de blaze"]
+correcta = "Una perla de ender y polvo de blaze"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde está el portal que lleva al End?"
+opciones = ["En un monumento oceánico", "En una aldea", "En una fortaleza subterránea", "En una mansión del bosque"]
+correcta = "En una fortaleza subterránea"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué arma hace más daño cuanto más cae el jugador antes de golpear?"
+opciones = ["Tridente", "Maza", "Ballesta", "Hacha de netherita"]
+correcta = "Maza"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué actualización se añadió el Cerezal?"
+opciones = ["Nether Update (1.16)", "Trails & Tales (1.20)", "The Wild Update (1.19)", "Tricky Trials (1.21)"]
+correcta = "Trails & Tales (1.20)"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué actualización llegó el pantano de manglar?"
+opciones = ["The Wild Update", "Update Aquatic", "Nether Update", "Village & Pillage"]
+correcta = "The Wild Update"
+tiempo = 30
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué actualización añadió ahogados, delfines y tortugas?"
+opciones = ["Nether Update", "Village & Pillage", "Tricky Trials", "Update Aquatic"]
+correcta = "Update Aquatic"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué actualización renovó el Nether con piglins, hoglins y lavagantes?"
+opciones = ["Update Aquatic", "The Wild Update", "Nether Update", "Trails & Tales"]
+correcta = "Nether Update"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué actualización añadió saqueadores, pandas y ballestas?"
+opciones = ["Update Aquatic", "Buzzy Bees", "Village & Pillage", "Nether Update"]
+correcta = "Village & Pillage"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué actualización añadió las cámaras de desafío y la maza?"
+opciones = ["The Wild Update", "Tricky Trials", "Trails & Tales", "Nether Update"]
+correcta = "Tricky Trials"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué bioma viven los ajolotes?"
+opciones = ["Cuevas frondosas", "Desierto", "Tundra", "Picos de hielo"]
+correcta = "Cuevas frondosas"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué bioma viven las mooshroom?"
+opciones = ["Cerezal", "Tierras baldías", "Pantano", "Campo de champiñones"]
+correcta = "Campo de champiñones"
+tiempo = 20
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué particularidad tiene el campo de champiñones?"
+opciones = ["Solo hay agua", "Siempre es de noche", "Hay diamantes en la superficie", "No aparecen monstruos hostiles de forma natural"]
+correcta = "No aparecen monstruos hostiles de forma natural"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué criatura es la única que aparece de forma natural en las tres dimensiones?"
+opciones = ["Creeper", "Blaze", "Enderman", "Ghast"]
+correcta = "Enderman"
+tiempo = 30
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué se transforma un zombi que pasa mucho tiempo bajo el agua?"
+opciones = ["Esqueleto", "Ahogado", "Piglin zombificado", "Aldeano zombi"]
+correcta = "Ahogado"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Para qué sirve una magnetita?"
+opciones = ["Para que una brújula apunte hacia ella", "Para atraer objetos del suelo", "Para curar a las criaturas", "Para teletransportarse"]
+correcta = "Para que una brújula apunte hacia ella"
+tiempo = 30
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Sobre qué bloque crece la verruga del Nether?"
+opciones = ["Arena de almas", "Tierra", "Roca del Nether", "Arena"]
+correcta = "Arena de almas"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se publicó la versión completa 1.0 de Minecraft?"
+min = 2009
+max = 2015
+paso = 1
+respuesta = 2011
+tolerancia = 0
+inicio = 2013
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se presentó la primera versión pública de Minecraft?"
+min = 2007
+max = 2012
+paso = 1
+respuesta = 2009
+tolerancia = 0
+inicio = 2011
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año compró Microsoft la empresa Mojang?"
+min = 2011
+max = 2018
+paso = 1
+respuesta = 2014
+tolerancia = 0
+inicio = 2012
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos millones de dólares pagó Microsoft por Mojang?"
+min = 500
+max = 5000
+paso = 100
+respuesta = 2500
+tolerancia = 200
+inicio = 1000
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos minutos reales dura un día completo en Minecraft?"
+min = 5
+max = 60
+paso = 1
+respuesta = 20
+tolerancia = 0
+inicio = 10
+dificultad = 1
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos corazones de vida tiene el jugador al empezar?"
+min = 2
+max = 30
+paso = 1
+respuesta = 10
+tolerancia = 0
+inicio = 5
+dificultad = 1
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos puntos de vida tiene el Enderdragón? (cada corazón son 2 puntos)"
+min = 50
+max = 500
+paso = 10
+respuesta = 200
+tolerancia = 0
+inicio = 100
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos puntos de vida tiene el Warden? (cada corazón son 2 puntos)"
+min = 100
+max = 1000
+paso = 10
+respuesta = 500
+tolerancia = 0
+inicio = 300
+dificultad = 3
+tiempo = 30
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos puntos de vida tiene un enderman? (cada corazón son 2 puntos)"
+min = 10
+max = 100
+paso = 5
+respuesta = 40
+tolerancia = 0
+inicio = 20
+dificultad = 3
+tiempo = 30
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos puntos de experiencia suelta el Enderdragón la primera vez que lo derrotas?"
+min = 1000
+max = 30000
+paso = 1000
+respuesta = 12000
+tolerancia = 0
+inicio = 5000
+dificultad = 3
+tiempo = 30
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos bloques de obsidiana hacen falta como mínimo para un portal al Nether (sin esquinas)?"
+min = 4
+max = 24
+paso = 1
+respuesta = 10
+tolerancia = 0
+inicio = 14
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos marcos tiene el portal del End?"
+min = 4
+max = 24
+paso = 1
+respuesta = 12
+tolerancia = 0
+inicio = 8
+dificultad = 1
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "Por cada bloque que avanzas en el Nether, ¿cuántos avanzas en el Overworld?"
+min = 2
+max = 20
+paso = 1
+respuesta = 8
+tolerancia = 0
+inicio = 4
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas librerías hacen falta alrededor de una mesa de encantamientos para el máximo nivel?"
+min = 5
+max = 30
+paso = 1
+respuesta = 15
+tolerancia = 0
+inicio = 8
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuál es el nivel de encantamiento más alto que ofrece la mesa de encantamientos?"
+min = 10
+max = 60
+paso = 5
+respuesta = 30
+tolerancia = 0
+inicio = 20
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se estrenó la película de Minecraft?"
+min = 2020
+max = 2028
+paso = 1
+respuesta = 2025
+tolerancia = 0
+inicio = 2023
+dificultad = 1
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año nació Markus «Notch» Persson?"
+min = 1965
+max = 1995
+paso = 1
+respuesta = 1979
+tolerancia = 0
+inicio = 1985
+dificultad = 3
+tiempo = 30
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se añadió Alex como aspecto por defecto?"
+min = 2011
+max = 2019
+paso = 1
+respuesta = 2014
+tolerancia = 0
+inicio = 2012
+dificultad = 3
+tiempo = 30
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año empezó la fase Beta de Minecraft?"
+min = 2008
+max = 2014
+paso = 1
+respuesta = 2010
+tolerancia = 0
+inicio = 2012
+dificultad = 3
+tiempo = 30
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos huecos tiene un cofre simple?"
+min = 9
+max = 60
+paso = 1
+respuesta = 27
+tolerancia = 0
+inicio = 40
+dificultad = 1
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿De cuántos colores se puede teñir la lana?"
+min = 8
+max = 32
+paso = 1
+respuesta = 16
+tolerancia = 0
+inicio = 10
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos lingotes de hierro hacen falta en total para un yunque (contando los de sus bloques)?"
+min = 10
+max = 50
+paso = 1
+respuesta = 31
+tolerancia = 0
+inicio = 20
+dificultad = 3
+tiempo = 30
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos días de juego sin dormir hacen falta para que aparezcan fantasmas?"
+min = 1
+max = 10
+paso = 1
+respuesta = 3
+tolerancia = 0
+inicio = 5
+dificultad = 3
+tiempo = 30
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos segundos de fuego añade cada nivel de Aspecto ígneo?"
+min = 1
+max = 10
+paso = 1
+respuesta = 4
+tolerancia = 0
+inicio = 7
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos lingotes de hierro lleva una tolva (además del cofre)?"
+min = 1
+max = 12
+paso = 1
+respuesta = 5
+tolerancia = 0
+inicio = 8
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos bloques de roca hacen falta para fabricar un horno?"
+min = 2
+max = 16
+paso = 1
+respuesta = 8
+tolerancia = 0
+inicio = 4
+dificultad = 1
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos niveles tiene la pirámide más grande de un faro?"
+min = 1
+max = 10
+paso = 1
+respuesta = 4
+tolerancia = 0
+inicio = 6
+dificultad = 3
+tiempo = 30
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas porciones tiene una tarta entera?"
+min = 3
+max = 12
+paso = 1
+respuesta = 7
+tolerancia = 0
+inicio = 4
+dificultad = 1
+tiempo = 20
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos tablones se necesitan para fabricar una mesa de trabajo?"
+min = 1
+max = 12
+paso = 1
+respuesta = 4
+tolerancia = 0
+inicio = 2
+dificultad = 1
+tiempo = 20

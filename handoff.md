@@ -41,9 +41,13 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   cambios de puesto y premios de ronda. El flujo y los mensajes están en `docs/arquitectura.md`.
 - Elección personal `picking` para estrella, peor y especialidad. En la ronda especialista
   `_qs(cur, pid)` identifica la pregunta de cada jugador. Solo entran tipos autónomos.
-  F5 añade tres especialidades y hay 46 preguntas en cuatro temas. Ver `docs/especialistas.md`.
-- F4 con 7.654 originales contando mapas. Las 12 mecánicas suman 40 originales más 1.730 variantes
-  en 11 categorías normales. Solo `load_library` genera variantes. `source_keys` reserva los hechos
+  Hay 14 especialidades con 1.906 preguntas, sin variantes. Ver `docs/especialistas.md`.
+  Cine, Madrid-Barça y Pokémon están en `preguntas/_olvidados/`. No crear categorías vacías.
+  En obras, solo preguntas sobre el contenido. Pendientes de revisión los siete enunciados
+  compartidos con categorías normales, el deslizador de Induráin, la pista de Ultrón, las dos
+  preguntas del Miura y 12 test de La que se avecina sin barajar con la primera opción correcta.
+- 8.845 originales contando mapas y especialidades. Las 12 mecánicas suman 40 originales más
+  1.465 variantes en 11 categorías normales. Solo `load_library` genera variantes. `source_keys` reserva los hechos
   de origen y `reading_key` reutiliza las lecturas. Ver `docs/adaptaciones.md` y `tests/test_adaptations.py`.
 - F2 y F6 ya estaban integradas. Alicia usa `presentadora/frases.toml`, `host/presenter.py`,
   `web/js/voice.js` y `web/js/bubble.js`. Leer `docs/presentadora.md` antes de cambiar el tono.
@@ -133,7 +137,7 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
 
 ## Verificación y trampas
 
-- 315 pruebas pasan con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`.
+- 314 pruebas pasan con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`.
   Reconexión con WebSocket simulado en `node --test tests/test_net.mjs` (2 pruebas).
   `pytest.ini` restringe el descubrimiento a `tests/` para evitar carpetas de datos de Edge.
   Marcar pruebas de elección personal con `@pytest.mark.picks`. El resto salta esa fase.

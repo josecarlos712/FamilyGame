@@ -1,0 +1,968 @@
+# Categoría especialista: solo sale en la ronda «Especialista» para quien la haya elegido.
+# Solo valen tipos que se juegan en el móvil (test, slider, rango, mapa…). Añade preguntas con el editor.
+[categoria]
+nombre = "Anime"
+icono = "🍥"
+color = "#f76707"
+descripcion = "Series, personajes y estudios de animación japonesa"
+especialista = true
+
+# Fuentes:
+# - https://en.wikipedia.org/wiki/Heidi,_Girl_of_the_Alps
+# - https://en.wikipedia.org/wiki/Mazinger_Z
+# - https://en.wikipedia.org/wiki/Doraemon
+# - https://en.wikipedia.org/wiki/Crayon_Shin-chan
+# - https://en.wikipedia.org/wiki/Captain_Tsubasa
+# - https://en.wikipedia.org/wiki/Dragon_Ball
+# - https://en.wikipedia.org/wiki/Dragon_Ball_Z
+# - https://en.wikipedia.org/wiki/Sailor_Moon
+# - https://en.wikipedia.org/wiki/One_Piece
+# - https://en.wikipedia.org/wiki/Naruto
+# - https://en.wikipedia.org/wiki/Attack_on_Titan
+# - https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba
+# - https://en.wikipedia.org/wiki/Hayao_Miyazaki
+# - https://en.wikipedia.org/wiki/List_of_Studio_Ghibli_works
+# - https://en.wikipedia.org/wiki/My_Neighbor_Totoro
+# - https://en.wikipedia.org/wiki/Spirited_Away
+# - https://en.wikipedia.org/wiki/Princess_Mononoke
+# - https://en.wikipedia.org/wiki/Howl%27s_Moving_Castle_(film)
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la institutriz severa de la casa de Clara en Frankfurt?"
+opciones = ["Señorita Dete", "Señora Sesemann", "Señorita Brigitte", "Señorita Rottenmeier"]
+correcta = "Señorita Rottenmeier"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién enseña a leer y escribir a Heidi en Frankfurt?"
+opciones = ["La abuela de Clara", "La señorita Rottenmeier", "El tutor de la casa", "Su tía Dete"]
+correcta = "La abuela de Clara"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el malvado científico que lanza las Bestias Mecánicas contra Mazinger Z?"
+opciones = ["Dr. Hell", "Dr. Slump", "Dr. Nefario", "Dr. Robotnik"]
+correcta = "Dr. Hell"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué material está hecho Mazinger Z?"
+opciones = ["Adamantium", "Vibranium", "Mithril", "Superaleación Z"]
+correcta = "Superaleación Z"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde se acopla la nave Hover Pilder para pilotar a Mazinger Z?"
+opciones = ["En el pecho", "En la cabeza", "En la espalda", "En un pie"]
+correcta = "En la cabeza"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué tiene miedo Doraemon?"
+opciones = ["De los perros", "De la oscuridad", "De las arañas", "De los ratones"]
+correcta = "De los ratones"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el niño al que ayuda Doraemon?"
+opciones = ["Nobita", "Suneo", "Dekisugi", "Shin-chan"]
+correcta = "Nobita"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde guarda Doraemon sus inventos del futuro?"
+opciones = ["En una mochila mágica", "En su cabeza", "En un bolsillo cuatridimensional", "En el cajón de Nobita"]
+correcta = "En un bolsillo cuatridimensional"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "Según la historia, ¿por qué es azul Doraemon?"
+opciones = ["Porque se pintó de ese color", "Por un fallo de fábrica", "Por la tristeza tras perder sus orejas", "Porque se oxidó"]
+correcta = "Por la tristeza tras perder sus orejas"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué permite hacer el «Take-Copter», una pieza de bambú que se pone en la cabeza?"
+opciones = ["Volar", "Hacerse invisible", "Viajar en el tiempo", "Hablar con animales"]
+correcta = "Volar"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién envía a Doraemon al pasado para cuidar de Nobita?"
+opciones = ["El hijo de Nobita", "El profesor de Nobita", "Su hermana Dorami", "El tataranieto de Nobita"]
+correcta = "El tataranieto de Nobita"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué significa «dora» en el nombre Doraemon?"
+opciones = ["Cascabel", "Gato callejero", "Futuro", "Azul"]
+correcta = "Gato callejero"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el pueblo donde vive Shin-chan?"
+opciones = ["Nerima", "Kasukabe", "Shibuya", "Konoha"]
+correcta = "Kasukabe"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué verdura odia Shin-chan, hasta el punto de usarla como frase para ligar?"
+opciones = ["El brócoli", "La zanahoria", "La berenjena", "El pimiento verde"]
+correcta = "El pimiento verde"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué animal imita Shin-chan en su gag basado en la canción infantil «Zou-san»?"
+opciones = ["El elefante", "El mono", "El gato", "El pingüino"]
+correcta = "El elefante"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el título original japonés de «Oliver y Benji»?"
+opciones = ["Captain Tsubasa", "Inazuma Eleven", "Slam Dunk", "Hajime no Ippo"]
+correcta = "Captain Tsubasa"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el lema de Tsubasa (Oliver) sobre su relación con el balón?"
+opciones = ["«El balón es mi vida»", "«El balón nunca miente»", "«El balón es mi amigo»", "«El balón es mi espada»"]
+correcta = "«El balón es mi amigo»"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué posición ocupa Genzo Wakabayashi (Benji) en el equipo?"
+opciones = ["Delantero", "Defensa", "Portero", "Centrocampista"]
+correcta = "Portero"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué le salvó de ser atropellado por un autobús cuando Tsubasa era casi un bebé?"
+opciones = ["El balón, que amortiguó el golpe", "Un perro", "Su madre", "Roberto Hongo"]
+correcta = "El balón, que amortiguó el golpe"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué nacionalidad tiene Roberto Hongo, el entrenador de Tsubasa?"
+opciones = ["Japonesa", "Argentina", "Alemana", "Brasileña"]
+correcta = "Brasileña"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el nombre de nacimiento de Goku, el que recibió en el planeta Vegeta?"
+opciones = ["Raditz", "Kakarot", "Bardock", "Turles"]
+correcta = "Kakarot"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es el hermano mayor de Goku que llega a la Tierra al inicio de Dragon Ball Z?"
+opciones = ["Nappa", "Vegeta", "Piccolo", "Raditz"]
+correcta = "Raditz"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué dos técnicas aprende Goku del Rey Kai en el más allá?"
+opciones = ["Kaioken y Genkidama", "Kamehameha y Makankosappo", "Taiyoken y Kienzan", "Final Flash y Masenko"]
+correcta = "Kaioken y Genkidama"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuánto mide el Camino de la Serpiente que recorre Goku para llegar a la morada del Rey Kai?"
+opciones = ["Mil kilómetros", "Cien mil kilómetros", "Un millón de kilómetros", "Diez millones de kilómetros"]
+correcta = "Un millón de kilómetros"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué título tiene Vegeta como miembro de su raza?"
+opciones = ["Rey de los Saiyajin", "Guerrero legendario", "Príncipe de todos los Saiyajin", "Emperador del universo"]
+correcta = "Príncipe de todos los Saiyajin"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "Tras el borrado de seis de ellos por Zeno, ¿cuántos universos quedan en Dragon Ball Super?"
+opciones = ["Diez", "Dieciocho", "Siete", "Doce"]
+correcta = "Doce"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la gata que acompaña a Usagi y le revela que es Sailor Moon?"
+opciones = ["Artemis", "Luna", "Diana", "Minina"]
+correcta = "Luna"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué guerrera Sailor es sacerdotisa de un santuario sintoísta?"
+opciones = ["Sailor Mercury", "Sailor Jupiter", "Sailor Venus", "Sailor Mars"]
+correcta = "Sailor Mars"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué se dedica Michiru, la futura Sailor Neptune?"
+opciones = ["Es violinista", "Es pilota de carreras", "Es cantante", "Es estudiante de física"]
+correcta = "Es violinista"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es Chibiusa en Sailor Moon?"
+opciones = ["La hermana pequeña de Usagi", "Una guerrera de la Luna", "La hija futura de Usagi y Mamoru", "La reina de la Luna"]
+correcta = "La hija futura de Usagi y Mamoru"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué guerrera Sailor protagonizó el manga previo «Codename: Sailor V»?"
+opciones = ["Sailor Moon", "Sailor Mars", "Sailor Venus", "Sailor Pluto"]
+correcta = "Sailor Venus"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué fruta del diablo hizo que Luffy tuviera el cuerpo de goma?"
+opciones = ["La Mera Mera", "La Hito Hito", "La Bara Bara", "La Gomu Gomu"]
+correcta = "La Gomu Gomu"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué animal es Tony Tony Chopper, el médico de los Sombrero de Paja?"
+opciones = ["Un mapache", "Un reno", "Un oso", "Un zorro"]
+correcta = "Un reno"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué habilidad especial tiene Nico Robin, la arqueóloga de la tripulación?"
+opciones = ["Dominar el fuego", "Leer los Poneglyphs", "Ver el futuro", "Hablar con animales"]
+correcta = "Leer los Poneglyphs"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el barco que sustituye al Going Merry?"
+opciones = ["Red Force", "Moby Dick", "Oro Jackson", "Thousand Sunny"]
+correcta = "Thousand Sunny"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué serie de dibujos vikinga vio de niño Eiichiro Oda y le animó a crear un manga de piratas?"
+opciones = ["Vicky el Vikingo", "Heidi", "Marco", "Mazinger Z"]
+correcta = "Vicky el Vikingo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué suena el nombre de la técnica «Onigiri» de Zoro, escrita como «corte de demonio»?"
+opciones = ["A un cuchillo", "A una sopa", "A una bola de arroz", "A un dragón"]
+correcta = "A una bola de arroz"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué mar comienza el viaje de Luffy?"
+opciones = ["East Blue", "North Blue", "West Blue", "South Blue"]
+correcta = "East Blue"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué criatura sellaron en el cuerpo de Naruto al nacer?"
+opciones = ["El dragón de ocho cabezas", "El zorro de nueve colas", "El tigre de tres colas", "El tejón de una cola"]
+correcta = "El zorro de nueve colas"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién destruyó casi todo el clan Uchiha?"
+opciones = ["Orochimaru", "Itachi", "Madara", "Kakashi"]
+correcta = "Itachi"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién se convierte en la Quinta Hokage tras ser buscada por Naruto y Jiraiya?"
+opciones = ["Sakura", "Kushina", "Tsume", "Tsunade"]
+correcta = "Tsunade"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con quién se casa Naruto, ya adulto?"
+opciones = ["Hinata Hyuga", "Sakura Haruno", "Ino Yamanaka", "Temari"]
+correcta = "Hinata Hyuga"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién se revela como Tobi, el enmascarado de Akatsuki?"
+opciones = ["Madara Uchiha", "Kabuto", "Obito Uchiha", "Nagato"]
+correcta = "Obito Uchiha"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la primera muralla, la más exterior, de Ataque a los Titanes?"
+opciones = ["Muro María", "Muro Rose", "Muro Sina", "Muro Trost"]
+correcta = "Muro María"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es el Titán Hembra, compañera de Eren en el ejército?"
+opciones = ["Mikasa Ackerman", "Historia Reiss", "Hange Zoë", "Annie Leonhart"]
+correcta = "Annie Leonhart"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es el comandante de la Legión de Reconocimiento al principio de la serie?"
+opciones = ["Levi Ackerman", "Erwin Smith", "Kenny Ackerman", "Zeke Yeager"]
+correcta = "Erwin Smith"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años más vive quien hereda el poder de uno de los nueve Titanes?"
+min = 5
+max = 30
+paso = 1
+respuesta = 13
+tolerancia = 0
+inicio = 20
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué se dedicaba Tanjiro antes de que asesinaran a su familia?"
+opciones = ["Pescaba", "Era herrero", "Cultivaba arroz", "Vendía carbón"]
+correcta = "Vendía carbón"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué flor produce un veneno capaz de matar a los demonios?"
+opciones = ["La glicina", "El loto", "El cerezo", "El crisantemo"]
+correcta = "La glicina"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué demonio mata al Pilar de la Llama Rengoku en El tren infinito?"
+opciones = ["Doma", "Kokushibo", "Akaza", "Muzan"]
+correcta = "Akaza"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué estilo original deriva la Danza del Dios del Fuego (Hinokami Kagura) de Tanjiro?"
+opciones = ["La Respiración del Sol", "La Respiración del Agua", "La Respiración de la Llama", "La Respiración del Trueno"]
+correcta = "La Respiración del Sol"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué época de Japón transcurre Demon Slayer?"
+opciones = ["La era Edo", "La era Meiji", "La era Heian", "La era Taishō"]
+correcta = "La era Taishō"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué personaje es la mascota de Studio Ghibli?"
+opciones = ["Kiki", "Ponyo", "Calcifer", "Totoro"]
+correcta = "Totoro"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llaman las dos hermanas protagonistas de Mi vecino Totoro?"
+opciones = ["Satsuki y Mei", "Chihiro y Haku", "Sophie y Lettie", "Kiki y Tombo"]
+correcta = "Satsuki y Mei"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué medio de transporte con forma de animal aparece en Mi vecino Totoro?"
+opciones = ["Un trenpez", "Un perro-taxi", "Un gatobús", "Un autobús-pájaro"]
+correcta = "Un gatobús"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué lleva Mei de camino al hospital para su madre?"
+opciones = ["Un ramo de flores", "Una bolsa de bellotas", "Una mazorca de maíz", "Un cuenco de arroz"]
+correcta = "Una mazorca de maíz"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué tipo de árbol vive Totoro?"
+opciones = ["Un alcanforero", "Un cerezo", "Un roble", "Un ginkgo"]
+correcta = "Un alcanforero"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué le quita Yubaba a Chihiro para controlarla en El viaje de Chihiro?"
+opciones = ["Su voz", "Sus zapatos", "Su recuerdo de la familia", "Su nombre"]
+correcta = "Su nombre"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "En El viaje de Chihiro, ¿qué es realmente Haku?"
+opciones = ["Un dios del bosque", "El espíritu del río Kohaku", "Un hijo de Yubaba", "Un guardián del balneario"]
+correcta = "El espíritu del río Kohaku"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el espíritu silencioso de máscara blanca que ofrece oro en el balneario?"
+opciones = ["Kamaji", "Sin Cara", "Boh", "Zeniba"]
+correcta = "Sin Cara"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué parentesco tiene Zeniba con Yubaba?"
+opciones = ["Es su madre", "Es su hija", "Es su prima", "Es su hermana gemela"]
+correcta = "Es su hermana gemela"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es Ashitaka en La princesa Mononoke?"
+opciones = ["El último príncipe del pueblo emishi", "Un cazador de lobos", "El jefe de Irontown", "Un monje errante"]
+correcta = "El último príncipe del pueblo emishi"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué animales han criado a San, la «princesa Mononoke»?"
+opciones = ["Jabalíes", "Osos", "Lobos", "Ciervos"]
+correcta = "Lobos"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué se dedica Sophie antes de ser maldecida en El castillo ambulante?"
+opciones = ["Es sombrerera", "Es panadera", "Es costurera", "Es florista"]
+correcta = "Es sombrerera"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué es Calcifer, el que da vida al castillo de Howl?"
+opciones = ["Un espíritu del viento", "Un lobo mágico", "Un mago anciano", "Un demonio de fuego"]
+correcta = "Un demonio de fuego"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hace Heidi con el gatito que esconde en casa de Clara?"
+opciones = ["Se lo lleva a los Alpes", "Lo cuida a escondidas hasta que lo descubren", "Se lo regala a Pedro", "Se lo da a Sebastian para siempre"]
+correcta = "Lo cuida a escondidas hasta que lo descubren"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué le pasa a Heidi en Frankfurt para que la casa crea que hay un fantasma?"
+opciones = ["Habla con los muebles", "Camina dormida por la noche", "Toca el piano de madrugada", "Se escapa por la ventana"]
+correcta = "Camina dormida por la noche"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién construye Mazinger Z como arma secreta?"
+opciones = ["El Dr. Hell", "Tetsuya Tsurugi", "El barón Ashura", "El profesor Juzo Kabuto, abuelo de Koji"]
+correcta = "El profesor Juzo Kabuto, abuelo de Koji"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo es el barón Ashura, mano derecha del Dr. Hell?"
+opciones = ["Mitad hombre, mitad mujer", "Medio robot, medio humano", "Mitad lobo, mitad hombre", "Un fantasma"]
+correcta = "Mitad hombre, mitad mujer"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué antigua civilización dejó los gigantes de acero que halla el Dr. Hell?"
+opciones = ["El Imperio Romano", "Los mayas", "El Imperio Micénico", "Los vikingos"]
+correcta = "El Imperio Micénico"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué permite hacer la Puerta «a cualquier parte» de Doraemon?"
+opciones = ["Viajar en el tiempo", "Volverse invisible", "Ir al lugar en el que piensas", "Hablar cualquier idioma"]
+correcta = "Ir al lugar en el que piensas"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Dónde está escondida la máquina del tiempo que usa Nobita?"
+opciones = ["En el cajón de su escritorio", "En el armario", "En el jardín", "En la mochila de Doraemon"]
+correcta = "En el cajón de su escritorio"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hace el «Pañuelo del Tiempo» de Doraemon?"
+opciones = ["Detiene el reloj", "Teletransporta a quien lo toca", "Borra la memoria", "Hace envejecer o rejuvenecer objetos y personas"]
+correcta = "Hace envejecer o rejuvenecer objetos y personas"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A qué se dedica el padre de Tsubasa (Oliver)?"
+opciones = ["Es futbolista", "Es capitán de barco y viaja por el mundo", "Es entrenador", "Es pescador local"]
+correcta = "Es capitán de barco y viaja por el mundo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué prefectura japonesa está la ciudad ficticia de Nankatsu?"
+opciones = ["Osaka", "Shizuoka", "Hokkaido", "Okinawa"]
+correcta = "Shizuoka"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién da el golpe final a Raditz con el Makankosappo?"
+opciones = ["Goku", "Krilin", "Gohan", "Piccolo"]
+correcta = "Piccolo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hace Vegeta con una luna artificial?"
+opciones = ["Se transforma en Gran Simio", "Destruye la Tierra", "Se hace invisible", "Invoca a Shenlong"]
+correcta = "Se transforma en Gran Simio"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién entrena a Gohan en plena naturaleza antes de la llegada de los saiyajin?"
+opciones = ["Krilin", "Vegeta", "Piccolo", "El Rey Kai"]
+correcta = "Piccolo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué hace Vegeta con Nappa cuando este falla ante Goku?"
+opciones = ["Lo cura", "Lo expulsa", "Lo ejecuta", "Lo entrena"]
+correcta = "Lo ejecuta"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué reino es princesa Sailor Moon en su vida pasada?"
+opciones = ["Del Reino de la Luna", "Del Reino de Marte", "Del Reino de las Estrellas", "Del Reino de la Tierra"]
+correcta = "Del Reino de la Luna"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué son en realidad los Three Lights, el grupo de cantantes famosos?"
+opciones = ["Tres villanas", "Guerreras de Plutón", "Hermanas de Mamoru", "Las Sailor Starlights"]
+correcta = "Las Sailor Starlights"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué guerrera Sailor es una alumna nueva, alta y fuerte?"
+opciones = ["Sailor Mercurio", "Sailor Júpiter", "Sailor Venus", "Sailor Saturno"]
+correcta = "Sailor Júpiter"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es el espadachín de los Sombrero de Paja?"
+opciones = ["Sanji", "Roronoa Zoro", "Usopp", "Jimbei"]
+correcta = "Roronoa Zoro"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué cocinero de los Sombrero de Paja es muy caballeroso con las mujeres?"
+opciones = ["Zoro", "Franky", "Brook", "Sanji"]
+correcta = "Sanji"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué poder innato permite potenciar la observación y el combate según la voluntad?"
+opciones = ["El Haki", "La fruta del diablo", "El Chakra", "El Ki"]
+correcta = "El Haki"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué pierden los usuarios de una fruta del diablo?"
+opciones = ["El oído", "La memoria", "La capacidad de nadar", "La fuerza de voluntad"]
+correcta = "La capacidad de nadar"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué pirata histórico se basa Marshall D. Teach?"
+opciones = ["Capitán Kidd", "Francis Drake", "Barbanegra", "Barbarroja"]
+correcta = "Barbanegra"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué sueña ser Naruto Uzumaki?"
+opciones = ["Hokage de su aldea", "Shinobi anónimo", "Jefe de Akatsuki", "Maestro ninja"]
+correcta = "Hokage de su aldea"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es el maestro del Equipo 7?"
+opciones = ["Iruka Umino", "Jiraiya", "Hiruzen Sarutobi", "Kakashi Hatake"]
+correcta = "Kakashi Hatake"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué puede hacer el Sharingan del clan Uchiha?"
+opciones = ["Volar", "Copiar técnicas e ilusiones", "Volverse invisible", "Controlar el agua"]
+correcta = "Copiar técnicas e ilusiones"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A quién promete vengar Eren Yeager al comienzo de Ataque a los Titanes?"
+opciones = ["A su hermana", "A su madre, exterminando a los Titanes", "A su hermano mayor", "A Mikasa"]
+correcta = "A su madre, exterminando a los Titanes"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el equipo de maniobras para moverse por el aire que usan los soldados?"
+opciones = ["Jet pack", "Traje de gravedad", "Alas de acero", "Equipo de maniobras tridimensional"]
+correcta = "Equipo de maniobras tridimensional"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es Kenny Ackerman respecto a Levi?"
+opciones = ["Su tío", "Su padre", "Su hermano", "Su maestro"]
+correcta = "Su tío"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué identidad oculta tiene Krista Lenz?"
+opciones = ["La Titán Hembra", "La Titán Colosal", "Historia Reiss, de la familia real", "Una espía de Marley"]
+correcta = "Historia Reiss, de la familia real"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es el progenitor de todos los demonios y el villano de Demon Slayer?"
+opciones = ["Akaza", "Doma", "Muzan Kibutsuji", "Kokushibo"]
+correcta = "Muzan Kibutsuji"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién es el Pilar del Agua que encuentra a Tanjiro y Nezuko?"
+opciones = ["Giyu Tomioka", "Kyojuro Rengoku", "Zenitsu", "Sakonji Urokodaki"]
+correcta = "Giyu Tomioka"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién desarrolla la cura para Nezuko?"
+opciones = ["Kagaya", "Yushiro", "Giyu", "Tamayo"]
+correcta = "Tamayo"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la aleación con la que se fabrican las espadas que matan demonios?"
+opciones = ["Tamahagane", "Nichirin", "Mithril", "Adamantium"]
+correcta = "Nichirin"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué animales se convierten los padres de Chihiro en El viaje de Chihiro?"
+opciones = ["En ranas", "En cerdos", "En perros", "En gatos"]
+correcta = "En cerdos"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué animal convierte Zeniba al hijo de Yubaba?"
+opciones = ["En un pájaro", "En una rana", "En un gato", "En un ratón"]
+correcta = "En un ratón"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llaman los pequeños espíritus blancos del bosque en La princesa Mononoke?"
+opciones = ["Kodama", "Susuwatari", "Yokai", "Tanuki"]
+correcta = "Kodama"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el espantapájaros que ayuda a Sophie en El castillo ambulante?"
+opciones = ["Cabeza de Calabaza", "Paja Loca", "Cabeza de Nabo", "Don Espantajo"]
+correcta = "Cabeza de Nabo"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas Bolas de Dragón hay que reunir para invocar a Shenlong?"
+min = 3
+max = 12
+paso = 1
+respuesta = 7
+tolerancia = 0
+inicio = 5
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿A cuántos humanos debe matar Goku en 24 horas, según la amenaza de Raditz?"
+min = 10
+max = 500
+paso = 1
+respuesta = 100
+tolerancia = 0
+inicio = 50
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años tiene Tsubasa al comienzo de la historia?"
+min = 6
+max = 18
+paso = 1
+respuesta = 11
+tolerancia = 0
+inicio = 14
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años tiene Chihiro?"
+min = 5
+max = 16
+paso = 1
+respuesta = 10
+tolerancia = 0
+inicio = 13
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "Según su autor, ¿cuántos inventos tiene Doraemon en total?"
+min = 500
+max = 3000
+paso = 1
+respuesta = 1293
+tolerancia = 100
+inicio = 1000
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años tiene Shin-chan?"
+min = 2
+max = 12
+paso = 1
+respuesta = 5
+tolerancia = 0
+inicio = 8
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos Titanes cambiantes principales existen en Ataque a los Titanes?"
+min = 3
+max = 15
+paso = 1
+respuesta = 9
+tolerancia = 0
+inicio = 6
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año cae el Muro María, según la historia de Ataque a los Titanes?"
+min = 800
+max = 900
+paso = 1
+respuesta = 845
+tolerancia = 0
+inicio = 850
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años tiene Heidi cuando la llevan a vivir con su abuelo?"
+min = 2
+max = 12
+paso = 1
+respuesta = 5
+tolerancia = 0
+inicio = 8
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años pasan hasta que Naruto descubre qué lleva sellado dentro?"
+min = 5
+max = 20
+paso = 1
+respuesta = 12
+tolerancia = 0
+inicio = 8
+dificultad = 3
+tiempo = 25
