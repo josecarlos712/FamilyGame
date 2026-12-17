@@ -109,8 +109,873 @@ dificultad = 1
 
 [[pregunta]]
 tipo = "test"
-enunciado = "¿Qué circuito español acoge el Gran Premio de España desde 1991?"
+enunciado = "¿En qué circuito se disputó el Gran Premio de España de 2010?"
 opciones = ["Montmeló (Barcelona-Cataluña)", "Jerez", "Jarama", "Valencia"]
 correcta = "Montmeló (Barcelona-Cataluña)"
+tiempo = 25
+dificultad = 2
+
+# Fuentes:
+# - https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions
+# - https://en.wikipedia.org/wiki/List_of_Formula_One_World_Constructors%27_Champions
+# - https://en.wikipedia.org/wiki/List_of_Formula_One_driver_records
+# - https://en.wikipedia.org/wiki/List_of_Formula_One_circuits
+# - https://es.wikipedia.org/wiki/Fernando_Alonso
+# - https://en.wikipedia.org/wiki/Carlos_Sainz_Jr.
+# - https://en.wikipedia.org/wiki/2021_Formula_One_World_Championship
+# - https://en.wikipedia.org/wiki/Max_Verstappen
+# - https://en.wikipedia.org/wiki/Lewis_Hamilton
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién fue el primer campeón del mundo de Fórmula 1, en 1950?"
+opciones = ["Giuseppe Farina", "Juan Manuel Fangio", "Alberto Ascari", "Stirling Moss"]
+correcta = "Giuseppe Farina"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año ganó Michael Schumacher su primer título mundial?"
+min = 1988
+max = 2000
+paso = 1
+respuesta = 1994
+tolerancia = 0
+inicio = 1998
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año ganó Lewis Hamilton su primer título mundial?"
+min = 2000
+max = 2016
+paso = 1
+respuesta = 2008
+tolerancia = 0
+inicio = 2013
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué escudería ganó Lewis Hamilton su primer título, en 2008?"
+opciones = ["Mercedes", "McLaren", "Ferrari", "Red Bull"]
+correcta = "McLaren"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué piloto ganó cuatro títulos seguidos de 2010 a 2013 con Red Bull?"
+opciones = ["Max Verstappen", "Fernando Alonso", "Sebastian Vettel", "Mark Webber"]
+correcta = "Sebastian Vettel"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién fue el primer piloto neerlandés campeón del mundo, en 2021?"
+opciones = ["Jos Verstappen", "Robin Frijns", "Giedo van der Garde", "Max Verstappen"]
+correcta = "Max Verstappen"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué piloto ganó el Mundial de 1984 por solo medio punto sobre Alain Prost?"
+opciones = ["Niki Lauda", "Ayrton Senna", "Nelson Piquet", "Keke Rosberg"]
+correcta = "Niki Lauda"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué piloto ganó el Mundial de 2009 con la escudería Brawn?"
+opciones = ["Rubens Barrichello", "Jenson Button", "Lewis Hamilton", "Sebastian Vettel"]
+correcta = "Jenson Button"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué piloto ganó el Mundial de 2007 con Ferrari por solo un punto?"
+opciones = ["Fernando Alonso", "Lewis Hamilton", "Kimi Räikkönen", "Felipe Massa"]
+correcta = "Kimi Räikkönen"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos títulos mundiales de pilotos ganó Juan Manuel Fangio?"
+min = 2
+max = 9
+paso = 1
+respuesta = 5
+tolerancia = 0
+inicio = 3
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas victorias logró Michael Schumacher en su carrera?"
+min = 50
+max = 130
+paso = 1
+respuesta = 91
+tolerancia = 2
+inicio = 70
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas victorias logró Fernando Alonso en la Fórmula 1?"
+min = 10
+max = 60
+paso = 1
+respuesta = 32
+tolerancia = 1
+inicio = 20
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas victorias había logrado Carlos Sainz Jr. en la Fórmula 1 hasta 2024?"
+min = 0
+max = 10
+paso = 1
+respuesta = 4
+tolerancia = 0
+inicio = 2
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas carreras ganó Max Verstappen en la temporada 2023?"
+min = 5
+max = 22
+paso = 1
+respuesta = 19
+tolerancia = 0
+inicio = 12
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué escudería debutó Fernando Alonso en la Fórmula 1 en 2001?"
+opciones = ["Jordan", "Renault", "Williams", "Minardi"]
+correcta = "Minardi"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué Gran Premio ganó Fernando Alonso su primera carrera, en 2003?"
+opciones = ["Hungría", "España", "Mónaco", "Italia"]
+correcta = "Hungría"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué Gran Premio logró Alonso su última victoria, la número 32?"
+opciones = ["Singapur", "España", "Hungría", "Alemania"]
+correcta = "España"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué carrera ganó Alonso en 2008 el primer Gran Premio nocturno de la historia?"
+opciones = ["Bahréin", "Abu Dabi", "Singapur", "Brasil"]
+correcta = "Singapur"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué carrera de resistencia ganó Alonso en 2018 y 2019?"
+opciones = ["24 Horas de Spa", "12 Horas de Sebring", "Mil Millas", "24 Horas de Le Mans"]
+correcta = "24 Horas de Le Mans"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué prueba le faltaba a Alonso en 2024 para completar la Triple Corona del automovilismo?"
+opciones = ["500 Millas de Indianápolis", "24 Horas de Le Mans", "Gran Premio de Mónaco", "Rally Dakar"]
+correcta = "500 Millas de Indianápolis"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad nació Fernando Alonso?"
+opciones = ["Gijón", "Oviedo", "Avilés", "Santander"]
+correcta = "Oviedo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A quién sustituyó Carlos Sainz Jr. en Ferrari en 2021?"
+opciones = ["Kimi Räikkönen", "Fernando Alonso", "Sebastian Vettel", "Charles Leclerc"]
+correcta = "Sebastian Vettel"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué Gran Premio ganó Carlos Sainz Jr. su primera carrera, en 2022?"
+opciones = ["Mónaco", "España", "Italia", "Gran Bretaña"]
+correcta = "Gran Bretaña"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué escudería debutó Carlos Sainz Jr. en la Fórmula 1 en 2015, junto a Max Verstappen?"
+opciones = ["Toro Rosso", "Red Bull", "Renault", "McLaren"]
+correcta = "Toro Rosso"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué escudería ha ganado más Mundiales de Constructores hasta 2024?"
+opciones = ["Ferrari", "McLaren", "Williams", "Mercedes"]
+correcta = "Ferrari"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué escudería ganó el primer Mundial de Constructores, en 1958?"
+opciones = ["Ferrari", "Vanwall", "Cooper", "Lotus"]
+correcta = "Vanwall"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué escudería ganó el título de constructores de 2009, en su única temporada?"
+opciones = ["Red Bull", "Ferrari", "Brawn", "Toyota"]
+correcta = "Brawn"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos Mundiales de Constructores había ganado Ferrari hasta 2024?"
+min = 8
+max = 22
+paso = 1
+respuesta = 16
+tolerancia = 0
+inicio = 12
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos títulos de constructores seguidos ganó Mercedes de 2014 a 2021?"
+min = 3
+max = 12
+paso = 1
+respuesta = 8
+tolerancia = 0
+inicio = 5
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué escudería ganó cuatro títulos de constructores seguidos entre 2010 y 2013?"
+opciones = ["Mercedes", "Ferrari", "McLaren", "Red Bull"]
+correcta = "Red Bull"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué escudería ganó el título de constructores en 2024?"
+opciones = ["McLaren", "Red Bull", "Ferrari", "Mercedes"]
+correcta = "McLaren"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año ganó Williams su último título de constructores?"
+min = 1990
+max = 2008
+paso = 1
+respuesta = 1997
+tolerancia = 0
+inicio = 2003
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué escudería ganó siete títulos de constructores entre 1963 y 1978?"
+opciones = ["Brabham", "Lotus", "Tyrrell", "Cooper"]
+correcta = "Lotus"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué escudería ganó el título de constructores en 1995 con Schumacher?"
+opciones = ["Williams", "Ferrari", "Benetton", "McLaren"]
+correcta = "Benetton"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué escudería ganó los títulos de constructores de 2005 y 2006 con Alonso?"
+opciones = ["Ferrari", "McLaren", "Toyota", "Renault"]
+correcta = "Renault"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué escudería ganó Schumacher cinco títulos seguidos de 2000 a 2004?"
+opciones = ["Ferrari", "Benetton", "Mercedes", "McLaren"]
+correcta = "Ferrari"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué piloto ganó seis veces el Gran Premio de Mónaco?"
+opciones = ["Michael Schumacher", "Ayrton Senna", "Alain Prost", "Graham Hill"]
+correcta = "Ayrton Senna"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué Gran Premio ha ganado Lewis Hamilton nueve veces hasta 2024?"
+opciones = ["Hungría", "Canadá", "Gran Bretaña", "Mónaco"]
+correcta = "Gran Bretaña"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas carreras seguidas ganó Max Verstappen en 2023, un récord?"
+min = 3
+max = 15
+paso = 1
+respuesta = 10
+tolerancia = 0
+inicio = 6
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas poles logró Sebastian Vettel en 2011, récord de una temporada hasta 2024?"
+min = 5
+max = 22
+paso = 1
+respuesta = 15
+tolerancia = 0
+inicio = 10
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué Gran Premio ganó Max Verstappen su primera carrera, con 18 años?"
+opciones = ["Mónaco", "Bélgica", "Brasil", "España"]
+correcta = "España"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué temporada subió Schumacher al podio en las 17 carreras del año?"
+opciones = ["2002", "2000", "2001", "2004"]
+correcta = "2002"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué piloto ganó el título de 1966 con un coche de su propia marca?"
+opciones = ["Jim Clark", "Jack Brabham", "Graham Hill", "Jackie Stewart"]
+correcta = "Jack Brabham"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué escudería ganó Nelson Piquet dos de sus tres títulos?"
+opciones = ["Williams", "Lotus", "Brabham", "McLaren"]
+correcta = "Brabham"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué piloto ganó títulos con Alfa Romeo, Maserati, Mercedes y Ferrari?"
+opciones = ["Alberto Ascari", "Stirling Moss", "Giuseppe Farina", "Juan Manuel Fangio"]
+correcta = "Juan Manuel Fangio"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué piloto fue campeón en 1998 y 1999 con McLaren?"
+opciones = ["Mika Häkkinen", "Kimi Räikkönen", "Damon Hill", "David Coulthard"]
+correcta = "Mika Häkkinen"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué circuito japonés tiene forma de ocho?"
+opciones = ["Fuji", "Suzuka", "Okayama", "Motegi"]
+correcta = "Suzuka"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué circuito ha acogido más Grandes Premios del Mundial, en Italia?"
+opciones = ["Imola", "Mugello", "Monza", "Pescara"]
+correcta = "Monza"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué circuito de Barcelona acogió el Gran Premio de España en 1969, 1971, 1973 y 1975?"
+opciones = ["Montmeló", "Pedralbes", "Jarama", "Montjuïc"]
+correcta = "Montjuïc"
+tiempo = 25
+dificultad = 3
+
+# - https://en.wikipedia.org/wiki/Pedro_de_la_Rosa
+# - https://en.wikipedia.org/wiki/Spanish_Grand_Prix
+# - https://en.wikipedia.org/wiki/Monaco_Grand_Prix
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué Gran Premio de 2006 subió Pedro de la Rosa al podio, su único podio en la Fórmula 1?"
+opciones = ["Mónaco", "España", "Hungría", "Italia"]
+correcta = "Hungría"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué escudería consiguió Pedro de la Rosa su único podio, en 2006?"
+opciones = ["Jaguar", "Arrows", "Sauber", "McLaren"]
+correcta = "McLaren"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué escudería debutó Pedro de la Rosa en 1999, puntuando en su primera carrera?"
+opciones = ["Arrows", "Jaguar", "Sauber", "HRT"]
+correcta = "Arrows"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año nació Pedro de la Rosa?"
+min = 1960
+max = 1985
+paso = 1
+respuesta = 1971
+tolerancia = 0
+inicio = 1976
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad nació Pedro de la Rosa?"
+opciones = ["Madrid", "Barcelona", "Valencia", "Sevilla"]
+correcta = "Barcelona"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué escudería española de la Fórmula 1 tuvo a De la Rosa como piloto en 2011 y 2012?"
+opciones = ["Jaguar", "Arrows", "HRT", "Toro Rosso"]
+correcta = "HRT"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estos pilotos españoles NO ha subido nunca al podio en la Fórmula 1?"
+opciones = ["Pedro de la Rosa", "Carlos Sainz Jr.", "Fernando Alonso", "Marc Gené"]
+correcta = "Marc Gené"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué dos pilotos españoles han ganado un Gran Premio de Fórmula 1 hasta 2024?"
+opciones = ["Alonso y Sainz", "Alonso y De la Rosa", "Sainz y De la Rosa", "Alonso y Gené"]
+correcta = "Alonso y Sainz"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién ganó el Gran Premio de España de 1986 en Jerez por solo 0,014 segundos?"
+opciones = ["Nigel Mansell", "Ayrton Senna", "Alain Prost", "Nelson Piquet"]
+correcta = "Ayrton Senna"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué piloto español ganó el Gran Premio de España en 2006 y en 2013?"
+opciones = ["Carlos Sainz Jr.", "Pedro de la Rosa", "Fernando Alonso", "Jaime Alguersuari"]
+correcta = "Fernando Alonso"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas veces ganó Lewis Hamilton el Gran Premio de España hasta 2021, igualando a Schumacher?"
+min = 2
+max = 10
+paso = 1
+respuesta = 6
+tolerancia = 0
+inicio = 4
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué circuito acogió el Gran Premio de España de 1951 y 1954?"
+opciones = ["Jarama", "Montjuïc", "Jerez", "Pedralbes"]
+correcta = "Pedralbes"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad andaluza está el circuito que acogió el Gran Premio de España de 1986 a 1990?"
+opciones = ["Jerez de la Frontera", "Sevilla", "Málaga", "Almería"]
+correcta = "Jerez de la Frontera"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué circuito se disputó el Gran Premio de Europa de 2008 a 2012?"
+opciones = ["Jerez", "Valencia", "Montmeló", "Estoril"]
+correcta = "Valencia"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo era conocido Graham Hill por sus cinco victorias en los años sesenta en Mónaco?"
+opciones = ["El Príncipe", "Rey del Principado", "Mr. Monaco", "Monsieur Rocher"]
+correcta = "Mr. Monaco"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se celebró el primer Gran Premio de Mónaco?"
+min = 1900
+max = 1950
+paso = 1
+respuesta = 1929
+tolerancia = 0
+inicio = 1938
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué carrera forma, junto a Mónaco y las 500 Millas de Indianápolis, la Triple Corona del automovilismo?"
+opciones = ["24 Horas de Daytona", "Rally Dakar", "Gran Premio de Bélgica", "24 Horas de Le Mans"]
+correcta = "24 Horas de Le Mans"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué curva de Mónaco detuvo su coche Schumacher en la clasificación de 2006, siendo sancionado?"
+opciones = ["Rascasse", "Mirabeau", "Casino", "Tabac"]
+correcta = "Rascasse"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué circuito de Italia se disputó el Gran Premio de San Marino?"
+opciones = ["Monza", "Imola", "Mugello", "Pescara"]
+correcta = "Imola"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se corrió por primera vez el Gran Premio de Hungría?"
+min = 1975
+max = 2000
+paso = 1
+respuesta = 1986
+tolerancia = 0
+inicio = 1992
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué país está el circuito de Spa-Francorchamps?"
+opciones = ["Francia", "Alemania", "Bélgica", "Países Bajos"]
+correcta = "Bélgica"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad australiana está el circuito de Albert Park?"
+opciones = ["Melbourne", "Sídney", "Adelaida", "Perth"]
+correcta = "Melbourne"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad está el circuito de Interlagos?"
+opciones = ["Río de Janeiro", "São Paulo", "Brasilia", "Salvador"]
+correcta = "São Paulo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué país se corre el Gran Premio en el circuito de Marina Bay?"
+opciones = ["Malasia", "Baréin", "Singapur", "Tailandia"]
+correcta = "Singapur"
+tiempo = 25
+dificultad = 1
+
+# - https://en.wikipedia.org/wiki/Racing_flags
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué indica la bandera roja en un Gran Premio?"
+opciones = ["Última vuelta", "Sesión detenida por peligro", "Pista resbaladiza", "Coche lento delante"]
+correcta = "Sesión detenida por peligro"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué indica la bandera amarilla?"
+opciones = ["Fin de la carrera", "Salida de boxes abierta", "Peligro en pista, hay que reducir", "Descalificación"]
+correcta = "Peligro en pista, hay que reducir"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué bandera indica la descalificación y obliga a volver a boxes?"
+opciones = ["Blanca", "Azul", "Verde", "Negra"]
+correcta = "Negra"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la bandera negra con un círculo naranja, que avisa de un problema mecánico?"
+opciones = ["Albóndiga (meatball)", "Bandera fantasma", "Bandera de la pelota", "Bandera solar"]
+correcta = "Albóndiga (meatball)"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué indica la bandera verde al final de un periodo de precaución?"
+opciones = ["Pista seca", "Se puede acelerar y reanudar", "Boxes cerrados", "Última vuelta"]
+correcta = "Se puede acelerar y reanudar"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué castigo recibe en F1 un piloto que ignora tres banderas azules seguidas?"
+opciones = ["Descalificación", "Multa y salida desde boxes", "Drive-through", "Pérdida de dos puntos"]
+correcta = "Drive-through"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué indica una bandera blanca y negra dividida en diagonal con un número?"
+opciones = ["Pista mojada", "Coche lento", "Fin de práctica", "Aviso por conducta antideportiva"]
+correcta = "Aviso por conducta antideportiva"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas veces fue subcampeón Fernando Alonso con Ferrari (2010-2014)?"
+min = 0
+max = 6
+paso = 1
+respuesta = 3
+tolerancia = 0
+inicio = 1
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué escudería fue tercero Fernando Alonso en 2007?"
+opciones = ["McLaren", "Ferrari", "Renault", "Williams"]
+correcta = "McLaren"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué premio de 2005 recibió Alonso tras su primer Mundial?"
+opciones = ["Premio Nobel", "Príncipe de Asturias de los Deportes", "Balón de Oro", "Medalla de Honor de Oviedo"]
+correcta = "Príncipe de Asturias de los Deportes"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el apodo de Fernando Alonso?"
+opciones = ["El Niño", "El Toro", "El Nano", "El Samurái Rojo"]
+correcta = "El Nano"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué prestigiosa carrera de resistencia ganó Alonso en 2019 además de Le Mans y el WEC?"
+opciones = ["12 Horas de Sebring", "24 Horas de Spa", "Rally de Montecarlo", "24 Horas de Daytona"]
+correcta = "24 Horas de Daytona"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué categoría fue campeón Carlos Sainz Jr. en 2014 con DAMS?"
+opciones = ["Fórmula Renault 3.5", "GP2", "Fórmula 3 Europea", "Fórmula BMW"]
+correcta = "Fórmula Renault 3.5"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué dorsal usa Carlos Sainz Jr. en la Fórmula 1?"
+opciones = ["5", "55", "15", "33"]
+correcta = "55"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué deporte fue dos veces campeón del mundo el padre de Carlos Sainz Jr.?"
+opciones = ["Motocross", "Karting", "Rallies", "Resistencia"]
+correcta = "Rallies"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué Gran Premio ganó Sainz su victoria de 2023 con Ferrari?"
+opciones = ["Mónaco", "Italia", "España", "Singapur"]
+correcta = "Singapur"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué escudería logró Sainz su primer podio en Brasil en 2019?"
+opciones = ["McLaren", "Ferrari", "Renault", "Toro Rosso"]
+correcta = "McLaren"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál fue el último circuito del Mundial de 2021, donde Verstappen superó a Hamilton en la última vuelta?"
+opciones = ["Jeddah", "Yas Marina (Abu Dabi)", "Interlagos", "Losail"]
+correcta = "Yas Marina (Abu Dabi)"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿A quién sustituyó Verstappen como piloto de Red Bull al ganar en 2016 en España con 18 años?"
+opciones = ["Sergio Pérez", "Mark Webber", "Daniil Kvyat", "Daniel Ricciardo"]
+correcta = "Daniil Kvyat"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos puntos sumó Max Verstappen en la temporada 2023, un récord?"
+min = 300
+max = 700
+paso = 1
+respuesta = 575
+tolerancia = 25
+inicio = 450
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué país nació Max Verstappen?"
+opciones = ["Países Bajos", "Alemania", "Luxemburgo", "Bélgica"]
+correcta = "Bélgica"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué ciudad inglesa nació Lewis Hamilton?"
+opciones = ["Stevenage", "Londres", "Liverpool", "Manchester"]
+correcta = "Stevenage"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué Gran Premio ganó Hamilton su primera carrera, en 2007?"
+opciones = ["Gran Bretaña", "Canadá", "Mónaco", "Australia"]
+correcta = "Canadá"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Con qué compañero se unió Hamilton a Mercedes en 2013 tras 15 años con McLaren?"
+opciones = ["Michael Schumacher", "Valtteri Bottas", "Nico Rosberg", "Jenson Button"]
+correcta = "Nico Rosberg"
 tiempo = 25
 dificultad = 2

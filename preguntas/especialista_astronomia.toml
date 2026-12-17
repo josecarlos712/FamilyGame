@@ -100,3 +100,897 @@ opciones = ["Plutón", "Marte", "Venus", "Mercurio"]
 correcta = "Plutón"
 tiempo = 25
 dificultad = 2
+
+# Fuentes:
+# - https://en.wikipedia.org/wiki/Apollo_11
+# - https://en.wikipedia.org/wiki/Apollo_program
+# - https://en.wikipedia.org/wiki/Asteroid_belt
+# - https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)
+# - https://en.wikipedia.org/wiki/Halley%27s_Comet
+# - https://en.wikipedia.org/wiki/Io_(moon)
+# - https://en.wikipedia.org/wiki/Jupiter
+# - https://en.wikipedia.org/wiki/Mars
+# - https://en.wikipedia.org/wiki/Mercury_(planet)
+# - https://en.wikipedia.org/wiki/Neptune
+# - https://en.wikipedia.org/wiki/Olympus_Mons
+# - https://en.wikipedia.org/wiki/Pluto
+# - https://en.wikipedia.org/wiki/Sun
+# - https://en.wikipedia.org/wiki/Uranus
+# - https://en.wikipedia.org/wiki/Venus
+# - https://en.wikipedia.org/wiki/Voyager_1
+# - https://en.wikipedia.org/wiki/Moon
+# - https://en.wikipedia.org/wiki/Saturn
+# - https://en.wikipedia.org/wiki/Titan_(moon)
+# - https://en.wikipedia.org/wiki/Enceladus
+# - https://en.wikipedia.org/wiki/Eris_(dwarf_planet)
+# - https://en.wikipedia.org/wiki/Haumea
+# - https://en.wikipedia.org/wiki/Makemake
+# - https://en.wikipedia.org/wiki/Europa_(moon)
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién fue el primer ser humano en pisar la Luna?"
+opciones = ["Neil Armstrong", "Michael Collins", "Yuri Gagarin", "Buzz Aldrin"]
+correcta = "Neil Armstrong"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llamaba el módulo lunar del Apolo 11?"
+opciones = ["Eagle", "Odyssey", "Columbia", "Challenger"]
+correcta = "Eagle"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué astronauta del Apolo 11 se quedó en órbita lunar mientras sus compañeros bajaban?"
+opciones = ["Buzz Aldrin", "Alan Shepard", "Neil Armstrong", "Michael Collins"]
+correcta = "Michael Collins"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué mar lunar alunizó el Apolo 11?"
+opciones = ["Mar de las Crisis", "Mar de la Tranquilidad", "Océano de las Tormentas", "Mar de la Serenidad"]
+correcta = "Mar de la Tranquilidad"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué cohete lanzó las misiones Apolo hacia la Luna?"
+opciones = ["Atlas", "Titán II", "Saturno V", "Falcon 9"]
+correcta = "Saturno V"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuántas personas han caminado sobre la Luna en total, todas en el programa Apolo?"
+opciones = ["6", "10", "8", "12"]
+correcta = "12"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué misión Apolo tuvo que abortar su alunizaje tras explotar un tanque de oxígeno?"
+opciones = ["Apolo 12", "Apolo 13", "Apolo 11", "Apolo 15"]
+correcta = "Apolo 13"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué misión fue la primera tripulada en orbitar la Luna, en la Navidad de 1968?"
+opciones = ["Apolo 10", "Apolo 8", "Apolo 7", "Apolo 9"]
+correcta = "Apolo 8"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién fue el primer ser humano en viajar al espacio, en 1961?"
+opciones = ["Alan Shepard", "Neil Armstrong", "Gherman Titov", "Yuri Gagarin"]
+correcta = "Yuri Gagarin"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué satélite artificial soviético inició la carrera espacial en 1957?"
+opciones = ["Luna 2", "Vostok 1", "Sputnik 1", "Explorer 1"]
+correcta = "Sputnik 1"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Entre las órbitas de qué dos planetas se encuentra el cinturón de asteroides principal?"
+opciones = ["Marte y Júpiter", "Venus y Tierra", "Júpiter y Saturno", "Saturno y Urano"]
+correcta = "Marte y Júpiter"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué cuerpo del cinturón de asteroides es el único clasificado como planeta enano?"
+opciones = ["Ceres", "Vesta", "Higía", "Palas"]
+correcta = "Ceres"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién descubrió Ceres en 1801?"
+opciones = ["Giuseppe Piazzi", "William Herschel", "Galileo Galilei", "Johannes Kepler"]
+correcta = "Giuseppe Piazzi"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué sonda de la NASA orbitó Ceres a partir de 2015?"
+opciones = ["Dawn", "Voyager", "Cassini", "Juno"]
+correcta = "Dawn"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué astrónomo acuñó el término «asteroides» en 1802?"
+opciones = ["Heinrich Olbers", "Carl Friedrich Gauss", "William Herschel", "Giuseppe Piazzi"]
+correcta = "William Herschel"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué cometa se ve a simple vista aproximadamente cada 75 años y su última visita fue en 1986?"
+opciones = ["Halley", "Hale-Bopp", "Hyakutake", "Encke"]
+correcta = "Halley"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué astrónomo comprobó en 1705 que varios cometas eran en realidad el mismo?"
+opciones = ["Christiaan Huygens", "Tycho Brahe", "Isaac Newton", "Edmond Halley"]
+correcta = "Edmond Halley"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué sonda europea estudió de cerca el cometa Halley en 1986?"
+opciones = ["Giotto", "Huygens", "Ulysses", "Rosetta"]
+correcta = "Giotto"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué luna de Júpiter es la más volcánicamente activa del sistema solar?"
+opciones = ["Ío", "Europa", "Ganímedes", "Calisto"]
+correcta = "Ío"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué luna de Júpiter es mayor que el planeta Mercurio?"
+opciones = ["Ganímedes", "Ío", "Tritón", "Europa"]
+correcta = "Ganímedes"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién descubrió en 1610 las cuatro grandes lunas de Júpiter?"
+opciones = ["Johannes Kepler", "Christiaan Huygens", "Galileo Galilei", "Giovanni Cassini"]
+correcta = "Galileo Galilei"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es la mayor luna de Saturno?"
+opciones = ["Titán", "Encélado", "Rea", "Mimas"]
+correcta = "Titán"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué luna de Saturno lanza chorros de agua desde su polo sur?"
+opciones = ["Encélado", "Titán", "Mimas", "Jápeto"]
+correcta = "Encélado"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué luna de Saturno tiene una atmósfera densa y lagos de hidrocarburos?"
+opciones = ["Dione", "Encélado", "Titán", "Tetis"]
+correcta = "Titán"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años terrestres tarda Neptuno en dar una vuelta al Sol, aproximadamente?"
+min = 100
+max = 200
+paso = 5
+respuesta = 165
+tolerancia = 5
+inicio = 130
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año descubrió William Herschel el planeta Urano?"
+min = 1700
+max = 1850
+paso = 1
+respuesta = 1781
+tolerancia = 0
+inicio = 1750
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año lanzó la NASA la sonda Voyager 1?"
+min = 1970
+max = 1985
+paso = 1
+respuesta = 1977
+tolerancia = 0
+inicio = 1980
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta es el más pequeño del sistema solar?"
+opciones = ["Venus", "Marte", "Mercurio", "Plutón"]
+correcta = "Mercurio"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta es el más caliente del sistema solar, a pesar de no ser el más cercano al Sol?"
+opciones = ["Júpiter", "Venus", "Mercurio", "Marte"]
+correcta = "Venus"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué dos planetas del sistema solar no tienen ninguna luna?"
+opciones = ["Venus y Marte", "Mercurio y Venus", "Tierra y Venus", "Mercurio y Marte"]
+correcta = "Mercurio y Venus"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llaman las dos lunas de Marte?"
+opciones = ["Titán y Rea", "Ío y Europa", "Caronte y Nix", "Fobos y Deimos"]
+correcta = "Fobos y Deimos"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el volcán más alto de Marte y del sistema solar?"
+opciones = ["Valles Mariner", "Mauna Kea", "Monte Olimpo", "Monte Everest"]
+correcta = "Monte Olimpo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el enorme cañón de Marte, de unos 4000 km de largo?"
+opciones = ["Gran Cañón", "Tharsis Montes", "Caloris Planitia", "Valles Marineris"]
+correcta = "Valles Marineris"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué sonda fue la primera en sobrevolar con éxito Mercurio, en 1974?"
+opciones = ["Voyager 2", "MESSENGER", "Mariner 10", "Pioneer 10"]
+correcta = "Mariner 10"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta gira «tumbado», con su eje inclinado unos 82 grados?"
+opciones = ["Saturno", "Urano", "Marte", "Neptuno"]
+correcta = "Urano"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál de estos nombres es el de una luna de Urano?"
+opciones = ["Miranda", "Titán", "Tritón", "Calisto"]
+correcta = "Miranda"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta fue descubierto gracias a cálculos matemáticos sobre las irregularidades de la órbita de Urano?"
+opciones = ["Júpiter", "Neptuno", "Plutón", "Saturno"]
+correcta = "Neptuno"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es la mayor luna de Neptuno?"
+opciones = ["Titán", "Oberón", "Caronte", "Tritón"]
+correcta = "Tritón"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué sonda es la única que ha visitado Urano y Neptuno?"
+opciones = ["Cassini", "New Horizons", "Voyager 2", "Voyager 1"]
+correcta = "Voyager 2"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta es tan poco denso que flotaría en agua?"
+opciones = ["Saturno", "Júpiter", "Neptuno", "Urano"]
+correcta = "Saturno"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué famosa tormenta de Júpiter se observa desde hace siglos?"
+opciones = ["Gran Mancha Roja", "Cinturón Rojo", "Ojo de Saturno", "Gran Mancha Oscura"]
+correcta = "Gran Mancha Roja"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién descubrió Plutón en 1930?"
+opciones = ["Percival Lowell", "Mike Brown", "William Herschel", "Clyde Tombaugh"]
+correcta = "Clyde Tombaugh"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuántas lunas conocidas tiene Plutón?"
+opciones = ["8", "2", "3", "5"]
+correcta = "5"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama la mayor luna de Plutón?"
+opciones = ["Hidra", "Caronte", "Tritón", "Nix"]
+correcta = "Caronte"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué sonda sobrevoló Plutón en 2015?"
+opciones = ["Voyager 2", "Cassini", "New Horizons", "Dawn"]
+correcta = "New Horizons"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué organismo decidió en 2006 que Plutón pasara a ser planeta enano?"
+opciones = ["Agencia Espacial Europea", "Real Academia de Ciencias", "NASA", "Unión Astronómica Internacional"]
+correcta = "Unión Astronómica Internacional"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta enano se descubrió en 2005 y es algo más masivo que Plutón?"
+opciones = ["Eris", "Ceres", "Haumea", "Makemake"]
+correcta = "Eris"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta enano tiene forma alargada, gira muy rápido y tiene anillos?"
+opciones = ["Haumea", "Ceres", "Eris", "Makemake"]
+correcta = "Haumea"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué tipo de estrella es el Sol?"
+opciones = ["Enana amarilla (tipo G)", "Enana blanca", "Supergigante azul", "Gigante roja"]
+correcta = "Enana amarilla (tipo G)"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué elemento «quema» el Sol en su núcleo para producir energía?"
+opciones = ["Hidrógeno", "Carbono", "Oxígeno", "Hierro"]
+correcta = "Hidrógeno"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué porcentaje aproximado de la masa del sistema solar concentra el Sol?"
+opciones = ["90 %", "50 %", "75 %", "99,86 %"]
+correcta = "99,86 %"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué se convertirá el Sol dentro de miles de millones de años antes de acabar como enana blanca?"
+opciones = ["Agujero negro", "Supernova", "Gigante roja", "Estrella de neutrones"]
+correcta = "Gigante roja"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué sonda fue la primera en entrar en el espacio interestelar, en 2012?"
+opciones = ["Pioneer 10", "Voyager 1", "Voyager 2", "New Horizons"]
+correcta = "Voyager 1"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué luna de Júpiter es la más lisa del sistema solar y esconde un océano bajo el hielo?"
+opciones = ["Calisto", "Ío", "Ganímedes", "Europa"]
+correcta = "Europa"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué sonda soviética logró en 1966 el primer alunizaje suave en la Luna?"
+opciones = ["Luna 9", "Sputnik 2", "Luna 2", "Vostok 1"]
+correcta = "Luna 9"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué le ocurrió al Apolo 1 en 1967?"
+opciones = ["Un incendio en tierra mató a su tripulación", "Explotó en el despegue", "Perdió el módulo lunar", "Se estrelló al volver"]
+correcta = "Un incendio en tierra mató a su tripulación"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál fue la última misión Apolo que llevó personas a la Luna, en 1972?"
+opciones = ["Apolo 16", "Apolo 17", "Apolo 14", "Apolo 15"]
+correcta = "Apolo 17"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué astrónomo predijo en 1596 que debía existir un planeta entre Marte y Júpiter?"
+opciones = ["Johannes Kepler", "Nicolás Copérnico", "Tycho Brahe", "Galileo Galilei"]
+correcta = "Johannes Kepler"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién fue el primer estadounidense en el espacio, en 1961?"
+opciones = ["Alan Shepard", "Neil Armstrong", "Buzz Aldrin", "John Glenn"]
+correcta = "Alan Shepard"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se descubrió Ceres?"
+min = 1700
+max = 1900
+paso = 1
+respuesta = 1801
+tolerancia = 0
+inicio = 1850
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año descubrió Galle el planeta Neptuno?"
+min = 1800
+max = 1900
+paso = 1
+respuesta = 1846
+tolerancia = 0
+inicio = 1870
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año llegó el ser humano a la Luna por primera vez?"
+min = 1955
+max = 1985
+paso = 1
+respuesta = 1969
+tolerancia = 0
+inicio = 1975
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año viajó Yuri Gagarin al espacio?"
+min = 1950
+max = 1970
+paso = 1
+respuesta = 1961
+tolerancia = 0
+inicio = 1965
+dificultad = 1
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año se lanzó el Sputnik 1?"
+min = 1945
+max = 1965
+paso = 1
+respuesta = 1957
+tolerancia = 0
+inicio = 1950
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿En qué año sobrevoló la sonda New Horizons el planeta enano Plutón?"
+min = 2005
+max = 2025
+paso = 1
+respuesta = 2015
+tolerancia = 0
+inicio = 2010
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos días terrestres dura un año en Mercurio?"
+min = 50
+max = 150
+paso = 1
+respuesta = 88
+tolerancia = 0
+inicio = 120
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuál es la temperatura media en la superficie de Venus, en grados Celsius?"
+min = 300
+max = 600
+paso = 10
+respuesta = 460
+tolerancia = 20
+inicio = 350
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuánto tarda aproximadamente la luz del Sol en llegar a la Tierra?"
+opciones = ["8 horas", "8 segundos", "1 minuto", "8 minutos"]
+correcta = "8 minutos"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué parte de la superficie de la Luna vemos siempre desde la Tierra?"
+opciones = ["La misma cara, porque está bloqueada por marea", "Solo el polo norte", "La mitad cambiante cada noche", "Toda, porque gira muy rápido"]
+correcta = "La misma cara, porque está bloqueada por marea"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llaman las grandes manchas oscuras de la Luna que antiguamente se creían mares?"
+opciones = ["Maria", "Cráteres", "Regolitos", "Rayos"]
+correcta = "Maria"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es la teoría más aceptada sobre el origen de la Luna?"
+opciones = ["Un choque gigante contra la Tierra primitiva", "Un asteroide capturado", "Una erupción solar", "Nació de Marte"]
+correcta = "Un choque gigante contra la Tierra primitiva"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué fracción de la gravedad terrestre hay en la Luna?"
+opciones = ["Una sexta parte", "Una décima parte", "Una tercera parte", "La mitad"]
+correcta = "Una sexta parte"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué sonda soviética se estrelló en la Luna mientras Armstrong y Aldrin estaban allí?"
+opciones = ["Vostok 6", "Luna 15", "Zond 5", "Luna 9"]
+correcta = "Luna 15"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué usó la tripulación del Apolo 13 como «bote salvavidas» para volver a casa?"
+opciones = ["Un cohete de repuesto", "El módulo lunar", "El módulo de servicio", "La cápsula de rescate"]
+correcta = "El módulo lunar"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué estación espacial estadounidense lanzó la NASA en 1973 con cohetes Saturno?"
+opciones = ["Tiangong", "Skylab", "Mir", "Salyut"]
+correcta = "Skylab"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cómo se llama el mayor cráter de Mercurio, de 1550 km?"
+opciones = ["Tycho", "Rheasilvia", "Caloris Planitia", "Hellas Planitia"]
+correcta = "Caloris Planitia"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué sonda de la NASA orbitó Mercurio entre 2011 y 2015?"
+opciones = ["Juno", "Dawn", "Mariner 10", "MESSENGER"]
+correcta = "MESSENGER"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta lleva el nombre del dios romano de la agricultura y padre de Júpiter?"
+opciones = ["Saturno", "Urano", "Marte", "Neptuno"]
+correcta = "Saturno"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué astrónomo descubrió Titán en 1655?"
+opciones = ["William Herschel", "Giovanni Cassini", "Galileo Galilei", "Christiaan Huygens"]
+correcta = "Christiaan Huygens"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué misión llevó la sonda Huygens a Titán?"
+opciones = ["Voyager", "Galileo", "Cassini-Huygens", "Juno"]
+correcta = "Cassini-Huygens"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué está compuesto principalmente el anillo de Saturno?"
+opciones = ["Gas", "Fragmentos de metal", "Polvo volcánico", "Partículas de hielo"]
+correcta = "Partículas de hielo"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta tiene la rotación más rápida, con un día de unas diez horas?"
+opciones = ["Tierra", "Saturno", "Marte", "Júpiter"]
+correcta = "Júpiter"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el tercer objeto más brillante del cielo nocturno, tras la Luna y Venus?"
+opciones = ["Saturno", "Sirio", "Marte", "Júpiter"]
+correcta = "Júpiter"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué planeta gira en sentido contrario a casi todos y tiene un día más largo que su año?"
+opciones = ["Urano", "Mercurio", "Venus", "Marte"]
+correcta = "Venus"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué sonda soviética fue la primera en posarse en Venus, en 1970?"
+opciones = ["Mariner 2", "Venera 7", "Luna 9", "Mars 3"]
+correcta = "Venera 7"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué sonda fue la primera en entrar en órbita alrededor de Marte, en 1971?"
+opciones = ["Mars 2", "Mariner 4", "Mariner 9", "Viking 1"]
+correcta = "Mariner 9"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿De qué color se ve Neptuno por el metano de su atmósfera?"
+opciones = ["Verde", "Azul", "Rojo", "Amarillo"]
+correcta = "Azul"
+tiempo = 25
+dificultad = 1
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿En qué región más allá de Neptuno orbita Plutón?"
+opciones = ["Nube de Oort", "Cinturón de asteroides", "Disco de Saturno", "Cinturón de Kuiper"]
+correcta = "Cinturón de Kuiper"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Quién demostró en 1577 que los cometas estaban más lejos que la Luna?"
+opciones = ["Edmond Halley", "Tycho Brahe", "Galileo Galilei", "Isaac Newton"]
+correcta = "Tycho Brahe"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Qué nombre mitológico da Ceres a este planeta enano?"
+opciones = ["Diosa romana de la cosecha", "Diosa del amor", "Dios de la guerra", "Dios del mar"]
+correcta = "Diosa romana de la cosecha"
+tiempo = 25
+dificultad = 2
+
+[[pregunta]]
+tipo = "test"
+enunciado = "¿Cuál es el nombre de la ley que daba una pauta para las distancias de los planetas y predecía uno entre Marte y Júpiter?"
+opciones = ["Ley de Newton", "Ley de Titius-Bode", "Tercera ley de Kepler", "Ley de Hubble"]
+correcta = "Ley de Titius-Bode"
+tiempo = 25
+dificultad = 3
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años terrestres tarda Júpiter en orbitar el Sol, aproximadamente?"
+min = 1
+max = 30
+paso = 1
+respuesta = 12
+tolerancia = 0
+inicio = 6
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años terrestres tarda Saturno en dar una vuelta al Sol?"
+min = 10
+max = 50
+paso = 1
+respuesta = 29
+tolerancia = 2
+inicio = 20
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos años terrestres dura un año en Urano, más o menos?"
+min = 40
+max = 140
+paso = 2
+respuesta = 84
+tolerancia = 4
+inicio = 60
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas veces es mayor el diámetro del Sol que el de la Tierra?"
+min = 50
+max = 200
+paso = 1
+respuesta = 109
+tolerancia = 5
+inicio = 150
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos kilómetros mide aproximadamente el diámetro de la Luna?"
+min = 2000
+max = 5000
+paso = 50
+respuesta = 3474
+tolerancia = 150
+inicio = 4200
+dificultad = 3
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos millones de kilómetros hay de media entre la Tierra y el Sol?"
+min = 100
+max = 200
+paso = 1
+respuesta = 150
+tolerancia = 5
+inicio = 120
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántas horas dura un día en Marte, aproximadamente?"
+min = 10
+max = 40
+paso = 1
+respuesta = 25
+tolerancia = 1
+inicio = 18
+dificultad = 2
+tiempo = 25
+
+[[pregunta]]
+tipo = "slider"
+enunciado = "¿Cuántos días terrestres dura un año en Marte?"
+min = 300
+max = 900
+paso = 10
+respuesta = 687
+tolerancia = 30
+inicio = 500
+dificultad = 3
+tiempo = 25

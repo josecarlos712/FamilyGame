@@ -118,8 +118,9 @@ respuestas destacadas. [Criterios de la ceremonia](docs/ceremonia.md).
 
 ### Especialidades
 
-Cada jugador puede elegir La que se avecina, Años 80 y 90, Tecnología, Sistema solar, Clair Obscur:
-Expedition 33, Fórmula 1 o Cocina. [Temas y fuentes](docs/especialistas.md).
+Cada jugador puede elegir entre 14 especialidades (La que se avecina, Años 80 y 90, Tecnología, Sistema solar,
+Clair Obscur, Fórmula 1, Cocina, Marvel, Disney, Minecraft, Los Simpson, Música española, Anime y Coches),
+todas con más de 100 preguntas. [Temas y fuentes](docs/especialistas.md).
 
 ### Variantes de las preguntas
 
