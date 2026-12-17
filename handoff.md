@@ -105,6 +105,13 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   Probar con `tools/bots.py --nombres Mamá,Papá`. Hay ocho variantes locales por nombre en
   `presentadora/audio/valores/nombre/`, muestra en `data/muestras_voz/nombres-familia.wav`.
   La voz en vivo sigue siendo opcional en `[voz]` de `config.local.toml`.
+- **Travieso grabado (17/12, noche):** las 420 frases suenan (164 nuevas: 73 enteras + 91 a trozos,
+  una toma por frase y reintentos solo de las fallidas). Comprobado montando cada frase con nombres
+  reales. Trampas: (1) si la frase empieza por un relleno («Historia. ¿Quién…»), la voz arranca en el
+  ms 0 y Whisper no lo oye: se cortó tomando la voz anterior a la primera palabra oída como relleno;
+  (2) en `turno.rival.t6` la voz se comía «Lucía» en todas las tomas: se grabó «Vale. Lucía, …» y se
+  quitó el trozo de «Vale.» del `meta.json`. Revisar al oído `pregunta.tipo.mapa.t3` (Whisper oye
+  «ampliado» en vez de «Ampliad»). Muestras en `data/muestras_voz/travieso/`.
 - **Travieso:** `presentadora/personalidades/travieso/frases.toml` ya usa el guion alternativo
   con 162 textos nuevos y 258 con audio intactos. Original local en `olvidados/frases-anteriores.toml`
   junto al guion. `elegir.inicio.a1` y `elegir.fin.a3` cambiaron de texto respecto a tía Navidad:
