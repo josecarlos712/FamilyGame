@@ -25,6 +25,11 @@ KEEP = 0.12  # seconds of silence kept at the clip edges
 SILENCE = 10 ** (-45 / 20)
 MIN_FRAGMENT = 0.03
 TV_ALIASES = ("tv", "tele", "teve", "tb")
+NUMBER_WORDS = (
+    "uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis "
+    "diecisiete dieciocho diecinueve veinte veintiuno veintidos veintitres veinticuatro veinticinco "
+    "veintiseis veintisiete veintiocho veintinueve treinta").split()
+DIGITS = {str(i): w for i, w in enumerate(NUMBER_WORDS, 1)}  # Whisper writes «siete» as «7»
 
 
 def norm(w: str) -> str:
@@ -112,7 +117,7 @@ def find_span(words: list[dict], target: str, start_at: int = 0) -> tuple[int, i
     gw = [norm(w["word"]) for w in words]
 
     def same(g: str, t: str) -> bool:
-        return g == t or (t == "tv" and g in TV_ALIASES)
+        return g == t or (t == "tv" and g in TV_ALIASES) or DIGITS.get(g) == t
 
     for i in range(start_at, len(gw) - len(tw) + 1):
         if all(same(g, t) for g, t in zip(gw[i:i + len(tw)], tw)):

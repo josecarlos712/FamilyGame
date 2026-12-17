@@ -62,11 +62,12 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   ver `presentadora/voz/README.md`): cada frase se grabó con rellenos («Marta», «Historia»…),
   Whisper `small` los localiza y se cortan trozos fijos; los valores (categorías, números 1–20,
   premios, nombres) se graban en portadoras por variante de posición. El servidor une todo en un
-  WAV (`data/voz_cache/`). Todo o nada. Estado (17/12, 03:20): 187/191 frases y 158 valores; 24
-  piezas fallaron (Whisper oye «7» por «siete», «historias», «avicina»; IndexTTS dice «Por qué mon»
-  por «Pokémon» o se come la palabra en portadoras cortas como «Geografía. Eso es.»). Pendiente:
-  comparación aproximada en `voz_cortar.py` (números, distancia de edición) y regrabar esas 24 con
-  otra semilla. El usuario oyó la muestra: trozos sueltos sonaban mal; recortados de frase
+  WAV (`data/voz_cache/`). Todo o nada. Estado (17/12, 14:30): las 423 frases tienen
+  grabación (232 enteras, 191 a trozos) y no falta ningún valor del manifiesto. Las piezas que
+  fallan se regraban solas, una toma por frase, y solo se repiten las que vuelven a fallar, con otra
+  `--seed` (con una sola línea `tts.bat` nombra el MP3 con fecha: renombrarlo a `es_001.mp3`).
+  `voz_cortar.py` acepta cifras de Whisper («7» = «siete»). Fallos típicos de IndexTTS: se come la
+  palabra en portadoras cortas o dice «Por qué mon» por «Pokémon». El usuario oyó la muestra: trozos sueltos sonaban mal; recortados de frase
   entera, bien.
 - **Nombres en vivo:** `[voz]` en `config.local.toml` (fuera de git). Al unirse, renombrar o empezar,
   los nombres sin voz se generan en segundo plano si la GPU usa ≤ 3000 MiB. `tools/bots.py
