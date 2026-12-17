@@ -15,3 +15,19 @@ triangulo-amarillo = { texto = "Señala el triángulo amarillo.", audio = "trian
 suena-timbre = { texto = "¿Qué sonido está imitando la tele?", audio = "suena-timbre.mp3" }
 suena-sirena = { texto = "¿Qué sonido está imitando la tele?", audio = "suena-sirena.mp3" }
 suena-reloj = { texto = "¿Qué sonido está imitando la tele?", audio = "suena-reloj.mp3" }
+ae6ca458a166 = { texto = "¿Cuántos tonos breves se oyen en total en esta secuencia?", audio = "ae6ca458a166.mp3" }
+6c29ca8054f6 = { texto = "¿Cuántas parejas de dos notas, de grave a aguda, se oyen completas?", audio = "6c29ca8054f6.mp3" }
+fc178260a534 = { texto = "¿Cómo cambia la altura del sonido mientras se oye este aviso?", audio = "fc178260a534.mp3" }
+e5780d1d1f0e = { texto = "¿Qué notas en los huecos entre los golpes de este sonido?", audio = "e5780d1d1f0e.mp3" }
+cb1c23109837 = { texto = "Mira cómo están colocados los objetos sobre el tablero.", audio = "cb1c23109837.mp3" }
+353591237429 = { texto = "Memoriza los colores y la posición de las tres frutas.", audio = "353591237429.mp3" }
+92ea43ce15b1 = { texto = "Fíjate en lo que tapa el libro de arriba.", audio = "92ea43ce15b1.mp3" }
+d1ed40de7879 = { texto = "Memoriza hacia dónde apuntan los detalles pequeños de la escena.", audio = "d1ed40de7879.mp3" }
+8d1a1dd72140 = { texto = "¿Qué forma geométrica aparece al descubrir el centro de esta imagen?", audio = "8d1a1dd72140.mp3" }
+7e94a670481a = { texto = "¿En qué orden aparecen los colores de esta bandera de izquierda a derecha?", audio = "7e94a670481a.mp3" }
+7695c2b7c245 = { texto = "¿Qué color ocupa la mitad inferior de la imagen que se está revelando?", audio = "7695c2b7c245.mp3" }
+664c3c3b61f0 = { texto = "¿En qué dirección tendrías que recorrer esta bandera para pasar del azul al amarillo?", audio = "664c3c3b61f0.mp3" }
+2e17fd6df05d = { texto = "Toca el centro de la figura situada más a la derecha.", audio = "2e17fd6df05d.mp3" }
+1287992052ef = { texto = "Toca el centro de la figura que está más abajo de las tres.", audio = "1287992052ef.mp3" }
+b0bf0d5ee8ac = { texto = "Toca el centro de la figura que está más a la izquierda.", audio = "b0bf0d5ee8ac.mp3" }
+9e71397a7623 = { texto = "Toca el centro de la figura de cuatro lados.", audio = "9e71397a7623.mp3" }

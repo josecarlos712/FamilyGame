@@ -868,6 +868,44 @@ a7f0ee27f613 = { texto = "¿Qué cordillera le gustaría recorrer?", audio = "a7
 a48713b24084 = { texto = "¿Cuándo le gusta viajar?", audio = "a48713b24084.mp3" }
 aab1918141ee = { texto = "¿Qué le gustaría encontrarse en la playa?", audio = "aab1918141ee.mp3" }
 dad06866a2e3 = { texto = "¿Qué línea imaginaria le gustaría cruzar?", audio = "dad06866a2e3.mp3" }
+a6857490fe02 = { texto = "Cada territorio con su capital.", audio = "a6857490fe02.mp3" }
+1f21cf4226e4 = { texto = "Cada país con su moneda.", audio = "1f21cf4226e4.mp3" }
+f1a6f9ed0bb2 = { texto = "¿Qué río seguimos por la península?", audio = "f1a6f9ed0bb2.mp3" }
+8ef69e1b7ed5 = { texto = "¿Qué pico de una isla española buscamos?", audio = "8ef69e1b7ed5.mp3" }
+e61de60869ce = { texto = "¿Qué ciudad extremeña encaja con las pistas?", audio = "e61de60869ce.mp3" }
+63816f51d1ad = { texto = "¿Qué capital tiene ese museo?", audio = "63816f51d1ad.mp3" }
+49ca588f7219 = { texto = "¿En qué capital europea te perderías a pie durante una tarde?", audio = "49ca588f7219.mp3" }
+1c4bdc1c89fe = { texto = "Capitales de Europa. Dad una pista por turno.", audio = "1c4bdc1c89fe.mp3" }
+7b9d3c796df6 = { texto = "¿Qué capital nórdica escogerías para una escapada?", audio = "7b9d3c796df6.mp3" }
+89a59a714d37 = { texto = "Capitales nórdicas. Dad una pista por turno.", audio = "89a59a714d37.mp3" }
+076e908f3c2f = { texto = "¿Dónde empezarías un viaje por el norte de España?", audio = "076e908f3c2f.mp3" }
+2efba3feebfe = { texto = "Capitales del norte de España. Dad una pista por turno.", audio = "2efba3feebfe.mp3" }
+96cc5e1b98ad = { texto = "¿En qué capital norteamericana pasarías una semana de vacaciones?", audio = "96cc5e1b98ad.mp3" }
+a696f17609c3 = { texto = "Capitales de Norteamérica. Dad una pista por turno.", audio = "a696f17609c3.mp3" }
+30b7202150cd = { texto = "¿Quién llegaría a Canberra y preguntaría primero dónde se come?", audio = "30b7202150cd.mp3" }
+6b85e52f36ca = { texto = "¿Quién prepararía un paseo junto al Tajo con provisiones para una semana?", audio = "6b85e52f36ca.mp3" }
+8a4b05eeb305 = { texto = "¿Quién subiría al Teide y gastaría toda la batería en fotos antes de llegar?", audio = "8a4b05eeb305.mp3" }
+280b6f9722db = { texto = "¿Quién se metería los pies en el Pacífico y diría que está mejor el agua de su pueblo?", audio = "280b6f9722db.mp3" }
+2b48f7ed1e73 = { texto = "¿Quién se perdería por Oporto siguiendo el olor de una panadería?", audio = "2b48f7ed1e73.mp3" }
+379dce9b0a06 = { texto = "¿Quién se llevaría un paraguas al Sáhara por si cambia el tiempo?", audio = "379dce9b0a06.mp3" }
+f84e044438dd = { texto = "¿Quién haría una maleta para Italia con sitio extra para traer pasta?", audio = "f84e044438dd.mp3" }
+9a5339874b42 = { texto = "¿Quién volvería de París con una maleta llena de cruasanes?", audio = "9a5339874b42.mp3" }
+73dfb1315684 = { texto = "¿Quién planificaría Berlín al minuto y acabaría improvisando desde el desayuno?", audio = "73dfb1315684.mp3" }
+6793ca2ef34e = { texto = "¿Quién planearía una escapada a Roma pensando solo en dónde comer?", audio = "6793ca2ef34e.mp3" }
+d0f20b645cae = { texto = "¿Quién llevaría tres paraguas a Londres y dejaría los tres en el hotel?", audio = "d0f20b645cae.mp3" }
+51224fade353 = { texto = "Memoriza qué símbolo acompaña a cada respuesta.", audio = "51224fade353.mp3" }
+17f488242187 = { texto = "Capitales. ¿Cuál es la respuesta?", audio = "17f488242187.mp3" }
+1779668087b7 = { texto = "¿En cuál de estas capitales os gustaría pasar un puente?", audio = "1779668087b7.mp3" }
+38d678944254 = { texto = "Capitales. Dad una pista por turno.", audio = "38d678944254.mp3" }
+543f77cba746 = { texto = "Monedas. Dad una pista por turno.", audio = "543f77cba746.mp3" }
+3a75a63bc259 = { texto = "Ríos. Dad una pista por turno.", audio = "3a75a63bc259.mp3" }
+a54e7e145737 = { texto = "Lagos. Dad una pista por turno.", audio = "a54e7e145737.mp3" }
+a4de3c848688 = { texto = "Países. Dad una pista por turno.", audio = "a4de3c848688.mp3" }
+4a827fad0cc0 = { texto = "Clasifica cada respuesta por su tipo.", audio = "4a827fad0cc0.mp3" }
+819d59b292c8 = { texto = "Relaciona cada hecho con su año.", audio = "819d59b292c8.mp3" }
+a2eb83c2f1e8 = { texto = "Ordena por fecha estos hechos.", audio = "a2eb83c2f1e8.mp3" }
+838e96989846 = { texto = "¿Ocurrió antes de 1968 o a partir de ese año?", audio = "838e96989846.mp3" }
+ea4ed35c0f46 = { texto = "¿Cuántas islas principales tiene el archipiélago canario? Compara la respuesta con las campanadas.", audio = "ea4ed35c0f46.mp3" }
 1b153ed56264 = { texto = "Señala dónde está la Torre Eiffel", audio = "1b153ed56264.mp3" }
 70c17746c7eb = { texto = "Señala Madrid", audio = "70c17746c7eb.mp3" }
 8da2fc7a0cd8 = { texto = "Señala Nueva York", audio = "8da2fc7a0cd8.mp3" }

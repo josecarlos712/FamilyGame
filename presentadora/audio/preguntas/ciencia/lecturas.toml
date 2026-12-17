@@ -904,6 +904,66 @@ c7ec2a007b78 = { texto = "¿Qué fenómeno geológico le gustaría ver en direct
 425fd9066480 = { texto = "¿Qué lugar de la naturaleza le inspira más calma?", audio = "425fd9066480.mp3" }
 dbe07a2b33a7 = { texto = "¿Qué le haría más ilusión descubrir en una excavación?", audio = "dbe07a2b33a7.mp3" }
 0c0d58d495fc = { texto = "¿Qué hace cuando no entiende algo de ciencia?", audio = "0c0d58d495fc.mp3" }
+9bf6045e3cbe = { texto = "Cada elemento con su símbolo.", audio = "9bf6045e3cbe.mp3" }
+cdb8597a8adf = { texto = "Ordena por fecha estos hitos de la ciencia.", audio = "cdb8597a8adf.mp3" }
+1e4f828eb1e6 = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de 1850 o a partir de ese año?", audio = "1e4f828eb1e6.mp3" }
+d26144172a75 = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de 1900 o a partir de ese año?", audio = "d26144172a75.mp3" }
+868670f970cc = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de 1950 o a partir de ese año?", audio = "868670f970cc.mp3" }
+29fd2713c17e = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de 1970 o a partir de ese año?", audio = "29fd2713c17e.mp3" }
+8e47608a88df = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de 2000 o a partir de ese año?", audio = "8e47608a88df.mp3" }
+61bab7790795 = { texto = "¿Qué planeta esconde este paisaje?", audio = "61bab7790795.mp3" }
+c471424c0271 = { texto = "¿Alrededor de qué planeta giran estas lunas?", audio = "c471424c0271.mp3" }
+fa602c2e84cd = { texto = "¿Qué cuerpo celeste cambió de categoría?", audio = "fa602c2e84cd.mp3" }
+097eff00b0b8 = { texto = "¿Quién hizo este viaje en una cápsula?", audio = "097eff00b0b8.mp3" }
+30ba95f604fd = { texto = "¿A quién invitarías a contar su primer viaje al espacio?", audio = "30ba95f604fd.mp3" }
+88e99ef13bc3 = { texto = "Pioneros del espacio. Dad una pista por turno.", audio = "88e99ef13bc3.mp3" }
+f3f83bd7ee01 = { texto = "Si pudieras ver de cerca una luna, ¿cuál escogerías?", audio = "f3f83bd7ee01.mp3" }
+2744a45360b2 = { texto = "Lunas del sistema solar. Dad una pista por turno.", audio = "2744a45360b2.mp3" }
+7d9a7e156411 = { texto = "¿Qué planeta te gustaría enfocar con un telescopio?", audio = "7d9a7e156411.mp3" }
+f8c817974f1d = { texto = "Planetas a la vista. Dad una pista por turno.", audio = "f8c817974f1d.mp3" }
+6d897b1add7c = { texto = "Si el juego fuera una misión espacial, ¿qué destino elegirías?", audio = "6d897b1add7c.mp3" }
+05b2058f7f2d = { texto = "Destinos del sistema solar. Dad una pista por turno.", audio = "05b2058f7f2d.mp3" }
+755abfa80fa8 = { texto = "¿A quién invitarías a dar una clase de astronomía?", audio = "755abfa80fa8.mp3" }
+28424e1a46d2 = { texto = "Astrónomos de otro tiempo. Dad una pista por turno.", audio = "28424e1a46d2.mp3" }
+9a5dde1f520d = { texto = "¿Quién se apuntaría al primer viaje a Marte sin preguntar cuánto dura?", audio = "9a5dde1f520d.mp3" }
+11f31aeb7859 = { texto = "¿Quién pediría una habitación con vistas a Júpiter?", audio = "11f31aeb7859.mp3" }
+aad78e41f8a7 = { texto = "¿Quién acabaría explicándole a Einstein su propia teoría?", audio = "aad78e41f8a7.mp3" }
+39833dbadd08 = { texto = "¿Quién se apuntaría a una misión espacial pensando que el traje viene incluido?", audio = "39833dbadd08.mp3" }
+4218887cb80f = { texto = "¿Quién querría poner cojines dentro de la Vostok 1?", audio = "4218887cb80f.mp3" }
+dbf07b80f435 = { texto = "¿Quién se llevaría una maleta de ruedas para entrar en la Vostok 6?", audio = "dbf07b80f435.mp3" }
+f62905a63ef8 = { texto = "¿Quién pediría parar en una tienda de recuerdos durante el viaje del Apollo 11?", audio = "f62905a63ef8.mp3" }
+d8a75baf1678 = { texto = "¿Quién ensayaría su frase histórica más veces que Armstrong?", audio = "d8a75baf1678.mp3" }
+216b1dbfe7e2 = { texto = "¿Quién montaría un telescopio en la terraza para ver los anillos de Saturno?", audio = "216b1dbfe7e2.mp3" }
+515fefcb703b = { texto = "¿Cuántas cámaras hay en un corazón humano? Compara la respuesta con las campanadas.", audio = "515fefcb703b.mp3" }
+2e8627a9ee49 = { texto = "¿Cuántos bits tiene un byte? Compara la respuesta con las campanadas.", audio = "2e8627a9ee49.mp3" }
+8471ce12afd1 = { texto = "¿Cuántas patas tiene una hormiga? Compara la respuesta con las campanadas.", audio = "8471ce12afd1.mp3" }
+e32eff858f2a = { texto = "¿Cuántos corazones tiene un pulpo? Compara la respuesta con las campanadas.", audio = "e32eff858f2a.mp3" }
+73790ccf95aa = { texto = "¿Cuántas patas tiene una araña? Compara la respuesta con las campanadas.", audio = "73790ccf95aa.mp3" }
+46dd15ac3807 = { texto = "¿Cuántos días tiene una semana? Compara la respuesta con las campanadas.", audio = "46dd15ac3807.mp3" }
+b1574790d6b1 = { texto = "¿Cuántas patas tiene un perro? Compara la respuesta con las campanadas.", audio = "b1574790d6b1.mp3" }
+85345a452fcb = { texto = "¿Cuántas patas tiene un pájaro? Compara la respuesta con las campanadas.", audio = "85345a452fcb.mp3" }
+1136d58076c5 = { texto = "¿Cuántos colores tiene el arcoíris? Compara la respuesta con las campanadas.", audio = "1136d58076c5.mp3" }
+cbb0316297a9 = { texto = "¿Cuántos dedos tiene una mano? Compara la respuesta con las campanadas.", audio = "cbb0316297a9.mp3" }
+ef13f821639d = { texto = "¿Cuántos ojos tenemos? Compara la respuesta con las campanadas.", audio = "ef13f821639d.mp3" }
+80a1310cdde1 = { texto = "¿Cuántas piernas tiene una persona? Compara la respuesta con las campanadas.", audio = "80a1310cdde1.mp3" }
+d7f3b0be23a9 = { texto = "¿Cuántas patas tienen 2 perros en total? Compara la respuesta con las campanadas.", audio = "d7f3b0be23a9.mp3" }
+609ec9a26f57 = { texto = "¿Cuántas estaciones tiene el año? Compara la respuesta con las campanadas.", audio = "609ec9a26f57.mp3" }
+7e071d1c56d7 = { texto = "¿Cuántos lados tiene un triángulo? Compara la respuesta con las campanadas.", audio = "7e071d1c56d7.mp3" }
+265c53b6f6ed = { texto = "¿Cuántos lados tiene un cuadrado? Compara la respuesta con las campanadas.", audio = "265c53b6f6ed.mp3" }
+f6703f5b6959 = { texto = "¿Cuántas caras tiene un dado? Compara la respuesta con las campanadas.", audio = "f6703f5b6959.mp3" }
+51224fade353 = { texto = "Memoriza qué símbolo acompaña a cada respuesta.", audio = "51224fade353.mp3" }
+a91843c26d7c = { texto = "Símbolos químicos. Dad una pista por turno.", audio = "a91843c26d7c.mp3" }
+45256bb60445 = { texto = "¿En qué año ocurrió?", audio = "45256bb60445.mp3" }
+819d59b292c8 = { texto = "Relaciona cada hecho con su año.", audio = "819d59b292c8.mp3" }
+a2eb83c2f1e8 = { texto = "Ordena por fecha estos hechos.", audio = "a2eb83c2f1e8.mp3" }
+544aee6543ef = { texto = "¿Ocurrió antes de 2012 o a partir de ese año?", audio = "544aee6543ef.mp3" }
+c35e4433975c = { texto = "¿Cuál es la raíz cuadrada de 16? Compara la respuesta con las campanadas.", audio = "c35e4433975c.mp3" }
+fb9e001a2beb = { texto = "¿Cuál es la raíz cuadrada de 49? Compara la respuesta con las campanadas.", audio = "fb9e001a2beb.mp3" }
+51cb6e0594ae = { texto = "¿En cuántas cámaras se divide el estómago de una vaca? Compara la respuesta con las campanadas.", audio = "51cb6e0594ae.mp3" }
+764403501027 = { texto = "2 + 3 = Compara la respuesta con las campanadas.", audio = "764403501027.mp3" }
+abe71bc19bc8 = { texto = "4 + 4 = Compara la respuesta con las campanadas.", audio = "abe71bc19bc8.mp3" }
+de7d8bdda841 = { texto = "10 − 4 = Compara la respuesta con las campanadas.", audio = "de7d8bdda841.mp3" }
+86a6c01bf93c = { texto = "8 − 5 = Compara la respuesta con las campanadas.", audio = "86a6c01bf93c.mp3" }
 6cde90b6c456 = { texto = "Señala dónde está el Gran Telescopio Canarias, en el Observatorio del Roque de los Muchachos", audio = "6cde90b6c456.mp3" }
 02b40e021f5d = { texto = "Señala dónde está el Observatorio del Teide, en una isla canaria", audio = "02b40e021f5d.mp3" }
 32b4b0320c81 = { texto = "Señala dónde está el Observatorio de Calar Alto", audio = "32b4b0320c81.mp3" }

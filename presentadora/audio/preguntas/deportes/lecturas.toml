@@ -784,6 +784,89 @@ d70cf38caf54 = { texto = "¿Qué premio le gustaría recibir?", audio = "d70cf38
 57b694faab11 = { texto = "¿Qué haría un domingo de Vuelta o Tour?", audio = "57b694faab11.mp3" }
 21b96f1aae08 = { texto = "¿Qué haría si le regalaran entradas?", audio = "21b96f1aae08.mp3" }
 de6e47bbfefe = { texto = "¿Qué pondría en la tele un domingo de deporte?", audio = "de6e47bbfefe.mp3" }
+e448ef1d7fae = { texto = "Ordena por fecha estos hitos deportivos.", audio = "e448ef1d7fae.mp3" }
+852745852d15 = { texto = "Clasifica estos hitos deportivos. ¿Ocurrieron antes de 1900 o a partir de ese año?", audio = "852745852d15.mp3" }
+978b4ae040ad = { texto = "Clasifica estos hitos deportivos. ¿Ocurrieron antes de 1950 o a partir de ese año?", audio = "978b4ae040ad.mp3" }
+24888f04ab44 = { texto = "Clasifica estos hitos deportivos. ¿Ocurrieron antes de 1980 o a partir de ese año?", audio = "24888f04ab44.mp3" }
+ca1d58576879 = { texto = "Clasifica estos hitos deportivos. ¿Ocurrieron antes de 2000 o a partir de ese año?", audio = "ca1d58576879.mp3" }
+2d69c7383200 = { texto = "¿Qué selección jugó esta final de infarto?", audio = "2d69c7383200.mp3" }
+03f7ffdcd3bd = { texto = "¿Qué jugador marcó el gol de aquella final?", audio = "03f7ffdcd3bd.mp3" }
+4e1f99325990 = { texto = "¿Qué selección está al otro lado del marcador?", audio = "4e1f99325990.mp3" }
+6e5d24e4f1ae = { texto = "¿Qué ciudad albergó aquellos Juegos de verano?", audio = "6e5d24e4f1ae.mp3" }
+14563aafa6b6 = { texto = "¿A cuál de estas sedes olímpicas viajarías para pasar un fin de semana?", audio = "14563aafa6b6.mp3" }
+2446f3368337 = { texto = "Sedes olímpicas. Dad una pista por turno.", audio = "2446f3368337.mp3" }
+b0f02f4b2e11 = { texto = "¿En qué prueba de atletismo preferirías competir?", audio = "b0f02f4b2e11.mp3" }
+54492916192b = { texto = "Saltos de atletismo. Dad una pista por turno.", audio = "54492916192b.mp3" }
+067e4c22799c = { texto = "Si España no jugara la final, ¿a qué selección animarías?", audio = "067e4c22799c.mp3" }
+e6330dcf62c3 = { texto = "Selecciones de fútbol. Dad una pista por turno.", audio = "e6330dcf62c3.mp3" }
+b2fda01f0295 = { texto = "¿Cuántos puntos vale un triple en baloncesto? Compara la respuesta con las campanadas.", audio = "b2fda01f0295.mp3" }
+eb66c0d44cb2 = { texto = "¿Quién celebraría un acierto en el minigolf como si hubiese ganado un mundial?", audio = "eb66c0d44cb2.mp3" }
+78ab12ff3880 = { texto = "¿Cuántos sets hay que ganar en un partido de tenis masculino de Grand Slam? Compara la respuesta con las campanadas.", audio = "78ab12ff3880.mp3" }
+8350c7101652 = { texto = "¿Cuántos Mundiales de fútbol ha ganado Brasil? Compara la respuesta con las campanadas.", audio = "8350c7101652.mp3" }
+a97aad367357 = { texto = "¿Cuántos jugadores de cada equipo hay a la vez en pista en voleibol? Compara la respuesta con las campanadas.", audio = "a97aad367357.mp3" }
+f204af9619e1 = { texto = "¿A quién le costaría más guardar silencio durante un partido en Wimbledon?", audio = "f204af9619e1.mp3" }
+7e54b4c636b3 = { texto = "¿Cuántos puntos vale un ensayo en rugby? Compara la respuesta con las campanadas.", audio = "7e54b4c636b3.mp3" }
+2e6547cb5159 = { texto = "¿Cuántos goles encajó España en todo el Mundial 2010? Compara la respuesta con las campanadas.", audio = "2e6547cb5159.mp3" }
+4f0957d065b7 = { texto = "¿Cuántos Mundiales de fútbol tenía Argentina tras ganar el de 2022? Compara la respuesta con las campanadas.", audio = "4f0957d065b7.mp3" }
+51dda2a5a26c = { texto = "¿Cuántos Eurobaskets había ganado España hasta 2022? Compara la respuesta con las campanadas.", audio = "51dda2a5a26c.mp3" }
+4d2d4d874977 = { texto = "¿Cuántos Balones de Oro había ganado Lionel Messi hasta 2023? Compara la respuesta con las campanadas.", audio = "4d2d4d874977.mp3" }
+df0089008eb0 = { texto = "¿Cuántos goles marcó Mbappé en la final del Mundial 2022? Compara la respuesta con las campanadas.", audio = "df0089008eb0.mp3" }
+d61287fb735a = { texto = "¿Cuántas Copas de Europa seguidas ganó el Real Madrid entre 1956 y 1960? Compara la respuesta con las campanadas.", audio = "d61287fb735a.mp3" }
+486749abac59 = { texto = "¿Cuántos Tours de Francia seguidos ganó Miguel Induráin? Compara la respuesta con las campanadas.", audio = "486749abac59.mp3" }
+960dee9338c6 = { texto = "¿Quién se pondría a rueda de Induráin y pediría parar en la primera cuesta?", audio = "960dee9338c6.mp3" }
+3e0b1442105c = { texto = "¿Cuántos jugadores por equipo hay en pista en baloncesto? Compara la respuesta con las campanadas.", audio = "3e0b1442105c.mp3" }
+246b77df2e97 = { texto = "¿Cuántos jugadores de cada equipo están a la vez en el agua en waterpolo? Compara la respuesta con las campanadas.", audio = "246b77df2e97.mp3" }
+da65d7fa206c = { texto = "¿Cuántos puntos vale un touchdown en fútbol americano? Compara la respuesta con las campanadas.", audio = "da65d7fa206c.mp3" }
+a32e44837818 = { texto = "¿Cuántos torneos de Grand Slam hay cada año en tenis? Compara la respuesta con las campanadas.", audio = "a32e44837818.mp3" }
+c793c9b9c3e7 = { texto = "¿Cuántos jugadores por equipo hay en pista en fútbol sala? Compara la respuesta con las campanadas.", audio = "c793c9b9c3e7.mp3" }
+789bf0171a0e = { texto = "¿Cuántos jugadores forman un equipo de voley playa? Compara la respuesta con las campanadas.", audio = "789bf0171a0e.mp3" }
+5bb072e78638 = { texto = "¿Cuántos estilos hay en natación olímpica? Compara la respuesta con las campanadas.", audio = "5bb072e78638.mp3" }
+cc1bb759200c = { texto = "¿Cuántos oros ganó Jesse Owens en los Juegos de Berlín 1936? Compara la respuesta con las campanadas.", audio = "cc1bb759200c.mp3" }
+a3fad0dde523 = { texto = "¿Cuántos Balones de Oro ganó Cristiano Ronaldo? Compara la respuesta con las campanadas.", audio = "a3fad0dde523.mp3" }
+22b4d044aa45 = { texto = "¿Cuántos oros ganó Phelps en los Juegos de Pekín 2008? Compara la respuesta con las campanadas.", audio = "22b4d044aa45.mp3" }
+bb32b529636e = { texto = "¿Cuántos jugadores, portero incluido, forman un equipo de balonmano en pista? Compara la respuesta con las campanadas.", audio = "bb32b529636e.mp3" }
+05879963cfd3 = { texto = "¿Cuántos Mundiales de fútbol ganó Pelé? Compara la respuesta con las campanadas.", audio = "05879963cfd3.mp3" }
+5e0daf7f836b = { texto = "¿Cuántos Mundiales de Rallies ganó Carlos Sainz padre? Compara la respuesta con las campanadas.", audio = "5e0daf7f836b.mp3" }
+389e62fc4679 = { texto = "¿Cuántas Copas de la UEFA o Europa League había ganado el Sevilla hasta 2023? Compara la respuesta con las campanadas.", audio = "389e62fc4679.mp3" }
+9fd9562fda96 = { texto = "¿Cuántos Mundiales de ruta ganó Óscar Freire? Compara la respuesta con las campanadas.", audio = "9fd9562fda96.mp3" }
+70915c32181f = { texto = "¿Cuántos títulos mundiales de F1 ganó Michael Schumacher? Compara la respuesta con las campanadas.", audio = "70915c32181f.mp3" }
+b4f7caeb4d00 = { texto = "¿Cuántos Balones de Oro femeninos ganó Alexia Putellas en 2021 y 2022? Compara la respuesta con las campanadas.", audio = "b4f7caeb4d00.mp3" }
+e1f80acfd976 = { texto = "¿Cuántos títulos de F1 ganó Max Verstappen entre 2021 y 2024? Compara la respuesta con las campanadas.", audio = "e1f80acfd976.mp3" }
+4ca99936bfd8 = { texto = "¿Cuántos jugadores juegan un partido de pádel? Compara la respuesta con las campanadas.", audio = "4ca99936bfd8.mp3" }
+9170491a0764 = { texto = "¿Cuántas pruebas tiene el heptatlón? Compara la respuesta con las campanadas.", audio = "9170491a0764.mp3" }
+aec43854adf7 = { texto = "¿Cuántas Copas Davis había ganado España hasta 2024? Compara la respuesta con las campanadas.", audio = "aec43854adf7.mp3" }
+212e66007a88 = { texto = "¿Cuántos anillos de la NBA ganó Michael Jordan? Compara la respuesta con las campanadas.", audio = "212e66007a88.mp3" }
+7b3deb935ad2 = { texto = "¿Cuántos jugadores de cada equipo juegan al mismo tiempo en un partido de baloncesto? Compara la respuesta con las campanadas.", audio = "7b3deb935ad2.mp3" }
+b9778f015565 = { texto = "¿Cuántos jugadores juegan a la vez por equipo de baloncesto? Compara la respuesta con las campanadas.", audio = "b9778f015565.mp3" }
+8ba0a8ed0670 = { texto = "¿Cuántas bases hay en un campo de béisbol? Compara la respuesta con las campanadas.", audio = "8ba0a8ed0670.mp3" }
+ef42aeb285f2 = { texto = "¿Cuántos jugadores tiene un equipo de rugby a siete? Compara la respuesta con las campanadas.", audio = "ef42aeb285f2.mp3" }
+571d58406ecd = { texto = "¿Cuántos jugadores hay en pista en hockey sobre hielo? Compara la respuesta con las campanadas.", audio = "571d58406ecd.mp3" }
+7958c1f25e75 = { texto = "¿Cuántos jugadores juegan en un equipo de pádel? Compara la respuesta con las campanadas.", audio = "7958c1f25e75.mp3" }
+51224fade353 = { texto = "Memoriza qué símbolo acompaña a cada respuesta.", audio = "51224fade353.mp3" }
+475c05b935c0 = { texto = "Sedes olímpicas. ¿Cuál es la respuesta?", audio = "475c05b935c0.mp3" }
+ae973a8137f6 = { texto = "Apodos deportivos. ¿Cuál es la respuesta?", audio = "ae973a8137f6.mp3" }
+717a6ec7e00f = { texto = "¿Cuál de estos apodos elegiríais para un equipo familiar?", audio = "717a6ec7e00f.mp3" }
+b15a77b5831c = { texto = "Apodos deportivos. Relaciona cada elemento con su pareja.", audio = "b15a77b5831c.mp3" }
+d6693c9c211a = { texto = "Apodos deportivos. Dad una pista por turno.", audio = "d6693c9c211a.mp3" }
+6ca6286a6e0e = { texto = "Selecciones campeonas. ¿Cuál es la respuesta?", audio = "6ca6286a6e0e.mp3" }
+3eb5f61186dc = { texto = "Selecciones campeonas. Relaciona cada elemento con su pareja.", audio = "3eb5f61186dc.mp3" }
+8a2357194665 = { texto = "Selecciones campeonas. Dad una pista por turno.", audio = "8a2357194665.mp3" }
+4a827fad0cc0 = { texto = "Clasifica cada respuesta por su tipo.", audio = "4a827fad0cc0.mp3" }
+45256bb60445 = { texto = "¿En qué año ocurrió?", audio = "45256bb60445.mp3" }
+819d59b292c8 = { texto = "Relaciona cada hecho con su año.", audio = "819d59b292c8.mp3" }
+a2eb83c2f1e8 = { texto = "Ordena por fecha estos hechos.", audio = "a2eb83c2f1e8.mp3" }
+19a0e6f66a23 = { texto = "¿Ocurrió antes de 1994 o a partir de ese año?", audio = "19a0e6f66a23.mp3" }
+e4b5fa3f9ce1 = { texto = "¿Cada cuántos años se celebran los Juegos Olímpicos de verano? Compara la respuesta con las campanadas.", audio = "e4b5fa3f9ce1.mp3" }
+b7e54337c0f5 = { texto = "¿Qué dorsal llevaba Andrés Iniesta en el FC Barcelona? Compara la respuesta con las campanadas.", audio = "b7e54337c0f5.mp3" }
+d20ac6fc0ff9 = { texto = "¿Qué dorsal lució Raúl González en el Real Madrid? Compara la respuesta con las campanadas.", audio = "d20ac6fc0ff9.mp3" }
+b373da2aa846 = { texto = "¿Qué número de aros tiene el símbolo olímpico? Compara la respuesta con las campanadas.", audio = "b373da2aa846.mp3" }
+41c93fe20573 = { texto = "¿Cuántos Balones de Oro ganó Lionel Messi hasta 2024? Compara la respuesta con las campanadas.", audio = "41c93fe20573.mp3" }
+b33b7e562dac = { texto = "¿Cuántos Tours de Francia ganó Miguel Induráin? Compara la respuesta con las campanadas.", audio = "b33b7e562dac.mp3" }
+39212fe78097 = { texto = "¿Cuántos goles marcó España en el Mundial de 2010, en total? Compara la respuesta con las campanadas.", audio = "39212fe78097.mp3" }
+52faa484c572 = { texto = "¿Cuántos jugadores componen un equipo de baloncesto en pista? Compara la respuesta con las campanadas.", audio = "52faa484c572.mp3" }
+4ae540780064 = { texto = "¿Cuántos jugadores componen un equipo de balonmano en pista, con portero? Compara la respuesta con las campanadas.", audio = "4ae540780064.mp3" }
+3d8239e2b69a = { texto = "¿Cuántos Dakar en coches había ganado Carlos Sainz hasta 2024? Compara la respuesta con las campanadas.", audio = "3d8239e2b69a.mp3" }
+3175c834f30d = { texto = "¿Cuántos Mundiales de fútbol masculino ha ganado Italia? Compara la respuesta con las campanadas.", audio = "3175c834f30d.mp3" }
 89e851b00d9a = { texto = "Señala el estadio Santiago Bernabéu, casa del Real Madrid.", audio = "89e851b00d9a.mp3" }
 9ff6a5d18a30 = { texto = "Señala el estadio Camp Nou, casa del FC Barcelona.", audio = "9ff6a5d18a30.mp3" }
 7704e136eed3 = { texto = "Señala el estadio de San Mamés, casa del Athletic Club.", audio = "7704e136eed3.mp3" }

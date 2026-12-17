@@ -756,6 +756,53 @@ bf9d44828dad = { texto = "¿Qué comedia española prefiere?", audio = "bf9d4482
 fbd703a272b8 = { texto = "¿Qué actor español prefiere?", audio = "fbd703a272b8.mp3" }
 ec80f546c46c = { texto = "¿Qué actriz española prefiere?", audio = "ec80f546c46c.mp3" }
 b5cf5e406d17 = { texto = "¿Qué director prefiere?", audio = "b5cf5e406d17.mp3" }
+69fa1a740472 = { texto = "Cada película con su director.", audio = "69fa1a740472.mp3" }
+3bb07e3edbaf = { texto = "Cada personaje con su actor.", audio = "3bb07e3edbaf.mp3" }
+4b7a48ecfec1 = { texto = "Ordena por fecha estos estrenos de cine y televisión.", audio = "4b7a48ecfec1.mp3" }
+60d3f3d005aa = { texto = "Clasifica estos estrenos de cine y televisión. ¿Ocurrieron antes de 2000 o a partir de ese año?", audio = "60d3f3d005aa.mp3" }
+0b131ad83ac6 = { texto = "¿Quién dirigió las películas de las pistas?", audio = "0b131ad83ac6.mp3" }
+c226ddef26ef = { texto = "¿Qué actriz protagonizó la película descrita?", audio = "c226ddef26ef.mp3" }
+25eb83e4bf72 = { texto = "¿Qué director compartió proyecto con un pintor?", audio = "25eb83e4bf72.mp3" }
+620b61d44bda = { texto = "¿Quién dirigió esta película premiada?", audio = "620b61d44bda.mp3" }
+8c52561e155a = { texto = "¿Qué director español elegirías para dirigir una película sobre tu familia?", audio = "8c52561e155a.mp3" }
+161c02cb08e5 = { texto = "Directores del cine español. Dad una pista por turno.", audio = "161c02cb08e5.mp3" }
+30ff943fb2b2 = { texto = "Si fueras un juguete de «Toy Story», ¿con quién harías equipo?", audio = "30ff943fb2b2.mp3" }
+c005bd644d1f = { texto = "Juguetes que cobran vida. Dad una pista por turno.", audio = "c005bd644d1f.mp3" }
+21ccb6ae052d = { texto = "¿Con quién compartirías cabina en una nave de «Star Wars»?", audio = "21ccb6ae052d.mp3" }
+2d0328b26e49 = { texto = "Personajes de «Star Wars». Dad una pista por turno.", audio = "2d0328b26e49.mp3" }
+9f752317304d = { texto = "¿En qué serie española harías un cameo?", audio = "9f752317304d.mp3" }
+e4aff1feae4b = { texto = "Series españolas. Dad una pista por turno.", audio = "e4aff1feae4b.mp3" }
+633569e9cfdd = { texto = "¿Quién se creería Spielberg al grabar el vídeo de las vacaciones?", audio = "633569e9cfdd.mp3" }
+1bf14076cd65 = { texto = "¿Quién llevaría un sombrero de Woody a una boda si le dejasen?", audio = "1bf14076cd65.mp3" }
+4764b456c989 = { texto = "¿Quién sabría llegar a casa de los Simpson sin perderse por Springfield?", audio = "4764b456c989.mp3" }
+4d3f8d75b798 = { texto = "¿Quién contaría una compra del pan como una película de Almodóvar?", audio = "4d3f8d75b798.mp3" }
+793e762423f7 = { texto = "¿Quién intentaría arreglar una discusión familiar con voz de Anakin?", audio = "793e762423f7.mp3" }
+01942ae3fb7e = { texto = "¿Quién diseñaría un plan como La casa de papel para repartir las tareas de casa?", audio = "01942ae3fb7e.mp3" }
+82f50b62e7b9 = { texto = "¿Quién le pondría apellidos y cumpleaños a un pez payaso?", audio = "82f50b62e7b9.mp3" }
+7bccbaa8ec6c = { texto = "¿Quién querría ir al supermercado caracterizado de Avatar?", audio = "7bccbaa8ec6c.mp3" }
+b9dd9ef95b6c = { texto = "¿Quién practicaría su discurso de agradecimiento como si fuese Penélope Cruz?", audio = "b9dd9ef95b6c.mp3" }
+8ae93b76f5c4 = { texto = "¿Quién le enseñaría a Guillermo del Toro un ruido raro del trastero para inspirarle?", audio = "8ae93b76f5c4.mp3" }
+89e50c42082e = { texto = "¿Quién podría sustituir a Jordi Hurtado en un concurso de la tele?", audio = "89e50c42082e.mp3" }
+5895bfff7cbf = { texto = "¿Cuántas Gemas del Infinito hay en el universo Marvel? Compara la respuesta con las campanadas.", audio = "5895bfff7cbf.mp3" }
+ceab7a7be071 = { texto = "¿Con cuántos enanitos vive Blancanieves? Compara la respuesta con las campanadas.", audio = "ceab7a7be071.mp3" }
+51224fade353 = { texto = "Memoriza qué símbolo acompaña a cada respuesta.", audio = "51224fade353.mp3" }
+f301e3d06785 = { texto = "Dirección de cine. ¿Cuál es la respuesta?", audio = "f301e3d06785.mp3" }
+f465d77ac7c8 = { texto = "¿A quién le encargaríais rodar una película sobre vuestra familia?", audio = "f465d77ac7c8.mp3" }
+8647d2b51327 = { texto = "Dirección de cine. Dad una pista por turno.", audio = "8647d2b51327.mp3" }
+df4319f494a9 = { texto = "Interpretación. ¿Cuál es la respuesta?", audio = "df4319f494a9.mp3" }
+26f3b04c4528 = { texto = "¿Con quién compartiríais una escena de comedia?", audio = "26f3b04c4528.mp3" }
+86263ad1507e = { texto = "Interpretación. Dad una pista por turno.", audio = "86263ad1507e.mp3" }
+819d59b292c8 = { texto = "Relaciona cada hecho con su año.", audio = "819d59b292c8.mp3" }
+a2eb83c2f1e8 = { texto = "Ordena por fecha estos hechos.", audio = "a2eb83c2f1e8.mp3" }
+75f588214b05 = { texto = "¿Ocurrió antes de 2000 o a partir de ese año?", audio = "75f588214b05.mp3" }
+20422ae81268 = { texto = "¿Cuántas películas tiene la saga cinematográfica de «Harry Potter»? Compara la respuesta con las campanadas.", audio = "20422ae81268.mp3" }
+81f5b8d64f29 = { texto = "¿Cuántas temporadas tuvo «Juego de tronos»? Compara la respuesta con las campanadas.", audio = "81f5b8d64f29.mp3" }
+df6898bdf5ca = { texto = "¿Cuántas temporadas tuvo «Breaking Bad»? Compara la respuesta con las campanadas.", audio = "df6898bdf5ca.mp3" }
+2a803a330789 = { texto = "¿Cuántas temporadas tuvo «Los Serrano»? Compara la respuesta con las campanadas.", audio = "2a803a330789.mp3" }
+29d645c07159 = { texto = "¿Cuántas temporadas tuvo «Aquí no hay quien viva»? Compara la respuesta con las campanadas.", audio = "29d645c07159.mp3" }
+7527ac92031e = { texto = "¿Cuántas temporadas tuvo «Física o Química»? Compara la respuesta con las campanadas.", audio = "7527ac92031e.mp3" }
+c56d9d0044c1 = { texto = "¿Cuántos Óscar a mejor película de habla no inglesa ha ganado España hasta 2025? Compara la respuesta con las campanadas.", audio = "c56d9d0044c1.mp3" }
+0890552b821d = { texto = "¿Cuántas temporadas tuvo «Perdidos» (Lost)? Compara la respuesta con las campanadas.", audio = "0890552b821d.mp3" }
 1b5545fe0765 = { texto = "Señala la ciudad que acoge cada septiembre un gran festival internacional de cine en el País Vasco", audio = "1b5545fe0765.mp3" }
 dcb3481f2573 = { texto = "Señala la localidad catalana que celebra un famoso festival de cine fantástico y de terror", audio = "dcb3481f2573.mp3" }
 8b13b62df19c = { texto = "Señala la ciudad que organiza el Festival de Málaga de cine en español", audio = "8b13b62df19c.mp3" }

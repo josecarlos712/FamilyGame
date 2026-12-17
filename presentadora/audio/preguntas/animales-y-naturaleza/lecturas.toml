@@ -484,6 +484,32 @@ a43d7058684b = { texto = "¿Qué haría si viera un animal herido en la carreter
 6214bf8726b2 = { texto = "¿Qué aroma de campo le gusta más?", audio = "6214bf8726b2.mp3" }
 abc7e01b25b6 = { texto = "¿Qué haría un domingo perfecto al aire libre?", audio = "abc7e01b25b6.mp3" }
 2a0b7ac43e9c = { texto = "¿Qué animal salvaje le haría más ilusión ver en libertad?", audio = "2a0b7ac43e9c.mp3" }
+c94071e2526a = { texto = "¿Qué felino de la península buscamos?", audio = "c94071e2526a.mp3" }
+3290badb3fae = { texto = "¿Qué gigante del mar encaja con las pistas?", audio = "3290badb3fae.mp3" }
+973d5ecb3376 = { texto = "¿Qué ave tiene semejantes alas?", audio = "973d5ecb3376.mp3" }
+ab89f9f2a938 = { texto = "Si pudieras observar a uno de estos primates en su hábitat, ¿cuál elegirías?", audio = "ab89f9f2a938.mp3" }
+cbac2f383a89 = { texto = "Primos entre las ramas. Dad una pista por turno.", audio = "cbac2f383a89.mp3" }
+cfb3453063cb = { texto = "¿Qué animal te impresionaría más ver a escasos metros?", audio = "cfb3453063cb.mp3" }
+2b7288c17e23 = { texto = "Gigantes del mar. Dad una pista por turno.", audio = "2b7288c17e23.mp3" }
+874de8f21216 = { texto = "¿Qué ave te gustaría fotografiar en pleno vuelo?", audio = "874de8f21216.mp3" }
+3c92a8e90053 = { texto = "Alas a contraluz. Dad una pista por turno.", audio = "3c92a8e90053.mp3" }
+e78c1514f70d = { texto = "¿Quién vería un lince antes que el guía de la excursión?", audio = "e78c1514f70d.mp3" }
+5c17fd12600a = { texto = "¿Quién intentaría fotografiar una ballena y acabaría con cien fotos del agua?", audio = "5c17fd12600a.mp3" }
+cc1ac967b777 = { texto = "¿Quién llenaría el salón de bambú antes de comprobar si cabe el sofá?", audio = "cc1ac967b777.mp3" }
+5adab3a93729 = { texto = "¿Quién perdería un concurso de hacer muecas contra un chimpancé?", audio = "5adab3a93729.mp3" }
+56013aa2c3d5 = { texto = "¿Quién le pondría al potro un nombre tan largo que no cabría en la cuadra?", audio = "56013aa2c3d5.mp3" }
+aebb56b17470 = { texto = "¿Quién se ofrecería a bañar un elefante con una regadera?", audio = "aebb56b17470.mp3" }
+bca8d4672e2d = { texto = "¿Quién llevaría bañador a un viaje al Ártico por si acaso?", audio = "bca8d4672e2d.mp3" }
+b75be6afcb26 = { texto = "¿Quién pediría a los murciélagos que bajasen el volumen para dormir?", audio = "b75be6afcb26.mp3" }
+75944ad14c56 = { texto = "¿Quién le haría los coros a una ballena en una excursión en barco?", audio = "75944ad14c56.mp3" }
+a2724c1acb07 = { texto = "¿A quién imitaría el loro de casa al sonar el teléfono?", audio = "a2724c1acb07.mp3" }
+320a18639481 = { texto = "¿Cuántas patas tiene un lagarto típico adulto? Compara la respuesta con las campanadas.", audio = "320a18639481.mp3" }
+d5f0c8e93606 = { texto = "¿Cuántas patas tiene un insecto adulto típico? Compara la respuesta con las campanadas.", audio = "d5f0c8e93606.mp3" }
+93224d30b7ca = { texto = "¿Cuántas alas tiene una mosca doméstica? Compara la respuesta con las campanadas.", audio = "93224d30b7ca.mp3" }
+51224fade353 = { texto = "Memoriza qué símbolo acompaña a cada respuesta.", audio = "51224fade353.mp3" }
+afc6ba48824b = { texto = "¿Cuál de estos animales os gustaría ver en un documental?", audio = "afc6ba48824b.mp3" }
+84637bd2cc86 = { texto = "Animales. Dad una pista por turno.", audio = "84637bd2cc86.mp3" }
+96c051436ccd = { texto = "¿Cuántas vértebras cervicales tiene una jirafa (como casi todos los mamíferos)? Compara la respuesta con las campanadas.", audio = "96c051436ccd.mp3" }
 8f3d87d4072a = { texto = "Señala la región del Ártico donde viven osos polares (norte de Groenlandia)", audio = "8f3d87d4072a.mp3" }
 9cf48fc9d02e = { texto = "Señala el corazón de la selva amazónica en Brasil", audio = "9cf48fc9d02e.mp3" }
 5bbcaa7383ec = { texto = "Señala las islas Galápagos, famosas por su fauna única", audio = "5bbcaa7383ec.mp3" }

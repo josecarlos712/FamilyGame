@@ -15,3 +15,43 @@ b3d9c22ce8d0 = { texto = "¿Cuántos corazones tiene un pulpo?", audio = "b3d9c2
 e059c46398bc = { texto = "Una pista sobre algo que se come.", audio = "e059c46398bc.mp3" }
 97a93d816b95 = { texto = "Una pista sobre algo que te puedes encontrar en casa.", audio = "97a93d816b95.mp3" }
 06f6a762b8df = { texto = "Una pista sobre algo que podría haber en un parque.", audio = "06f6a762b8df.mp3" }
+cf75f406754b = { texto = "¿Quién del grupo montaría un fuerte de mantas con instrucciones de evacuación?", audio = "cf75f406754b.mp3" }
+4be677d9e09d = { texto = "¿Quién del grupo acabaría poniéndole nombre a un robot aspirador?", audio = "4be677d9e09d.mp3" }
+9c0393d46ed7 = { texto = "¿Quién del grupo podría inventarse un anuncio para vender un calcetín desparejado?", audio = "9c0393d46ed7.mp3" }
+d24d8087f275 = { texto = "¿Quién del grupo prepararía una lista de canciones para una excursión de diez minutos?", audio = "d24d8087f275.mp3" }
+56d81e05fd8b = { texto = "¿Quién del grupo sería capaz de improvisar una visita guiada por la cocina?", audio = "56d81e05fd8b.mp3" }
+a8c2334cc7e9 = { texto = "¿Quién del grupo dirigiría mejor una orquesta de cucharas y tapas de olla?", audio = "a8c2334cc7e9.mp3" }
+efc0089ca409 = { texto = "¿Quién del grupo se acordaría de llevar un paraguas para toda la familia?", audio = "efc0089ca409.mp3" }
+8895b12c0171 = { texto = "¿Quién del grupo convertiría una caja de cartón en la atracción principal de una fiesta?", audio = "8895b12c0171.mp3" }
+1bce5488fbbe = { texto = "¿Quién del grupo haría una foto de familia tan original que acabaría en el salón?", audio = "1bce5488fbbe.mp3" }
+08aab76df5e0 = { texto = "¿Quién del grupo inventaría el mejor nombre para un perro que solo aparece en sueños?", audio = "08aab76df5e0.mp3" }
+1ceff6278190 = { texto = "Elegid el mismo sitio para esconder una nota que se encuentre mañana.", audio = "1ceff6278190.mp3" }
+7469d7ee0b9f = { texto = "Elegid el mismo ruido para anunciar que la merienda está lista.", audio = "7469d7ee0b9f.mp3" }
+7c2390cc7ea5 = { texto = "Elegid la misma cosa para llevar a la Luna y enseñar cómo es vuestra casa.", audio = "7c2390cc7ea5.mp3" }
+71e1a1fde62c = { texto = "Elegid el mismo nombre para una mascota que se pasa el día durmiendo.", audio = "71e1a1fde62c.mp3" }
+7dde3650b5be = { texto = "Elegid el mismo objeto para hacer de trofeo en un concurso de cocina.", audio = "7dde3650b5be.mp3" }
+cc92cdcc5a4c = { texto = "Elegid el mismo sitio para ver llover.", audio = "cc92cdcc5a4c.mp3" }
+a3fba1590b60 = { texto = "Elegid el mismo poder para un superhéroe que ayuda los domingos.", audio = "a3fba1590b60.mp3" }
+279953293da8 = { texto = "Elegid el mismo ingrediente para bautizar una pizza que parece un jardín.", audio = "279953293da8.mp3" }
+59f869782e3e = { texto = "Elegid el mismo objeto para demostrar a un visitante del futuro que estamos de fiesta.", audio = "59f869782e3e.mp3" }
+0fda7e60d916 = { texto = "Elegid el mismo refugio para pasar la noche en un campamento imaginario.", audio = "0fda7e60d916.mp3" }
+666b2e1fc76a = { texto = "En una carrera adelantas a la persona que va segunda. ¿En qué puesto quedas justo después?", audio = "666b2e1fc76a.mp3" }
+ba38ee039c4c = { texto = "¿Qué letra aparece una sola vez en «limón» y también una sola vez en «pista», pero no aparece en «melón»?", audio = "ba38ee039c4c.mp3" }
+ceb9ad922e74 = { texto = "¿Qué número de dos cifras tiene ambas cifras iguales y da una suma de 14 al sumarlas?", audio = "ceb9ad922e74.mp3" }
+d6b4efe87765 = { texto = "Entre las palabras «cine», «mesa», «faro» y «tina», ¿cuál deja el nombre de una nota musical al quitarle las dos últimas letras?", audio = "d6b4efe87765.mp3" }
+7e3ee46e0ac7 = { texto = "En el orden de izquierda a derecha, hay un libro azul entre uno rojo y uno verde. El rojo está a la izquierda del verde. ¿De qué color es el libro de la derecha?", audio = "7e3ee46e0ac7.mp3" }
+c12239778cff = { texto = "Tengo cinco tarjetas. Reparto una a cada una de tres personas y luego una de ellas me devuelve la suya. ¿Cuántas tarjetas tengo al final?", audio = "c12239778cff.mp3" }
+f879d85fd769 = { texto = "¿Qué letra se lee al empezar «sal» y al terminar «mes»?", audio = "f879d85fd769.mp3" }
+09c7b55dee6b = { texto = "Si ayer fue jueves, ¿qué día será pasado mañana?", audio = "09c7b55dee6b.mp3" }
+0a4040ced53b = { texto = "Una caja contiene exactamente una bola roja, una azul y una amarilla. Sacas la azul y metes una roja. ¿De qué color hay ahora dos bolas?", audio = "0a4040ced53b.mp3" }
+4a6cffa18470 = { texto = "¿Qué palabra del enunciado «Leo con Ana» se lee igual de izquierda a derecha y de derecha a izquierda?", audio = "4a6cffa18470.mp3" }
+d8639233d5be = { texto = "Dad una pista sobre algo que se usa en la cocina.", audio = "d8639233d5be.mp3" }
+ffe66c0c402b = { texto = "Dad una pista sobre algo que puede haber en una piscina.", audio = "ffe66c0c402b.mp3" }
+5e77c9fd50a0 = { texto = "Dad una pista sobre algo que ayuda a orientarse.", audio = "5e77c9fd50a0.mp3" }
+8455e83b38e8 = { texto = "Dad una pista sobre algo que se lleva al salir de casa.", audio = "8455e83b38e8.mp3" }
+6966ebb92f4d = { texto = "Dad una pista sobre algo que se hace con hilos.", audio = "6966ebb92f4d.mp3" }
+22549bbe06b7 = { texto = "Dad una pista sobre algo que suele estar encima de una mesa.", audio = "22549bbe06b7.mp3" }
+e9fb8551c429 = { texto = "Dad una pista sobre algo que se puede ver en la costa.", audio = "e9fb8551c429.mp3" }
+d31ec0b1ad5b = { texto = "Dad una pista sobre algo que puedes usar para iluminar.", audio = "d31ec0b1ad5b.mp3" }
+190f7ce9ed14 = { texto = "Dad una pista sobre algo que se prepara para desayunar.", audio = "190f7ce9ed14.mp3" }
+4951d20af929 = { texto = "Dad una pista sobre algo que puede sonar en un desfile.", audio = "4951d20af929.mp3" }

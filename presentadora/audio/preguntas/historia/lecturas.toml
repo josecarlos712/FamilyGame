@@ -828,6 +828,38 @@ e8907176721f = { texto = "¿Entre qué años fue José María Aznar presidente d
 edd38ec1939c = { texto = "¿Entre qué años existió el Imperio inca, hasta la captura de Atahualpa?", audio = "edd38ec1939c.mp3" }
 59a1c9110f25 = { texto = "¿Entre qué años reinó la reina Victoria del Reino Unido?", audio = "59a1c9110f25.mp3" }
 78246525478b = { texto = "¿Entre qué años estuvo unida la corona de Portugal a la de España, la Unión Ibérica?", audio = "78246525478b.mp3" }
+a2b9aedb3e79 = { texto = "Ordena por fecha estos hechos históricos.", audio = "a2b9aedb3e79.mp3" }
+de977016ec74 = { texto = "Clasifica estos hechos históricos. ¿Ocurrieron antes de 1500 o a partir de ese año?", audio = "de977016ec74.mp3" }
+aefbcdff8c0b = { texto = "Clasifica estos hechos históricos. ¿Ocurrieron antes de 1800 o a partir de ese año?", audio = "aefbcdff8c0b.mp3" }
+a5ccfe4319dc = { texto = "Clasifica estos hechos históricos. ¿Ocurrieron antes de 1900 o a partir de ese año?", audio = "a5ccfe4319dc.mp3" }
+f0bdba1828a5 = { texto = "Clasifica estos hechos históricos. ¿Ocurrieron antes de 1950 o a partir de ese año?", audio = "f0bdba1828a5.mp3" }
+e2039131c270 = { texto = "¿Qué gobernante romano se esconde en las pistas?", audio = "e2039131c270.mp3" }
+1e4db9563461 = { texto = "¿En qué provincia buscarías estos yacimientos?", audio = "1e4db9563461.mp3" }
+09f595000881 = { texto = "¿Qué ciudad resistió este asedio?", audio = "09f595000881.mp3" }
+162f66dae6fa = { texto = "¿En qué comunidad está esta muestra de arte rupestre?", audio = "162f66dae6fa.mp3" }
+9999f00655d7 = { texto = "Si viajaras a la Roma imperial, ¿a qué emperador querrías entrevistar?", audio = "9999f00655d7.mp3" }
+6892026e0497 = { texto = "Emperadores de Roma. Dad una pista por turno.", audio = "6892026e0497.mp3" }
+ca1a1a52843f = { texto = "Si pudieras visitar un poblado prerromano, ¿de qué pueblo sería?", audio = "ca1a1a52843f.mp3" }
+ec248b3bc436 = { texto = "Pueblos prerromanos. Dad una pista por turno.", audio = "ec248b3bc436.mp3" }
+cf478bd5b211 = { texto = "Si pudieras ver una antigua capital de la península en su época de esplendor, ¿cuál sería?", audio = "cf478bd5b211.mp3" }
+81ac9b9d7d8d = { texto = "Antiguas capitales de la península. Dad una pista por turno.", audio = "81ac9b9d7d8d.mp3" }
+e8db10fa13c4 = { texto = "¿Quién se haría llamar Augusto si le diesen la presidencia de la comunidad?", audio = "e8db10fa13c4.mp3" }
+59d6e2252a86 = { texto = "¿Quién organizaría una excursión inca y acabaría pidiendo un taxi?", audio = "59d6e2252a86.mp3" }
+8ef7b3f8f8f3 = { texto = "¿Quién querría dirigir la evacuación del Titanic con un silbato?", audio = "8ef7b3f8f8f3.mp3" }
+73fca5a5fe94 = { texto = "¿Quién colgaría su primer dibujo junto a un Picasso sin ponerse colorado?", audio = "73fca5a5fe94.mp3" }
+9d3b53137707 = { texto = "¿Quién abriría la tumba de Tutankamón aunque le hablasen de una maldición?", audio = "9d3b53137707.mp3" }
+17111e3bc7b2 = { texto = "¿Quién preguntaría si en Pompeya hay alguna casa lista para entrar a vivir?", audio = "17111e3bc7b2.mp3" }
+b1b3eeb3cc0a = { texto = "¿Quién organizaría una visita a Burgos guiándose solo por los restaurantes?", audio = "b1b3eeb3cc0a.mp3" }
+a8e96b89f047 = { texto = "¿Quién iría a Cantabria con tantas capas de ropa que no podría doblar los brazos?", audio = "a8e96b89f047.mp3" }
+9ccf3913edcf = { texto = "¿Quién resistiría como Numancia antes de reconocer que se ha equivocado?", audio = "9ccf3913edcf.mp3" }
+9ae7e768af1b = { texto = "¿Quién elegiría Viriato como nombre para el grupo familiar del móvil?", audio = "9ae7e768af1b.mp3" }
+37b5686bd14a = { texto = "¿Quién organizaría una cena de romanos y exigiría que todos fueran en toga?", audio = "37b5686bd14a.mp3" }
+51224fade353 = { texto = "Memoriza qué símbolo acompaña a cada respuesta.", audio = "51224fade353.mp3" }
+45256bb60445 = { texto = "¿En qué año ocurrió?", audio = "45256bb60445.mp3" }
+819d59b292c8 = { texto = "Relaciona cada hecho con su año.", audio = "819d59b292c8.mp3" }
+a2eb83c2f1e8 = { texto = "Ordena por fecha estos hechos.", audio = "a2eb83c2f1e8.mp3" }
+705fb34e9b94 = { texto = "¿Ocurrió antes de 1961 o a partir de ese año?", audio = "705fb34e9b94.mp3" }
+9bfb33ae4282 = { texto = "¿Cuántos años tenía Isabel II al heredar el trono en 1833? Compara la respuesta con las campanadas.", audio = "9bfb33ae4282.mp3" }
 1281fb736eee = { texto = "Señala dónde está Chichén Itzá", audio = "1281fb736eee.mp3" }
 0089270451d3 = { texto = "Señala dónde está las ruinas de Pompeya", audio = "0089270451d3.mp3" }
 bada2eac5819 = { texto = "Señala dónde se libró la batalla de Almansa (1707)", audio = "bada2eac5819.mp3" }

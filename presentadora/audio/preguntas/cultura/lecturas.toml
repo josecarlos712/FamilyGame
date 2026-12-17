@@ -620,6 +620,32 @@ cb32caf74954 = { texto = "¿Qué le gustaría hacer en un día libre?", audio = 
 e0ad994f9e1e = { texto = "¿Cómo come el pan con aceite?", audio = "e0ad994f9e1e.mp3" }
 deb84036012d = { texto = "¿Cómo come las sardinas?", audio = "deb84036012d.mp3" }
 d563152e81fd = { texto = "¿Cómo prefiere los macarrones?", audio = "d563152e81fd.mp3" }
+df4226309cfe = { texto = "Ordena por fecha estos hitos de la vida cotidiana.", audio = "df4226309cfe.mp3" }
+8bfae5698e41 = { texto = "Clasifica estos hitos de la vida cotidiana. ¿Ocurrieron antes de 1900 o a partir de ese año?", audio = "8bfae5698e41.mp3" }
+9a74776fd9d1 = { texto = "Clasifica estos hitos de la vida cotidiana. ¿Ocurrieron antes de 1950 o a partir de ese año?", audio = "9a74776fd9d1.mp3" }
+20e083c83f9a = { texto = "¿Qué especia sale de esta flor?", audio = "20e083c83f9a.mp3" }
+138c4e0a6fc1 = { texto = "¿Qué especia te costaría más quitar de la cocina?", audio = "138c4e0a6fc1.mp3" }
+d1a80f08ec28 = { texto = "Especias de la despensa. Dad una pista por turno.", audio = "d1a80f08ec28.mp3" }
+03518afe5a63 = { texto = "Si la cena tuviera que girar en torno a un ingrediente, ¿cuál escogerías?", audio = "03518afe5a63.mp3" }
+81cb8dd4d45d = { texto = "Ingredientes para la cena. Dad una pista por turno.", audio = "81cb8dd4d45d.mp3" }
+d115875690c8 = { texto = "¿Qué le pondrías a una ensalada para darle un toque distinto?", audio = "d115875690c8.mp3" }
+4af151de9a5a = { texto = "Un toque para la ensalada. Dad una pista por turno.", audio = "4af151de9a5a.mp3" }
+1f0d6615369c = { texto = "¿Quién buscaría las pasas de un bizcocho para repartirlas una a una?", audio = "1f0d6615369c.mp3" }
+2d5f0e6e1e53 = { texto = "¿Quién prepararía un desayuno de muesli con instrucciones para comerlo?", audio = "2d5f0e6e1e53.mp3" }
+7fbca99b5a2c = { texto = "¿Quién compraría un aguacate y le haría seguimiento diario como a una planta?", audio = "7fbca99b5a2c.mp3" }
+ba536e8c1e6b = { texto = "¿Quién se ofrecería a cocinar hígado y luego buscaría discretamente una receta?", audio = "ba536e8c1e6b.mp3" }
+b33364f3165e = { texto = "¿Quién plantaría trigo en una maceta para presumir de pan casero?", audio = "b33364f3165e.mp3" }
+7c7939971857 = { texto = "¿Quién montaría un armario sin instrucciones y acabaría con tres tornillos de sobra?", audio = "7c7939971857.mp3" }
+1ee3ddb1bd18 = { texto = "¿Quién se ofrecería a hacer una paella para veinte sin haber hecho una para dos?", audio = "1ee3ddb1bd18.mp3" }
+8db1008cd5f8 = { texto = "¿Quién se comería las uvas durante los cuartos?", audio = "8db1008cd5f8.mp3" }
+0e325afb920c = { texto = "¿Cuántas ruedas tiene un coche normal? Compara la respuesta con las campanadas.", audio = "0e325afb920c.mp3" }
+452fcb095e4e = { texto = "¿Cuántas ruedas tiene una moto? Compara la respuesta con las campanadas.", audio = "452fcb095e4e.mp3" }
+51224fade353 = { texto = "Memoriza qué símbolo acompaña a cada respuesta.", audio = "51224fade353.mp3" }
+45256bb60445 = { texto = "¿En qué año ocurrió?", audio = "45256bb60445.mp3" }
+819d59b292c8 = { texto = "Relaciona cada hecho con su año.", audio = "819d59b292c8.mp3" }
+a2eb83c2f1e8 = { texto = "Ordena por fecha estos hechos.", audio = "a2eb83c2f1e8.mp3" }
+b0ee833d86ac = { texto = "¿Ocurrió antes de 1967 o a partir de ese año?", audio = "b0ee833d86ac.mp3" }
+ccd05dd9ef64 = { texto = "¿Cuántos colores tiene la bandera de España? Compara la respuesta con las campanadas.", audio = "ccd05dd9ef64.mp3" }
 8a6a17f662a0 = { texto = "Señala la ciudad donde se celebran los Sanfermines.", audio = "8a6a17f662a0.mp3" }
 09967b9640d5 = { texto = "Señala la ciudad famosa por las Fallas.", audio = "09967b9640d5.mp3" }
 bd61852e6f7d = { texto = "Señala la localidad donde se celebra la Tomatina.", audio = "bd61852e6f7d.mp3" }

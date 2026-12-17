@@ -19,3 +19,27 @@ eee42b5b87ef = { texto = "¿Son planetas rocosos o gigantes?", audio = "eee42b5b
 a9c034bc7c8c = { texto = "¿Estas sedes albergaron unos Juegos de verano o de invierno en el año indicado?", audio = "a9c034bc7c8c.mp3" }
 a18d961ab896 = { texto = "¿Cada símbolo químico tiene una letra o dos?", audio = "a18d961ab896.mp3" }
 e9a1a114e53e = { texto = "¿Qué compañía lanzó cada producto?", audio = "e9a1a114e53e.mp3" }
+65dc8089e92b = { texto = "¿Qué palabras llevan las cinco vocales distintas?", audio = "65dc8089e92b.mp3" }
+3312163bba7a = { texto = "¿Qué sumas dan un número par?", audio = "3312163bba7a.mp3" }
+571941d6a23d = { texto = "¿En qué palabras se lee lo mismo de izquierda a derecha que al revés?", audio = "571941d6a23d.mp3" }
+e3cc4f62cdb9 = { texto = "¿Dónde recae la fuerza de voz al pronunciar estas palabras?", audio = "e3cc4f62cdb9.mp3" }
+b314a7bea7d3 = { texto = "¿Qué figuras tienen exactamente cuatro lados?", audio = "b314a7bea7d3.mp3" }
+ff8ceb3df752 = { texto = "Clasifica cada palabra por lo que queda al quitarle su primera letra.", audio = "ff8ceb3df752.mp3" }
+4516a8468167 = { texto = "¿En qué orden ocurrieron estos hechos en el pueblo ficticio de Valdeluz?", audio = "4516a8468167.mp3" }
+e9f03da89f01 = { texto = "Reconstruye la historia ficticia del primer cine de Villa Tinta.", audio = "e9f03da89f01.mp3" }
+15723bc0b0e2 = { texto = "Ordena la historia del bosque ficticio del Alto Pinar.", audio = "15723bc0b0e2.mp3" }
+55fc034f09e6 = { texto = "Ordena los sucesos de este relato ficticio sobre el faro del cabo de Bruma.", audio = "55fc034f09e6.mp3" }
+19953dfb7548 = { texto = "Reconstruye la historia de la fábrica ficticia de papel de La Ribera.", audio = "19953dfb7548.mp3" }
+71f8ef6e3228 = { texto = "Ordena los pasos de la historia del tren ficticio de Valle Claro.", audio = "71f8ef6e3228.mp3" }
+fc0e6b2fb705 = { texto = "Empareja cada palabra con el resultado de leerla al revés.", audio = "fc0e6b2fb705.mp3" }
+e659031bc62c = { texto = "Empareja cada fragmento con el que completa una palabra.", audio = "e659031bc62c.mp3" }
+706780015006 = { texto = "Une cada operación con su resultado.", audio = "706780015006.mp3" }
+e163c68ba865 = { texto = "Une cada instrucción con la palabra que produce.", audio = "e163c68ba865.mp3" }
+b23821b11f71 = { texto = "Empareja cada palabra aguda con la letra que le falta.", audio = "b23821b11f71.mp3" }
+0817daaf3517 = { texto = "Une cada código con su mensaje. A vale 1, E vale 2, I vale 3, O vale 4 y U vale 5.", audio = "0817daaf3517.mp3" }
+9dbbdf0fd2c5 = { texto = "¿Qué objeto deja estas pistas?", audio = "9dbbdf0fd2c5.mp3" }
+9f81688a672d = { texto = "¿Qué palabra de cuatro letras buscamos?", audio = "9f81688a672d.mp3" }
+78e3ec77a653 = { texto = "¿Qué número de dos cifras se esconde?", audio = "78e3ec77a653.mp3" }
+c67c101085b5 = { texto = "¿Qué objeto puedes encontrar en estas situaciones?", audio = "c67c101085b5.mp3" }
+dd004df19ead = { texto = "¿Qué palabra empieza por la letra misteriosa?", audio = "dd004df19ead.mp3" }
+17fd5f652b8c = { texto = "¿Qué resultado completa la serie 2, 5, 11, 23?", audio = "17fd5f652b8c.mp3" }
