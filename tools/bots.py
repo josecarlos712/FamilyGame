@@ -2,7 +2,7 @@
 
 Uso:
     .venv\\Scripts\\python tools\\bots.py [--puerto 8765] [--bots 2] [--jugadores 3]
-        [--mecanicas ruleta,moneda,rival,eleccion] [--rondas N] [--continuar 2] [--nombres Ana,Luis]
+        [--mecanicas ruleta,moneda,rival,eleccion] [--rondas N] [--continuar 2] [--nombres Mamá,Papá]
 
 El primer bot que entra es el anfitrión: activa solo las mecánicas indicadas y empieza la partida
 cuando hay `--jugadores` jugadores (bots + los que entren desde el navegador). Los bots giran la
@@ -32,9 +32,25 @@ async def bot(n: int, args: argparse.Namespace) -> None:
     url = f"ws://localhost:{args.puerto}/ws/phone"
     async with websockets.connect(url, max_size=None) as ws:
         await ws.send(json.dumps({"t": "hello", "token": None}))
-        name = args.nombres[n] if n < len(args.nombres) else f"Bot {n + 1}"
-        BOT_NAMES.add(name)
-        await ws.send(json.dumps({"t": "join", "name": name, "color": COLORS[n % 5],
+        async for raw in ws:
+            msg = json.loads(raw)
+            if msg["t"] == "state":
+                lobby = msg["state"]
+                break
+        else:
+            return
+        names = lobby.get("availableNames") or []
+        name = args.nombres[n] if n < len(args.nombres) else next(iter(names), "")
+        if name not in names:
+            print(f"[bot {n + 1}] Nombre no disponible: {name or 'ninguno'}.")
+            return
+        taken = set(lobby["takenColors"])
+        colors = COLORS + [entry["color"] for entry in lobby["palette"]]
+        color = next((candidate for candidate in colors if candidate not in taken), None)
+        if color is None:
+            print(f"[bot {n + 1}] No quedan colores disponibles.")
+            return
+        await ws.send(json.dumps({"t": "join", "name": name, "color": color,
                                   "avatar": {"kind": "icon", "value": "gato"}}))
         me = None
         configured = started = False
@@ -48,8 +64,11 @@ async def bot(n: int, args: argparse.Namespace) -> None:
             msg = json.loads(raw)
             if msg["t"] == "joined":
                 me = msg["id"]
+                BOT_NAMES.add(name)
             if msg["t"] == "error":
                 print(f"[bot {n + 1}] error: {msg.get('msg')}")
+                if me is None:
+                    return
             if msg["t"] != "state" or me is None:
                 continue
             s, now = msg["state"], msg["now"]
@@ -138,7 +157,7 @@ def can_continue(state: dict, player: str) -> bool:
             or (phase == "interlude" and state.get("waitingNext"))):
         return False
     chooser = state.get("nextChooser")
-    bots = {p["id"] for p in state.get("players", []) if p.get("name", "") in BOT_NAMES or p.get("name", "").startswith("Bot ")}
+    bots = {p["id"] for p in state.get("players", []) if p.get("name", "") in BOT_NAMES}
     return chooser == player or (chooser not in bots and state.get("hostId") == player)
 
 
@@ -192,7 +211,7 @@ async def main() -> None:
     p.add_argument("--mecanicas", default=",".join(ALL))
     p.add_argument("--rondas", type=int, default=0)
     p.add_argument("--continuar", type=float, default=2.0, help="segundos antes de pulsar Continuar")
-    p.add_argument("--nombres", default="", help="nombres de los bots separados por comas (si no, «Bot N»)")
+    p.add_argument("--nombres", default="", help="nombres del juego separados por comas (si se omiten, se eligen entre los disponibles)")
     args = p.parse_args()
     args.nombres = [n.strip() for n in args.nombres.split(",") if n.strip()]
     args.mecanicas = args.mecanicas.split(",")

@@ -35,10 +35,10 @@ T0 = time.time()
 server_module.time = types.SimpleNamespace(time=lambda: T0)  # freeze the game clock
 
 PLAYERS = [
-    ("Ana", "#4dabf7", "unicornio"),
-    ("Luis", "#ff6b6b", "zorro"),
-    ("Marta", "#51cf66", "buho"),
-    ("Abuela Carmen", "#ffd43b", "gato"),
+    ("Mamá", "#4dabf7", "unicornio"),
+    ("Papá", "#ff6b6b", "zorro"),
+    ("Jose Carlos", "#51cf66", "buho"),
+    ("Alejandro", "#ffd43b", "gato"),
 ]
 
 

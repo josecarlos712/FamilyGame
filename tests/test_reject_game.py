@@ -19,7 +19,7 @@ def test_reject_in_game_and_restore_in_editor(root, tmp_path, queue, settled):
     server = GameServer(AppConfig(remember_questions=False, check_internet=False), paths, False)
     g = server.game
     ids = [g.join(n, PALETTE_COLORS[i], {"kind": "icon", "value": "gato"}, 1).id
-           for i, n in enumerate(["Ana", "Luis"])]
+           for i, n in enumerate(["Mamá", "Papá"])]
     g.settings.picks = False
     g.start(ids[0], 2)
     cat = g.library.categories["ciencia"]

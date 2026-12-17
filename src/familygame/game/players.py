@@ -48,6 +48,9 @@ def text_color_for(background: str) -> str:
     return "#111318" if contrast_ratio(background, "#111318") >= contrast_ratio(background, "#ffffff") else "#ffffff"
 
 
+FAMILY_NAMES = ("Mamá", "Papá", "Jose Carlos", "Alejandro", "Jesús")
+
+
 def clean_name(raw: Any) -> str:
     """Trim, collapse spaces and drop control characters."""
     if not isinstance(raw, str):

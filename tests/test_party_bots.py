@@ -11,6 +11,7 @@ from starlette.testclient import TestClient
 from familygame import server
 from familygame.config import AppConfig
 from test_server import _join
+from familygame.game.players import FAMILY_NAMES
 
 
 CASES = (
@@ -57,7 +58,8 @@ def test_three_bots_complete_new_question(root, tmp_path, monkeypatch, kind):
 
     app = server.create_app(AppConfig(remember_questions=False), paths, check_internet=False)
     with TestClient(app) as client, ExitStack() as stack:
-        connections = [_join(client, stack, f"Bot {i + 1}", bots.COLORS[i]) for i in range(3)]
+        monkeypatch.setattr(bots, "BOT_NAMES", set(FAMILY_NAMES[:3]))
+        connections = [_join(client, stack, name, bots.COLORS[i]) for i, name in enumerate(FAMILY_NAMES[:3])]
         host = connections[0][0]
         for mechanic in ("ruleta", "moneda", "rival"):
             host.send_json({"t": "settings", "changes": {"toggleMechanic": mechanic}})

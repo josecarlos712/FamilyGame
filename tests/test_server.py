@@ -67,11 +67,11 @@ def test_join_start_and_answer_over_websockets(client: TestClient) -> None:
         assert recv_until(tv, "welcome")["joinUrl"].startswith("http://")
         phone.send_json({"t": "hello", "token": None})
         assert recv_until(phone, "welcome")["id"] is None
-        phone.send_json({"t": "join", "name": "Ana", "color": "#ff6b6b",
+        phone.send_json({"t": "join", "name": "Mamá", "color": "#ff6b6b",
                          "avatar": {"kind": "photo", "data": JPEG}})
         joined = recv_until(phone, "joined")
         state = recv_until(phone, "state")["state"]
-        assert state["me"]["name"] == "Ana" and state["me"]["host"]
+        assert state["me"]["name"] == "Mamá" and state["me"]["host"]
         assert client.get(state["me"]["avatar"]["url"]).content.startswith(b"\xff\xd8")
 
         phone.send_json({"t": "join", "name": "Otra", "color": "#ffa94d", "avatar": {"kind": "icon", "value": "gato"}})
@@ -87,7 +87,7 @@ def test_join_start_and_answer_over_websockets(client: TestClient) -> None:
         assert state["offered"] and state["choice"]["mechanic"] == "eleccion"
         phone.send_json({"t": "choose", "category": state["offered"][0]})
         assert "Espera" in recv_until(phone, "error")["msg"]  # still in the announcement
-        for _ in range(100):  # the engine picks for Ana once the announcement and the wait are over
+        for _ in range(100):  # the engine picks for Mamá once the announcement and the wait are over
             state = recv_until(phone, "state")["state"]
             if state["phase"] == "briefing":
                 assert state["question"]["rules"] and "prompt" not in state["question"]
@@ -99,7 +99,7 @@ def test_join_start_and_answer_over_websockets(client: TestClient) -> None:
             tv_state = recv_until(tv, "state")["state"]
             if tv_state["phase"] in ("reading", "answering"):
                 break
-        assert tv_state["players"][0]["name"] == "Ana"
+        assert tv_state["players"][0]["name"] == "Mamá"
 
     # reconnect with the token
     with client.websocket_connect("/ws/phone") as phone:
@@ -137,7 +137,7 @@ def test_saved_match_survives_a_restart(root: Path, tmp_path: Path) -> None:
     with TestClient(app) as c, c.websocket_connect("/ws/phone") as phone:
         phone.send_json({"t": "hello", "token": None})
         recv_until(phone, "welcome")
-        phone.send_json({"t": "join", "name": "Ana", "color": "#ff6b6b", "avatar": {"kind": "photo", "data": JPEG}})
+        phone.send_json({"t": "join", "name": "Mamá", "color": "#ff6b6b", "avatar": {"kind": "photo", "data": JPEG}})
         token = recv_until(phone, "joined")["token"]
         for mech in ("ruleta", "moneda", "rival"):
             phone.send_json({"t": "settings", "changes": {"toggleMechanic": mech}})
@@ -148,13 +148,13 @@ def test_saved_match_survives_a_restart(root: Path, tmp_path: Path) -> None:
             state = recv_until(phone, "state")["state"]
             if state["phase"] == "lobby" and state["saved"]:
                 break
-        assert state["saved"]["players"] == ["Ana"]
+        assert state["saved"]["players"] == ["Mamá"]
     assert (tmp_path / "partida_guardada.json").is_file()
 
     app2 = create_app(AppConfig(), paths, check_internet=False)  # "restart"
     with TestClient(app2) as c2, c2.websocket_connect("/ws/phone") as phone:
         phone.send_json({"t": "hello", "token": token})
-        assert recv_until(phone, "welcome")["id"] is not None  # the phone gets Ana back
+        assert recv_until(phone, "welcome")["id"] is not None  # the phone gets Mamá back
         phone.send_json({"t": "resume"})
         for _ in range(20):
             state = recv_until(phone, "state")["state"]
@@ -189,21 +189,25 @@ def test_leave_come_back_by_address_kick_pause_and_autosave(root: Path, tmp_path
     config.timing.choose = 0.1  # the engine acts for the chooser right after the intro
     app = create_app(config, paths, check_internet=False)
     with TestClient(app) as c, contextlib.ExitStack() as stack:
-        ana, _, ana_j = _join(c, stack, "Ana", "#ff6b6b")
-        luis, _, luis_j = _join(c, stack, "Luis", "#4dabf7")
+        ana, _, ana_j = _join(c, stack, "Mamá", "#ff6b6b")
+        luis, _, luis_j = _join(c, stack, "Papá", "#4dabf7")
         ana.send_json({"t": "start"})
         _state(ana, lambda s: s["phase"] == "choosing")
         assert (tmp_path / "autoguardado.json").is_file()  # autosave at the question boundary
 
-        luis.send_json({"t": "leave"})  # Luis leaves mid-match
+        luis.send_json({"t": "leave"})  # Papá leaves mid-match
         state = _state(ana, lambda s: s["away"])
-        assert [p["name"] for p in state["players"]] == ["Ana"] and state["away"][0]["reason"] == "left"
+        assert [p["name"] for p in state["players"]] == ["Mamá"] and state["away"][0]["reason"] == "left"
         luis.close()
 
         again = stack.enter_context(c.websocket_connect("/ws/phone"))  # same address, new phone session, no token
         again.send_json({"t": "hello", "token": None})
         welcome = recv_until(again, "welcome")
-        assert [x["name"] for x in welcome["claimable"]] == ["Luis"]  # recognised by address
+        assert [x["name"] for x in welcome["claimable"]] == ["Papá"]  # recognised by address
+        assert "Papá" not in _state(again)["availableNames"]
+        again.send_json({"t": "join", "name": "Papá", "color": "#ffa94d",
+                         "avatar": {"kind": "icon", "value": "gato"}})
+        assert "reservado" in recv_until(again, "error")["msg"]
         again.send_json({"t": "claim", "player": welcome["claimable"][0]["id"]})
         assert recv_until(again, "joined")["id"] == luis_j["id"]
         assert not _state(ana, lambda s: not s["away"])["away"]
@@ -215,7 +219,7 @@ def test_leave_come_back_by_address_kick_pause_and_autosave(root: Path, tmp_path
         ana.send_json({"t": "unpause"})
         assert not _state(ana, lambda s: not s["paused"])["paused"]
 
-        ana.send_json({"t": "kick", "player": luis_j["id"]})  # the host kicks Luis: no automatic recognition
+        ana.send_json({"t": "kick", "player": luis_j["id"]})  # the host kicks Papá: no automatic recognition
         _state(ana, lambda s: s["away"] and s["away"][0]["reason"] == "kicked")
         fresh = stack.enter_context(c.websocket_connect("/ws/phone"))
         fresh.send_json({"t": "hello", "token": None})
@@ -232,7 +236,7 @@ def test_same_player_in_two_tabs_gets_a_notice(client: TestClient) -> None:
     with client.websocket_connect("/ws/phone") as first:
         first.send_json({"t": "hello", "token": None})
         recv_until(first, "welcome")
-        first.send_json({"t": "join", "name": "Ana", "color": "#ff6b6b", "avatar": {"kind": "icon", "value": "gato"}})
+        first.send_json({"t": "join", "name": "Mamá", "color": "#ff6b6b", "avatar": {"kind": "icon", "value": "gato"}})
         token = recv_until(first, "joined")["token"]
         with client.websocket_connect("/ws/phone") as second:
             second.send_json({"t": "hello", "token": token})
@@ -245,7 +249,7 @@ def test_host_picks_pauses_and_favourites_music(client: TestClient) -> None:
     assert client.get("/music/notas.txt").status_code == 404
     assert client.get("/music/..%2F..%2Fconfig.toml").status_code == 404
     with client.websocket_connect("/ws/phone") as host, client.websocket_connect("/ws/phone") as guest:
-        for ws, name, color in ((host, "Ana", "#ff6b6b"), (guest, "Luis", "#ffa94d")):
+        for ws, name, color in ((host, "Mamá", "#ff6b6b"), (guest, "Papá", "#ffa94d")):
             ws.send_json({"t": "hello", "token": None})
             recv_until(ws, "welcome")
             ws.send_json({"t": "join", "name": name, "color": color, "avatar": {"kind": "icon", "value": "gato"}})
@@ -310,3 +314,26 @@ def test_static_files_are_revalidated(client: TestClient) -> None:
     res = client.get("/static/js/phone.js")
     assert res.status_code == 200
     assert res.headers["cache-control"] == "no-cache"
+
+
+def test_family_names_are_validated_for_join_and_edit(client: TestClient) -> None:
+    with contextlib.ExitStack() as stack:
+        host, _, _ = _join(client, stack, "Mamá", "#ff6b6b")
+        guest = stack.enter_context(client.websocket_connect("/ws/phone"))
+        guest.send_json({"t": "hello", "token": None})
+        recv_until(guest, "welcome")
+        assert _state(guest)["availableNames"] == ["Papá", "Jose Carlos", "Alejandro", "Jesús"]
+        payload = {"color": "#4dabf7", "avatar": {"kind": "icon", "value": "gato"}}
+        guest.send_json({"t": "join", "name": "Visitante", **payload})
+        assert "de la lista" in recv_until(guest, "error")["msg"]
+        guest.send_json({"t": "join", "name": "Mamá", **payload})
+        assert "Ya hay alguien" in recv_until(guest, "error")["msg"]
+        guest.send_json({"t": "join", "name": "Papá", **payload})
+        recv_until(guest, "joined")
+        assert _state(guest, lambda s: s["me"])["availableNames"] == ["Papá", "Jose Carlos", "Alejandro", "Jesús"]
+        guest.send_json({"t": "profile", "name": "Mamá", **payload})
+        assert "Ya hay alguien" in recv_until(guest, "error")["msg"]
+        guest.send_json({"t": "profile", "name": "Jesús", **payload})
+        assert _state(host, lambda s: "Jesús" not in s["availableNames"])["availableNames"] == [
+            "Mamá", "Papá", "Jose Carlos", "Alejandro",
+        ]

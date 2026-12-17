@@ -245,6 +245,7 @@ class Game:
         icons: Iterable[str] = (),
         max_players: int = 6,
         presenter: Presenter | None = None,
+        names: tuple[str, ...] | None = None,
     ) -> None:
         self.library = library
         self.presenter = presenter or Presenter()
@@ -256,6 +257,7 @@ class Game:
         self.rng = rng or Random()
         self.icons = set(icons)
         self.max_players = max_players
+        self.names = names
         self.players: dict[str, Player] = {}
         self.order: list[str] = []
         self.away: dict[str, Away] = {}  # players who left mid-match; they can come back
@@ -385,6 +387,17 @@ class Game:
     def taken_colors(self, except_pid: str | None = None) -> set[str]:
         return {p.color for p in self.players.values() if p.id != except_pid}
 
+    def available_names(self, pid: str | None = None) -> list[str] | None:
+        if self.names is None:
+            return None
+        current = self.players.get(pid)
+        taken = {name_key(p.name) for p in self.players.values() if p.id != pid}
+        taken.update(name_key(slot.player.name) for slot in self.away.values())
+        names = [name for name in self.names if name_key(name) not in taken]
+        if current and current.name not in names:
+            names.append(current.name)
+        return names
+
     def _validate_profile(
         self, name: Any, color: Any, avatar: Any, except_pid: str | None = None
     ) -> tuple[str, str, dict[str, Any]]:
@@ -392,6 +405,13 @@ class Game:
         if not clean:
             raise GameError("Escribe un nombre")
         key = name_key(clean)
+        if self.names is not None:
+            current = self.players.get(except_pid)
+            keeping_name = current is not None and current.name == clean
+            if clean not in self.names and not keeping_name:
+                raise GameError("Elige un nombre de la lista")
+            if not keeping_name and any(name_key(slot.player.name) == key for slot in self.away.values()):
+                raise GameError("Ese nombre está reservado. Recupera la plaza o pide al anfitrión que la libere.")
         for other in self.players.values():
             if other.id != except_pid and name_key(other.name) == key:
                 raise GameError(f"Ya hay alguien llamado «{other.name}». Elige otro nombre.")
@@ -2402,6 +2422,7 @@ class Game:
                 "categories": self._category_list() if pid == self.host_id or self.phase in (LOBBY, FINISHED, CHOOSING, PICKING) else [],
                 "palette": [{"color": c, "name": n} for c, n in PALETTE],
                 "takenColors": sorted(self.taken_colors(pid)),
+                "availableNames": self.available_names(pid),
             }
         )
         return view

@@ -34,6 +34,7 @@ from familygame.config import AppConfig
 from familygame.game.engine import Game, GameError
 from familygame.game.picker import QuestionHistory
 from familygame.host.namevoice import NameVoice
+from familygame.game.players import FAMILY_NAMES
 from familygame.host.presenter import Presenter, is_real_audio, personalities
 from familygame.host.splice import assemble
 from familygame.music import AUDIO_TYPES, MusicLibrary
@@ -159,6 +160,7 @@ class GameServer:
             history=history,
             icons=self.icons,
             max_players=config.max_players,
+            names=FAMILY_NAMES,
             presenter=Presenter(),
         )
         self.game.personalities = personalities(paths.presenter)

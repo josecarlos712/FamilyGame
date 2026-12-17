@@ -1,6 +1,6 @@
 # FamilyGame — handoff
 
-Trivial familiar en red local para hasta seis jugadores. Arrancar con `iniciar.bat` (tele en `/tv`,
+Trivial familiar en red local con cinco nombres fijos. Arrancar con `iniciar.bat` (tele en `/tv`,
 móviles en `/`, puerto 8765). Editor local con `editor.bat` (127.0.0.1:8766). Pruebas con
 `.venv\Scripts\python -m pytest`. Bots: `tools/bots.py` (se conectan a `/ws/phone` y responden).
 
@@ -100,9 +100,14 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   Trampa: `data/voz_cache/` se indexa por el id de la frase, no por el contenido de las piezas; si
   recortas piezas, vacíala. Fallos típicos de IndexTTS: se salta el «Vale.» del principio, se come la
   palabra en portadoras cortas o dice «Por qué mon» por «Pokémon».
-- **Nombres en vivo:** `[voz]` en `config.local.toml` (fuera de git). Al unirse, renombrar o empezar,
-  los nombres sin voz se generan en segundo plano si la GPU usa ≤ 3000 MiB. `tools/bots.py
-  --nombres Ana,Luis,Marta` para probar con nombres reales (ya grabados).
+- **Nombres:** `FAMILY_NAMES` en `game/players.py`. El servidor valida y publica `availableNames`
+  sin plazas ocupadas ni reservadas. Se conservan perfiles antiguos y el límite interno de seis.
+  Probar con `tools/bots.py --nombres Mamá,Papá`. Hay ocho variantes locales por nombre en
+  `presentadora/audio/valores/nombre/`, muestra en `data/muestras_voz/nombres-familia.wav`.
+  La voz en vivo sigue siendo opcional en `[voz]` de `config.local.toml`.
+- **Travieso:** `presentadora/personalidades/travieso/frases-alternativas.toml` es un borrador
+  inactivo con 162 textos nuevos y 258 con audio intactos. Antes de grabar, revisar las diferencias
+  locales de `elegir.inicio.a1` y `elegir.fin.a3` del original con tía Navidad (test de textos compartidos).
 - **Lecturas de preguntas:** `tools/voz_noche.py --hasta HH:MM --pausa HH:MM-HH:MM` las graba por
   tandas, en turnos entre categorías, solo las limpias (6.322; 1.286 tienen cifras, siglas o
   símbolos y esperan a un normalizador). La noche del 17/12 corrió hasta las 9:00 (log en

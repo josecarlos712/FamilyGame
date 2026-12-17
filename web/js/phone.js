@@ -599,7 +599,7 @@ function profileScreen() {
   if (me?.avatar?.kind === "icon") draft.avatar = me.avatar;
 
   const preview = h("div.preview");
-  const nameInput = h("input.name-input", { type: "text", maxlength: 16, placeholder: "Tu nombre", value: draft.name, autocomplete: "nickname", "aria-label": "Nombre" });
+  const nameInput = h("select.name-input", { autocomplete: "nickname", "aria-label": "Nombre" });
   const icons = h("div.icon-grid");
   const colors = h("div.color-grid");
   const fileInput = h("input", { type: "file", accept: "image/*", hidden: true });
@@ -618,6 +618,20 @@ function profileScreen() {
         onclick: () => { draft.avatar = { kind: "icon", value: name }; drawIcons(); drawPreview(); },
       }, h("img", { src: `/static/icons/${name}.svg`, alt: "" }))));
   }
+  let shownNames;
+  function drawNames() {
+    const names = state?.availableNames || [];
+    const signature = JSON.stringify(names);
+    if (signature !== shownNames) {
+      shownNames = signature;
+      if (!names.includes(draft.name)) draft.name = "";
+      fill(nameInput, h("option", { value: "" }, names.length ? "Elige tu nombre" : "No quedan nombres disponibles"),
+        names.map(name => h("option", { value: name }, name)));
+      nameInput.value = draft.name;
+    }
+    nameInput.disabled = !names.length;
+    submit.disabled = !names.length || (isFull() && !me);
+  }
   function drawColors() {
     const taken = new Set(state?.takenColors || []);
     if (draft.color && taken.has(draft.color)) draft.color = null;
@@ -627,7 +641,7 @@ function profileScreen() {
       onclick: () => { draft.color = color; drawColors(); drawPreview(); },
     })));
   }
-  nameInput.addEventListener("input", () => { draft.name = nameInput.value; drawPreview(); });
+  nameInput.addEventListener("change", () => { draft.name = nameInput.value; drawPreview(); });
   fileInput.addEventListener("change", async () => {
     const file = fileInput.files?.[0];
     if (!file) return;
@@ -640,7 +654,7 @@ function profileScreen() {
     }
   });
   submit.addEventListener("click", () => {
-    if (!draft.name.trim()) return toast("Escribe tu nombre");
+    if (!draft.name.trim()) return toast("Elige tu nombre");
     if (!draft.color) return toast("Elige un color");
     store.set("profile", draft);
     const payload = { name: draft.name, color: draft.color, avatar: draft.avatar };
@@ -651,7 +665,8 @@ function profileScreen() {
     } else net.send({ t: "join", ...payload });
   });
 
-  const full = state && !state.me && state.players.length + (state.away?.length || 0) >= state.maxPlayers;
+  const isFull = () => state && !state.me && state.players.length + (state.away?.length || 0) >= state.maxPlayers;
+  const full = isFull();
   const el = h("div.screen.profile",
     notice ? h("p.notice", notice) : null,
     h("h1.title", me ? "Tu perfil" : "¿Quién eres?"),
@@ -660,12 +675,12 @@ function profileScreen() {
     h("div.field", h("span", "Icono o foto"), icons, fileInput,
       h("small.hint", "La foto se guarda solo en tu móvil y se envía únicamente a esta partida.")),
     h("div.field", h("span", "Tu color"), colors),
-    full ? h("p.notice", "La partida está llena (máximo 6 jugadores).") : null,
+    full ? h("p.notice", "Todas las plazas están ocupadas o reservadas.") : null,
     submit,
     me ? h("button.btn.ghost.block", { type: "button", onclick: () => { editing = false; render(true); } }, "Cancelar") : null);
-  drawPreview(); drawIcons(); drawColors();
+  drawNames(); drawPreview(); drawIcons(); drawColors();
   notice = "";
-  return { el, update() { drawColors(); drawPreview(); } };
+  return { el, update() { drawNames(); drawColors(); drawPreview(); } };
 }
 
 // ----- lobby ---------------------------------------------------------------------------------

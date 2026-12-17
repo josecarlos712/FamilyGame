@@ -5,7 +5,7 @@ Usage::
     .venv\\Scripts\\python tools\\capturas.py
 
 For every demo scene (see ``tools/demo.py``) it captures the TV at 1920x1080 and,
-for some scenes, Ana's phone at 390x844 (x2).
+for some scenes, Mamá's phone at 390x844 (x2).
 """
 
 from __future__ import annotations
@@ -29,8 +29,8 @@ EDGE = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
 GAME_PORT = 8790
 DEBUG_PORT = 9333
 SCENES = ["lobby", "choosing", "question", "reveal", "interlude", "interlude-ronda", "finished"]  # map scenes: see note below
-PHONE_SCENES = {"lobby": "Ana", "choosing": "Ana", "question": "Ana", "reveal": "Marta", "interlude": "Ana", "interlude-ronda": "Ana",
-                "mapa": "Ana", "mapa-reveal": "Ana"}
+PHONE_SCENES = {"lobby": "Mamá", "choosing": "Mamá", "question": "Mamá", "reveal": "Jose Carlos", "interlude": "Mamá", "interlude-ronda": "Mamá",
+                "mapa": "Mamá", "mapa-reveal": "Mamá"}
 MAP_SCENES = {"mapa", "mapa-reveal"}  # Google Maps tiles take longer to load
 
 
