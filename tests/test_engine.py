@@ -262,6 +262,56 @@ def test_categories_mode_rejects_impossible_target(registry: TypeRegistry, clock
 
 
 
+@pytest.mark.parametrize("recovery", ["reconnect", "filters"])
+def test_last_playable_category_lost_during_choice(registry, clock, recovery):
+    game, (host, other, third) = new_game(registry, players=3, cats=2)
+    game.library.categories["c0"].questions[:] = [
+        registry.get("votacion")({"enunciado": "¿Quién canta mejor?"}, "voto")
+    ]
+    game.settings.disabled = {"c1"}
+    game.start(host, clock())
+    game.choose(host, "c0", clock(E.CHOICE_INTRO + .1))
+    game.disconnect(third, clock())
+    game.tick(game.deadline + .01)
+    assert game.paused and game.phase == E.CHOOSING and not game.winners
+    assert game.tv_view()["pausedReason"] == game.phone_view(host)["pausedReason"] == "noQuestions"
+    assert game.question_no == 0 and not game.chosen_this_round
+    with pytest.raises(GameError, match="anfitrión"):
+        game.unpause(other, clock(10))
+    with pytest.raises(GameError, match="disponible"):
+        game.unpause(host, clock())
+    assert game.paused
+    if recovery == "reconnect":
+        game.reconnect(game.players[third].token)
+    else:
+        game.set_settings(host, {"toggleCategory": "c0"}, clock())
+        with pytest.raises(GameError, match="disponible"):
+            game.unpause(host, clock())
+        game.set_settings(host, {"toggleCategory": "c1"}, clock())
+    game.unpause(host, clock(10))
+    assert not game.paused and game.chooser_id == host
+    assert game.offered == (["c0"] if recovery == "reconnect" else ["c1"])
+    act(game, clock)
+    assert game.current and game.question_no == 1 and not game.winners
+
+
+def test_no_questions_at_start_of_turn_keeps_scores(registry, clock):
+    game, (host, second, third) = new_game(registry, players=3, cats=1)
+    game.library.categories["c0"].questions[:] = [
+        registry.get("votacion")({"enunciado": "¿Quién canta mejor?"}, "voto")
+    ]
+    game.start(host, clock())
+    game.players[host].points = 123
+    game.chosen_this_round.add(host)
+    game.disconnect(third, clock())
+    game._after_interlude(clock())
+    assert game.paused and game.chooser_id == second and not game.winners
+    game.reconnect(game.players[third].token)
+    game.unpause(host, clock(5))
+    assert game.chooser_id == second and game.players[host].points == 123
+    assert game.choice["actorId"] == second
+
+
 def test_chooser_disconnect_picks_random(registry: TypeRegistry, clock: Clock) -> None:
     game, (a, b) = new_game(registry)
     game.start(a, clock())

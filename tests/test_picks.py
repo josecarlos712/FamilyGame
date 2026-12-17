@@ -134,6 +134,45 @@ def test_set_picks_rejected_after_picking(registry: TypeRegistry, clock: Clock) 
         game.set_picks(game.host_id, {"star": "c0"}, clock())
 
 
+@pytest.mark.parametrize("reason", ["collective", "about_chooser", "min_players", "disabled"])
+def test_taste_excludes_categories_without_eligible_questions(
+    registry: TypeRegistry, clock: Clock, monkeypatch: pytest.MonkeyPatch, reason: str,
+) -> None:
+    game, (host, *_others) = pgame(registry)
+    mixed = game.library.categories["c0"].questions
+    for q in [mixed[0], *game.library.categories["c2"].questions]:
+        if reason == "disabled":
+            monkeypatch.setattr(q, "type_id", "disabled")
+        else:
+            monkeypatch.setattr(q, reason, 4 if reason == "min_players" else True)
+    game.settings.disabled_types = {"disabled"}
+    game.start(host, clock())
+    available = {c["id"] for c in game.phone_view(host)["categories"] if c.get("tasteEligible")}
+    assert available == {"c0", "c1"}
+    with pytest.raises(GameError, match="Categoría estrella no válida"):
+        game.set_picks(host, {"star": "c2"}, clock())
+    game.set_picks(host, {"star": "c0", "worst": "c1"}, clock())
+
+
+def test_disconnect_updates_taste_options_and_finishes_picking(
+    registry: TypeRegistry, clock: Clock, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    game, (host, other, leaving) = pgame(registry, specials=0)
+    for cid in ("c1", "c2"):
+        for q in game.library.categories[cid].questions:
+            monkeypatch.setattr(q, "min_players", 3)
+    game.start(host, clock())
+    game.set_picks(host, {"star": "c2"}, clock())
+    game.disconnect(leaving, clock())
+    game.tick(clock())
+    assert game.deadline == pytest.approx(clock() + E.PICK_DONE)
+    available = {c["id"] for c in game.phone_view(other)["categories"] if c.get("tasteEligible")}
+    assert available == {"c0"}
+    game.tick(clock(E.PICK_DONE + 0.1))
+    assert game.phase == E.CHOOSING
+    assert game.players[host].star is None
+
+
 # ----- ending the phase ------------------------------------------------------------
 
 

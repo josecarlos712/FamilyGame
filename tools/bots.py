@@ -138,7 +138,9 @@ async def bot(n: int, args: argparse.Namespace) -> None:
                     delay = max(delay, hold(now) + len(reading) / CHARS_PER_SECOND)
                     if question.get("deadline"):
                         delay = min(delay, max(0.0, question["deadline"] - now - 2))
-                task = asyncio.create_task(send_later(ws, {"t": "answer", "value": answer_for(question, n)}, delay))
+                message = {"t": "answer", "readingId": question["readingId"], "stage": question["stage"],
+                           "value": answer_for(question, n)}
+                task = asyncio.create_task(send_later(ws, message, delay))
                 PENDING.add(task)
                 task.add_done_callback(PENDING.discard)
             nkey = (phase, question.get("key"), s.get("round", {}).get("question"))
@@ -153,8 +155,8 @@ async def bot(n: int, args: argparse.Namespace) -> None:
 
 def pick_categories(categories: list[dict]) -> dict:
     """Mensaje `picks`: estrella y peor distintas al azar, y una especialidad (o None)."""
-    normal = [c["id"] for c in categories if c.get("enabled") and not c.get("specialist") and not c.get("special")]
-    special = [c["id"] for c in categories if c.get("enabled") and c.get("specialist") and not c.get("special")]
+    normal = [c["id"] for c in categories if c.get("tasteEligible")]
+    special = [c["id"] for c in categories if c.get("enabled") and c.get("specialist") and c.get("available")]
     star, worst = random.sample(normal, 2) if len(normal) >= 2 else (None, None)
     return {"star": star, "worst": worst, "specialist": random.choice(special) if special else None}
 

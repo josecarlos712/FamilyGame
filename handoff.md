@@ -133,7 +133,8 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
 
 ## Verificación y trampas
 
-- 297 pruebas pasan con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`.
+- 315 pruebas pasan con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`.
+  Reconexión con WebSocket simulado en `node --test tests/test_net.mjs` (2 pruebas).
   `pytest.ini` restringe el descubrimiento a `tests/` para evitar carpetas de datos de Edge.
   Marcar pruebas de elección personal con `@pytest.mark.picks`. El resto salta esa fase.
 - Si el 8765 está ocupado por la partida real, la vista previa `familygame-prueba` arranca en el
@@ -144,3 +145,13 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
 - Tras cambiar plugins hay que reiniciar. «Recargar» relee el banco y las frases en el lobby.
   Evitar que los bots de prueba modifiquen el historial real usando una carpeta de datos temporal.
 - La lógica de cada mecánica va en su plugin. Mantener `h()` para datos de jugadores y archivos.
+
+## Jugabilidad y reconexión
+
+- Sin preguntas compatibles, `noQuestions` pausa la elección. El anfitrión puede cambiar filtros
+  o esperar a que vuelva alguien antes de reanudar. Probado en Edge, tele y móvil simulado.
+- `tasteEligible` filtra estrella y peor en la elección personal. Las colectivas y las preguntas
+  sobre quien elige conservan su propia puntuación. Ver `tests/test_picks.py`.
+- `net.js` evita reconexiones duplicadas. `answer` y `unavailable` requieren `readingId` y `stage`
+  de la pregunta actual. Recargar los móviles tras reiniciar. Partida completada con cuatro bots.
+- Sexta plaza sin cambios por petición del usuario. Hay cinco nombres fijos.

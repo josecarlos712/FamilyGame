@@ -326,13 +326,15 @@ function updateOverlay(s) {
   fill(overlay, h("div.pause-card",
     h("p.pause-icon", "⏸"),
     h("h1.title", "Partida en pausa"),
-    h("p.hint.center", s.pausedReason === "afk"
+    h("p.hint.center", s.pausedReason === "noQuestions"
+      ? "No hay preguntas compatibles con los jugadores conectados. Esperad a que vuelva alguien o pedid al anfitrión que cambie los filtros."
+      : s.pausedReason === "afk"
       ? `${afk.length ? afk.join(", ") : "Alguien"} no responde (móvil bloqueado, pestaña oculta o sin conexión).`
       : `${by ? by.name : "Alguien"} ha pausado la partida.`),
     s.me.host && filterButton(),
     canResume(s)
       ? h("button.btn.primary.block", { type: "button", onclick: () => net.send({ t: "unpause" }) }, "▶ Reanudar")
-      : h("p.waiting", s.pausedReason === "afk" ? "Esperando al anfitrión…" : "Esperando a quien la pausó o al anfitrión…"),
+      : h("p.waiting", s.pausedReason === "manual" ? "Esperando a quien la pausó o al anfitrión…" : "Esperando al anfitrión…"),
     h("button.btn.ghost.block", { type: "button", onclick: () => { showPlayers = true; updateOverlay(state); } }, "👥 Jugadores")));
 }
 
@@ -791,7 +793,8 @@ function pickingScreen() {
       total = Math.max(total, secondsLeft(s.deadline));
       setTimer(() => [s.deadline - total, s.deadline]);
       const me = playerById(s.me.id) || s.me;
-      const regular = s.categories.filter((c) => c.enabled && !c.specialist && !c.special);
+      const regular = s.categories.filter((c) => c.tasteEligible);
+      const hasTaste = regular.length >= 2;
       const special = s.categories.filter((c) => c.enabled && c.specialist && c.available && !c.special);
       const group = (key, other, icon, title, rule, cats) => h("div.card.pick-group", h("p.card-title", `${icon} ${title}`), h("p.hint", rule),
         h("div.cat-grid", cats.map((c) => h("button.cat-btn.pick-btn", {
@@ -799,14 +802,16 @@ function pickingScreen() {
           disabled: !!other && me[other] === c.id, style: { "--cc": c.color },
           onclick: () => net.send({ t: "picks", [key]: me[key] === c.id ? null : c.id }),
         }, h("span.cat-icon", c.icon), h("span", c.name)))));
-      const ready = !!me.star && !!me.worst && (!special.length || !!me.specialist);
+      const ready = (!hasTaste || (regular.some((c) => c.id === me.star) && regular.some((c) => c.id === me.worst)))
+        && (!special.length || special.some((c) => c.id === me.specialist));
       fill(el, header(s),
         h("h1.title", "Tus categorías"),
         h("div.timebar", { dataset: { timebar: "" } }, h("i")),
         h("p.hint.center", "Quedan ", h("b", { dataset: { timenum: "" } }), " s"),
         ready ? h("p.sent", "Listo ✓") : null,
-        group("star", "worst", "⭐", "Tu categoría estrella", "Si aciertas, ganas ×1,5. Si fallas, pierdes la mitad de lo que vale la pregunta.", regular),
-        group("worst", "star", "👎", "Tu peor categoría", "Si aciertas, ganas la mitad. Si fallas, te llevas un cuarto de lo que vale (si has respondido).", regular),
+        hasTaste ? h("p.hint", "La estrella y la peor categoría no cuentan en las pruebas colectivas ni en «¿Cuánto conoces…?».") : null,
+        hasTaste ? group("star", "worst", "⭐", "Tu categoría estrella", "Si aciertas, ganas ×1,5. Si fallas, pierdes la mitad de lo que vale la pregunta.", regular) : null,
+        hasTaste ? group("worst", "star", "👎", "Tu peor categoría", "Si aciertas, ganas la mitad. Si fallas, te llevas un cuarto de lo que vale (si has respondido).", regular) : null,
         special.length ? group("specialist", null, "🎓", "Tu especialidad", "Preguntas de nicho solo para ti.", special) : null,
         s.me.host ? h("button.btn.primary.block", { type: "button", onclick: () => net.send({ t: "next" }) }, "Empezar ya") : null);
     },
@@ -821,6 +826,14 @@ function choosingScreen() {
   return {
     el,
     update(s) {
+      if (s.pausedReason === "noQuestions") {
+        stage?.destroy();
+        stage = null;
+        sig = "";
+        setTimer(null);
+        fill(el, header(s));
+        return;
+      }
       const c = choiceOf(s);
       const me = s.me.id;
       const acting = c.actorId === me;
@@ -922,13 +935,13 @@ function questionScreen() {
       if (disposed) return;
       mod = m.renderPhone(canvas, q, {
         h, fmt, snap, avatar, OPTION_COLORS, OPTION_LETTERS, me: state.me, mapsKey: info.mapsKey,
-        submit: (value) => net.send({ t: "answer", value }),
-        unavailable: (reason) => net.send({ t: "unavailable", reason }),
+        submit: (value) => net.send({ t: "answer", readingId: q.readingId, stage: q.stage, value }),
+        unavailable: (reason) => net.send({ t: "unavailable", readingId: q.readingId, stage: q.stage, reason }),
       });
     } catch (err) {
       console.error(err);
       canvas.replaceChildren(h("p.notice", "Este móvil no puede mostrar este tipo de pregunta. No te cuenta."));
-      net.send({ t: "unavailable", reason: "módulo" });
+      net.send({ t: "unavailable", readingId: q.readingId, stage: q.stage, reason: "módulo" });
       mod = { lock() {}, reveal() {}, destroy() {} };
     }
     loading = false;

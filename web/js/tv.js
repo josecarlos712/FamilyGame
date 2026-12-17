@@ -93,7 +93,9 @@ function showPause(s) {
   fill(pauseEl, h("div.pause-tv-card",
     h("p.pause-tv-icon", "⏸"),
     h("h1", s.pausedReason === "review" ? "Revisando la pregunta" : "Partida en pausa"),
-    s.pausedReason === "afk"
+    s.pausedReason === "noQuestions"
+      ? h("p", "No hay preguntas compatibles. Esperad a que vuelva alguien o cambiad las categorías o los tipos de pregunta.")
+      : s.pausedReason === "afk"
       ? h("p", afk.length ? afk.map((p) => h("span.pause-name", { style: { "--c": p.color } }, avatar(p, 48), nameTag(p))) : "Alguien no responde",
         h("small", "no responde: móvil bloqueado, pestaña oculta o sin conexión"))
       : h("p", `${by ? by.name : "Alguien"} ha pausado la partida`),
@@ -349,6 +351,14 @@ function choosingScreen() {
       round.textContent = roundText(s);
       fill(rank, rankRows(s, { compact: s.players.length > 5 }));
       if (s.phase !== "choosing") return;
+      if (s.pausedReason === "noQuestions") {
+        timers.clear();
+        stage?.destroy();
+        stage = null;
+        stageSig = "";
+        fill(panel);
+        return;
+      }
       const chooser = playerById(s.chooserId);
       const num = h("span.big-timer");
       const bar = h("div.timebar", h("i"));
@@ -390,11 +400,8 @@ function pickingScreen() {
   const num = h("span.q-timer");
   const bar = h("div.timebar.q-bar", h("i"));
   const grid = h("div.pick-grid");
-  const el = h("main.picking", h("header.pick-head", h("div", h("p.kicker", "Antes de empezar"), h("h1", "Elegid vuestras categorías")), num), bar,
-    h("div.pick-rules",
-      h("p", h("b", "⭐ Estrella"), " aciertas: ×1,5 · fallas: −50 %"),
-      h("p", h("b", "👎 Peor"), " aciertas: ×0,5 · fallas: +25 %"),
-      h("p", h("b", "🎓 Especialidad"), " preguntas de nicho solo para ti")), grid);
+  const rules = h("div.pick-rules");
+  const el = h("main.picking", h("header.pick-head", h("div", h("p.kicker", "Antes de empezar"), h("h1", "Elegid vuestras categorías")), num), bar, rules, grid);
   const pick = (mark, id) => {
     const c = id && catById(id);
     return h("span.pick-slot", { class: c ? "is-set" : "", style: { "--cc": c?.color || "#888" } }, mark, " ", c ? [c.icon, " ", c.name] : "pensando…");
@@ -405,12 +412,20 @@ function pickingScreen() {
       total = Math.max(total, secondsLeft(s.deadline));
       timers.clear();
       timer(bar, num, () => [s.deadline - total, s.deadline]);
-      const hasSpec = s.categories.some((c) => c.specialist && c.enabled && c.available && !c.special);
+      const eligible = new Set(s.categories.filter(c => c.tasteEligible).map(c => c.id));
+      const hasTaste = eligible.size >= 2;
+      const specs = new Set(s.categories.filter(c => c.specialist && c.enabled && c.available && !c.special).map(c => c.id));
+      const hasSpec = specs.size > 0;
+      fill(rules,
+        hasTaste && h("p", h("b", "⭐ Estrella"), " aciertas ×1,5 · fallas −50 %"),
+        hasTaste && h("p", h("b", "👎 Peor"), " aciertas ×0,5 · fallas +25 %"),
+        hasSpec && h("p", h("b", "🎓 Especialidad"), " preguntas de nicho solo para ti"));
       fill(grid, s.players.map((p) => {
-        const ready = !!p.star && !!p.worst && (!hasSpec || !!p.specialist);
+        const ready = (!hasTaste || (eligible.has(p.star) && eligible.has(p.worst))) && (!hasSpec || specs.has(p.specialist));
         return h("div.pick-card", { style: { "--c": p.color }, class: ready ? "is-ready" : "" },
           h("div.pick-who", avatar(p, 72), h("span.pick-name", nameTag(p)), h("span.pick-tick", ready ? "✓" : "")),
-          pick("⭐", p.star), pick("👎", p.worst), hasSpec ? pick("🎓", p.specialist) : null);
+          hasTaste && pick("⭐", eligible.has(p.star) && p.star), hasTaste && pick("👎", eligible.has(p.worst) && p.worst),
+          hasSpec && pick("🎓", specs.has(p.specialist) && p.specialist));
       }));
     },
     destroy() { timers.clear(); },

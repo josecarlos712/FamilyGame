@@ -40,7 +40,7 @@ tiebreak → [briefing] → reading → answering → reveal → finished | tieb
 
 | Fase | Termina cuando |
 |---|---|
-| `picking` | Elección opcional de estrella, peor categoría y especialidad. Termina al confirmar todos, al cumplirse el plazo o si avanza el anfitrión. |
+| `picking` | Elección opcional de estrella, peor categoría y especialidad. Termina al confirmar todos los conectados, al cumplirse el plazo o si avanza el anfitrión. |
 | `briefing` | La tele presenta las reglas antes de leer el enunciado. El anfitrión puede continuar. |
 | `choosing` | Se sortea una mecánica (ruleta, moneda, rival, elección; ver `docs/mecanicas-categoria.md`); quien actúa tiene `elegir_categoria` s tras la intro, o el motor actúa por él (1,5 s si está desconectado). |
 | `reading` | La tele comunica `readingStart` y `readingEnd` con el identificador de lectura. Sin voz se usa el plazo previsto. Si se pierde la tele hay un tiempo de respaldo. |
@@ -50,6 +50,14 @@ tiebreak → [briefing] → reading → answering → reveal → finished | tieb
 | `tiebreak` | Tras la presentación empieza el desempate. Sus ganadores encabezan la clasificación aunque se mantenga el empate a puntos. |
 
 Si no queda ningún móvil conectado, todos los relojes se congelan.
+
+Si una desconexión deja la elección sin preguntas compatibles, `pausedReason = noQuestions`
+conserva el turno y el marcador. El anfitrión puede cambiar varios filtros antes de reanudar.
+Al reanudar se comprueba que la partida vuelve a ser jugable y se repite la elección.
+
+La estrella y la peor requieren dos categorías distintas con preguntas habilitadas que puedan salir
+con el número de móviles conectados. En las categorías mixtas, los ajustes de puntuación se aplican
+solo a las preguntas individuales, excluidas las de «¿Cuánto conoces…?».
 
 El ajuste de avance manual espera confirmación en las reglas, la solución y el marcador. El automático
 da tiempo para leer cada fase y continúa. Los tiempos y la bonificación quedan fijados al abrir cada
@@ -101,8 +109,8 @@ Mensajes JSON con un campo `t`.
 | `start` | — | anfitrión |
 | `choose` | `category` (id) | quien actúa en `rival`/`eleccion` (ver `docs/mecanicas-categoria.md`) |
 | `spin` | — | quien actúa en `ruleta`/`moneda` |
-| `answer` | `value` (lo que valide el tipo) | participantes |
-| `unavailable` | `reason` | participantes |
+| `answer` | `readingId`, `stage`, `value` (lo que valide el tipo) | participantes |
+| `unavailable` | `readingId`, `stage`, `reason` | participantes |
 | `next` | — | anfitrión o siguiente jugador según la fase |
 | `kick` | `player` | anfitrión |
 | `leave` | — | jugador |

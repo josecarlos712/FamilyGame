@@ -440,10 +440,14 @@ class GameServer:
             game.set_picks(pid, {k: msg[k] for k in ("star", "worst", "specialist") if k in msg}, now)
         elif kind == "spin":
             game.spin(pid, now)
-        elif kind == "answer":
-            game.submit_answer(pid, msg.get("value"), now)
-        elif kind == "unavailable":
-            game.report_unavailable(pid, now)
+        elif kind in ("answer", "unavailable"):
+            cur = game.current
+            if not cur or msg.get("readingId") != cur.reading_id or msg.get("stage") != cur.stage:
+                raise GameError("La pregunta o la etapa ha cambiado. El envío anterior se ha descartado.")
+            if kind == "answer":
+                game.submit_answer(pid, msg.get("value"), now)
+            else:
+                game.report_unavailable(pid, now)
         elif kind in ("repeat", "closeAnswers", "skipReading"):
             game.host_question_action(pid, kind, msg.get("readingId"), now)
         elif kind in ("reviewPause", "reviewResume"):

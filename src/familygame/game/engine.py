@@ -301,7 +301,7 @@ class Game:
         self.paused = False
         self.paused_by: str | None = None
         self.pause_started: float | None = None
-        self.paused_reason: str | None = None  # "manual" or "afk"
+        self.paused_reason: str | None = None  # manual, afk, review or noQuestions
         self.seen: dict[str, float] = {}  # last ping of the phones that send them
         self.afk_since: dict[str, tuple[float, str]] = {}  # pid -> (since, "hidden"|"dropped"|"silent")
         self.afk_ignored: set[str] = set()  # the host resumed anyway: do not pause again for them
@@ -381,6 +381,12 @@ class Game:
     def enabled_categories(self) -> list[Category]:
         """Playable categories the host has not switched off."""
         return [c for c in self.library.playable() if c.id not in self.settings.disabled and not c.specialist]
+
+    def _taste_category_ids(self) -> set[str]:
+        """Categories with a currently playable question that uses taste scoring."""
+        allowed = self._allowed(None)
+        return {c.id for c in self.enabled_categories()
+                if any(not q.collective and not q.about_chooser and allowed(q) for q in c.questions)}
 
     # ------------------------------------------------------------------ players
 
@@ -736,7 +742,8 @@ class Game:
                 types.symmetric_difference_update({tid})
             old = s.disabled, s.disabled_types
             s.disabled, s.disabled_types = cats, types
-            if live:
+            # During recovery the host may need several toggles to restore a playable set.
+            if live and self.paused_reason != "noQuestions":
                 try:
                     self._check_filters(pid)
                 except GameError:
@@ -752,7 +759,8 @@ class Game:
                 s.mechanics.remove(mid)
             else:
                 s.mechanics = [m for m in MECHANICS if m in s.mechanics or m == mid]
-        if self.phase == CHOOSING and {"toggleCategory", "toggleType", "toggleMechanic"} & changes.keys():
+        if (self.phase == CHOOSING and self.paused_reason != "noQuestions"
+                and {"toggleCategory", "toggleType", "toggleMechanic"} & changes.keys()):
             self._begin_choosing(self.chooser_id, self.pause_started if self.paused else (now or self._last_tick or 0))
         if "disabled" in changes:
             ids = changes["disabled"]
@@ -790,7 +798,9 @@ class Game:
         self._check_filters(pid)
         self._reset_match()
         self._say("¡Empieza la partida!", None, "start")
-        if self.settings.picks and len(enabled) >= 2:
+        if self.settings.picks and len(enabled) >= 2 and (
+            len(self._taste_category_ids()) >= 2 or self.specialist_categories()
+        ):
             self._begin_picking(now)
             return
         self._begin_choosing(self._next_chooser(), now)
@@ -805,9 +815,14 @@ class Game:
         self._host(self._line("partida.inicio"), self._line("elegir.inicio"))
         self._touch()
 
-    def _pick_ready(self, player: Player) -> bool:
-        need_special = bool(self.specialist_categories())
-        return bool(player.star and player.worst and (player.specialist or not need_special))
+    def _shorten_picking_if_ready(self, now: float) -> None:
+        normal = self._taste_category_ids()
+        special = {c.id for c in self.specialist_categories()}
+        if all((len(normal) < 2 or (p.star in normal and p.worst in normal))
+               and (not special or p.specialist in special) for p in self._connected()):
+            if self.deadline is not None and self.deadline > now + PICK_DONE:
+                self.deadline = now + PICK_DONE
+                self._touch()
 
     def set_picks(self, pid: str, changes: dict[str, Any], now: float) -> None:
         """A player picks (or changes) their star, worst or specialist category.
@@ -818,10 +833,12 @@ class Game:
         player = self._player(pid)
         if self.phase != PICKING or self.paused:
             raise GameError("Ahora no se eligen categorías")
-        normal = {c.id for c in self.enabled_categories()}
+        normal = self._taste_category_ids()
+        if len(normal) < 2:
+            normal.clear()
         special = {c.id for c in self.specialist_categories()}
-        star = changes.get("star", player.star)
-        worst = changes.get("worst", player.worst)
+        star = changes.get("star", player.star if player.star in normal else None)
+        worst = changes.get("worst", player.worst if player.worst in normal else None)
         specialist = changes.get("specialist", player.specialist)
         for value, allowed, what in ((star, normal, "estrella"), (worst, normal, "peor"),
                                      (specialist, special, "especialista")):
@@ -830,13 +847,20 @@ class Game:
         if star is not None and star == worst:
             raise GameError("La estrella y la peor tienen que ser distintas")
         player.star, player.worst, player.specialist = star, worst, specialist
-        if all(self._pick_ready(p) for p in self._connected()):
-            self.deadline = min(self.deadline or now, now + PICK_DONE)
+        self._shorten_picking_if_ready(now)
         self._touch()
 
     def _end_picking(self, now: float) -> None:
+        normal = self._taste_category_ids()
+        if len(normal) < 2:
+            normal.clear()
+        for player in self.players.values():
+            if player.star not in normal:
+                player.star = None
+            if player.worst not in normal:
+                player.worst = None
         self._begin_choosing(self._next_chooser(), now)
-        ready = [p for p in self._connected() if p.star]
+        ready = [p for p in self._connected() if p.star in normal]
         if ready:
             someone = self.presenter.rng.choice(ready)
             star = self.library.categories.get(someone.star or "")
@@ -1209,10 +1233,20 @@ class Game:
         order.sort(key=lambda c: self._hit_rate(pid, c))
         return order[-1], order[0]
 
+    def _wait_for_questions(self, chooser: str | None, now: float) -> None:
+        """A missing player can temporarily make every enabled question unplayable."""
+        self.phase = CHOOSING
+        self.chooser_id = chooser
+        self.choice = self.current = self.interlude = self.deadline = None
+        self.offered = []
+        self._freeze(None, "noQuestions", now)
+        self._say("No hay preguntas compatibles. Esperad a que vuelva alguien o cambiad los filtros.",
+                  None, "pause")
+
     def _begin_choosing(self, chooser: str | None, now: float) -> None:
         normal = self._offer_categories(chooser)
         if not normal:
-            self._finish(self._ranking_ids()[:1], now)
+            self._wait_for_questions(chooser, now)
             return
         available = normal + ([SPECIALIST_ID] if self._specialist_available() else [])
         others = [p.id for p in self._connected() if p.id != chooser]
@@ -1365,22 +1399,24 @@ class Game:
                     self.chosen_this_round.add(self.chooser_id)
                     self.last_chooser = self.chooser_id
                 return
-            category_id = self.rng.choice(self._offer_categories(self.chooser_id) or
-                                          [c.id for c in self.enabled_categories()])
+            available = self._offer_categories(self.chooser_id)
+            if not available:
+                self._wait_for_questions(self.chooser_id, now)
+                return
+            category_id = self.rng.choice(available)
         category = self.library.categories[category_id]
         allowed = self._allowed(self.chooser_id)
         director = self.director if self.settings.director else None
         question = pick_question(category, self.used, self.history, self.rng, allowed, director)
-        if question is None:  # defensive: category exhausted between offer and pick
+        if question is None and any(allowed(q) for q in category.questions):
             self.used -= {q.key for q in category.questions}
             question = pick_question(category, self.used, self.history, self.rng, allowed, director)
-        if question is None:  # only questions about the chooser, who has just gone
-            others = [c for c in self.enabled_categories() if any(allowed(q) for q in c.questions)]
+        if question is None:  # participation changed after the offer
+            others = self._offer_categories(self.chooser_id)
             if not others:
-                self._finish(self._ranking_ids()[:1], now)
+                self._wait_for_questions(self.chooser_id, now)
                 return
-            category = self.rng.choice(others)
-            self.used -= {q.key for q in category.questions}
+            category = self.library.categories[self.rng.choice(others)]
             question = pick_question(category, self.used, self.history, self.rng, allowed, director)
             assert question is not None
         participants = [p.id for p in self._connected()]
@@ -1981,9 +2017,11 @@ class Game:
 
     def _step(self, now: float) -> bool:
         cur = self.current
-        if self.phase == PICKING and self.deadline is not None and now >= self.deadline:
-            self._end_picking(now)
-            return True
+        if self.phase == PICKING:
+            self._shorten_picking_if_ready(now)
+            if self.deadline is not None and now >= self.deadline:
+                self._end_picking(now)
+                return True
         if self.phase == CHOOSING and self.deadline is not None and now >= self.deadline:
             if self.choice and self.choice["result"] is None:
                 self._auto_choice(now)
@@ -2154,11 +2192,19 @@ class Game:
             return
         if pid != self.host_id and (self.paused_reason == "afk" or pid != self.paused_by):
             raise GameError("Solo el anfitrión puede reanudar la partida")
+        retry = self.paused_reason == "noQuestions"
+        if retry:
+            self._check_filters(pid)
         self.tick(now)  # the last bit of the freeze
         self.paused, self.paused_by, self.paused_reason, self.pause_started = False, None, None, None
         self._last_tick = now
         self.afk_ignored |= set(self.afk_since)  # the host chose to go on without them
         self._say(f"▶ {player.name} reanuda la partida", pid, "pause")
+        if retry:
+            chooser = self.chooser_id
+            if chooser not in self.players or not self.players[chooser].connected:
+                chooser = self._next_chooser() or pid
+            self._begin_choosing(chooser, now)
 
     # ------------------------------------------------------------------ presence
 
@@ -2200,9 +2246,12 @@ class Game:
 
     def _category_list(self) -> list[dict[str, Any]]:
         items = []
+        taste = self._taste_category_ids() if self.phase == PICKING else set()
         for cat in self.library.categories.values():
             info = cat.summary()
             info["enabled"] = cat.playable and cat.id not in self.settings.disabled
+            if self.phase == PICKING:
+                info["tasteEligible"] = cat.id in taste
             if cat.specialist:
                 info["available"] = any(q.standalone and q.type_id not in self.settings.disabled_types
                                         for q in cat.questions)

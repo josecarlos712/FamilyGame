@@ -10,7 +10,7 @@ from starlette.testclient import TestClient
 
 from familygame import server
 from familygame.config import AppConfig
-from test_server import _join
+from test_server import _join, recv_until
 from familygame.game.players import FAMILY_NAMES
 
 
@@ -86,7 +86,16 @@ def test_three_bots_complete_new_question(root, tmp_path, monkeypatch, kind):
                 question = state["question"]
                 if kind == "memoria":
                     clock.now = question["openAt"] + question["data"]["duration"] + .01
-                phone.send_json({"t": "answer", "value": bots.answer_for(question, i)})
+                message = {"t": "answer", "value": bots.answer_for(question, i),
+                           "readingId": question["readingId"], "stage": stage}
+                if i == 0 and kind == "mentiroso":
+                    for stale in ({"readingId": "anterior"}, {"stage": "inventar" if stage == "votar" else "votar"},
+                                  {"t": "unavailable", "readingId": "anterior"}):
+                        phone.send_json({**message, **stale})
+                        assert "descartado" in recv_until(phone, "error")["msg"]
+                    phone.send_json({"t": "answer", "value": message["value"]})
+                    assert "descartado" in recv_until(phone, "error")["msg"]
+                phone.send_json(message)
         reveal = next_state(host, lambda state: state["phase"] == "reveal")
         assert len(reveal["reveal"]["answers"]) == 3
         for phone, _, joined in connections:
