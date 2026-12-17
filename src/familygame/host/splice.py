@@ -37,7 +37,7 @@ FIELD_CLASS = {"nombre": "nombre", "nombres": "nombre", "otro": "nombre", "categ
 FILLERS = {"nombre": "Marta", "nombres": "Marta y Lucía", "otro": "Lucía", "categoria": "Historia", "racha": "siete", "ronda": "dos",
            "premio": "El rayo"}
 VALUE_CARRIERS = {
-    "ini": "{v} va primero.", "ini_coma": "{v}, te toca a ti.", "ini_fin": "{v}. Eso es.",
+    "ini": "{v} toca ahora.",  # the «t» closure leaves a clean gap after the value "ini_coma": "{v}, te toca a ti.", "ini_fin": "{v}. Eso es.",
     "med": "Madre mía, {v} va con todo.", "med_coma": "Pues ahora {v}, que no se diga.",
     "med_fin": "Y esto se lo lleva {v}.",
     "lista_y": "Pues ahora {v} y Marta.", "lista_coma": "Pues ahora {v}, Marta y Lucía.",

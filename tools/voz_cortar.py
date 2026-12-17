@@ -30,6 +30,8 @@ NUMBER_WORDS = (
     "diecisiete dieciocho diecinueve veinte veintiuno veintidos veintitres veinticuatro veinticinco "
     "veintiseis veintisiete veintiocho veintinueve treinta").split()
 DIGITS = {str(i): w for i, w in enumerate(NUMBER_WORDS, 1)}  # Whisper writes «siete» as «7»
+DIGITS.update({"40": "cuarenta", "50": "cincuenta", "60": "sesenta", "70": "setenta", "80": "ochenta",
+               "90": "noventa"})
 
 
 def norm(w: str) -> str:
@@ -96,6 +98,25 @@ def first_pause(a: np.ndarray, lo: int, hi: int, min_len: float = 0.3) -> int | 
             run += 1
             if run >= need:
                 return k + hop - run * hop
+        else:
+            run = 0
+    return None
+
+
+def first_gap(a: np.ndarray, t: float, before: float = 0.06, after: float = 0.25,
+              min_len: float = 0.03) -> int | None:
+    """Cut point in the first silent run (below -45 dBFS, ``min_len`` s) from ``t - before`` to ``t + after``.
+
+    Returns the run's start plus 20 ms of it, or None when there is no such gap.
+    """
+    hop = int(0.01 * SR)
+    need, run = max(1, int(round(min_len / 0.01))), 0
+    lo, hi = max(0, int((t - before) * SR)), min(len(a), int((t + after) * SR))
+    for k in range(lo, hi - hop, hop):
+        if np.sqrt(np.mean(a[k:k + hop] ** 2)) < SILENCE:
+            run += 1
+            if run >= need:
+                return k + hop - run * hop + 2 * hop
         else:
             run = 0
     return None
@@ -204,8 +225,13 @@ def cut_value(a: np.ndarray, words: list[dict], item: dict, dest: Path) -> None:
         pause = first_pause(a, s + int((KEEP + 0.1) * SR), e)
         if pause is not None:
             e = min(e, pause + int(KEEP * SR))
+    elif var.endswith("_fin"):
+        e = tail_end(a)
     else:
-        e = tail_end(a) if var.endswith("_fin") else quiet(a, words[j]["end"])
+        # Whisper's word end is rough, and the quietest frame near it can be a consonant inside the
+        # word («Cienci|a»). Prefer a real gap after it (the closure of «toca» in the carrier).
+        gap = first_gap(a, words[j]["end"])
+        e = gap if gap is not None else quiet(a, words[j]["end"])
     if e <= s:
         raise LookupError("empty cut")
     write_wav(a[s:e], dest)

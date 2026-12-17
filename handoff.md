@@ -69,7 +69,13 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   `voz_cortar.py` acepta cifras de Whisper («7» = «siete»). Los valores `ini_fin` («Geografía. Eso
   es.») se cortan en la pausa del punto (primer tramo ≥ 0,3 s bajo −33 dB), porque Whisper alarga
   el final de la palabra; antes se colaba el «Eso es». Trampa: `data/voz_cache/` se indexa por el id
-  de la frase, no por el contenido de las piezas; si recortas piezas, vacíala. Fallos típicos de IndexTTS: se come la
+  de la frase, no por el contenido de las piezas; si recortas piezas, vacíala.
+  Valores `ini`: la portadora es «{v} toca ahora.» (antes «va primero»: sin hueco tras la palabra,
+  el corte caía en una consonante interna, «Cienci|a»). `first_gap` corta en el silencio de la «t»;
+  si no lo hay, vuelve al punto más silencioso. Los 41 `ini` se regrabaron así el 17/12. Una
+  palabra suelta al principio del audio pierde el ataque suave («Geografía» → «Teografía»): por eso
+  `ini_fin/geografia` sale de «Categoría estrella: Geografía. Así de claro.». Whisper desvaría con
+  palabras sueltas: compruébalas en la toma entera, no en el recorte. Fallos típicos de IndexTTS: se come la
   palabra en portadoras cortas o dice «Por qué mon» por «Pokémon». El usuario oyó la muestra: trozos sueltos sonaban mal; recortados de frase
   entera, bien.
 - **Nombres en vivo:** `[voz]` en `config.local.toml` (fuera de git). Al unirse, renombrar o empezar,
