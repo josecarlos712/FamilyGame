@@ -49,14 +49,24 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   `web/js/voice.js` y `web/js/bubble.js`. Leer `docs/presentadora.md` antes de cambiar el tono.
   Las frases con nombres siempre usan la voz del navegador. Evitar concordancias de género.
 - `tools/voz.py --sincronizar` actualiza las lecturas de preguntas. `tools/voz.py --csv` exporta
-  pendientes para IndexTTS. No se han generado grabaciones. Se desbloquea el audio con un clic
-  en la tele. La reescritura en vivo con IA queda para el futuro.
+  pendientes para IndexTTS. Se desbloquea el audio con un clic en la tele.
+- **Grabaciones (dic 2026):** las 232 frases fijas de `frases.toml` tienen audio con la voz
+  `familygame_narradora` (IndexTTS, post anti-static y recorte de extremos; unos 5 s de media). La
+  receta completa y cómo regenerarlas está en `presentadora/voz/README.md`. La referencia `.wav`
+  está ahí, pero excluida de git: es una locutora real, solo para uso en casa. Probado en
+  partida: la tele reproduce los clips y las frases con huecos siguen con la voz del navegador.
+- Sin grabar: las 191 frases con huecos (`{nombre}`, `{categoria}`…) y las 7.608 lecturas de
+  preguntas. Montar frases a trozos (categorías pregrabadas, nombres al unirse) está por hacer.
+- Trampa: no marcar el guion con `|`/`||` para IndexTTS. Trocea cada frase y salen clips el doble
+  de largos y llenos de silencio.
 
 ## Verificación y trampas
 
 - 256 pruebas pasan con `.venv\Scripts\python -m pytest -q -p no:cacheprovider`.
   `pytest.ini` restringe el descubrimiento a `tests/` para evitar carpetas de datos de Edge.
   Marcar pruebas de elección personal con `@pytest.mark.picks`. El resto salta esa fase.
+- Si el 8765 está ocupado por la partida real, la vista previa `familygame-prueba` arranca en el
+  8791 (`tools/bots.py --puerto 8791`).
 - `/espejo` muestra la tele y varios móviles. `tools/capturas.py` arranca un servidor de prueba
   en 8790. En Edge se probaron seis jugadores, la revisión, texto extragrande y la ceremonia.
   La prueba de sincronización simuló el fin de las locuciones. Pendiente escuchar la tele real.

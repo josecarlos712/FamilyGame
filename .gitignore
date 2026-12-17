@@ -9,3 +9,6 @@ olvidados/
 # background music: your own files stay local, only the note is shared
 musica/*
 !musica/LEEME.md
+
+# reference voice of a real announcer: home use only, never published
+presentadora/voz/*.wav

@@ -8,6 +8,12 @@
       "port": 8765
     },
     {
+      "name": "familygame-prueba",
+      "runtimeExecutable": ".venv\\Scripts\\python.exe",
+      "runtimeArgs": ["src/main.py", "--puerto", "8791"],
+      "port": 8791
+    },
+    {
       "name": "editor",
       "runtimeExecutable": ".venv\\Scripts\\python.exe",
       "runtimeArgs": ["src/editor.py", "--sin-navegador"],
