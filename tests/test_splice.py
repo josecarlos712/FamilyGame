@@ -98,7 +98,7 @@ def test_manifest(tmp_path: Path) -> None:
     values = [i for i in items if i["tipo"] == "valor"]
     assert {(v["clase"], v["variante"], v["slug"]) for v in values} == {  # only classes/variants in use
         ("nombre", v, "ana") for v in ("med_coma", "lista_y", "lista_coma")}
-    assert any(v["texto"] == "Pues ahora, Ana, toca ya." for v in values)
+    assert any(v["texto"] == "Pues ahora… Ana, toca ya." for v in values)
     assert (out / "guion.txt").read_text(encoding="utf-8").splitlines() == [i["texto"] for i in items]
     assert res == {"lineas": 1, "grabadas": 0, "frases": 1, "valores": 3}
     record(tmp_path, line)
@@ -180,7 +180,7 @@ def test_manifest_list_variants(tmp_path: Path) -> None:
         encoding="utf-8"))["items"] if v["tipo"] == "valor"}
     assert set(values) == {"med_fin", "lista_y", "lista_coma"}
     assert values["lista_y"]["palabras"] == "Ana y" and values["lista_y"]["hasta_siguiente"] is True
-    assert values["lista_coma"]["texto"] == "Pues ahora, Ana, Marta y Lucía." and "hasta_siguiente" not in values["med_fin"]
+    assert values["lista_coma"]["texto"] == "Pues ahora… Ana, Marta y Lucía." and "hasta_siguiente" not in values["med_fin"]
 
 
 # ----- assemble -----------------------------------------------------------------

@@ -250,8 +250,8 @@ def cut_value(a: np.ndarray, words: list[dict], item: dict, dest: Path) -> None:
         gap = last_gap(a, words[i]["start"])
         s = gap if gap is not None else quiet(a, words[i]["start"])
     if item.get("hasta_siguiente"):
-        if j + 1 < len(words):  # «Luis y… | Marta»: end in the first pause after «y» (Whisper misplaces «Marta»)
-            gap = first_gap(a, words[j]["end"], before=0.06, after=0.8, min_len=0.12)
+        if j + 1 < len(words):  # «Luis y | también…»: end in the closure after «y» (Whisper misplaces the next word)
+            gap = first_gap(a, words[j]["end"], before=0.06, after=0.5, min_len=0.04)
             e = gap if gap is not None else quiet(a, words[j + 1]["start"])
         else:
             e = len(a)

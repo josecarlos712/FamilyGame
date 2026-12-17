@@ -41,9 +41,10 @@ FILLERS = {"nombre": "Marta", "nombres": "Marta y Lucía", "otro": "Lucía", "ca
 # after it (so the cut lands in silence, never inside a word).
 VALUE_CARRIERS = {
     "ini": "Vale. {v} toca ahora.", "ini_coma": "Vale. {v}, toca ahora.", "ini_fin": "Vale. {v}. Toca ahora.",
-    "med": "Madre mía, {v} toca con todo.", "med_coma": "Pues ahora, {v}, toca ya.",
+    "med": "Madre mía, {v} toca con todo.", "med_coma": "Pues ahora… {v}, toca ya.",
     "med_fin": "Y esto se lo lleva… {v}. Toca ahora.",
-    "lista_y": "Pues ahora, {v} y… Marta.", "lista_coma": "Pues ahora, {v}, Marta y Lucía.",
+    # «y… Marta» made her pause before the «y»; the «t» of «también» closes right after it
+    "lista_y": "Pues ahora… {v} y también Marta.", "lista_coma": "Pues ahora… {v}, Marta y Lucía.",
 }
 LIST_VARIANTS = ("lista_y", "lista_coma")  # names inside a list of several: «Ana, Luis y Marta»
 NUMBER_WORDS = (
