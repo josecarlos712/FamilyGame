@@ -55,6 +55,11 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   receta completa y cómo regenerarlas está en `presentadora/voz/README.md`. La referencia `.wav`
   está ahí, pero excluida de git: es una locutora real, solo para uso en casa. Probado en
   partida: la tele reproduce los clips y las frases con huecos siguen con la voz del navegador.
+- **Los MP3 son solo locales** (decisión del usuario: no se suben). En git siguen los punteros
+  vacíos. En el checkout principal están marcados con `git update-index --skip-worktree` y los dos
+  nuevos de `final/ceremonia/` en `.git/info/exclude`, así que `git status` no los muestra. En un
+  worktree nuevo no hay audios: copiarlos desde el checkout principal para probarlos. Si un `pull`
+  toca esos punteros, git se quejará: hay que quitar la marca, guardar los audios y volver a ponerlos.
 - Sin grabar: las 191 frases con huecos (`{nombre}`, `{categoria}`…) y las 7.608 lecturas de
   preguntas. Montar frases a trozos (categorías pregrabadas, nombres al unirse) está por hacer.
 - Trampa: no marcar el guion con `|`/`||` para IndexTTS. Trocea cada frase y salen clips el doble
