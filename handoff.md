@@ -126,10 +126,19 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   con 162 textos nuevos y 258 con audio intactos. Original local en `olvidados/frases-anteriores.toml`
   junto al guion. `elegir.inicio.a1` y `elegir.fin.a3` cambiaron de texto respecto a tía Navidad:
   en el travieso pasan a `elegir.inicio.t4` y `elegir.fin.t5` (se graban aparte).
-- **Lecturas de preguntas:** `tools/voz_noche.py --hasta HH:MM --pausa HH:MM-HH:MM` las graba por
-  tandas, en turnos entre categorías, solo las limpias (6.322; 1.286 tienen cifras, siglas o
-  símbolos y esperan a un normalizador). La noche del 17/12 corrió hasta las 9:00 (log en
-  `data/voz_noche/`). Las lecturas sin grabar se quedan sin leer.
+- **Lecturas de preguntas (grabadas el 18/12):** las 5.074 que se leen en partida tienen audio
+  (0 pendientes). `tools/voz_noche.py --pausa HH:MM-HH:MM [--hasta HH:MM]` graba por tandas de 150,
+  en turnos entre categorías; sin `--hasta` sigue hasta acabar o Ctrl+C. Espera si la GPU pasa de
+  3000 MiB, relee las lecturas antes de cada tanda y `--dry-run` cuenta lo pendiente. Solo graba
+  categorías que se leen en voz alta: las `especialista = true` y las retiradas se saltan (189).
+  Cifras, siglas y símbolos: `host/speech.py` (`speakable`) los pasa a palabras («119 km» → «ciento
+  diecinueve kilómetros», «Felipe II» → «Felipe segundo», «OTAN» → «Otan», «WWF» se deletrea) y
+  `tools/voz_normalizar.py [--aplicar]` reescribe el `texto` de `lecturas.toml` de las que no tienen
+  audio (el enunciado en pantalla no cambia; `voz.py --sincronizar` conserva el texto editado). Con
+  preguntas nuevas: `voz.py --sincronizar`, `voz_normalizar.py --aplicar`, `voz_noche.py`. Todo
+  desde el checkout principal (los MP3 no están en los worktrees). Si una lectura suena mal, se
+  corrige su `texto` en `lecturas.toml`, se borra su MP3 y se vuelve a grabar. Logs en
+  `data/voz_noche/`.
 - **Los MP3 son solo locales** (decisión del usuario: no se suben). En git siguen los punteros
   vacíos. En el checkout principal están marcados con `git update-index --skip-worktree` y los dos
   nuevos de `final/ceremonia/` en `.git/info/exclude`, así que `git status` no los muestra. En un
