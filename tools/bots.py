@@ -139,7 +139,7 @@ async def bot(n: int, args: argparse.Namespace) -> None:
                     if question.get("deadline"):
                         delay = min(delay, max(0.0, question["deadline"] - now - 2))
                 message = {"t": "answer", "readingId": question["readingId"], "stage": question["stage"],
-                           "value": answer_for(question, n)}
+                           "value": answer_for(question, n, guess=True)}
                 task = asyncio.create_task(send_later(ws, message, delay))
                 PENDING.add(task)
                 task.add_done_callback(PENDING.discard)
@@ -186,10 +186,16 @@ def can_continue(state: dict, player: str) -> bool:
     return chooser == player or (chooser not in bots and state.get("hostId") == player)
 
 
-def answer_for(q: dict, n: int = 0) -> object:
-    """Valor de respuesta válido según el tipo y la etapa de la pregunta."""
+def answer_for(q: dict, n: int = 0, guess: bool = False) -> object:
+    """Valor de respuesta válido según el tipo y la etapa de la pregunta.
+
+    Con ``guess`` responde al azar (sin conocer la solución), así que a veces acierta;
+    sin él, siempre lo mismo (lo usan los tests).
+    """
     d = q.get("data") or {}
     kind = q.get("type")
+    if guess and not (kind == "mentiroso" and q["stage"] == "inventar") and not d.get("confirm"):
+        return random_answer(q)
     if kind == "slider":
         return d["min"] + (d["max"] - d["min"]) / 2
     if kind == "rango":
@@ -211,6 +217,32 @@ def answer_for(q: dict, n: int = 0) -> object:
     if d.get("confirm"):
         return 0
     return next(i for i, _ in enumerate(d["options"]) if i not in d.get("disabled", []))
+
+
+def random_answer(q: dict) -> object:
+    """Una respuesta válida al azar para la pregunta ``q``."""
+    d = q.get("data") or {}
+    kind = q.get("type")
+    if kind == "slider":
+        step = d.get("step") or 1
+        return d["min"] + round(random.uniform(0, d["max"] - d["min"]) / step) * step
+    if kind == "rango":
+        width = (d["max"] - d["min"]) * random.uniform(.1, .4)
+        low = random.uniform(d["min"], d["max"] - width)
+        return [low, low + width]
+    if kind == "mapa":
+        return {"lat": random.uniform(-40, 60), "lng": random.uniform(-100, 140)}
+    if kind == "senala":
+        if d.get("rows"):
+            return random.randrange(len(d["rows"]))
+        return {"x": random.random(), "y": random.random()}
+    if kind == "cronologia":
+        return random.sample(range(len(d["cards"])), len(d["cards"]))
+    if kind == "parejas":
+        return random.sample(range(len(d["right"])), len(d["right"]))
+    if kind == "clasifica":
+        return [random.randrange(2) for _ in d["cards"]]
+    return random.choice([i for i, _ in enumerate(d["options"]) if i not in d.get("disabled", [])])
 
 
 async def send_later(ws: websockets.ClientConnection, message: dict, wait: float) -> None:
