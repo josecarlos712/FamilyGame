@@ -86,6 +86,9 @@ async def bot(n: int, args: argparse.Namespace) -> None:
                 return max(0.0, voice_until - t + VOICE_MARGIN) if args.esperar_voz else 0.0
             phase = s.get("phase")
             if phase == "finished" or (phase == "lobby" and seen_match):
+                if phase == "finished" and s.get("hostId") == me:
+                    await asyncio.sleep(15)  # que se oiga al ganador antes de volver
+                    await ws.send(json.dumps({"t": "lobby"}))  # libera los asientos para otra tanda
                 return
             if phase != "lobby":
                 seen_match = True
