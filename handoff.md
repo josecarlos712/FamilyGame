@@ -126,8 +126,8 @@ Las partidas antiguas recogen datos a partir de la reanudación. F8 (gran final 
   con 162 textos nuevos y 258 con audio intactos. Original local en `olvidados/frases-anteriores.toml`
   junto al guion. `elegir.inicio.a1` y `elegir.fin.a3` cambiaron de texto respecto a tía Navidad:
   en el travieso pasan a `elegir.inicio.t4` y `elegir.fin.t5` (se graban aparte).
-- **Espera de especialistas (18/12):** `especialista.espera` (10 frases `t1`–`t10`, solo en el
-  travieso, sin grabar): una al azar 6 s después de abrirse los móviles si quedan ≥ 8 s
+- **Espera de especialistas (18/12):** `especialista.espera` (vacía: las frases las escribe el
+  usuario; mientras no haya, calla): una al azar 6 s después de abrirse los móviles si quedan ≥ 8 s
   (`Game._fill_specialist_wait`). Tía Navidad no tiene esa señal y calla.
 - **Lecturas de preguntas (grabadas el 18/12):** las 5.074 que se leen en partida tienen audio
   (0 pendientes). `tools/voz_noche.py --pausa HH:MM-HH:MM [--hasta HH:MM]` graba por tandas de 150,
