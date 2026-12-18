@@ -6,12 +6,12 @@
 be3501930749 = { texto = "¿A qué deidad griega representa la estatua de «El Coloso de Rodas»?", audio = "be3501930749.mp3" }
 e554902d5890 = { texto = "¿A qué estilo arquitectónico pertenece el Big Ben?", audio = "e554902d5890.mp3" }
 724b9b062016 = { texto = "¿Cómo se conoce comúnmente a la primera universidad de París?", audio = "724b9b062016.mp3" }
-e82bed7188ba = { texto = "¿Cómo se llama el muro romano de 119 km de longitud del norte de Inglaterra?", audio = "e82bed7188ba.mp3" }
+e82bed7188ba = { texto = "¿Cómo se llama el muro romano de ciento diecinueve kilómetros de longitud del norte de Inglaterra?", audio = "e82bed7188ba.mp3" }
 4366866f3038 = { texto = "¿Cómo se llama el refugio hecho con nieve endurecida en el que viven los Inuit?", audio = "4366866f3038.mp3" }
 9b0e80c209d8 = { texto = "¿Cómo se llama la tienda de forma cónica en la que vivían los Nativos Americanos?", audio = "9b0e80c209d8.mp3" }
 89bc5848153c = { texto = "¿Con qué función se construyó originalmente el Louvre?", audio = "89bc5848153c.mp3" }
 1cf8fc913e99 = { texto = "¿Cuál era el nombre del diseñador de la Torre Eiffel?", audio = "1cf8fc913e99.mp3" }
-528d17457296 = { texto = "¿Cuál fue durante más de 3.800 años la estructura más alta creada por el hombre?", audio = "528d17457296.mp3" }
+528d17457296 = { texto = "¿Cuál fue durante más de tres mil ochocientos años la estructura más alta creada por el hombre?", audio = "528d17457296.mp3" }
 74c2d5fed556 = { texto = "¿Cuántas Maravillas del Mundo Antiguo solía haber?", audio = "74c2d5fed556.mp3" }
 0e2483f811ff = { texto = "¿De qué buscaba protegerse el imperio chino cuando construyó la Gran Muralla China?", audio = "0e2483f811ff.mp3" }
 3fa5b2c7c049 = { texto = "¿De qué está hecho el esqueleto de la Torre Eiffel?", audio = "3fa5b2c7c049.mp3" }
@@ -27,17 +27,17 @@ a882f430c157 = { texto = "¿En qué ciudad se encuentran los edificios «The Ghe
 56ba036fe6a9 = { texto = "¿En qué ciudad se halla la famosa estatua de «La Sirenita»?", audio = "56ba036fe6a9.mp3" }
 6bc7c80d3752 = { texto = "¿Qué ciudad es famosa por albergar una ópera que parece un conjunto de conchas?", audio = "6bc7c80d3752.mp3" }
 4b108feb634d = { texto = "¿Qué ciudad tiene la Catedral de San Basilio como su símbolo?", audio = "4b108feb634d.mp3" }
-1c63c9cdfef0 = { texto = "¿Qué edificio fue el más alto del mundo durante aproximadamente 40 años?", audio = "1c63c9cdfef0.mp3" }
-c8ee94478072 = { texto = "¿Qué edificio trepa King Kong en la película original de 1933?", audio = "c8ee94478072.mp3" }
+1c63c9cdfef0 = { texto = "¿Qué edificio fue el más alto del mundo durante aproximadamente cuarenta años?", audio = "1c63c9cdfef0.mp3" }
+c8ee94478072 = { texto = "¿Qué edificio trepa King Kong en la película original de mil novecientos treinta y tres?", audio = "c8ee94478072.mp3" }
 3a6c76a9c893 = { texto = "¿Qué es una cariátide?", audio = "3a6c76a9c893.mp3" }
 3dae56c287d4 = { texto = "¿Qué estilo arquitectónico da la sensación de que el edificio está fragmentado?", audio = "3dae56c287d4.mp3" }
 75ddcdd7dbf8 = { texto = "¿Qué estilo arquitectónico representa la catedral de Notre Dame?", audio = "75ddcdd7dbf8.mp3" }
-a02f7c71dd5e = { texto = "¿Qué estructura de 155 km de longitud fue demolida en 1989?", audio = "a02f7c71dd5e.mp3" }
+a02f7c71dd5e = { texto = "¿Qué estructura de ciento cincuenta y cinco kilómetros de longitud fue demolida en mil novecientos ochenta y nueve?", audio = "a02f7c71dd5e.mp3" }
 75999412c18d = { texto = "¿Qué longitud tiene la Gran Muralla China?", audio = "75999412c18d.mp3" }
 3ea1019b0aba = { texto = "¿Que Maravilla del Mundo Antiguo existe todavía?", audio = "3ea1019b0aba.mp3" }
-9c5f71094d9e = { texto = "¿Qué montaña tiene esculpidas las caras de 4 presidentes estadounidenses?", audio = "9c5f71094d9e.mp3" }
+9c5f71094d9e = { texto = "¿Qué montaña tiene esculpidas las caras de cuatro presidentes estadounidenses?", audio = "9c5f71094d9e.mp3" }
 79ff023471cc = { texto = "¿Qué país le regaló la Estatua de la Libertad a Estados Unidos?", audio = "79ff023471cc.mp3" }
-b84998f1caeb = { texto = "¿Qué palacio real fue construido en Francia por el rey Luis XIV?", audio = "b84998f1caeb.mp3" }
+b84998f1caeb = { texto = "¿Qué palacio real fue construido en Francia por el rey Luis catorce?", audio = "b84998f1caeb.mp3" }
 fe2b3f83cd21 = { texto = "¿Quién diseñó la cúpula de la Basílica de San Pedro en el Vaticano?", audio = "fe2b3f83cd21.mp3" }
 c94db6c4cfea = { texto = "¿A qué movimientos artísticos pertenecía Picasso?", audio = "c94db6c4cfea.mp3" }
 4c44c746f0b1 = { texto = "¿Cómo murió Vincent van Gogh?", audio = "4c44c746f0b1.mp3" }
@@ -51,7 +51,7 @@ fd092673cf04 = { texto = "¿De qué compañía eran las latas de sopa que pintó
 d5a65a897eb7 = { texto = "¿De qué nacionalidad era el pintor Gustav Klimt?", audio = "d5a65a897eb7.mp3" }
 8071ca1bc8c2 = { texto = "¿De qué nacionalidad era el pintor Pierre-Auguste Renoir?", audio = "8071ca1bc8c2.mp3" }
 ed1ed566b506 = { texto = "¿De quién es la obra «El Nacimiento de Venus»?", audio = "ed1ed566b506.mp3" }
-16d5dc7c606e = { texto = "¿Dónde se puede encontrar el Buda de Oro valorado en 250 millones de dólares?", audio = "16d5dc7c606e.mp3" }
+16d5dc7c606e = { texto = "¿Dónde se puede encontrar el Buda de Oro valorado en doscientos cincuenta millones de dólares?", audio = "16d5dc7c606e.mp3" }
 df33e7d178e9 = { texto = "¿En qué año pintó Leonardo Da Vinci la «Mona Lisa»?", audio = "df33e7d178e9.mp3" }
 a2f4c17bcb2b = { texto = "¿En qué ciudad nació Leonardo da Vinci?", audio = "a2f4c17bcb2b.mp3" }
 c6f48397d93e = { texto = "¿En qué ciudad se encuentra la estatua de David, de Miguel Ángel?", audio = "c6f48397d93e.mp3" }
@@ -60,7 +60,7 @@ c6f48397d93e = { texto = "¿En qué ciudad se encuentra la estatua de David, de 
 63b956639099 = { texto = "¿Qué artista era conocido por su fascinación con la danza, habiendo pintado muchas bailarinas?", audio = "63b956639099.mp3" }
 fcc8c5499902 = { texto = "¿Qué artista escribió las palabras «ceci n'est pas une pipe» (esto no es una pipa) en su cuadro de una pipa?", audio = "fcc8c5499902.mp3" }
 5940cf61b579 = { texto = "¿Qué artista impresionista pintó la serie de óleos «Los Nenúfares»?", audio = "5940cf61b579.mp3" }
-b7a22125ec73 = { texto = "¿Qué bailarina murió estrangulada en 1927 cuando se le enganchó la bufanda en las ruedas de un coche?", audio = "b7a22125ec73.mp3" }
+b7a22125ec73 = { texto = "¿Qué bailarina murió estrangulada en mil novecientos veintisiete cuando se le enganchó la bufanda en las ruedas de un coche?", audio = "b7a22125ec73.mp3" }
 e297b36248c4 = { texto = "¿Qué movimiento artístico fue creado por Seurat y Signat?", audio = "e297b36248c4.mp3" }
 259796fd975f = { texto = "¿Qué movimiento artístico ponía énfasis en la emoción, el individualismo y la glorificación del pasado y la naturaleza?", audio = "259796fd975f.mp3" }
 aad771e8c8e4 = { texto = "¿Qué obra de arte (normalmente una pintura al temple) está dividida en tres secciones?", audio = "aad771e8c8e4.mp3" }
@@ -87,9 +87,9 @@ a9e86860dded = { texto = "¿Cuál fue la única ópera escrita por Beethoven?", 
 d73705a9231c = { texto = "¿En qué ciudad se puede encontrar la famosa sala de conciertos «Carnegie Hall»?", audio = "d73705a9231c.mp3" }
 894678c90089 = { texto = "¿Para qué instrumento compuso Bach la «Tocata y fuga en re menor»?", audio = "894678c90089.mp3" }
 2f3384a1c83e = { texto = "¿Qué compositor clásico escribió las Rapsodias Húngaras?", audio = "2f3384a1c83e.mp3" }
-bb07765a0a34 = { texto = "¿Qué compositor empezó a componer a los 5 años?", audio = "bb07765a0a34.mp3" }
+bb07765a0a34 = { texto = "¿Qué compositor empezó a componer a los cinco años?", audio = "bb07765a0a34.mp3" }
 ede0f95d2c7a = { texto = "¿Qué compositor envió una serie de cartas de amor a una mujer desconocida a la que llamaba «Amada Inmortal»?", audio = "ede0f95d2c7a.mp3" }
-8b0c2ed12f94 = { texto = "¿Qué compositor es famoso por sus 9 sinfonías?", audio = "8b0c2ed12f94.mp3" }
+8b0c2ed12f94 = { texto = "¿Qué compositor es famoso por sus nueve sinfonías?", audio = "8b0c2ed12f94.mp3" }
 e74012b0ce8a = { texto = "¿Qué discapacidad sensorial desarrolló Beethoven?", audio = "e74012b0ce8a.mp3" }
 42531dac1e33 = { texto = "¿Qué famoso compositor barroco era también un maestro organista?", audio = "42531dac1e33.mp3" }
 4c5089a70473 = { texto = "¿Qué instrumento inventó Bartolomeo Cristofori?", audio = "4c5089a70473.mp3" }
@@ -102,7 +102,7 @@ ccebac3af6a6 = { texto = "¿Qué virtuoso del violín era tan bueno al tocarlo q
 d5395768a804 = { texto = "¿Quién compuso «Cuadros de una exposición»?", audio = "d5395768a804.mp3" }
 5643c971f193 = { texto = "¿Quién compuso el «Himno de la alegría», el himno oficial de la Unión Europea?", audio = "5643c971f193.mp3" }
 8c4504a15fd6 = { texto = "¿Quién compuso la ópera «Carmen»?", audio = "8c4504a15fd6.mp3" }
-7a08b420dfd0 = { texto = "¿Quién compuso la ópera en 4 actos llamada «Aída»?", audio = "7a08b420dfd0.mp3" }
+7a08b420dfd0 = { texto = "¿Quién compuso la ópera en cuatro actos llamada «Aída»?", audio = "7a08b420dfd0.mp3" }
 3e002a0778e9 = { texto = "¿Quién compuso la pieza orquestral de un solo movimiento llamada «Bolero»?", audio = "3e002a0778e9.mp3" }
 6cb0c500abcc = { texto = "¿Quién compuso los ballets «La Bella Durmiente» y «El Cascanueces»?", audio = "6cb0c500abcc.mp3" }
 d3d7148a8e81 = { texto = "¿Quién escribió la música para los ballets «El pájaro de fuego» y «La consagración de la primavera»?", audio = "d3d7148a8e81.mp3" }
@@ -138,7 +138,7 @@ a30cf80e3bd2 = { texto = "¿Qué pensador enseñaba que el hombre era bueno por 
 0617b96ba652 = { texto = "¿Quién desarrolló el método mayeútico?", audio = "0617b96ba652.mp3" }
 a716f017e6cc = { texto = "¿Quién es conocido como el «padre del existencialismo»?", audio = "a716f017e6cc.mp3" }
 d803aa7294a8 = { texto = "¿Quiénes eran las personas comunes cuya única posesión era su fuerza de trabajo, según Karl Marx?", audio = "d803aa7294a8.mp3" }
-660bf7a26f2a = { texto = "¿Qué inventó el doctor polaco Ludwik Lejzer Zamenhof en 1887?", audio = "660bf7a26f2a.mp3" }
+660bf7a26f2a = { texto = "¿Qué inventó el doctor polaco Ludwik Lejzer Zamenhof en mil ochocientos ochenta y siete?", audio = "660bf7a26f2a.mp3" }
 cd0780097e66 = { texto = "¿Cómo se dice «barba» en latín?", audio = "cd0780097e66.mp3" }
 eb08c1e3125c = { texto = "¿Con qué otro nombre se conoce la palabra japonesa «seppuku»?", audio = "eb08c1e3125c.mp3" }
 2234f974a07f = { texto = "¿Cuál es el idioma oficial de Andorra?", audio = "2234f974a07f.mp3" }
@@ -163,7 +163,7 @@ ac2e21a1276c = { texto = "¿Qué grupo de idiomas suele dividirse en goidélico 
 63fe78cd1a69 = { texto = "¿Qué historia explica la existencia de los diferentes idiomas?", audio = "63fe78cd1a69.mp3" }
 b6d59747738f = { texto = "¿Qué idioma es una combinación de alemán, hebreo, arameo y algunos idiomas eslavos y lenguas romances?", audio = "b6d59747738f.mp3" }
 1948b27864be = { texto = "¿Qué idioma tiene el alfabeto más largo del mundo?", audio = "1948b27864be.mp3" }
-7865a16ae670 = { texto = "¿Qué lengua romance tiene una inteligibilidad mutua del 85% con el portugués?", audio = "7865a16ae670.mp3" }
+7865a16ae670 = { texto = "¿Qué lengua romance tiene una inteligibilidad mutua del ochenta y cinco por ciento con el portugués?", audio = "7865a16ae670.mp3" }
 cf231fb9b3c3 = { texto = "¿Qué letras usaban varios idiomas germánicos para escribir antes de adoptar el alfabeto latino?", audio = "cf231fb9b3c3.mp3" }
 98d409a0e6c8 = { texto = "¿Qué palabra describe mejor a una tarea ingrata, insoportable, repetitiva e interminable?", audio = "98d409a0e6c8.mp3" }
 cc9ff01386bc = { texto = "¿Qué significa «televisión»?", audio = "cc9ff01386bc.mp3" }
@@ -188,18 +188,18 @@ eaf1d318777d = { texto = "¿Cuál fue la última novela (inacabada) de Charles D
 bb0af8ae9201 = { texto = "¿Qué escritor de ciencia ficción escribió las tres leyes de la robótica?", audio = "bb0af8ae9201.mp3" }
 cd0211b7ea21 = { texto = "¿Qué famoso personaje infantil creó Carlo Collodi?", audio = "cd0211b7ea21.mp3" }
 38d1014a05c0 = { texto = "¿Qué físico teórico es el autor de «Breve historia del tiempo»?", audio = "38d1014a05c0.mp3" }
-d7400ed608a3 = { texto = "¿Qué libro autobiográfico fue publicado por Adolf Hitler en 1925?", audio = "d7400ed608a3.mp3" }
+d7400ed608a3 = { texto = "¿Qué libro autobiográfico fue publicado por Adolf Hitler en mil novecientos veinticinco?", audio = "d7400ed608a3.mp3" }
 0f19fd6dd419 = { texto = "¿Qué novela de Charles Dickens se considera una autobiografía?", audio = "0f19fd6dd419.mp3" }
 0fa90fde7053 = { texto = "¿Qué novela se considera una obra central de la literatura mundial y uno de los mejores logros literarios de Tolstoy?", audio = "0fa90fde7053.mp3" }
 acf0f374dac0 = { texto = "¿Qué tienen en común los personajes de Shakespeare «Cleopatra», «Romeo» y «Otelo»?", audio = "acf0f374dac0.mp3" }
 8f3b6b27677d = { texto = "¿Qué une a Frank Herbert, Samuel Delany, H. G. Wells, Frederik Pohl y Harlan Ellison?", audio = "8f3b6b27677d.mp3" }
-87c613c15f21 = { texto = "¿Quién creó «Tarzán» en 1912?", audio = "87c613c15f21.mp3" }
+87c613c15f21 = { texto = "¿Quién creó «Tarzán» en mil novecientos doce?", audio = "87c613c15f21.mp3" }
 c8a26e053713 = { texto = "¿Quién es conocido como el «Bardo de Avon»?", audio = "c8a26e053713.mp3" }
 739b5fb2ac01 = { texto = "¿Quién es el autor de la novela «Los miserables»?", audio = "739b5fb2ac01.mp3" }
 34a6002525ba = { texto = "¿Quién escribió «Anna Karenina»?", audio = "34a6002525ba.mp3" }
 0bec634139ae = { texto = "¿Quién escribió «Crimen y castigo»?", audio = "0bec634139ae.mp3" }
 c359dc64c245 = { texto = "¿Quién escribió «Doctor Zhivago»?", audio = "c359dc64c245.mp3" }
-086413bdbb3a = { texto = "¿Quién escribió «El retrato de Dorian Gray» en 1890?", audio = "086413bdbb3a.mp3" }
+086413bdbb3a = { texto = "¿Quién escribió «El retrato de Dorian Gray» en mil ochocientos noventa?", audio = "086413bdbb3a.mp3" }
 768fefb79bb7 = { texto = "¿Quién escribió «Las aventuras de Huckleberry Finn»?", audio = "768fefb79bb7.mp3" }
 fd5af55a80c2 = { texto = "¿Quién escribió «Las aventuras de Tom Sawyer»?", audio = "fd5af55a80c2.mp3" }
 66815e1dd188 = { texto = "¿Quién escribió «Los viajes de Gulliver»?", audio = "66815e1dd188.mp3" }
@@ -250,7 +250,7 @@ b14876adf7e8 = { texto = "¿Quién era el padre del dios nórdico Thor?", audio 
 be6b85585d2f = { texto = "¿Quién era la antigua diosa griega del arco iris?", audio = "be6b85585d2f.mp3" }
 35cdcf74a78d = { texto = "¿Quién era la diosa griega que castigaba a aquellos que eran arrogantes ante los dioses?", audio = "35cdcf74a78d.mp3" }
 e946017b1669 = { texto = "¿Quién es el dios del trueno en la mitología nórdica?", audio = "e946017b1669.mp3" }
-e4bbc5e44cc4 = { texto = "¿Quién es la narradora de «Las noches árabes» («Las 1.001 noches»)?", audio = "e4bbc5e44cc4.mp3" }
+e4bbc5e44cc4 = { texto = "¿Quién es la narradora de «Las noches árabes» («Las mil un noches»)?", audio = "e4bbc5e44cc4.mp3" }
 80c1a4c2ce8f = { texto = "¿Quién fabricó el martillo del dios nórdico Thor?", audio = "80c1a4c2ce8f.mp3" }
 51d4988dab62 = { texto = "¿Quién fue el mensajero del mar y el hijo de Poseidón y Anfitrite?", audio = "51d4988dab62.mp3" }
 99c044c2e065 = { texto = "¿Quién mató a la gorgona Medusa en la mitología griega?", audio = "99c044c2e065.mp3" }
@@ -259,15 +259,15 @@ b9b5fa74d487 = { texto = "¿Quién se enamoró de su propio reflejo?", audio = "
 220bed01af71 = { texto = "¿A quién se le conoce a menudo como el «Rey del rock and roll»?", audio = "220bed01af71.mp3" }
 207b456b873c = { texto = "¿Bajo qué alias lanzó Snoop Dogg un álbum de reggae?", audio = "207b456b873c.mp3" }
 f1a5b50f2a51 = { texto = "¿Con qué dos bandas está relacionado Dave Grohl?", audio = "f1a5b50f2a51.mp3" }
-e654042cfe02 = { texto = "¿Cuál es el nombre artístico del rapero estadounidense nacido como Marshall Bruce Mathers III?", audio = "e654042cfe02.mp3" }
+e654042cfe02 = { texto = "¿Cuál es el nombre artístico del rapero estadounidense nacido como Marshall Bruce Mathers tercero?", audio = "e654042cfe02.mp3" }
 cf07e8a89abc = { texto = "¿Cuál fue el primer artista que cantó «What a Wonderful World»?", audio = "cf07e8a89abc.mp3" }
 3216ab850204 = { texto = "¿Cuál fue el primer hit de las Spice Girls?", audio = "3216ab850204.mp3" }
-0fd61dc00c9b = { texto = "¿Cuál fue el primer sencillo número uno de Madonna en la lista Billboard Hot 100?", audio = "0fd61dc00c9b.mp3" }
-85dd4b8fc17d = { texto = "¿Cuál fue la primera boy band estadounidense en ganar fama internacional a finales de la década de 1980?", audio = "85dd4b8fc17d.mp3" }
+0fd61dc00c9b = { texto = "¿Cuál fue el primer sencillo número uno de Madonna en la lista Billboard Hot cien?", audio = "0fd61dc00c9b.mp3" }
+85dd4b8fc17d = { texto = "¿Cuál fue la primera boy band estadounidense en ganar fama internacional a finales de la década de mil novecientos ochenta?", audio = "85dd4b8fc17d.mp3" }
 c1bbe658ffe5 = { texto = "¿De qué banda es el álbum «The Dark Side of the Moon», en cuya portada hay un prisma?", audio = "c1bbe658ffe5.mp3" }
 58eb00c6cc1b = { texto = "¿De qué icono musical eran las canciones «Can't Help Falling in Love» y «Love Me Tender»?", audio = "58eb00c6cc1b.mp3" }
-f474843dbd78 = { texto = "¿En qué año ganó ABBA el Festival de Eurovisión?", audio = "f474843dbd78.mp3" }
-1c5a0c26d0d3 = { texto = "¿Qué artista masculino ganó un récord de 8 premios Grammy en una noche en 1984?", audio = "1c5a0c26d0d3.mp3" }
+f474843dbd78 = { texto = "¿En qué año ganó Abba el Festival de Eurovisión?", audio = "f474843dbd78.mp3" }
+1c5a0c26d0d3 = { texto = "¿Qué artista masculino ganó un récord de ocho premios Grammy en una noche en mil novecientos ochenta y cuatro?", audio = "1c5a0c26d0d3.mp3" }
 bd4f7818945b = { texto = "¿Qué artista será recordado por sus éxitos «Purple Rain» y «When Doves Cry»?", audio = "bd4f7818945b.mp3" }
 bd1ba11c579e = { texto = "¿Qué banda cantó «Losing My Religion»?", audio = "bd1ba11c579e.mp3" }
 0fb2313b18a2 = { texto = "¿Qué banda compuso el álbum «Highway to Hell»?", audio = "0fb2313b18a2.mp3" }
@@ -276,22 +276,22 @@ bd1ba11c579e = { texto = "¿Qué banda cantó «Losing My Religion»?", audio = 
 ddcaa32abc65 = { texto = "¿Qué canción fue una colaboración entre Queen y David Bowie?", audio = "ddcaa32abc65.mp3" }
 eb5e2ccf2c62 = { texto = "¿Qué cantante es conocida por el sencillo «My Heart Will Go On»?", audio = "eb5e2ccf2c62.mp3" }
 501182c205ab = { texto = "¿Qué es el K-pop?", audio = "501182c205ab.mp3" }
-edd9ba0f3f2a = { texto = "¿Qué estrella de rock murió de cáncer de hígado el 10 de enero de 2016?", audio = "edd9ba0f3f2a.mp3" }
+edd9ba0f3f2a = { texto = "¿Qué estrella de rock murió de cáncer de hígado el diez de enero de dos mil dieciséis?", audio = "edd9ba0f3f2a.mp3" }
 27729671b4f4 = { texto = "¿Qué famosa banda de rock tenía como cantante a alguien cuyo verdadero nombre era Farrokh Bulsara?", audio = "27729671b4f4.mp3" }
-81c8e551a03b = { texto = "¿Qué género musical se originó en Seattle a principios de la década de 1990?", audio = "81c8e551a03b.mp3" }
+81c8e551a03b = { texto = "¿Qué género musical se originó en Seattle a principios de la década de mil novecientos noventa?", audio = "81c8e551a03b.mp3" }
 532d6625fbfb = { texto = "¿Qué miembro de los Beatles se casó con Yoko Ono?", audio = "532d6625fbfb.mp3" }
 fbeb7d7c80d4 = { texto = "¿Qué músico tenía un alter ego llamado «Ziggy Stardust»?", audio = "fbeb7d7c80d4.mp3" }
-29d5a75b3217 = { texto = "¿Qué popular grupo de pop, activo de 1972 a 1982, se formó en Estocolmo?", audio = "29d5a75b3217.mp3" }
-a5010867b0f4 = { texto = "¿Qué significa la abreviatura DJ en el mundo de la música?", audio = "a5010867b0f4.mp3" }
-17151ebad9e0 = { texto = "¿Quién cantó las palabras «you may say I'm a dreamer, but I'm not the only one» en 1971?", audio = "17151ebad9e0.mp3" }
+29d5a75b3217 = { texto = "¿Qué popular grupo de pop, activo de mil novecientos setenta y dos a mil novecientos ochenta y dos, se formó en Estocolmo?", audio = "29d5a75b3217.mp3" }
+a5010867b0f4 = { texto = "¿Qué significa la abreviatura de jota en el mundo de la música?", audio = "a5010867b0f4.mp3" }
+17151ebad9e0 = { texto = "¿Quién cantó las palabras «you may say I'm a dreamer, but I'm not the only one» en mil novecientos setenta y uno?", audio = "17151ebad9e0.mp3" }
 dd863f15b143 = { texto = "¿Quién co-escribió la canción «Fame» con David Bowie?", audio = "dd863f15b143.mp3" }
 b4026fe0dbac = { texto = "¿Quién fue el cantante principal de Led Zeppelin?", audio = "b4026fe0dbac.mp3" }
 92bade00858c = { texto = "¿Quién fue el primer batería de los Beatles?", audio = "92bade00858c.mp3" }
-d3c1d66c36a6 = { texto = "¿Quién mató a John Lennon en Nueva York en 1980?", audio = "d3c1d66c36a6.mp3" }
+d3c1d66c36a6 = { texto = "¿Quién mató a John Lennon en Nueva York en mil novecientos ochenta?", audio = "d3c1d66c36a6.mp3" }
 297200cce1bf = { texto = "¿Quiénes son Benny, Björn, Agnetha y Frida?", audio = "297200cce1bf.mp3" }
-450874258f12 = { texto = "¿Qué significa CIA?", audio = "450874258f12.mp3" }
+450874258f12 = { texto = "¿Qué significa Cia?", audio = "450874258f12.mp3" }
 c9165e1df27c = { texto = "¿Qué significa literalmente «Hezbolá»?", audio = "c9165e1df27c.mp3" }
-7995cd5bc117 = { texto = "¿Qué significa UNICEF?", audio = "7995cd5bc117.mp3" }
+7995cd5bc117 = { texto = "¿Qué significa Unicef?", audio = "7995cd5bc117.mp3" }
 59ada13ac0f4 = { texto = "¿Qué significa la palabra «politika»?", audio = "59ada13ac0f4.mp3" }
 2929d0d83a73 = { texto = "¿A dónde peregrinan los enfermos en Francia?", audio = "2929d0d83a73.mp3" }
 2a943733d912 = { texto = "¿A quién se le apareció Dios en el monte Horeb según la Biblia?", audio = "2a943733d912.mp3" }
@@ -315,7 +315,7 @@ a82ed764dec8 = { texto = "¿De quién fue el cadáver que se comieron los perros
 ba1435b8a69e = { texto = "¿En qué religión se celebra el Ramadán?", audio = "ba1435b8a69e.mp3" }
 fc7fa75e24ae = { texto = "¿Qué creó Dios el quinto día?", audio = "fc7fa75e24ae.mp3" }
 7c92248a5745 = { texto = "¿Qué fe religiosa celebra el Diwali?", audio = "7c92248a5745.mp3" }
-3f3fd5e4ff87 = { texto = "¿Qué líder espiritual vivió en Palacio Potala durante casi 3 siglos?", audio = "3f3fd5e4ff87.mp3" }
+3f3fd5e4ff87 = { texto = "¿Qué líder espiritual vivió en Palacio Potala durante casi tres siglos?", audio = "3f3fd5e4ff87.mp3" }
 74b8eaf8dd4f = { texto = "¿Qué religión prohíbe la cremación?", audio = "74b8eaf8dd4f.mp3" }
 a8cbdff56419 = { texto = "¿Qué religión se basa en la creencia en varios kami, seres espirituales sobrenaturales que mueven todo en el mundo?", audio = "a8cbdff56419.mp3" }
 b02261730b47 = { texto = "¿Qué religión tiene como deidad a Ahura Mazda?", audio = "b02261730b47.mp3" }
@@ -327,7 +327,7 @@ bad40380603b = { texto = "¿Qué significa la palabra «shinto»?", audio = "bad
 b269501267d7 = { texto = "¿Qué personaje bíblico se asocia tradicionalmente con la Torre de Babel?", audio = "b269501267d7.mp3" }
 6d130c84e532 = { texto = "¿Quién fue el primer Papa?", audio = "6d130c84e532.mp3" }
 95e126781d34 = { texto = "¿Quién ordenó la ejecución de Juan el Bautista?", audio = "95e126781d34.mp3" }
-747016059e03 = { texto = "¿Quién traicionó a Jesús ante el consejo judicial y religioso judío por 30 monedas de plata?", audio = "747016059e03.mp3" }
+747016059e03 = { texto = "¿Quién traicionó a Jesús ante el consejo judicial y religioso judío por treinta monedas de plata?", audio = "747016059e03.mp3" }
 46536d945458 = { texto = "¿Sobre qué mar caminó Jesús según la Biblia?", audio = "46536d945458.mp3" }
 67f5c9e07f29 = { texto = "¿Qué estilo de música prefiere?", audio = "67f5c9e07f29.mp3" }
 974432a204c1 = { texto = "¿Qué instrumento le gustaría tocar?", audio = "974432a204c1.mp3" }
@@ -403,11 +403,11 @@ d2eb5669a3cc = { texto = "¿Quién escribió la novela «La Regenta»?", audio =
 9644f12956bd = { texto = "¿Qué escultor vasco es autor de «El Peine del Viento» de San Sebastián?", audio = "9644f12956bd.mp3" }
 83c9ede97e36 = { texto = "¿Quién escribió «Cien años de soledad»?", audio = "83c9ede97e36.mp3" }
 799b0a9e2dc7 = { texto = "¿Qué compositor escribió «La Pasión según San Mateo»?", audio = "799b0a9e2dc7.mp3" }
-00617c3df7c6 = { texto = "¿Qué escritor español ganó el Premio Nobel de Literatura en 1989?", audio = "00617c3df7c6.mp3" }
-f9015b2eb8ae = { texto = "¿Qué movimiento artístico impulsó André Breton con su manifiesto de 1924?", audio = "f9015b2eb8ae.mp3" }
+00617c3df7c6 = { texto = "¿Qué escritor español ganó el Premio Nobel de Literatura en mil novecientos ochenta y nueve?", audio = "00617c3df7c6.mp3" }
+f9015b2eb8ae = { texto = "¿Qué movimiento artístico impulsó André Breton con su manifiesto de mil novecientos veinticuatro?", audio = "f9015b2eb8ae.mp3" }
 b74bfb29518e = { texto = "¿Quién es el autor de la novela «El sombrero de tres picos»?", audio = "b74bfb29518e.mp3" }
 e1d435f99756 = { texto = "¿Qué arquitecto diseñó la Ciudad de las Artes y las Ciencias de Valencia?", audio = "e1d435f99756.mp3" }
-7314ca5f3fbc = { texto = "¿Qué premio literario se entrega cada 23 de abril en Alcalá de Henares?", audio = "7314ca5f3fbc.mp3" }
+7314ca5f3fbc = { texto = "¿Qué premio literario se entrega cada veintitrés de abril en Alcalá de Henares?", audio = "7314ca5f3fbc.mp3" }
 2c26cb623905 = { texto = "¿Quién esculpió «El pensador»?", audio = "2c26cb623905.mp3" }
 9f55739eb522 = { texto = "¿Quién pintó «Las Meninas»?", audio = "9f55739eb522.mp3" }
 202986ff4d50 = { texto = "¿Quién pintó «La maja desnuda»?", audio = "202986ff4d50.mp3" }
@@ -444,7 +444,7 @@ b38a694108e7 = { texto = "¿Qué escritor creó a Sherlock Holmes?", audio = "b3
 3c30aa3d6ce8 = { texto = "¿Cómo se llama el baile típico de Aragón?", audio = "3c30aa3d6ce8.mp3" }
 ac218af1d8fc = { texto = "¿Cómo se llama el baile típico de Cataluña?", audio = "ac218af1d8fc.mp3" }
 34e26d6f6207 = { texto = "¿Quién escribió «Cuento de Navidad»?", audio = "34e26d6f6207.mp3" }
-7027db016027 = { texto = "¿Quién escribió «1984»?", audio = "7027db016027.mp3" }
+7027db016027 = { texto = "¿Quién escribió «mil novecientos ochenta y cuatro»?", audio = "7027db016027.mp3" }
 5527913ab04a = { texto = "¿Quién escribió «Orgullo y prejuicio»?", audio = "5527913ab04a.mp3" }
 816f20815966 = { texto = "¿Qué escultor creó «El beso» de mármol?", audio = "816f20815966.mp3" }
 ad8785d55e6a = { texto = "¿Quién pintó «El beso» dorado?", audio = "ad8785d55e6a.mp3" }
@@ -500,7 +500,7 @@ b8824d7e02f5 = { texto = "Gaudí diseñó la Casa Batlló.", audio = "b8824d7e02
 4a68ef08f8c0 = { texto = "¿En qué año se pintó «Las Meninas»?", audio = "4a68ef08f8c0.mp3" }
 ef4ed649b1e0 = { texto = "¿En qué año se publicó la segunda parte del Quijote?", audio = "ef4ed649b1e0.mp3" }
 79b254426bae = { texto = "¿En qué año pintó Picasso el «Guernica»?", audio = "79b254426bae.mp3" }
-1477ed7aba85 = { texto = "¿En qué año pintó Goya «Los fusilamientos del 3 de mayo»?", audio = "1477ed7aba85.mp3" }
+1477ed7aba85 = { texto = "¿En qué año pintó Goya «Los fusilamientos del tres de mayo»?", audio = "1477ed7aba85.mp3" }
 838891650b3f = { texto = "¿En qué año pintó Monet «Impresión, sol naciente»?", audio = "838891650b3f.mp3" }
 9c7aeef48b8e = { texto = "¿En qué año pintó Van Gogh «La noche estrellada»?", audio = "9c7aeef48b8e.mp3" }
 916c4a7a9e93 = { texto = "¿En qué año pintó Munch su primera versión de «El grito»?", audio = "916c4a7a9e93.mp3" }
@@ -516,7 +516,7 @@ e8e63f9e761b = { texto = "¿En qué año se inauguró la Ópera de Sídney?", au
 dd7c4529f59b = { texto = "¿En qué año se incendió la catedral de Notre-Dame de París?", audio = "dd7c4529f59b.mp3" }
 b212bffb5731 = { texto = "¿En qué año se publicó «Cien años de soledad»?", audio = "b212bffb5731.mp3" }
 9daa2ca5b85e = { texto = "¿En qué año se publicó «El Principito»?", audio = "9daa2ca5b85e.mp3" }
-faffce54a496 = { texto = "¿En qué año se publicó «1984» de George Orwell?", audio = "faffce54a496.mp3" }
+faffce54a496 = { texto = "¿En qué año se publicó «mil novecientos ochenta y cuatro» de George Orwell?", audio = "faffce54a496.mp3" }
 543d922a999c = { texto = "¿En qué año se publicó «La colmena» de Cela?", audio = "543d922a999c.mp3" }
 89ec57394498 = { texto = "¿En qué año se estrenó «Bodas de sangre» de Lorca?", audio = "89ec57394498.mp3" }
 5ef447fbcd56 = { texto = "¿En qué año se publicó «La Regenta»?", audio = "5ef447fbcd56.mp3" }
@@ -558,7 +558,7 @@ b504b17bfe3b = { texto = "¿Cuántas «pinturas negras» realizó Goya en la Qui
 63b9d4231287 = { texto = "¿En qué año se fundó la Biblioteca Nacional de España?", audio = "63b9d4231287.mp3" }
 b62959109a41 = { texto = "¿En qué año se inauguró el Museo Thyssen-Bornemisza?", audio = "b62959109a41.mp3" }
 5bf42cd1a1ca = { texto = "¿En qué año se inauguró el Museo Guggenheim de Nueva York?", audio = "5bf42cd1a1ca.mp3" }
-044838a24fde = { texto = "¿En qué año se inauguró el MoMA de Nueva York?", audio = "044838a24fde.mp3" }
+044838a24fde = { texto = "¿En qué año se inauguró el Moma de Nueva York?", audio = "044838a24fde.mp3" }
 533aa20cbfd1 = { texto = "¿En qué año se inauguró el Centro Pompidou de París?", audio = "533aa20cbfd1.mp3" }
 c38123078c80 = { texto = "¿En qué año se inauguró la Tate Modern de Londres?", audio = "c38123078c80.mp3" }
 5e68d41ddecf = { texto = "¿En qué año se publicó «Cantares gallegos» de Rosalía de Castro?", audio = "5e68d41ddecf.mp3" }
@@ -604,16 +604,16 @@ efaeeee142c3 = { texto = "¿En qué año se publicó «El viejo y el mar»?", au
 df8d33b41300 = { texto = "¿En qué año se publicó «Alicia en el país de las maravillas»?", audio = "df8d33b41300.mp3" }
 055ee5d89604 = { texto = "¿En qué año se publicó «Rayuela» de Julio Cortázar?", audio = "055ee5d89604.mp3" }
 f492a29d9664 = { texto = "¿Cuántas cuerdas tiene un violín?", audio = "f492a29d9664.mp3" }
-2ce04ec50385 = { texto = "¿Entre qué años reinó Carlos III de España?", audio = "2ce04ec50385.mp3" }
+2ce04ec50385 = { texto = "¿Entre qué años reinó Carlos tercero de España?", audio = "2ce04ec50385.mp3" }
 b719eee59357 = { texto = "¿Entre qué años reinó Carlos I de España?", audio = "b719eee59357.mp3" }
-f24a58c52671 = { texto = "¿Entre qué años reinó Felipe III?", audio = "f24a58c52671.mp3" }
-9f551979d68e = { texto = "¿Entre qué años reinó Felipe IV, el rey de Velázquez?", audio = "9f551979d68e.mp3" }
-73a17b93e3c7 = { texto = "¿Entre qué años reinó Carlos II «el Hechizado»?", audio = "73a17b93e3c7.mp3" }
-10b241172be7 = { texto = "¿Entre qué años reinó Carlos IV, retratado por Goya?", audio = "10b241172be7.mp3" }
-734eee353be0 = { texto = "¿Entre qué años reinó Isabel II?", audio = "734eee353be0.mp3" }
-8364c6c145c3 = { texto = "¿Entre qué años reinó Alfonso XII?", audio = "8364c6c145c3.mp3" }
+f24a58c52671 = { texto = "¿Entre qué años reinó Felipe tercero?", audio = "f24a58c52671.mp3" }
+9f551979d68e = { texto = "¿Entre qué años reinó Felipe cuarto, el rey de Velázquez?", audio = "9f551979d68e.mp3" }
+73a17b93e3c7 = { texto = "¿Entre qué años reinó Carlos segundo «el Hechizado»?", audio = "73a17b93e3c7.mp3" }
+10b241172be7 = { texto = "¿Entre qué años reinó Carlos cuarto, retratado por Goya?", audio = "10b241172be7.mp3" }
+734eee353be0 = { texto = "¿Entre qué años reinó Isabel segunda?", audio = "734eee353be0.mp3" }
+8364c6c145c3 = { texto = "¿Entre qué años reinó Alfonso doce?", audio = "8364c6c145c3.mp3" }
 54e409e4e1e8 = { texto = "¿Entre qué años reinó Isabel I de Inglaterra?", audio = "54e409e4e1e8.mp3" }
-d869b5d9b121 = { texto = "¿Entre qué años reinó Luis XIV de Francia, el Rey Sol?", audio = "d869b5d9b121.mp3" }
+d869b5d9b121 = { texto = "¿Entre qué años reinó Luis catorce de Francia, el Rey Sol?", audio = "d869b5d9b121.mp3" }
 ba4e79b1870d = { texto = "¿Entre qué años vivió Lope de Vega?", audio = "ba4e79b1870d.mp3" }
 2ad1993ecef4 = { texto = "¿Entre qué años vivió Francisco de Quevedo?", audio = "2ad1993ecef4.mp3" }
 f582c209043b = { texto = "¿Entre qué años vivió Pedro Calderón de la Barca?", audio = "f582c209043b.mp3" }
@@ -697,7 +697,7 @@ d321e0a73eac = { texto = "¿Entre qué años vivió Vicente Aleixandre?", audio 
 b703cdaa9d0d = { texto = "¿Entre qué años vivió Gerardo Diego?", audio = "b703cdaa9d0d.mp3" }
 80265ec286a1 = { texto = "¿Entre qué años vivió Pedro Salinas?", audio = "80265ec286a1.mp3" }
 14af25ca990e = { texto = "¿Entre qué años reinó Felipe V, el primer Borbón español?", audio = "14af25ca990e.mp3" }
-80c39063ab8c = { texto = "¿Entre qué años reinó Fernando VI?", audio = "80c39063ab8c.mp3" }
+80c39063ab8c = { texto = "¿Entre qué años reinó Fernando sexto?", audio = "80c39063ab8c.mp3" }
 a619ad8c6426 = { texto = "¿Entre qué años reinó Isabel la Católica en Castilla?", audio = "a619ad8c6426.mp3" }
 e97af002938f = { texto = "¿Entre qué años vivió Henri Matisse?", audio = "e97af002938f.mp3" }
 949d369e7034 = { texto = "¿Entre qué años vivió Paul Cézanne?", audio = "949d369e7034.mp3" }
@@ -795,13 +795,13 @@ f523e0cc6490 = { texto = "Cada cuadro con su pintor.", audio = "f523e0cc6490.mp3
 0a35bcf76206 = { texto = "Cada libro con su autor.", audio = "0a35bcf76206.mp3" }
 b8eb51ead7c7 = { texto = "Separa las pinturas de las obras literarias.", audio = "b8eb51ead7c7.mp3" }
 67208ee7ae01 = { texto = "Ordena por fecha estos hitos editoriales.", audio = "67208ee7ae01.mp3" }
-5a0c004103ec = { texto = "Clasifica estos hitos editoriales. ¿Ocurrieron antes de 1900 o a partir de ese año?", audio = "5a0c004103ec.mp3" }
+5a0c004103ec = { texto = "Clasifica estos hitos editoriales. ¿Ocurrieron antes de mil novecientos o a partir de ese año?", audio = "5a0c004103ec.mp3" }
 37048ea1e486 = { texto = "Ordena por fecha estos actos de inauguración.", audio = "37048ea1e486.mp3" }
-f4951da60044 = { texto = "Clasifica estos actos de inauguración. ¿Ocurrieron antes de 1900 o a partir de ese año?", audio = "f4951da60044.mp3" }
+f4951da60044 = { texto = "Clasifica estos actos de inauguración. ¿Ocurrieron antes de mil novecientos o a partir de ese año?", audio = "f4951da60044.mp3" }
 28fce8c09252 = { texto = "Ordena por fecha estos premios Nobel de Literatura.", audio = "28fce8c09252.mp3" }
-d5afa4adb3ff = { texto = "Clasifica estos premios Nobel de Literatura. ¿Ocurrieron antes de 1970 o a partir de ese año?", audio = "d5afa4adb3ff.mp3" }
+d5afa4adb3ff = { texto = "Clasifica estos premios Nobel de Literatura. ¿Ocurrieron antes de mil novecientos setenta o a partir de ese año?", audio = "d5afa4adb3ff.mp3" }
 fa79a3a51f8b = { texto = "Ordena por fecha estos hitos de las artes escénicas.", audio = "fa79a3a51f8b.mp3" }
-5bb965f0fdba = { texto = "Clasifica estos hitos de las artes escénicas. ¿Ocurrieron antes de 1900 o a partir de ese año?", audio = "5bb965f0fdba.mp3" }
+5bb965f0fdba = { texto = "Clasifica estos hitos de las artes escénicas. ¿Ocurrieron antes de mil novecientos o a partir de ese año?", audio = "5bb965f0fdba.mp3" }
 012f616a926e = { texto = "¿Para qué se construyó el edificio que hoy alberga este museo?", audio = "012f616a926e.mp3" }
 3f713be8a3a7 = { texto = "¿A qué artista encargarías el cartel de una película?", audio = "3f713be8a3a7.mp3" }
 489eaa85394b = { texto = "Pintores de museo. Dad una pista por turno.", audio = "489eaa85394b.mp3" }
@@ -835,7 +835,7 @@ bdcba94e6bac = { texto = "Pintura. Dad una pista por turno.", audio = "bdcba94e6
 6e01ee85dc41 = { texto = "Literatura. Dad una pista por turno.", audio = "6e01ee85dc41.mp3" }
 819d59b292c8 = { texto = "Relaciona cada hecho con su año.", audio = "819d59b292c8.mp3" }
 a2eb83c2f1e8 = { texto = "Ordena por fecha estos hechos.", audio = "a2eb83c2f1e8.mp3" }
-9a6a3f469e9b = { texto = "¿Ocurrió antes de 1919 o a partir de ese año?", audio = "9a6a3f469e9b.mp3" }
+9a6a3f469e9b = { texto = "¿Ocurrió antes de mil novecientos diecinueve o a partir de ese año?", audio = "9a6a3f469e9b.mp3" }
 b19ea322e603 = { texto = "¿Cuántas cuerdas tiene un violín? Compara la respuesta con las campanadas.", audio = "b19ea322e603.mp3" }
 d64d8bda1ea7 = { texto = "Señala dónde está el Museo Guggenheim de Bilbao", audio = "d64d8bda1ea7.mp3" }
 0b19c5828d68 = { texto = "Señala dónde está el Museo del Prado", audio = "0b19c5828d68.mp3" }

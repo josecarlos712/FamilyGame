@@ -37,7 +37,7 @@ a3fba1590b60 = { texto = "Elegid el mismo poder para un superhéroe que ayuda lo
 0fda7e60d916 = { texto = "Elegid el mismo refugio para pasar la noche en un campamento imaginario.", audio = "0fda7e60d916.mp3" }
 666b2e1fc76a = { texto = "En una carrera adelantas a la persona que va segunda. ¿En qué puesto quedas justo después?", audio = "666b2e1fc76a.mp3" }
 ba38ee039c4c = { texto = "¿Qué letra aparece una sola vez en «limón» y también una sola vez en «pista», pero no aparece en «melón»?", audio = "ba38ee039c4c.mp3" }
-ceb9ad922e74 = { texto = "¿Qué número de dos cifras tiene ambas cifras iguales y da una suma de 14 al sumarlas?", audio = "ceb9ad922e74.mp3" }
+ceb9ad922e74 = { texto = "¿Qué número de dos cifras tiene ambas cifras iguales y da una suma de catorce al sumarlas?", audio = "ceb9ad922e74.mp3" }
 d6b4efe87765 = { texto = "Entre las palabras «cine», «mesa», «faro» y «tina», ¿cuál deja el nombre de una nota musical al quitarle las dos últimas letras?", audio = "d6b4efe87765.mp3" }
 7e3ee46e0ac7 = { texto = "En el orden de izquierda a derecha, hay un libro azul entre uno rojo y uno verde. El rojo está a la izquierda del verde. ¿De qué color es el libro de la derecha?", audio = "7e3ee46e0ac7.mp3" }
 c12239778cff = { texto = "Tengo cinco tarjetas. Reparto una a cada una de tres personas y luego una de ellas me devuelve la suya. ¿Cuántas tarjetas tengo al final?", audio = "c12239778cff.mp3" }

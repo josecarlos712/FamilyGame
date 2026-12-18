@@ -36,10 +36,10 @@ e659031bc62c = { texto = "Empareja cada fragmento con el que completa una palabr
 706780015006 = { texto = "Une cada operación con su resultado.", audio = "706780015006.mp3" }
 e163c68ba865 = { texto = "Une cada instrucción con la palabra que produce.", audio = "e163c68ba865.mp3" }
 b23821b11f71 = { texto = "Empareja cada palabra aguda con la letra que le falta.", audio = "b23821b11f71.mp3" }
-0817daaf3517 = { texto = "Une cada código con su mensaje. A vale 1, E vale 2, I vale 3, O vale 4 y U vale 5.", audio = "0817daaf3517.mp3" }
+0817daaf3517 = { texto = "Une cada código con su mensaje. A vale uno, E vale dos, I vale tres, O vale cuatro y U vale cinco.", audio = "0817daaf3517.mp3" }
 9dbbdf0fd2c5 = { texto = "¿Qué objeto deja estas pistas?", audio = "9dbbdf0fd2c5.mp3" }
 9f81688a672d = { texto = "¿Qué palabra de cuatro letras buscamos?", audio = "9f81688a672d.mp3" }
 78e3ec77a653 = { texto = "¿Qué número de dos cifras se esconde?", audio = "78e3ec77a653.mp3" }
 c67c101085b5 = { texto = "¿Qué objeto puedes encontrar en estas situaciones?", audio = "c67c101085b5.mp3" }
 dd004df19ead = { texto = "¿Qué palabra empieza por la letra misteriosa?", audio = "dd004df19ead.mp3" }
-17fd5f652b8c = { texto = "¿Qué resultado completa la serie 2, 5, 11, 23?", audio = "17fd5f652b8c.mp3" }
+17fd5f652b8c = { texto = "¿Qué resultado completa la serie dos, cinco, once, veintitrés?", audio = "17fd5f652b8c.mp3" }

@@ -21,13 +21,13 @@ d9bc9b6a0743 = { texto = "¿Cómo se llamaba la cápsula espacial en la que el p
 e1e057ce3dd8 = { texto = "¿Cuál era el nombre de la cápsula espacial en la que el primer perro fue al espacio?", audio = "e1e057ce3dd8.mp3" }
 fedae40030cd = { texto = "¿Cuál era la profesión del primer hombre en el espacio?", audio = "fedae40030cd.mp3" }
 2a661e94fe07 = { texto = "¿Cuál es el apellido de la primera persona en pisar la Luna?", audio = "2a661e94fe07.mp3" }
-92c5089a338b = { texto = "¿Cuándo descubrió la sonda estadounidense «Voyager 2» varias nuevas lunas en Urano?", audio = "92c5089a338b.mp3" }
+92c5089a338b = { texto = "¿Cuándo descubrió la sonda estadounidense «Voyager dos» varias nuevas lunas en Urano?", audio = "92c5089a338b.mp3" }
 b89c85d3c100 = { texto = "¿Cuándo mandó China a su primera persona al espacio?", audio = "b89c85d3c100.mp3" }
 b1603d80695d = { texto = "¿Cuándo se lanzó la Estación Espacial Internacional al espacio?", audio = "b1603d80695d.mp3" }
-d51c1cd8fb65 = { texto = "¿Cuántos astronautas murieron en la misión fallida del Apollo 13 de aterrizar en la Luna en 1970?", audio = "d51c1cd8fb65.mp3" }
-54125adda0a2 = { texto = "¿Hacia dónde partió la sonda espacial europea «Ulises» en 1990?", audio = "54125adda0a2.mp3" }
+d51c1cd8fb65 = { texto = "¿Cuántos astronautas murieron en la misión fallida del Apollo trece de aterrizar en la Luna en mil novecientos setenta?", audio = "d51c1cd8fb65.mp3" }
+54125adda0a2 = { texto = "¿Hacia dónde partió la sonda espacial europea «Ulises» en mil novecientos noventa?", audio = "54125adda0a2.mp3" }
 792134e28598 = { texto = "¿Qué significa literalmente la palabra «cosmonauta»?", audio = "792134e28598.mp3" }
-f477cfa236b0 = { texto = "¿Qué significan las siglas de «NASA»?", audio = "f477cfa236b0.mp3" }
+f477cfa236b0 = { texto = "¿Qué significan las siglas de «Nasa»?", audio = "f477cfa236b0.mp3" }
 0ae5efdd6758 = { texto = "¿Quién fue el primer hombre que viajó al espacio?", audio = "0ae5efdd6758.mp3" }
 75d1da368943 = { texto = "¿Quién fue la primera mujer en el espacio?", audio = "75d1da368943.mp3" }
 8babcab536e8 = { texto = "¿Quién fue la primera persona en morir en un vuelo espacial debido a un fallo en el paracaídas?", audio = "8babcab536e8.mp3" }
@@ -40,13 +40,13 @@ c352f48af298 = { texto = "¿Cómo se llama la constelación que parece un caball
 5e3f2f68f828 = { texto = "¿Cómo se llama la lluvia de meteoros cuyo auge de actividad ocurre cada agosto?", audio = "5e3f2f68f828.mp3" }
 98cb612efe9d = { texto = "¿Cuál de estos planetas tiene anillos?", audio = "98cb612efe9d.mp3" }
 f3a9e37a179a = { texto = "¿Cuál es aproximadamente la distancia media entre la Tierra y el Sol?", audio = "f3a9e37a179a.mp3" }
-5abdfb45deeb = { texto = "¿Cuál es aproximadamente la fuerza gravitacional de la Tierra en m/s2?", audio = "5abdfb45deeb.mp3" }
+5abdfb45deeb = { texto = "¿Cuál es aproximadamente la fuerza gravitacional de la Tierra en metros por segundo al cuadrado?", audio = "5abdfb45deeb.mp3" }
 1255e73da20e = { texto = "¿Cuál es el nombre en latín de la Estrella del Norte?", audio = "1255e73da20e.mp3" }
 dbcb46e879a7 = { texto = "¿Cuál es el planeta más grande de nuestro sistema solar?", audio = "dbcb46e879a7.mp3" }
 0c11952f1f4e = { texto = "¿Cuál es el radio medio de la Tierra?", audio = "0c11952f1f4e.mp3" }
 b5a6877b2e79 = { texto = "¿Cuál es la luna más grande de Júpiter?", audio = "b5a6877b2e79.mp3" }
 22fd2624c9e1 = { texto = "¿Cuál es la luna más grande de Plutón?", audio = "22fd2624c9e1.mp3" }
-85c3ae21181b = { texto = "¿Cuáles son los 4 planetas gigantes conocidos de nuestro sistema solar?", audio = "85c3ae21181b.mp3" }
+85c3ae21181b = { texto = "¿Cuáles son los cuatro planetas gigantes conocidos de nuestro sistema solar?", audio = "85c3ae21181b.mp3" }
 9915f4aefcd4 = { texto = "¿Cuán antiguo es nuestro sistema solar aproximadamente?", audio = "9915f4aefcd4.mp3" }
 11df41bed5a2 = { texto = "¿Cuán fuerte es la gravedad de Marte comparada con la de la Tierra aproximadamente?", audio = "11df41bed5a2.mp3" }
 f022432adb1a = { texto = "¿Cuánto tarda la Luna en orbitar la Tierra aproximadamente?", audio = "f022432adb1a.mp3" }
@@ -58,13 +58,13 @@ c20c99cb68f5 = { texto = "¿En qué otro planeta de nuestro sistema solar son co
 c873c74a42a3 = { texto = "¿En qué planeta está el Olympus Mons, la montaña más alta de todos los planetas del sistema solar?", audio = "c873c74a42a3.mp3" }
 984b457a4fe1 = { texto = "¿Para qué planeta se sugirieron los nombres «Zeus», «Percival» y «Constance»?", audio = "984b457a4fe1.mp3" }
 cbb8a07570b7 = { texto = "¿Qué constelación debe su nombre a la latinización de la palabra griega para «cisne»?", audio = "cbb8a07570b7.mp3" }
-ca7bee921b74 = { texto = "¿Qué famoso cometa tiene una órbita de entre 74-79 años?", audio = "ca7bee921b74.mp3" }
+ca7bee921b74 = { texto = "¿Qué famoso cometa tiene una órbita de entre setenta y cuatro a setenta y nueve años?", audio = "ca7bee921b74.mp3" }
 083e4b420759 = { texto = "¿Qué galaxia espiral es la más cercana a la nuestra?", audio = "083e4b420759.mp3" }
 ee034f06948d = { texto = "¿Qué luna de Saturno es la única luna con una atmósfera significativa?", audio = "ee034f06948d.mp3" }
 7ecc499db034 = { texto = "¿Qué palabra utilizan los astrofísicos para describir una estrella que ha explotado?", audio = "7ecc499db034.mp3" }
-1de9b9384634 = { texto = "¿Qué planeta da la vuelta al sol cada 84 años?", audio = "1de9b9384634.mp3" }
+1de9b9384634 = { texto = "¿Qué planeta da la vuelta al sol cada ochenta y cuatro años?", audio = "1de9b9384634.mp3" }
 55c8d829227c = { texto = "¿Qué une a los nombres «Torbellino», «Sombrero» y «Andrómeda»?", audio = "55c8d829227c.mp3" }
-32bd4953ea7c = { texto = "¿Quién descubrió las 4 lunas más grandes de Júpiter?", audio = "32bd4953ea7c.mp3" }
+32bd4953ea7c = { texto = "¿Quién descubrió las cuatro lunas más grandes de Júpiter?", audio = "32bd4953ea7c.mp3" }
 e0a1019b4718 = { texto = "¿Quién fue el primer científico en desarrolar un modelo astronómico completo en el que la Tierra gira alrededor del Sol?", audio = "e0a1019b4718.mp3" }
 82b804c718ff = { texto = "¿Cómo llamamos a los alomorfos de un gen que sólo se manifiesta si el individuo tiene dos copias del mismo?", audio = "82b804c718ff.mp3" }
 0b2e3f1854e1 = { texto = "¿Cómo se le llama a un organismo con órganos reproductivos femeninos y masculinos?", audio = "0b2e3f1854e1.mp3" }
@@ -82,7 +82,7 @@ ca26e396d1b3 = { texto = "¿Cómo se llaman los organismos pluricelulares que ti
 7c603d7a778d = { texto = "¿Cuál es la principal fuente de energía de la Tierra?", audio = "7c603d7a778d.mp3" }
 d7a9a936246c = { texto = "¿Cuál es la rama de la biología que estudia las células?", audio = "d7a9a936246c.mp3" }
 d81805c753db = { texto = "¿Cuál es la salinidad media del agua de mar?", audio = "d81805c753db.mp3" }
-cb902940c64e = { texto = "¿Cuál es la secuencia de nucleótidos de ADN que codifica la producción de una proteína?", audio = "cb902940c64e.mp3" }
+cb902940c64e = { texto = "¿Cuál es la secuencia de nucleótidos de a de ene que codifica la producción de una proteína?", audio = "cb902940c64e.mp3" }
 9cc80f145c29 = { texto = "¿Cuál es la unidad fundamental de la vida en biología?", audio = "9cc80f145c29.mp3" }
 398a4faee7c3 = { texto = "¿Cuántos individuos se requieren para reproducirse por partenogénesis?", audio = "398a4faee7c3.mp3" }
 db2d178ce3aa = { texto = "¿Dónde se fabrican los glóbulos rojos?", audio = "db2d178ce3aa.mp3" }
@@ -92,8 +92,8 @@ ff2da145fb63 = { texto = "¿Dónde se guardan los rasgos hereditarios de un orga
 e7f2253dd155 = { texto = "¿Qué frase acuñó Herbert Spence, habitualmente atribuida de forma incorrecta a Darwin?", audio = "e7f2253dd155.mp3" }
 88ef691b77d6 = { texto = "¿Qué le sucede al ritmo respiratorio cuando hay una bajada en la concentración del oxígeno en sangre?", audio = "88ef691b77d6.mp3" }
 c2f897fe50e2 = { texto = "¿Qué palabra se refiere a la variedad de vida animal y vegetal en el mundo o en un hábitat particular?", audio = "c2f897fe50e2.mp3" }
-36adbf812ead = { texto = "¿Qué se clasifica con el sistema ABO?", audio = "36adbf812ead.mp3" }
-d5ca29c5ef3e = { texto = "¿Qué se crea cuando el ADN de un organismo cambia permanentemente?", audio = "d5ca29c5ef3e.mp3" }
+36adbf812ead = { texto = "¿Qué se clasifica con el sistema Abo?", audio = "36adbf812ead.mp3" }
+d5ca29c5ef3e = { texto = "¿Qué se crea cuando el a de ene de un organismo cambia permanentemente?", audio = "d5ca29c5ef3e.mp3" }
 91a882ea0bea = { texto = "¿Qué significa el «mio» en «miocardial»?", audio = "91a882ea0bea.mp3" }
 3af5547e7192 = { texto = "¿Qué significa la palabra« biología»?", audio = "3af5547e7192.mp3" }
 366cd900a289 = { texto = "¿Qué son los humanos?", audio = "366cd900a289.mp3" }
@@ -134,7 +134,7 @@ ba8b54a5ca6e = { texto = "¿Qué significa «sakura» en japonés?", audio = "ba
 3aa7648a65e6 = { texto = "¿Qué subunidades de las células vegetales llevan a cabo la fotosíntesis?", audio = "3aa7648a65e6.mp3" }
 1b65fe3da038 = { texto = "¿Qué tienen las plantas que la mayoría de animales no tienen?", audio = "1b65fe3da038.mp3" }
 8a7554f64581 = { texto = "¿Qué tipo de estructura vegetal es una patata?", audio = "8a7554f64581.mp3" }
-eed277502214 = { texto = "¿Cómo llamamos a alguien que vive más de 100 años?", audio = "eed277502214.mp3" }
+eed277502214 = { texto = "¿Cómo llamamos a alguien que vive más de cien años?", audio = "eed277502214.mp3" }
 659674480af4 = { texto = "¿Cómo se le llama a la incapacidad para dormir?", audio = "659674480af4.mp3" }
 aeb28bac34f9 = { texto = "¿Cómo se llama a la parte coloreada del ojo que controla cuánta luz pasa a través de la pupila?", audio = "aeb28bac34f9.mp3" }
 935a06be5860 = { texto = "¿Cómo se llama el músculo que se utiliza para respirar y que separa el pecho del abdomen?", audio = "935a06be5860.mp3" }
@@ -147,7 +147,7 @@ a3f064fc2ebb = { texto = "¿Cuál es el número de cromosomas en el Síndrome de
 e1d602cd558d = { texto = "¿Cuál es el número habitual de cromosomas en una célula humana?", audio = "e1d602cd558d.mp3" }
 d87b1739eaa9 = { texto = "¿Cuál es el órgano humano más transplantado?", audio = "d87b1739eaa9.mp3" }
 40be4614b083 = { texto = "¿Cuál es la presión sanguínea normal en humanos?", audio = "40be4614b083.mp3" }
-165c8202fbe6 = { texto = "¿Cuál fue el primer órgano en ser transplantado con éxito en 1954?", audio = "165c8202fbe6.mp3" }
+165c8202fbe6 = { texto = "¿Cuál fue el primer órgano en ser transplantado con éxito en mil novecientos cincuenta y cuatro?", audio = "165c8202fbe6.mp3" }
 ca6c82102538 = { texto = "¿Cuántas cámaras hay en un corazón humano?", audio = "ca6c82102538.mp3" }
 3171a749262f = { texto = "¿Cuántas vértebras tiene normalmente un ser humano?", audio = "3171a749262f.mp3" }
 3dc7cb0730a3 = { texto = "¿Cuántos músculos esqueléticos tiene el cuerpo humano?", audio = "3dc7cb0730a3.mp3" }
@@ -168,7 +168,7 @@ d29a0e195c95 = { texto = "¿Qué sistema biológico controla las glándulas y la
 a7faf8737d44 = { texto = "¿Qué suele ocurrir cuando el diafragma sufre espasmos?", audio = "a7faf8737d44.mp3" }
 cc8916dda728 = { texto = "¿Qué tipo de pelo no se ve afectado por la pubertad?", audio = "cc8916dda728.mp3" }
 c5467be30202 = { texto = "¿A qué velocidad vuelan los aviones supersónicos?", audio = "c5467be30202.mp3" }
-d7776d38a9c2 = { texto = "¿Cómo se le llama a un sonido con una frecuencia por debajo de 20 Hz?", audio = "d7776d38a9c2.mp3" }
+d7776d38a9c2 = { texto = "¿Cómo se le llama a un sonido con una frecuencia por debajo de veinte Hz?", audio = "d7776d38a9c2.mp3" }
 84126a565847 = { texto = "¿Cómo se llaman los «paquetes» en los que se emite y se absorbe la luz?", audio = "84126a565847.mp3" }
 fa1e46b1a73b = { texto = "¿Cuál de los siguientes productos químicos es útil en fotografía?", audio = "fa1e46b1a73b.mp3" }
 9b3c017f177d = { texto = "¿Cuál es el apellido del hombre que propuso la teoría de la relatividad?", audio = "9b3c017f177d.mp3" }
@@ -185,7 +185,7 @@ b8a759fd57f2 = { texto = "¿Qué científico formuló la ley de la gravedad?", a
 c349df84b55c = { texto = "¿Qué color de luz visible tiene la longitud de onda más corta?", audio = "c349df84b55c.mp3" }
 37c517b86861 = { texto = "¿Qué color se obtiene mezclando rojo y azul?", audio = "37c517b86861.mp3" }
 7d75ec61143a = { texto = "¿Qué demostró Boyle que disminuye a medida que aumenta el volumen de un gas?", audio = "7d75ec61143a.mp3" }
-2e9ed939f03d = { texto = "¿Qué físico estadounidense fue el pionero de la teoría de los agujeros negros en 1939?", audio = "2e9ed939f03d.mp3" }
+2e9ed939f03d = { texto = "¿Qué físico estadounidense fue el pionero de la teoría de los agujeros negros en mil novecientos treinta y nueve?", audio = "2e9ed939f03d.mp3" }
 b6b080cb8c67 = { texto = "¿Qué físico formuló las tres leyes del movimiento?", audio = "b6b080cb8c67.mp3" }
 4547db9c85d9 = { texto = "¿Qué forma tienen las lentes para la gente con miopía?", audio = "4547db9c85d9.mp3" }
 aebdbc5ca5d1 = { texto = "¿Qué ley afirma que una corriente eléctrica produce un campo magnético?", audio = "aebdbc5ca5d1.mp3" }
@@ -204,48 +204,48 @@ ac1e9a2875c6 = { texto = "¿Qué tipo de transformación realiza un micrófono?"
 79049a83fbfc = { texto = "¿Cómo obtuvo Alfred Nobel la mayor parte de su dinero?", audio = "79049a83fbfc.mp3" }
 f408af51f507 = { texto = "¿En qué década se inventó el teléfono?", audio = "f408af51f507.mp3" }
 514fea1831c8 = { texto = "¿En qué década se inventó el transistor?", audio = "514fea1831c8.mp3" }
-4e400e98137c = { texto = "¿Qué científico descubrió el virus del VIH y determinó que era la causa del SIDA en 1983?", audio = "4e400e98137c.mp3" }
-1288ffa91550 = { texto = "¿Qué electrodoméstico de cocina inventó Percy Spencer en 1945?", audio = "1288ffa91550.mp3" }
+4e400e98137c = { texto = "¿Qué científico descubrió el virus del Vih y determinó que era la causa del Sida en mil novecientos ochenta y tres?", audio = "4e400e98137c.mp3" }
+1288ffa91550 = { texto = "¿Qué electrodoméstico de cocina inventó Percy Spencer en mil novecientos cuarenta y cinco?", audio = "1288ffa91550.mp3" }
 eb0bf8ed5c25 = { texto = "¿Qué instrumento médico inventó René Laennec?", audio = "eb0bf8ed5c25.mp3" }
 ef0cb4b527a6 = { texto = "¿Qué invención se le atribuye habitualmente a Benjamin Franklin?", audio = "ef0cb4b527a6.mp3" }
 cb4a723828ec = { texto = "¿Qué inventaron los hermanos Wright?", audio = "cb4a723828ec.mp3" }
 1b9c23381d44 = { texto = "¿Qué inventó Enrico Fermi?", audio = "1b9c23381d44.mp3" }
-613ddab1b33f = { texto = "¿Qué inventó Evangelista Torricelli en 1643?", audio = "613ddab1b33f.mp3" }
-7975bc559548 = { texto = "¿Qué inventó James Dewar en 1892?", audio = "7975bc559548.mp3" }
+613ddab1b33f = { texto = "¿Qué inventó Evangelista Torricelli en mil seiscientos cuarenta y tres?", audio = "613ddab1b33f.mp3" }
+7975bc559548 = { texto = "¿Qué inventó James Dewar en mil ochocientos noventa y dos?", audio = "7975bc559548.mp3" }
 1989bfaf0709 = { texto = "¿Qué inventó y patentó James Watt?", audio = "1989bfaf0709.mp3" }
 319b4ca214d7 = { texto = "¿En qué país se inventó la brújula?", audio = "319b4ca214d7.mp3" }
-b8d065ea90de = { texto = "¿Qué planeta descubrió Clyde Tombaugh en 1930?", audio = "b8d065ea90de.mp3" }
-aa2331d6c012 = { texto = "¿Quién descubrió la estructura de doble hélice del ADN?", audio = "aa2331d6c012.mp3" }
+b8d065ea90de = { texto = "¿Qué planeta descubrió Clyde Tombaugh en mil novecientos treinta?", audio = "b8d065ea90de.mp3" }
+aa2331d6c012 = { texto = "¿Quién descubrió la estructura de doble hélice del a de ene?", audio = "aa2331d6c012.mp3" }
 b0eb2118b977 = { texto = "¿Quién es reconocido como uno de los inventores de la televisión electromecánica?", audio = "b0eb2118b977.mp3" }
 09625188c4fb = { texto = "¿Quién fue el primero en describir la circulación sanguínea con detalle?", audio = "09625188c4fb.mp3" }
 69ca27909086 = { texto = "¿Quién inventó una muy exitosa versión de la maquinilla de afeitar?", audio = "69ca27909086.mp3" }
-89eee6b950a6 = { texto = "¿Quién transmitió las primeras señales de radio a través del Atlántico en 1901?", audio = "89eee6b950a6.mp3" }
+89eee6b950a6 = { texto = "¿Quién transmitió las primeras señales de radio a través del Atlántico en mil novecientos uno?", audio = "89eee6b950a6.mp3" }
 93afdd2e1d1f = { texto = "¿A qué equivale el número de Avogadro aproximadamente?", audio = "93afdd2e1d1f.mp3" }
-483554d339f6 = { texto = "¿Cómo se conoce a la propiedad A * B = B * A?", audio = "483554d339f6.mp3" }
-7e3a5ac62df5 = { texto = "¿Cómo se le llama a un número entero más grande que 1 que sólo es divisible entre 1 y él mismo?", audio = "7e3a5ac62df5.mp3" }
+483554d339f6 = { texto = "¿Cómo se conoce a la propiedad A B igual a B A?", audio = "483554d339f6.mp3" }
+7e3a5ac62df5 = { texto = "¿Cómo se le llama a un número entero más grande que uno que sólo es divisible entre uno y él mismo?", audio = "7e3a5ac62df5.mp3" }
 840dabef9848 = { texto = "¿Cómo se le llama a un polígono con seis lados?", audio = "840dabef9848.mp3" }
 0a90fd88db4d = { texto = "¿Cómo se le llama a un polígono de nueve lados?", audio = "0a90fd88db4d.mp3" }
 d0f84a1de654 = { texto = "¿Cómo se le llama al valor que aparece más frecuentemente en un grupo de datos?", audio = "d0f84a1de654.mp3" }
 fc0b12916c4a = { texto = "¿Cómo se llama el análogo de un cubo en cuatro dimensiones?", audio = "fc0b12916c4a.mp3" }
 361f025e1f6f = { texto = "¿Cómo se llama el número en la parte inferior de una fracción?", audio = "361f025e1f6f.mp3" }
 634d312c9c72 = { texto = "¿Cómo se llama el número en la parte superior de una fracción?", audio = "634d312c9c72.mp3" }
-2a27f5b57855 = { texto = "¿Cómo se llama un polígono de 15 lados?", audio = "2a27f5b57855.mp3" }
+2a27f5b57855 = { texto = "¿Cómo se llama un polígono de quince lados?", audio = "2a27f5b57855.mp3" }
 67940c1467e6 = { texto = "¿Cómo se llama un triángulo cuyos tres lados tienen distinta longitud?", audio = "67940c1467e6.mp3" }
 9a19ac95996a = { texto = "¿Cuál es el grupo de numeros que incluye todos los números naturales tanto positivos como negativos?", audio = "9a19ac95996a.mp3" }
-16643f40aee2 = { texto = "¿Cuál es el número romano para 1.000?", audio = "16643f40aee2.mp3" }
-c9bd81f7c298 = { texto = "¿Cuál es el valor de la constante matemática «e» redondeada a 2 decimales?", audio = "c9bd81f7c298.mp3" }
-9a3797623139 = { texto = "¿Cuál es la probabilidad de que al lanzar una moneda salga cara si las 10 veces anteriores también ha salido cara?", audio = "9a3797623139.mp3" }
-1476ee6d172a = { texto = "¿Cuál es la raíz cuadrada de 16?", audio = "1476ee6d172a.mp3" }
-e672936ddc37 = { texto = "¿Cuál es la raíz cuadrada de 196?", audio = "e672936ddc37.mp3" }
-0fbfebe9ce63 = { texto = "¿Cuál es la raíz cuadrada de 49?", audio = "0fbfebe9ce63.mp3" }
-e2fe3025c9c5 = { texto = "¿Qué descubrió el matemático John Napier en 1614?", audio = "e2fe3025c9c5.mp3" }
+16643f40aee2 = { texto = "¿Cuál es el número romano para mil?", audio = "16643f40aee2.mp3" }
+c9bd81f7c298 = { texto = "¿Cuál es el valor de la constante matemática «e» redondeada a dos decimales?", audio = "c9bd81f7c298.mp3" }
+9a3797623139 = { texto = "¿Cuál es la probabilidad de que al lanzar una moneda salga cara si las diez veces anteriores también ha salido cara?", audio = "9a3797623139.mp3" }
+1476ee6d172a = { texto = "¿Cuál es la raíz cuadrada de dieciséis?", audio = "1476ee6d172a.mp3" }
+e672936ddc37 = { texto = "¿Cuál es la raíz cuadrada de ciento noventa y seis?", audio = "e672936ddc37.mp3" }
+0fbfebe9ce63 = { texto = "¿Cuál es la raíz cuadrada de cuarenta y nueve?", audio = "0fbfebe9ce63.mp3" }
+e2fe3025c9c5 = { texto = "¿Qué descubrió el matemático John Napier en mil seiscientos catorce?", audio = "e2fe3025c9c5.mp3" }
 fd71119996dc = { texto = "¿Qué dígito no existe en los números romanos?", audio = "fd71119996dc.mp3" }
 4c35b0b42b28 = { texto = "¿Qué matemático griego tiene una esfera encerrada en un cilindro tallada en su tumba?", audio = "4c35b0b42b28.mp3" }
 39bb25f2963f = { texto = "¿Qué número representa «giga»?", audio = "39bb25f2963f.mp3" }
 9f6d429717e9 = { texto = "¿Qué número representa el número romano «D»?", audio = "9f6d429717e9.mp3" }
-6d95fa001aea = { texto = "¿Qué símbolo matemático determinó Ferdinand von Lindemann que era un número trascendental en 1882?", audio = "6d95fa001aea.mp3" }
+6d95fa001aea = { texto = "¿Qué símbolo matemático determinó Ferdinand von Lindemann que era un número trascendental en mil ochocientos ochenta y dos?", audio = "6d95fa001aea.mp3" }
 e98226606b64 = { texto = "¿Qué término significa «a la misma distancia respecto a algo»?", audio = "e98226606b64.mp3" }
-be750924d9b4 = { texto = "¿Qué tipo de triángulo tiene un ángulo interno mayor de 90 grados?", audio = "be750924d9b4.mp3" }
+be750924d9b4 = { texto = "¿Qué tipo de triángulo tiene un ángulo interno mayor de noventa grados?", audio = "be750924d9b4.mp3" }
 4f98893ba235 = { texto = "¿Cómo se le llama a la inflamación del hueso?", audio = "4f98893ba235.mp3" }
 9af8446afde6 = { texto = "¿Cómo se le llama a una radiografía de poca energía realizada en los pechos?", audio = "9af8446afde6.mp3" }
 1db46569e80d = { texto = "¿Cómo se llama el trastorno cuyo nombre en griego significa «sin apetito»?", audio = "1db46569e80d.mp3" }
@@ -258,22 +258,22 @@ d34d2ff2cdba = { texto = "¿Cuál es el término médico para un nivel bajo de a
 f2b45cd7e50b = { texto = "¿Cuál es la primera causa de muertes en el mundo?", audio = "f2b45cd7e50b.mp3" }
 846ea091bdb5 = { texto = "¿Cuál es otro nombre más común para el ácido acetilsalicílico?", audio = "846ea091bdb5.mp3" }
 1db7aeb8af74 = { texto = "¿Cuándo se realizó el primer transplante de corazón humano?", audio = "1db7aeb8af74.mp3" }
-6ec14ef77bf1 = { texto = "¿De qué tipo de medicina alternativa se encontró evidencia en una momia de 5.300 años?", audio = "6ec14ef77bf1.mp3" }
+6ec14ef77bf1 = { texto = "¿De qué tipo de medicina alternativa se encontró evidencia en una momia de cinco mil trescientos años?", audio = "6ec14ef77bf1.mp3" }
 c38c6ea6c35b = { texto = "¿En qué parte del cuerpo se inserta una aguja durante una punción lumbar?", audio = "c38c6ea6c35b.mp3" }
 a1fbdab05be4 = { texto = "¿Para qué se utiliza comúnmente la penicilina?", audio = "a1fbdab05be4.mp3" }
 f3cf79531c3c = { texto = "¿Qué antiguo griego es considerado por muchos como «el padre de la medicina moderna»?", audio = "f3cf79531c3c.mp3" }
 580fec26bf44 = { texto = "¿Qué contrarrestan los antihistamínicos?", audio = "580fec26bf44.mp3" }
 a667714750b9 = { texto = "¿Qué defecto sanguíneo hereditario era conocido como «La enfermedad de la realeza»?", audio = "a667714750b9.mp3" }
-16954e90a6e8 = { texto = "¿Qué descubrió Karl Landsteiner en 1901?", audio = "16954e90a6e8.mp3" }
-a633a1b4ad75 = { texto = "¿Qué enfermedad afecta 16 veces menos a las mujeres que a los hombres?", audio = "a633a1b4ad75.mp3" }
-877b9924aabc = { texto = "¿Qué enfermedad causa casi 1 de cada 6 muertes en el mundo?", audio = "877b9924aabc.mp3" }
+16954e90a6e8 = { texto = "¿Qué descubrió Karl Landsteiner en mil novecientos uno?", audio = "16954e90a6e8.mp3" }
+a633a1b4ad75 = { texto = "¿Qué enfermedad afecta dieciséis veces menos a las mujeres que a los hombres?", audio = "a633a1b4ad75.mp3" }
+877b9924aabc = { texto = "¿Qué enfermedad causa casi uno de cada seis muertes en el mundo?", audio = "877b9924aabc.mp3" }
 c5dc105a9ada = { texto = "¿Qué enfermedad estudia la oncología?", audio = "c5dc105a9ada.mp3" }
 6f74260c99db = { texto = "¿Qué enfermedad investigaba Robert Koch?", audio = "6f74260c99db.mp3" }
 f15016c4c454 = { texto = "¿Qué enfermedad produce la falta de vitamina C?", audio = "f15016c4c454.mp3" }
 0f97723c357a = { texto = "¿Qué es la halitosis?", audio = "0f97723c357a.mp3" }
 0885b73f4c15 = { texto = "¿Qué es un hemodializador?", audio = "0885b73f4c15.mp3" }
-3651d9ddb82d = { texto = "¿Qué medicación se descubrió en 1928 pero no fue producida en masa hasta 1940?", audio = "3651d9ddb82d.mp3" }
-50b98eb1e0cf = { texto = "¿Qué medicamento descubierto en 1943 fue el primero en ser efectivo contra la tuberculosis?", audio = "50b98eb1e0cf.mp3" }
+3651d9ddb82d = { texto = "¿Qué medicación se descubrió en mil novecientos veintiocho pero no fue producida en masa hasta mil novecientos cuarenta?", audio = "3651d9ddb82d.mp3" }
+50b98eb1e0cf = { texto = "¿Qué medicamento descubierto en mil novecientos cuarenta y tres fue el primero en ser efectivo contra la tuberculosis?", audio = "50b98eb1e0cf.mp3" }
 d71ddcbd4b70 = { texto = "¿Qué miran los médicos con un oftalmoscopio?", audio = "d71ddcbd4b70.mp3" }
 359620915aeb = { texto = "¿Qué órgano se inflama cuando se tiene encefalitis?", audio = "359620915aeb.mp3" }
 729b5e09e269 = { texto = "¿Qué parte del ojo se ve afectada por las cataratas?", audio = "729b5e09e269.mp3" }
@@ -290,7 +290,7 @@ adf1cb59c9d2 = { texto = "¿A cuántas millas equivale un kilómetro?", audio = 
 36c7228749cc = { texto = "¿Cuál es la unidad de medida de la iluminancia?", audio = "36c7228749cc.mp3" }
 06761cd8f6f8 = { texto = "¿Cuántos caballos son un kilovatio?", audio = "06761cd8f6f8.mp3" }
 4f20830c3292 = { texto = "¿Cuántos centímetros hay en un metro?", audio = "4f20830c3292.mp3" }
-0e992c0eedc2 = { texto = "¿Cuántos grados Celsius son 86 grados Farenheit?", audio = "0e992c0eedc2.mp3" }
+0e992c0eedc2 = { texto = "¿Cuántos grados Celsius son ochenta y seis grados Farenheit?", audio = "0e992c0eedc2.mp3" }
 d3f1570dd7dc = { texto = "¿Cuántos kilómetros hay en una milla aproximadamente?", audio = "d3f1570dd7dc.mp3" }
 958da151a790 = { texto = "¿De qué medio de transporte miden la velocidad los número Mach?", audio = "958da151a790.mp3" }
 8c5e602a5f3b = { texto = "¿En qué unidad se expresa el trabajo realizado sobre un objeto?", audio = "8c5e602a5f3b.mp3" }
@@ -354,7 +354,7 @@ a49ba896fbc8 = { texto = "¿Cuál de estos gases no es un gas de efecto invernad
 1a14fc5e2c4a = { texto = "¿Cuál es el apellido de la científica que descubrió el radio?", audio = "1a14fc5e2c4a.mp3" }
 af7b036b3665 = { texto = "¿Cuál es el metal más maleable?", audio = "af7b036b3665.mp3" }
 c2cbbb4ec6ea = { texto = "¿Cuál es el mineral más blando conocido?", audio = "c2cbbb4ec6ea.mp3" }
-2f7cb852de47 = { texto = "¿Cuál es el nombre común del compuesto C6 H12 O6?", audio = "2f7cb852de47.mp3" }
+2f7cb852de47 = { texto = "¿Cuál es el nombre común del compuesto ce seis hache doce o seis?", audio = "2f7cb852de47.mp3" }
 997a1c55e1b0 = { texto = "¿Cuál es el principal elemento psicoactivo del café y la cola?", audio = "997a1c55e1b0.mp3" }
 037faeb3fa7b = { texto = "¿Cuál es el punto de ebullición del agua en grados Fahrenheit?", audio = "037faeb3fa7b.mp3" }
 abebbe5adce7 = { texto = "¿Cuál es el símbolo del potasio?", audio = "abebbe5adce7.mp3" }
@@ -375,7 +375,7 @@ e2bb8ce26ff0 = { texto = "¿Qué elemento es común a todos los ácidos?", audio
 e7ecdec47c29 = { texto = "¿Qué gas es el más abundante en el aire que respiramos?", audio = "e7ecdec47c29.mp3" }
 2a0923152202 = { texto = "¿Qué gases hay dentro de las bombillas incandescentes?", audio = "2a0923152202.mp3" }
 df89225a0122 = { texto = "¿Qué impureza metálica hace rojos a los rubís y verdes a las esmeraldas?", audio = "df89225a0122.mp3" }
-cdf63bedcf54 = { texto = "¿Qué material está compuesto por un 75% de dióxido de silicio, con óxido de sodio, carbonato de sodio y cal?", audio = "cdf63bedcf54.mp3" }
+cdf63bedcf54 = { texto = "¿Qué material está compuesto por un setenta y cinco por ciento de dióxido de silicio, con óxido de sodio, carbonato de sodio y cal?", audio = "cdf63bedcf54.mp3" }
 74d62fbc9688 = { texto = "¿Qué metal tóxico se usaba como aditivo de la gasolina y contaminaba el aire de las ciudades?", audio = "74d62fbc9688.mp3" }
 d0697cb4ff6a = { texto = "¿Qué piedra preciosa es roja?", audio = "d0697cb4ff6a.mp3" }
 5f63f29fe483 = { texto = "¿Qué propiedad física de las gemas miden los quilates?", audio = "5f63f29fe483.mp3" }
@@ -384,36 +384,36 @@ a0a2c8545eb3 = { texto = "¿Cuál es el roedor más grande del mundo?", audio = 
 de5f5d2f0a1b = { texto = "¿Cuál es la hierba más alta del mundo?", audio = "de5f5d2f0a1b.mp3" }
 bad03f489d2b = { texto = "¿Cuál es la sustancia más dura conocida?", audio = "bad03f489d2b.mp3" }
 a4f788a81f74 = { texto = "¿Cómo se llamaba la primera versión de Internet?", audio = "a4f788a81f74.mp3" }
-c2c55ee7034b = { texto = "¿Cómo se llaman los 2 terminales de un diodo?", audio = "c2c55ee7034b.mp3" }
+c2c55ee7034b = { texto = "¿Cómo se llaman los dos terminales de un diodo?", audio = "c2c55ee7034b.mp3" }
 11e3e6e4cd40 = { texto = "¿Con qué unidades se mide la velocidad de acceso a internet?", audio = "11e3e6e4cd40.mp3" }
-0d34f89a7632 = { texto = "¿Cómo se llamaba el superordenador de IBM que venció a Garri Kaspárov en 1997?", audio = "0d34f89a7632.mp3" }
+0d34f89a7632 = { texto = "¿Cómo se llamaba el superordenador de i be eme que venció a Garri Kaspárov en mil novecientos noventa y siete?", audio = "0d34f89a7632.mp3" }
 b18e63678f8c = { texto = "¿Cuál era el primer límite de caracteres para los tweets publicados en la red social de Twitter?", audio = "b18e63678f8c.mp3" }
 c28427cdca59 = { texto = "¿Cuál es el nombre de la serie de sistemas operativos creados por Microsoft?", audio = "c28427cdca59.mp3" }
 6aaa2cc4c3a5 = { texto = "¿Cuál es el nombre de un ordenador en una red que solicita archivos de otro ordenador?", audio = "6aaa2cc4c3a5.mp3" }
 7c26b5b7e006 = { texto = "¿Cuál es el primer software que se instala en un ordenador?", audio = "7c26b5b7e006.mp3" }
-92fb7ca2e331 = { texto = "¿Cuál fue el primer lenguaje de programación ampliamente utilizado del mundo, inventado en 1957?", audio = "92fb7ca2e331.mp3" }
+92fb7ca2e331 = { texto = "¿Cuál fue el primer lenguaje de programación ampliamente utilizado del mundo, inventado en mil novecientos cincuenta y siete?", audio = "92fb7ca2e331.mp3" }
 081d141e0513 = { texto = "¿Cuáles son las tres principales expresiones de búsqueda (operadores) reconocidas por la lógica de Boole?", audio = "081d141e0513.mp3" }
 83f9fc606d58 = { texto = "¿Cuándo se envió el primer mensaje a través de lo que ahora se llama Internet?", audio = "83f9fc606d58.mp3" }
 d6c444487ed1 = { texto = "¿Cuántos bits tiene un byte?", audio = "d6c444487ed1.mp3" }
-9b47622cb939 = { texto = "¿Cuántos minutos de música tienen los CD, de acuerdo con las especificaciones originales del CD?", audio = "9b47622cb939.mp3" }
+9b47622cb939 = { texto = "¿Cuántos minutos de música tienen los cedé, de acuerdo con las especificaciones originales del cedé?", audio = "9b47622cb939.mp3" }
 5a381f4c72e6 = { texto = "¿De qué sistema operativo de red es Solaris una versión?", audio = "5a381f4c72e6.mp3" }
-d7bc24dd5e5d = { texto = "¿En qué año fue el debut del primer ordenador personal IBM?", audio = "d7bc24dd5e5d.mp3" }
+d7bc24dd5e5d = { texto = "¿En qué año fue el debut del primer ordenador personal i be eme?", audio = "d7bc24dd5e5d.mp3" }
 5b55762a10ba = { texto = "¿En qué país se fundó la empresa de tecnología Philips?", audio = "5b55762a10ba.mp3" }
 a98aaf949cd6 = { texto = "¿Qué atajo de teclado cierra la mayoría de los programas en el sistema operativo Microsoft Windows?", audio = "a98aaf949cd6.mp3" }
 97ac99b630bd = { texto = "¿Qué compañía fue la pionera de los disquetes?", audio = "97ac99b630bd.mp3" }
-9727b9f1385c = { texto = "¿Qué controla la CPU?", audio = "9727b9f1385c.mp3" }
+9727b9f1385c = { texto = "¿Qué controla la ce pe u?", audio = "9727b9f1385c.mp3" }
 6367ecb7e7f6 = { texto = "¿Qué es un virus informático que ni se replica ni se copia, pero que daña o compromete la seguridad del ordenador?", audio = "6367ecb7e7f6.mp3" }
 54a0be7a0440 = { texto = "¿Qué lector de libros electrónicos fue diseñado por Amazon?", audio = "54a0be7a0440.mp3" }
 8b2aac0c6c05 = { texto = "¿Qué nombre de mujer se le dio a uno de los primeros ordenadores de Apple?", audio = "8b2aac0c6c05.mp3" }
 e36e76577955 = { texto = "¿Qué otro nombre se utiliza para referirse al correo electrónico no deseado?", audio = "e36e76577955.mp3" }
 030f2c1c884c = { texto = "¿Qué significa «módem»?", audio = "030f2c1c884c.mp3" }
 e4f6ad182d5b = { texto = "¿Qué significa «Pixel»?", audio = "e4f6ad182d5b.mp3" }
-5b60bb05057d = { texto = "¿Qué significa CD en el mundo de la música?", audio = "5b60bb05057d.mp3" }
+5b60bb05057d = { texto = "¿Qué significa cedé en el mundo de la música?", audio = "5b60bb05057d.mp3" }
 2d0fa2932a8c = { texto = "¿Qué significa el «http» escrito al comienzo de cualquier dirección web?", audio = "2d0fa2932a8c.mp3" }
-5f9088ad6566 = { texto = "¿Qué significa JPEG?", audio = "5f9088ad6566.mp3" }
-bf22a810b816 = { texto = "¿Qué significan las siglas «RAM» en informática?", audio = "bf22a810b816.mp3" }
-fb33aca21611 = { texto = "¿Qué significan las siglas «URL»?", audio = "fb33aca21611.mp3" }
-ad2f163dbcaf = { texto = "¿Qué tipo de archivo es uno con extensión «.BAK»?", audio = "ad2f163dbcaf.mp3" }
+5f9088ad6566 = { texto = "¿Qué significa jota pe e ge?", audio = "5f9088ad6566.mp3" }
+bf22a810b816 = { texto = "¿Qué significan las siglas «Ram» en informática?", audio = "bf22a810b816.mp3" }
+fb33aca21611 = { texto = "¿Qué significan las siglas «u erre ele»?", audio = "fb33aca21611.mp3" }
+ad2f163dbcaf = { texto = "¿Qué tipo de archivo es uno con extensión «punto bak»?", audio = "ad2f163dbcaf.mp3" }
 7ba8264e1cfa = { texto = "¿Qué une a los nombres Ada, Lisp y Algol?", audio = "7ba8264e1cfa.mp3" }
 f635b5179891 = { texto = "¿Qué virus informático se replica, apagando el sistema informático en el proceso?", audio = "f635b5179891.mp3" }
 01d8c3026560 = { texto = "¿De qué color es la caja negra de un avión?", audio = "01d8c3026560.mp3" }
@@ -467,7 +467,7 @@ fd0d12729b6d = { texto = "¿Qué le gustaría inventar?", audio = "fd0d12729b6d.
 b672cab06389 = { texto = "¿Qué animal le da más respeto?", audio = "b672cab06389.mp3" }
 b5acf3aa0b90 = { texto = "¿Qué haría en un viaje espacial?", audio = "b5acf3aa0b90.mp3" }
 0f1a256082e3 = { texto = "¿Qué flor o planta prefiere?", audio = "0f1a256082e3.mp3" }
-dc19f37ca486 = { texto = "¿A cuántos km/h puede correr un guepardo como máximo?", audio = "dc19f37ca486.mp3" }
+dc19f37ca486 = { texto = "¿A cuántos kilómetros por hora puede correr un guepardo como máximo?", audio = "dc19f37ca486.mp3" }
 db62e467f11c = { texto = "Marca la temperatura normal del cuerpo humano sano", audio = "db62e467f11c.mp3" }
 457a57fd4e3c = { texto = "¿En qué año salió al mercado el primer iPhone?", audio = "457a57fd4e3c.mp3" }
 a429e35647db = { texto = "¿En qué año descubrió Fleming la penicilina?", audio = "a429e35647db.mp3" }
@@ -476,8 +476,8 @@ daa84d0290fd = { texto = "¿En qué año se produjo el primer vuelo de los herma
 a7e4095c14b1 = { texto = "¿Cuántos kilómetros mide la circunferencia de la Tierra por el ecuador?", audio = "a7e4095c14b1.mp3" }
 df28871c4391 = { texto = "¿A cuántos kilómetros está la Luna de la Tierra, de media?", audio = "df28871c4391.mp3" }
 88b736e8e777 = { texto = "¿A cuántos millones de kilómetros está el Sol de la Tierra, de media?", audio = "88b736e8e777.mp3" }
-e3779fe08509 = { texto = "¿A cuántos km/s viaja la luz en el vacío?", audio = "e3779fe08509.mp3" }
-59a3a9ce2b51 = { texto = "¿A cuántos metros por segundo viaja el sonido en el aire a 20 °C?", audio = "59a3a9ce2b51.mp3" }
+e3779fe08509 = { texto = "¿A cuántos kilómetros por segundo viaja la luz en el vacío?", audio = "e3779fe08509.mp3" }
+59a3a9ce2b51 = { texto = "¿A cuántos metros por segundo viaja el sonido en el aire a veinte grados?", audio = "59a3a9ce2b51.mp3" }
 ea2d56ea48bc = { texto = "¿Hace cuántos miles de millones de años se formó el sistema solar?", audio = "ea2d56ea48bc.mp3" }
 8752acd25fc3 = { texto = "¿Cuál es la edad del universo, en miles de millones de años?", audio = "8752acd25fc3.mp3" }
 4d4a76832b23 = { texto = "¿Cuántos huesos tiene un adulto?", audio = "4d4a76832b23.mp3" }
@@ -490,7 +490,7 @@ e098029174eb = { texto = "¿Cuántos litros de sangre tiene un adulto, aproximad
 95281d89199b = { texto = "¿A qué temperatura hierve el nitrógeno líquido?", audio = "95281d89199b.mp3" }
 9138bfc674f9 = { texto = "¿Cuál es el cero absoluto de temperatura en grados Celsius?", audio = "9138bfc674f9.mp3" }
 eef004031922 = { texto = "¿A qué velocidad máxima viaja el halcón peregrino en picado?", audio = "eef004031922.mp3" }
-b0f2cb3ab27d = { texto = "¿A cuántos km/h puede llegar el AVE en España?", audio = "b0f2cb3ab27d.mp3" }
+b0f2cb3ab27d = { texto = "¿A cuántos kilómetros por hora puede llegar el Ave en España?", audio = "b0f2cb3ab27d.mp3" }
 588aa7da2fdc = { texto = "¿Cuánto mide una ballena azul adulta, de longitud?", audio = "588aa7da2fdc.mp3" }
 c33355f60139 = { texto = "¿Cuántos dientes tiene un adulto con la dentición completa?", audio = "c33355f60139.mp3" }
 b8893dec4118 = { texto = "¿Cuántos elementos aparecen en la tabla periódica actual?", audio = "b8893dec4118.mp3" }
@@ -500,10 +500,10 @@ dea27c184034 = { texto = "¿Entre qué años vivió Santiago Ramón y Cajal?", a
 491704120638 = { texto = "¿Entre qué años vivió Marie Curie?", audio = "491704120638.mp3" }
 989f362814de = { texto = "¿Cuántas patas tiene una araña?", audio = "989f362814de.mp3" }
 f42bbac76fae = { texto = "¿De qué color es el cielo en un día despejado?", audio = "f42bbac76fae.mp3" }
-f79f09974319 = { texto = "2 + 2 × 2 =", audio = "f79f09974319.mp3" }
+f79f09974319 = { texto = "dos más dos por dos igual a", audio = "f79f09974319.mp3" }
 3f84dbe083df = { texto = "¿Cuántos días tiene una semana?", audio = "3f84dbe083df.mp3" }
 cb041e62e335 = { texto = "¿Qué animal hace «muu»?", audio = "cb041e62e335.mp3" }
-eb96d3d3d2bc = { texto = "¿Cuántos meses tienen 28 días?", audio = "eb96d3d3d2bc.mp3" }
+eb96d3d3d2bc = { texto = "¿Cuántos meses tienen veintiocho días?", audio = "eb96d3d3d2bc.mp3" }
 a0bba6518c53 = { texto = "¿Qué pesa más: un kilo de paja o un kilo de hierro?", audio = "a0bba6518c53.mp3" }
 c5f51805edf4 = { texto = "¿Qué animal ladra?", audio = "c5f51805edf4.mp3" }
 c56403004630 = { texto = "¿Qué animal maúlla?", audio = "c56403004630.mp3" }
@@ -556,32 +556,32 @@ dd26216eca43 = { texto = "¿Cuántos dedos tienen dos manos?", audio = "dd26216e
 f64c62da20d6 = { texto = "¿Dónde llevamos los zapatos?", audio = "f64c62da20d6.mp3" }
 a668a5192ac8 = { texto = "¿Cuántas piernas tiene una persona?", audio = "a668a5192ac8.mp3" }
 c373285aa155 = { texto = "¿Con qué respiramos?", audio = "c373285aa155.mp3" }
-ab1baad6b96d = { texto = "2 + 3 =", audio = "ab1baad6b96d.mp3" }
-44c8181bb2ed = { texto = "4 + 4 =", audio = "44c8181bb2ed.mp3" }
-e212a33a8424 = { texto = "5 + 5 =", audio = "e212a33a8424.mp3" }
-10c0ffcb14ba = { texto = "10 − 4 =", audio = "10c0ffcb14ba.mp3" }
-e1266c69fabb = { texto = "9 − 3 =", audio = "e1266c69fabb.mp3" }
-35c7d2eca270 = { texto = "7 + 2 =", audio = "35c7d2eca270.mp3" }
-6d59d4a7547a = { texto = "8 − 5 =", audio = "6d59d4a7547a.mp3" }
-191c42abe0bc = { texto = "6 + 6 =", audio = "191c42abe0bc.mp3" }
-86ee4a7bb350 = { texto = "3 × 3 =", audio = "86ee4a7bb350.mp3" }
-14d2e354ce1f = { texto = "2 × 5 =", audio = "14d2e354ce1f.mp3" }
-d6e46b50b538 = { texto = "1 + 1 =", audio = "d6e46b50b538.mp3" }
-125ea0b8ef7b = { texto = "10 × 10 =", audio = "125ea0b8ef7b.mp3" }
-38a4d68909d3 = { texto = "15 − 5 =", audio = "38a4d68909d3.mp3" }
-8fd61c6ce960 = { texto = "12 + 3 =", audio = "8fd61c6ce960.mp3" }
-3a869ae50dfa = { texto = "20 − 10 =", audio = "3a869ae50dfa.mp3" }
-31b2babf28f5 = { texto = "4 × 2 =", audio = "31b2babf28f5.mp3" }
-28501288965e = { texto = "5 × 0 =", audio = "28501288965e.mp3" }
-17c724cc1d95 = { texto = "¿Cuál es el doble de 6?", audio = "17c724cc1d95.mp3" }
-a5fa3fa5fbde = { texto = "¿Cuál es el doble de 4?", audio = "a5fa3fa5fbde.mp3" }
-5ec12299f792 = { texto = "¿Cuál es la mitad de 10?", audio = "5ec12299f792.mp3" }
-fe3dd47f8c9b = { texto = "¿Cuál es la mitad de 8?", audio = "fe3dd47f8c9b.mp3" }
-d7210d6cc0bd = { texto = "¿Cuál es el triple de 3?", audio = "d7210d6cc0bd.mp3" }
-60ea4ddd86ba = { texto = "¿Qué número va después del 19?", audio = "60ea4ddd86ba.mp3" }
-56542cabc576 = { texto = "¿Qué número va antes del 50?", audio = "56542cabc576.mp3" }
+ab1baad6b96d = { texto = "dos más tres igual a", audio = "ab1baad6b96d.mp3" }
+44c8181bb2ed = { texto = "cuatro más cuatro igual a", audio = "44c8181bb2ed.mp3" }
+e212a33a8424 = { texto = "cinco más cinco igual a", audio = "e212a33a8424.mp3" }
+10c0ffcb14ba = { texto = "diez menos cuatro igual a", audio = "10c0ffcb14ba.mp3" }
+e1266c69fabb = { texto = "nueve menos tres igual a", audio = "e1266c69fabb.mp3" }
+35c7d2eca270 = { texto = "siete más dos igual a", audio = "35c7d2eca270.mp3" }
+6d59d4a7547a = { texto = "ocho menos cinco igual a", audio = "6d59d4a7547a.mp3" }
+191c42abe0bc = { texto = "seis más seis igual a", audio = "191c42abe0bc.mp3" }
+86ee4a7bb350 = { texto = "tres por tres igual a", audio = "86ee4a7bb350.mp3" }
+14d2e354ce1f = { texto = "dos por cinco igual a", audio = "14d2e354ce1f.mp3" }
+d6e46b50b538 = { texto = "uno más uno igual a", audio = "d6e46b50b538.mp3" }
+125ea0b8ef7b = { texto = "diez por diez igual a", audio = "125ea0b8ef7b.mp3" }
+38a4d68909d3 = { texto = "quince menos cinco igual a", audio = "38a4d68909d3.mp3" }
+8fd61c6ce960 = { texto = "doce más tres igual a", audio = "8fd61c6ce960.mp3" }
+3a869ae50dfa = { texto = "veinte menos diez igual a", audio = "3a869ae50dfa.mp3" }
+31b2babf28f5 = { texto = "cuatro por dos igual a", audio = "31b2babf28f5.mp3" }
+28501288965e = { texto = "cinco por cero igual a", audio = "28501288965e.mp3" }
+17c724cc1d95 = { texto = "¿Cuál es el doble de seis?", audio = "17c724cc1d95.mp3" }
+a5fa3fa5fbde = { texto = "¿Cuál es el doble de cuatro?", audio = "a5fa3fa5fbde.mp3" }
+5ec12299f792 = { texto = "¿Cuál es la mitad de diez?", audio = "5ec12299f792.mp3" }
+fe3dd47f8c9b = { texto = "¿Cuál es la mitad de ocho?", audio = "fe3dd47f8c9b.mp3" }
+d7210d6cc0bd = { texto = "¿Cuál es el triple de tres?", audio = "d7210d6cc0bd.mp3" }
+60ea4ddd86ba = { texto = "¿Qué número va después del diecinueve?", audio = "60ea4ddd86ba.mp3" }
+56542cabc576 = { texto = "¿Qué número va antes del cincuenta?", audio = "56542cabc576.mp3" }
 ecbc0cc0a962 = { texto = "¿Cuántos huevos hay en una docena?", audio = "ecbc0cc0a962.mp3" }
-fee38fb29b74 = { texto = "¿Cuántas patas tienen 2 perros en total?", audio = "fee38fb29b74.mp3" }
+fee38fb29b74 = { texto = "¿Cuántas patas tienen dos perros en total?", audio = "fee38fb29b74.mp3" }
 3d9c54907fbe = { texto = "¿Cuántas horas tiene un día?", audio = "3d9c54907fbe.mp3" }
 ff4433c92abe = { texto = "¿Cuántos minutos tiene una hora?", audio = "ff4433c92abe.mp3" }
 62e7b4f43443 = { texto = "¿Cuántos segundos tiene un minuto?", audio = "62e7b4f43443.mp3" }
@@ -613,9 +613,9 @@ e2046307ddce = { texto = "Las abejas hacen miel.", audio = "e2046307ddce.mp3" }
 82d95a81349e = { texto = "La tortuga corre más que el conejo.", audio = "82d95a81349e.mp3" }
 d6b74950e102 = { texto = "Los bebés beben leche.", audio = "d6b74950e102.mp3" }
 db70d02b7b70 = { texto = "La Tierra es redonda.", audio = "db70d02b7b70.mp3" }
-06c543328330 = { texto = "¿Qué científico español recibió el Premio Nobel de Medicina en 1906?", audio = "06c543328330.mp3" }
-b354e4895e3d = { texto = "¿Por qué trabajo recibió Severo Ochoa el Nobel de Medicina en 1959?", audio = "b354e4895e3d.mp3" }
-e15547f78317 = { texto = "¿Qué aparato ideó el ingeniero Leonardo Torres Quevedo en 1903 para controlar máquinas a distancia?", audio = "e15547f78317.mp3" }
+06c543328330 = { texto = "¿Qué científico español recibió el Premio Nobel de Medicina en mil novecientos seis?", audio = "06c543328330.mp3" }
+b354e4895e3d = { texto = "¿Por qué trabajo recibió Severo Ochoa el Nobel de Medicina en mil novecientos cincuenta y nueve?", audio = "b354e4895e3d.mp3" }
+e15547f78317 = { texto = "¿Qué aparato ideó el ingeniero Leonardo Torres Quevedo en mil novecientos tres para controlar máquinas a distancia?", audio = "e15547f78317.mp3" }
 8162a993c1bc = { texto = "¿Qué invento aeronáutico se debe al ingeniero español Juan de la Cierva?", audio = "8162a993c1bc.mp3" }
 c2813e3c7fd2 = { texto = "¿Qué marino y científico español diseñó el primer submarino con propulsión eléctrica y torpedos?", audio = "c2813e3c7fd2.mp3" }
 30c83f11af01 = { texto = "¿Cuál es el hueso más pequeño del cuerpo humano?", audio = "30c83f11af01.mp3" }
@@ -626,14 +626,14 @@ e3ddd20abf9d = { texto = "¿Cuál es el elemento químico más abundante del uni
 52d513ca9afa = { texto = "¿Cuál es el símbolo químico del sodio?", audio = "52d513ca9afa.mp3" }
 914eb8a4b751 = { texto = "¿Qué planeta del sistema solar tiene la Gran Mancha Roja, una tormenta gigante?", audio = "914eb8a4b751.mp3" }
 13b5a7d79dde = { texto = "¿En qué isla canaria está el Gran Telescopio Canarias?", audio = "13b5a7d79dde.mp3" }
-bbcc05fdae97 = { texto = "¿Qué enzima, clave para amplificar ADN, caracterizó la bioquímica española Margarita Salas?", audio = "bbcc05fdae97.mp3" }
-1162bf623e73 = { texto = "¿Qué científico propuso la teoría de la relatividad general en 1915?", audio = "1162bf623e73.mp3" }
-449e71eef9e7 = { texto = "¿En qué año llegaron los primeros astronautas a la Luna con el Apolo 11?", audio = "449e71eef9e7.mp3" }
-fe8f318aa8af = { texto = "¿En qué año lanzó la Unión Soviética el Sputnik 1, el primer satélite artificial?", audio = "fe8f318aa8af.mp3" }
+bbcc05fdae97 = { texto = "¿Qué enzima, clave para amplificar a de ene, caracterizó la bioquímica española Margarita Salas?", audio = "bbcc05fdae97.mp3" }
+1162bf623e73 = { texto = "¿Qué científico propuso la teoría de la relatividad general en mil novecientos quince?", audio = "1162bf623e73.mp3" }
+449e71eef9e7 = { texto = "¿En qué año llegaron los primeros astronautas a la Luna con el Apolo once?", audio = "449e71eef9e7.mp3" }
+fe8f318aa8af = { texto = "¿En qué año lanzó la Unión Soviética el Sputnik uno, el primer satélite artificial?", audio = "fe8f318aa8af.mp3" }
 2bf7ea26e8b8 = { texto = "¿En qué año viajó Yuri Gagarin al espacio?", audio = "2bf7ea26e8b8.mp3" }
 235a4f8a9a35 = { texto = "¿En qué año publicó Darwin «El origen de las especies»?", audio = "235a4f8a9a35.mp3" }
 345607263cf1 = { texto = "¿En qué año publicó Newton sus «Principia Mathematica»?", audio = "345607263cf1.mp3" }
-8123c58d80d4 = { texto = "¿En qué año se describió la estructura en doble hélice del ADN?", audio = "8123c58d80d4.mp3" }
+8123c58d80d4 = { texto = "¿En qué año se describió la estructura en doble hélice del a de ene?", audio = "8123c58d80d4.mp3" }
 1803c047f5cc = { texto = "¿En qué año nació la oveja Dolly, el primer mamífero clonado?", audio = "1803c047f5cc.mp3" }
 47f6f13c8fc8 = { texto = "¿En qué año recibió Ramón y Cajal el Premio Nobel de Medicina?", audio = "47f6f13c8fc8.mp3" }
 2bf4abfebe8d = { texto = "¿En qué año voló por primera vez el autogiro de Juan de la Cierva?", audio = "2bf4abfebe8d.mp3" }
@@ -641,7 +641,7 @@ fe8f318aa8af = { texto = "¿En qué año lanzó la Unión Soviética el Sputnik 
 7da96acc6597 = { texto = "¿En qué año presentó Torres Quevedo su telekino?", audio = "7da96acc6597.mp3" }
 4887aef18ff7 = { texto = "¿En qué año descubrió Röntgen los rayos X?", audio = "4887aef18ff7.mp3" }
 d18ec8a252e5 = { texto = "¿En qué año se lanzó el telescopio espacial Hubble?", audio = "d18ec8a252e5.mp3" }
-1e7fb46b44d9 = { texto = "¿En qué año se puso en marcha la primera página web, creada en el CERN?", audio = "1e7fb46b44d9.mp3" }
+1e7fb46b44d9 = { texto = "¿En qué año se puso en marcha la primera página web, creada en el ce e erre ene?", audio = "1e7fb46b44d9.mp3" }
 dd9600e40e64 = { texto = "¿En qué año aterrizó el róver Curiosity en Marte?", audio = "dd9600e40e64.mp3" }
 982d64b5ddd4 = { texto = "¿En qué año tuvo lugar el accidente nuclear de Chernóbil?", audio = "982d64b5ddd4.mp3" }
 96cf12c8bc42 = { texto = "¿En qué año se realizó el primer trasplante de corazón humano, por Christiaan Barnard?", audio = "96cf12c8bc42.mp3" }
@@ -652,7 +652,7 @@ f280bd2eebdb = { texto = "¿En qué año Galileo apuntó por primera vez un tele
 3ab45a6e3e29 = { texto = "¿En qué año presentó Edison su bombilla incandescente práctica?", audio = "3ab45a6e3e29.mp3" }
 a43af78a463a = { texto = "¿En qué año se aisló por primera vez la insulina, en Toronto?", audio = "a43af78a463a.mp3" }
 868fb6d5e93b = { texto = "¿En qué año probó Edward Jenner la primera vacuna, contra la viruela?", audio = "868fb6d5e93b.mp3" }
-5d05306eefff = { texto = "¿En qué año se fundó el Consejo Superior de Investigaciones Científicas (CSIC)?", audio = "5d05306eefff.mp3" }
+5d05306eefff = { texto = "¿En qué año se fundó el Consejo Superior de Investigaciones Científicas (ce ese i ce)?", audio = "5d05306eefff.mp3" }
 abf4c0bc511f = { texto = "¿En qué año captó el Gran Telescopio Canarias su primera luz?", audio = "abf4c0bc511f.mp3" }
 549737680652 = { texto = "¿Hace cuántos millones de años se extinguieron los dinosaurios no aviares?", audio = "549737680652.mp3" }
 731d823963ef = { texto = "¿Qué altura tiene el monte Everest, aproximadamente?", audio = "731d823963ef.mp3" }
@@ -666,14 +666,14 @@ baf63b84ebf8 = { texto = "¿Qué temperatura hay en el núcleo del Sol?", audio 
 453e237e33d4 = { texto = "¿A cuántos millones de kilómetros del Sol está Neptuno, de media?", audio = "453e237e33d4.mp3" }
 ea2edbc1eabd = { texto = "¿A qué temperatura funde el hierro?", audio = "ea2edbc1eabd.mp3" }
 607a7e303bb4 = { texto = "¿Qué temperatura hay en la superficie de Venus?", audio = "607a7e303bb4.mp3" }
-64a3a78a5ab0 = { texto = "¿A cuántos km/s se mueve la Tierra alrededor del Sol?", audio = "64a3a78a5ab0.mp3" }
-9474a1df62b4 = { texto = "¿A qué velocidad gira el ecuador terrestre, en km/h?", audio = "9474a1df62b4.mp3" }
+64a3a78a5ab0 = { texto = "¿A cuántos kilómetros por segundo se mueve la Tierra alrededor del Sol?", audio = "64a3a78a5ab0.mp3" }
+9474a1df62b4 = { texto = "¿A qué velocidad gira el ecuador terrestre, en kilómetros por hora?", audio = "9474a1df62b4.mp3" }
 ed4c413e746a = { texto = "¿Cuántos miles de millones de neuronas tiene el cerebro humano, aproximadamente?", audio = "ed4c413e746a.mp3" }
 84ca8e3547ae = { texto = "¿Cuánto pesa el cerebro de un adulto, aproximadamente?", audio = "84ca8e3547ae.mp3" }
 05ee0fa48a67 = { texto = "¿Qué porcentaje del aire es oxígeno?", audio = "05ee0fa48a67.mp3" }
 6b2e35f2fa3a = { texto = "¿Qué porcentaje de la superficie de la Tierra está cubierta por agua?", audio = "6b2e35f2fa3a.mp3" }
 c1fe396c993d = { texto = "¿Cuántas toneladas pesa un elefante africano macho adulto, aproximadamente?", audio = "c1fe396c993d.mp3" }
-7d2eebd6181e = { texto = "¿Cuántos años de esperanza de vida tenía la población española hacia 2023?", audio = "7d2eebd6181e.mp3" }
+7d2eebd6181e = { texto = "¿Cuántos años de esperanza de vida tenía la población española hacia dos mil veintitrés?", audio = "7d2eebd6181e.mp3" }
 2cf687c66624 = { texto = "¿A qué altura orbita la Estación Espacial Internacional?", audio = "2cf687c66624.mp3" }
 b6662d349851 = { texto = "¿A qué velocidad viaja la Estación Espacial Internacional?", audio = "b6662d349851.mp3" }
 b4c1ebc71287 = { texto = "¿A cuántos años luz está Próxima Centauri, la estrella más cercana al Sol?", audio = "b4c1ebc71287.mp3" }
@@ -681,16 +681,16 @@ b4c1ebc71287 = { texto = "¿A cuántos años luz está Próxima Centauri, la est
 47a524db5872 = { texto = "¿Cuál es el número atómico del hierro?", audio = "47a524db5872.mp3" }
 f3d4af40217b = { texto = "¿A qué altura empieza el espacio según la línea de Kármán?", audio = "f3d4af40217b.mp3" }
 9ec9de5e268a = { texto = "¿Qué profundidad media tienen los océanos?", audio = "9ec9de5e268a.mp3" }
-687c855a45b8 = { texto = "¿En qué año anunció el CERN el descubrimiento del bosón de Higgs?", audio = "687c855a45b8.mp3" }
-84cb192d1d8f = { texto = "¿En qué año se publicó la primera imagen de un agujero negro, el de la galaxia M87?", audio = "84cb192d1d8f.mp3" }
-1627098982cb = { texto = "¿En qué año se lanzó la sonda Voyager 1?", audio = "1627098982cb.mp3" }
+687c855a45b8 = { texto = "¿En qué año anunció el ce e erre ene el descubrimiento del bosón de Higgs?", audio = "687c855a45b8.mp3" }
+84cb192d1d8f = { texto = "¿En qué año se publicó la primera imagen de un agujero negro, el de la galaxia eme ochenta y siete?", audio = "84cb192d1d8f.mp3" }
+1627098982cb = { texto = "¿En qué año se lanzó la sonda Voyager uno?", audio = "1627098982cb.mp3" }
 75b1cdc7f501 = { texto = "¿En qué año viajó Pedro Duque al espacio por primera vez?", audio = "75b1cdc7f501.mp3" }
 d8a740b79439 = { texto = "¿En qué año recibió Severo Ochoa el Premio Nobel?", audio = "d8a740b79439.mp3" }
 4ae81f663afe = { texto = "¿En qué año se hizo la primera llamada con un teléfono móvil?", audio = "4ae81f663afe.mp3" }
 bf2fd4df985e = { texto = "¿En qué año nació Wikipedia?", audio = "bf2fd4df985e.mp3" }
 c44eb8739f03 = { texto = "¿En qué año se concedieron por primera vez los Premios Nobel?", audio = "c44eb8739f03.mp3" }
-944f280b4c81 = { texto = "¿En qué año se fundó la NASA?", audio = "944f280b4c81.mp3" }
-7f11fd42f2a4 = { texto = "¿En qué año se fundó el CERN?", audio = "7f11fd42f2a4.mp3" }
+944f280b4c81 = { texto = "¿En qué año se fundó la Nasa?", audio = "944f280b4c81.mp3" }
+7f11fd42f2a4 = { texto = "¿En qué año se fundó el ce e erre ene?", audio = "7f11fd42f2a4.mp3" }
 4067b6cc43f5 = { texto = "¿En qué año descubrió Thomson el electrón?", audio = "4067b6cc43f5.mp3" }
 b4679f2a1b18 = { texto = "¿En qué año publicó Mendeléyev su tabla periódica?", audio = "b4679f2a1b18.mp3" }
 1402e2c778ad = { texto = "¿En qué año nació Louise Brown, el primer bebé probeta?", audio = "1402e2c778ad.mp3" }
@@ -703,7 +703,7 @@ a3fde9840e87 = { texto = "¿En qué año tuvo lugar la gran erupción del Krakat
 047e34654541 = { texto = "¿Hace cuántos miles de años surgió el Homo sapiens, según los fósiles más antiguos?", audio = "047e34654541.mp3" }
 9483353e7f3a = { texto = "¿Qué antigüedad tienen los fósiles de Homo antecessor de Gran Dolina, en Atapuerca?", audio = "9483353e7f3a.mp3" }
 ed58acbc659a = { texto = "¿A qué velocidad puede llegar un tren Maglev de levitación magnética en Shanghái?", audio = "ed58acbc659a.mp3" }
-9c1ba9379faf = { texto = "¿A cuántos km/h viaja el sonido, el llamado Mach 1, al nivel del mar?", audio = "9c1ba9379faf.mp3" }
+9c1ba9379faf = { texto = "¿A cuántos kilómetros por hora viaja el sonido, el llamado Mach uno, al nivel del mar?", audio = "9c1ba9379faf.mp3" }
 b23369368c0d = { texto = "¿Cuántos voltios tiene la corriente de un enchufe doméstico en España?", audio = "b23369368c0d.mp3" }
 2b8b12907c4e = { texto = "¿Cuántos hercios tiene la corriente eléctrica de la red en España?", audio = "2b8b12907c4e.mp3" }
 525e7c1085b5 = { texto = "¿A qué temperatura hierve el alcohol etílico (etanol)?", audio = "525e7c1085b5.mp3" }
@@ -791,23 +791,23 @@ e4b266510c18 = { texto = "¿Entre qué años vivió Grace Hopper?", audio = "e4b
 089c76f00b7f = { texto = "¿Entre qué años vivió Neil Armstrong?", audio = "089c76f00b7f.mp3" }
 883fb42fd8d3 = { texto = "¿Entre qué años vivió Sally Ride?", audio = "883fb42fd8d3.mp3" }
 0a5ad0df2a11 = { texto = "¿Entre qué años vivió Wernher von Braun?", audio = "0a5ad0df2a11.mp3" }
-03f572701a82 = { texto = "¿Entre qué años se desarrolló el programa espacial Apolo de la NASA?", audio = "03f572701a82.mp3" }
-d5baedc41487 = { texto = "¿Entre qué años se desarrolló el programa Gemini de la NASA?", audio = "d5baedc41487.mp3" }
-3fd7dcac9ff3 = { texto = "¿Entre qué años se desarrolló el programa Mercury, los primeros vuelos tripulados de EE. UU.?", audio = "3fd7dcac9ff3.mp3" }
-c6e65ab032db = { texto = "¿Entre qué años estuvo operativo el programa de transbordadores espaciales de la NASA?", audio = "c6e65ab032db.mp3" }
+03f572701a82 = { texto = "¿Entre qué años se desarrolló el programa espacial Apolo de la Nasa?", audio = "03f572701a82.mp3" }
+d5baedc41487 = { texto = "¿Entre qué años se desarrolló el programa Gemini de la Nasa?", audio = "d5baedc41487.mp3" }
+3fd7dcac9ff3 = { texto = "¿Entre qué años se desarrolló el programa Mercury, los primeros vuelos tripulados de Estados Unidos?", audio = "3fd7dcac9ff3.mp3" }
+c6e65ab032db = { texto = "¿Entre qué años estuvo operativo el programa de transbordadores espaciales de la Nasa?", audio = "c6e65ab032db.mp3" }
 6f3ac59cf572 = { texto = "¿Entre qué años estuvo en órbita la estación espacial soviética Mir?", audio = "6f3ac59cf572.mp3" }
-44a4caf20225 = { texto = "¿Entre qué años estuvo en el espacio la estación Skylab, la primera de EE. UU.?", audio = "44a4caf20225.mp3" }
+44a4caf20225 = { texto = "¿Entre qué años estuvo en el espacio la estación Skylab, la primera de Estados Unidos?", audio = "44a4caf20225.mp3" }
 bc20d4558b86 = { texto = "¿Entre qué años voló comercialmente el avión supersónico Concorde?", audio = "bc20d4558b86.mp3" }
 6d9e060b182a = { texto = "¿Entre qué años se desarrolló el Proyecto Genoma Humano?", audio = "6d9e060b182a.mp3" }
-7aac1298967e = { texto = "¿Entre qué años se extendió la pandemia de gripe de 1918, llamada «gripe española»?", audio = "7aac1298967e.mp3" }
+7aac1298967e = { texto = "¿Entre qué años se extendió la pandemia de gripe de mil novecientos dieciocho, llamada «gripe española»?", audio = "7aac1298967e.mp3" }
 ed53531afaee = { texto = "¿Entre qué años se extendió la peste negra por Europa?", audio = "ed53531afaee.mp3" }
-f41d9da353cc = { texto = "¿Entre qué años duró la pandemia de COVID-19 declarada por la OMS?", audio = "f41d9da353cc.mp3" }
+f41d9da353cc = { texto = "¿Entre qué años duró la pandemia de covid diecinueve declarada por la o eme ese?", audio = "f41d9da353cc.mp3" }
 bd558d5c83c1 = { texto = "¿Entre qué años estuvo la sonda Cassini estudiando Saturno?", audio = "bd558d5c83c1.mp3" }
-aec533506e56 = { texto = "¿Entre qué años duró la misión Rosetta de la ESA, que llegó a un cometa?", audio = "aec533506e56.mp3" }
+aec533506e56 = { texto = "¿Entre qué años duró la misión Rosetta de la Esa, que llegó a un cometa?", audio = "aec533506e56.mp3" }
 9ffe91f8595c = { texto = "¿Entre qué años estuvo en funcionamiento el telescopio espacial Kepler, cazador de exoplanetas?", audio = "9ffe91f8595c.mp3" }
 507702f910f3 = { texto = "¿Entre qué años estuvo operativo el telescopio espacial infrarrojo Spitzer?", audio = "507702f910f3.mp3" }
-81d9f3302693 = { texto = "¿Entre qué años estuvo en órbita el Sputnik 1?", audio = "81d9f3302693.mp3" }
-aca0d676afcd = { texto = "¿Entre qué años se extendió la campaña intensiva de la OMS para erradicar la viruela?", audio = "aca0d676afcd.mp3" }
+81d9f3302693 = { texto = "¿Entre qué años estuvo en órbita el Sputnik uno?", audio = "81d9f3302693.mp3" }
+aca0d676afcd = { texto = "¿Entre qué años se extendió la campaña intensiva de la o eme ese para erradicar la viruela?", audio = "aca0d676afcd.mp3" }
 c83e7a259c28 = { texto = "¿Entre qué años vivió Dolly, la oveja clonada?", audio = "c83e7a259c28.mp3" }
 8df2f66db4cb = { texto = "¿Entre qué años se desarrolló el Proyecto Manhattan, que creó la bomba atómica?", audio = "8df2f66db4cb.mp3" }
 1bbc933cd17d = { texto = "¿Entre qué años se suele situar la Revolución Científica, de Copérnico a Newton?", audio = "1bbc933cd17d.mp3" }
@@ -906,11 +906,11 @@ dbe07a2b33a7 = { texto = "¿Qué le haría más ilusión descubrir en una excava
 0c0d58d495fc = { texto = "¿Qué hace cuando no entiende algo de ciencia?", audio = "0c0d58d495fc.mp3" }
 9bf6045e3cbe = { texto = "Cada elemento con su símbolo.", audio = "9bf6045e3cbe.mp3" }
 cdb8597a8adf = { texto = "Ordena por fecha estos hitos de la ciencia.", audio = "cdb8597a8adf.mp3" }
-1e4f828eb1e6 = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de 1850 o a partir de ese año?", audio = "1e4f828eb1e6.mp3" }
-d26144172a75 = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de 1900 o a partir de ese año?", audio = "d26144172a75.mp3" }
-868670f970cc = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de 1950 o a partir de ese año?", audio = "868670f970cc.mp3" }
-29fd2713c17e = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de 1970 o a partir de ese año?", audio = "29fd2713c17e.mp3" }
-8e47608a88df = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de 2000 o a partir de ese año?", audio = "8e47608a88df.mp3" }
+1e4f828eb1e6 = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de mil ochocientos cincuenta o a partir de ese año?", audio = "1e4f828eb1e6.mp3" }
+d26144172a75 = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de mil novecientos o a partir de ese año?", audio = "d26144172a75.mp3" }
+868670f970cc = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de mil novecientos cincuenta o a partir de ese año?", audio = "868670f970cc.mp3" }
+29fd2713c17e = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de mil novecientos setenta o a partir de ese año?", audio = "29fd2713c17e.mp3" }
+8e47608a88df = { texto = "Clasifica estos hitos de la ciencia. ¿Ocurrieron antes de dos mil o a partir de ese año?", audio = "8e47608a88df.mp3" }
 61bab7790795 = { texto = "¿Qué planeta esconde este paisaje?", audio = "61bab7790795.mp3" }
 c471424c0271 = { texto = "¿Alrededor de qué planeta giran estas lunas?", audio = "c471424c0271.mp3" }
 fa602c2e84cd = { texto = "¿Qué cuerpo celeste cambió de categoría?", audio = "fa602c2e84cd.mp3" }
@@ -929,9 +929,9 @@ f8c817974f1d = { texto = "Planetas a la vista. Dad una pista por turno.", audio 
 11f31aeb7859 = { texto = "¿Quién pediría una habitación con vistas a Júpiter?", audio = "11f31aeb7859.mp3" }
 aad78e41f8a7 = { texto = "¿Quién acabaría explicándole a Einstein su propia teoría?", audio = "aad78e41f8a7.mp3" }
 39833dbadd08 = { texto = "¿Quién se apuntaría a una misión espacial pensando que el traje viene incluido?", audio = "39833dbadd08.mp3" }
-4218887cb80f = { texto = "¿Quién querría poner cojines dentro de la Vostok 1?", audio = "4218887cb80f.mp3" }
-dbf07b80f435 = { texto = "¿Quién se llevaría una maleta de ruedas para entrar en la Vostok 6?", audio = "dbf07b80f435.mp3" }
-f62905a63ef8 = { texto = "¿Quién pediría parar en una tienda de recuerdos durante el viaje del Apollo 11?", audio = "f62905a63ef8.mp3" }
+4218887cb80f = { texto = "¿Quién querría poner cojines dentro de la Vostok uno?", audio = "4218887cb80f.mp3" }
+dbf07b80f435 = { texto = "¿Quién se llevaría una maleta de ruedas para entrar en la Vostok seis?", audio = "dbf07b80f435.mp3" }
+f62905a63ef8 = { texto = "¿Quién pediría parar en una tienda de recuerdos durante el viaje del Apollo once?", audio = "f62905a63ef8.mp3" }
 d8a75baf1678 = { texto = "¿Quién ensayaría su frase histórica más veces que Armstrong?", audio = "d8a75baf1678.mp3" }
 216b1dbfe7e2 = { texto = "¿Quién montaría un telescopio en la terraza para ver los anillos de Saturno?", audio = "216b1dbfe7e2.mp3" }
 515fefcb703b = { texto = "¿Cuántas cámaras hay en un corazón humano? Compara la respuesta con las campanadas.", audio = "515fefcb703b.mp3" }
@@ -946,7 +946,7 @@ b1574790d6b1 = { texto = "¿Cuántas patas tiene un perro? Compara la respuesta 
 cbb0316297a9 = { texto = "¿Cuántos dedos tiene una mano? Compara la respuesta con las campanadas.", audio = "cbb0316297a9.mp3" }
 ef13f821639d = { texto = "¿Cuántos ojos tenemos? Compara la respuesta con las campanadas.", audio = "ef13f821639d.mp3" }
 80a1310cdde1 = { texto = "¿Cuántas piernas tiene una persona? Compara la respuesta con las campanadas.", audio = "80a1310cdde1.mp3" }
-d7f3b0be23a9 = { texto = "¿Cuántas patas tienen 2 perros en total? Compara la respuesta con las campanadas.", audio = "d7f3b0be23a9.mp3" }
+d7f3b0be23a9 = { texto = "¿Cuántas patas tienen dos perros en total? Compara la respuesta con las campanadas.", audio = "d7f3b0be23a9.mp3" }
 609ec9a26f57 = { texto = "¿Cuántas estaciones tiene el año? Compara la respuesta con las campanadas.", audio = "609ec9a26f57.mp3" }
 7e071d1c56d7 = { texto = "¿Cuántos lados tiene un triángulo? Compara la respuesta con las campanadas.", audio = "7e071d1c56d7.mp3" }
 265c53b6f6ed = { texto = "¿Cuántos lados tiene un cuadrado? Compara la respuesta con las campanadas.", audio = "265c53b6f6ed.mp3" }
@@ -956,25 +956,25 @@ a91843c26d7c = { texto = "Símbolos químicos. Dad una pista por turno.", audio 
 45256bb60445 = { texto = "¿En qué año ocurrió?", audio = "45256bb60445.mp3" }
 819d59b292c8 = { texto = "Relaciona cada hecho con su año.", audio = "819d59b292c8.mp3" }
 a2eb83c2f1e8 = { texto = "Ordena por fecha estos hechos.", audio = "a2eb83c2f1e8.mp3" }
-544aee6543ef = { texto = "¿Ocurrió antes de 2012 o a partir de ese año?", audio = "544aee6543ef.mp3" }
-c35e4433975c = { texto = "¿Cuál es la raíz cuadrada de 16? Compara la respuesta con las campanadas.", audio = "c35e4433975c.mp3" }
-fb9e001a2beb = { texto = "¿Cuál es la raíz cuadrada de 49? Compara la respuesta con las campanadas.", audio = "fb9e001a2beb.mp3" }
+544aee6543ef = { texto = "¿Ocurrió antes de dos mil doce o a partir de ese año?", audio = "544aee6543ef.mp3" }
+c35e4433975c = { texto = "¿Cuál es la raíz cuadrada de dieciséis? Compara la respuesta con las campanadas.", audio = "c35e4433975c.mp3" }
+fb9e001a2beb = { texto = "¿Cuál es la raíz cuadrada de cuarenta y nueve? Compara la respuesta con las campanadas.", audio = "fb9e001a2beb.mp3" }
 51cb6e0594ae = { texto = "¿En cuántas cámaras se divide el estómago de una vaca? Compara la respuesta con las campanadas.", audio = "51cb6e0594ae.mp3" }
-764403501027 = { texto = "2 + 3 = Compara la respuesta con las campanadas.", audio = "764403501027.mp3" }
-abe71bc19bc8 = { texto = "4 + 4 = Compara la respuesta con las campanadas.", audio = "abe71bc19bc8.mp3" }
-de7d8bdda841 = { texto = "10 − 4 = Compara la respuesta con las campanadas.", audio = "de7d8bdda841.mp3" }
-86a6c01bf93c = { texto = "8 − 5 = Compara la respuesta con las campanadas.", audio = "86a6c01bf93c.mp3" }
+764403501027 = { texto = "dos más tres igual a Compara la respuesta con las campanadas.", audio = "764403501027.mp3" }
+abe71bc19bc8 = { texto = "cuatro más cuatro igual a Compara la respuesta con las campanadas.", audio = "abe71bc19bc8.mp3" }
+de7d8bdda841 = { texto = "diez menos cuatro igual a Compara la respuesta con las campanadas.", audio = "de7d8bdda841.mp3" }
+86a6c01bf93c = { texto = "ocho menos cinco igual a Compara la respuesta con las campanadas.", audio = "86a6c01bf93c.mp3" }
 6cde90b6c456 = { texto = "Señala dónde está el Gran Telescopio Canarias, en el Observatorio del Roque de los Muchachos", audio = "6cde90b6c456.mp3" }
 02b40e021f5d = { texto = "Señala dónde está el Observatorio del Teide, en una isla canaria", audio = "02b40e021f5d.mp3" }
 32b4b0320c81 = { texto = "Señala dónde está el Observatorio de Calar Alto", audio = "32b4b0320c81.mp3" }
 a7f661bcad9d = { texto = "Señala dónde estaba el radiotelescopio de Arecibo", audio = "a7f661bcad9d.mp3" }
 ab9b4ead928c = { texto = "Señala dónde está el Observatorio Paranal, sede del Very Large Telescope", audio = "ab9b4ead928c.mp3" }
-e4952f700ab7 = { texto = "Señala dónde está el radiotelescopio ALMA", audio = "e4952f700ab7.mp3" }
-c916344d1004 = { texto = "Señala dónde está el Observatorio de Yebes, con su radiotelescopio de 40 metros", audio = "c916344d1004.mp3" }
+e4952f700ab7 = { texto = "Señala dónde está el radiotelescopio Alma", audio = "e4952f700ab7.mp3" }
+c916344d1004 = { texto = "Señala dónde está el Observatorio de Yebes, con su radiotelescopio de cuarenta metros", audio = "c916344d1004.mp3" }
 41c6059c361b = { texto = "Señala dónde está el Observatorio Yerkes, con el mayor telescopio refractor del mundo", audio = "41c6059c361b.mp3" }
 70d12321eff3 = { texto = "Señala dónde está el Very Large Array, el conjunto de radiotelescopios de Nuevo México", audio = "70d12321eff3.mp3" }
 a9527f244043 = { texto = "Señala dónde está el Observatorio Fabra, en la sierra de Collserola", audio = "a9527f244043.mp3" }
-d2c27462e87b = { texto = "Señala dónde está el Real Observatorio de la Armada, fundado en 1753", audio = "d2c27462e87b.mp3" }
+d2c27462e87b = { texto = "Señala dónde está el Real Observatorio de la Armada, fundado en mil setecientos cincuenta y tres", audio = "d2c27462e87b.mp3" }
 9f67f72d479c = { texto = "Señala dónde está el radiotelescopio de Jodrell Bank, en Inglaterra", audio = "9f67f72d479c.mp3" }
 d02c32d5c466 = { texto = "Señala dónde está el Observatorio de Monte Palomar, en California", audio = "d02c32d5c466.mp3" }
 436782b3d855 = { texto = "Señala dónde está el volcán Mauna Kea, famoso por sus observatorios", audio = "436782b3d855.mp3" }
@@ -982,16 +982,16 @@ f525d6460630 = { texto = "Señala dónde está Greenwich, por donde pasa el meri
 a7142f4e573d = { texto = "Señala dónde está el volcán del Teide", audio = "a7142f4e573d.mp3" }
 bf6b7010a11b = { texto = "Señala dónde está el Vesubio, el volcán que enterró Pompeya", audio = "bf6b7010a11b.mp3" }
 2af35668bcb7 = { texto = "Señala dónde está el Etna, el volcán más activo de Europa", audio = "2af35668bcb7.mp3" }
-9730f5f11a62 = { texto = "Señala dónde está el Krakatoa, cuya erupción de 1883 se oyó a miles de kilómetros", audio = "9730f5f11a62.mp3" }
+9730f5f11a62 = { texto = "Señala dónde está el Krakatoa, cuya erupción de mil ochocientos ochenta y tres se oyó a miles de kilómetros", audio = "9730f5f11a62.mp3" }
 7d9019f1e174 = { texto = "Señala dónde está el Kilimanjaro, la montaña más alta de África", audio = "7d9019f1e174.mp3" }
 fa1c992232ed = { texto = "Señala dónde está el volcán Popocatépetl", audio = "fa1c992232ed.mp3" }
-4d3db74fb9de = { texto = "Señala dónde está el volcán Eyjafjallajökull, cuya ceniza paralizó el tráfico aéreo en 2010", audio = "4d3db74fb9de.mp3" }
+4d3db74fb9de = { texto = "Señala dónde está el volcán Eyjafjallajökull, cuya ceniza paralizó el tráfico aéreo en dos mil diez", audio = "4d3db74fb9de.mp3" }
 15100d793f1d = { texto = "Señala dónde está Santorini, formada por una gran explosión volcánica", audio = "15100d793f1d.mp3" }
-d9dc2d6c14da = { texto = "Señala dónde está el volcán Cumbre Vieja, que entró en erupción en 2021", audio = "d9dc2d6c14da.mp3" }
+d9dc2d6c14da = { texto = "Señala dónde está el volcán Cumbre Vieja, que entró en erupción en dos mil veintiuno", audio = "d9dc2d6c14da.mp3" }
 7af085549611 = { texto = "Señala dónde está el Parque Nacional de Timanfaya, con sus Montañas del Fuego", audio = "7af085549611.mp3" }
-75a598f988e0 = { texto = "Señala dónde está el monte Santa Helena, que explotó en 1980", audio = "75a598f988e0.mp3" }
-22e830555b4c = { texto = "Señala dónde está el volcán Pinatubo, cuya erupción de 1991 enfrió el planeta", audio = "22e830555b4c.mp3" }
-5c13af47e735 = { texto = "Señala dónde está el volcán Tambora, que provocó el «año sin verano» en 1816", audio = "5c13af47e735.mp3" }
+75a598f988e0 = { texto = "Señala dónde está el monte Santa Helena, que explotó en mil novecientos ochenta", audio = "75a598f988e0.mp3" }
+22e830555b4c = { texto = "Señala dónde está el volcán Pinatubo, cuya erupción de mil novecientos noventa y un enfrió el planeta", audio = "22e830555b4c.mp3" }
+5c13af47e735 = { texto = "Señala dónde está el volcán Tambora, que provocó el «año sin verano» en mil ochocientos dieciséis", audio = "5c13af47e735.mp3" }
 6ec2849bb544 = { texto = "Señala dónde está el volcán Kīlauea, en Hawái", audio = "6ec2849bb544.mp3" }
 a540c38b2dad = { texto = "Señala dónde está el Chimborazo, el punto más alejado del centro de la Tierra", audio = "a540c38b2dad.mp3" }
 af868a63776e = { texto = "Señala dónde está el Parque Nacional de Doñana", audio = "af868a63776e.mp3" }
@@ -1013,23 +1013,23 @@ cc43e9c10fc9 = { texto = "Señala dónde está el Parque Nacional de Yellowstone
 320a0ccb4ab2 = { texto = "Señala dónde está la Gran Barrera de Coral", audio = "320a0ccb4ab2.mp3" }
 5da617fe4cd4 = { texto = "Señala dónde está el Parque Nacional Kruger, en Sudáfrica", audio = "5da617fe4cd4.mp3" }
 413811a653f9 = { texto = "Señala dónde está el Parque Nacional Torres del Paine, en la Patagonia chilena", audio = "413811a653f9.mp3" }
-29fede11f5e3 = { texto = "Señala dónde está el CERN, con el Gran Colisionador de Hadrones", audio = "29fede11f5e3.mp3" }
-81258aed60fa = { texto = "Señala dónde está el Instituto Cajal, centro del CSIC dedicado a la neurociencia", audio = "81258aed60fa.mp3" }
-7002c54685e6 = { texto = "Señala dónde está el ESAC, centro de astronomía espacial de la ESA cerca de Madrid", audio = "7002c54685e6.mp3" }
+29fede11f5e3 = { texto = "Señala dónde está el ce e erre ene, con el Gran Colisionador de Hadrones", audio = "29fede11f5e3.mp3" }
+81258aed60fa = { texto = "Señala dónde está el Instituto Cajal, centro del ce ese i ce dedicado a la neurociencia", audio = "81258aed60fa.mp3" }
+7002c54685e6 = { texto = "Señala dónde está el Esac, centro de astronomía espacial de la Esa cerca de Madrid", audio = "7002c54685e6.mp3" }
 f3d04bc8921d = { texto = "Señala dónde está el Laboratorio Cavendish, donde se descubrió el electrón", audio = "f3d04bc8921d.mp3" }
-1c1f83d6635b = { texto = "Señala dónde está el sincrotrón ALBA, cerca de Barcelona", audio = "1c1f83d6635b.mp3" }
+1c1f83d6635b = { texto = "Señala dónde está el sincrotrón Alba, cerca de Barcelona", audio = "1c1f83d6635b.mp3" }
 af4e422893ce = { texto = "Señala dónde está la Plataforma Solar de Almería, centro de energía solar", audio = "af4e422893ce.mp3" }
-3dd8630c302a = { texto = "Señala dónde se construye ITER, el gran reactor experimental de fusión nuclear", audio = "3dd8630c302a.mp3" }
-594a8146a1f7 = { texto = "Señala dónde está el Fermilab, laboratorio de física de partículas de EE. UU.", audio = "594a8146a1f7.mp3" }
+3dd8630c302a = { texto = "Señala dónde se construye Iter, el gran reactor experimental de fusión nuclear", audio = "3dd8630c302a.mp3" }
+594a8146a1f7 = { texto = "Señala dónde está el Fermilab, laboratorio de física de partículas de Estados Unidos", audio = "594a8146a1f7.mp3" }
 a1e2df6db295 = { texto = "Señala dónde está el Instituto Pasteur, de investigación biomédica", audio = "a1e2df6db295.mp3" }
-f0ff610ffb3d = { texto = "Señala dónde está el MIT, el Instituto Tecnológico de Massachusetts", audio = "f0ff610ffb3d.mp3" }
+f0ff610ffb3d = { texto = "Señala dónde está el Mit, el Instituto Tecnológico de Massachusetts", audio = "f0ff610ffb3d.mp3" }
 def0ce8ac30c = { texto = "Señala dónde está el cosmódromo de Baikonur, desde donde despegó Gagarin", audio = "def0ce8ac30c.mp3" }
-e798f2efd4b7 = { texto = "Señala dónde está el Centro Espacial Kennedy, base de lanzamiento de la NASA", audio = "e798f2efd4b7.mp3" }
-7ac57ce23d76 = { texto = "Señala dónde está el Centro Espacial Johnson de la NASA, que controla las misiones tripuladas", audio = "7ac57ce23d76.mp3" }
+e798f2efd4b7 = { texto = "Señala dónde está el Centro Espacial Kennedy, base de lanzamiento de la Nasa", audio = "e798f2efd4b7.mp3" }
+7ac57ce23d76 = { texto = "Señala dónde está el Centro Espacial Johnson de la Nasa, que controla las misiones tripuladas", audio = "7ac57ce23d76.mp3" }
 2f3ff5887246 = { texto = "Señala dónde está el Laboratorio Nacional de Los Álamos, donde se creó la bomba atómica", audio = "2f3ff5887246.mp3" }
 8da0fdc71cdd = { texto = "Señala dónde está la Torre de Pisa, desde donde se dice que Galileo estudió la caída de los cuerpos", audio = "8da0fdc71cdd.mp3" }
 8f3c2e9a45db = { texto = "Señala dónde nació Isaac Newton y, según la leyenda, cayó su manzana", audio = "8f3c2e9a45db.mp3" }
-ac20e13602c5 = { texto = "Señala dónde hicieron los hermanos Wright su primer vuelo en 1903", audio = "ac20e13602c5.mp3" }
+ac20e13602c5 = { texto = "Señala dónde hicieron los hermanos Wright su primer vuelo en mil novecientos tres", audio = "ac20e13602c5.mp3" }
 9ec69b869d0c = { texto = "Señala la ciudad donde se probó el submarino de Isaac Peral", audio = "9ec69b869d0c.mp3" }
 f13f5c2fc976 = { texto = "Señala dónde nació Santiago Ramón y Cajal", audio = "f13f5c2fc976.mp3" }
 9f4872126a18 = { texto = "Señala dónde nació Severo Ochoa", audio = "9f4872126a18.mp3" }
@@ -1045,13 +1045,13 @@ fd06c019f088 = { texto = "Señala dónde descubrió Röntgen los rayos X", audio
 45957ada2e3f = { texto = "Señala dónde está la cueva de Altamira, con sus pinturas rupestres", audio = "45957ada2e3f.mp3" }
 905b00bd4ea4 = { texto = "Señala dónde está la cueva de Lascaux, con sus pinturas prehistóricas", audio = "905b00bd4ea4.mp3" }
 928cb5d8b562 = { texto = "Señala dónde está Pompeya, ciudad sepultada por el Vesubio", audio = "928cb5d8b562.mp3" }
-b214ceebd62a = { texto = "Señala dónde cayó el bólido de Tunguska en 1908", audio = "b214ceebd62a.mp3" }
+b214ceebd62a = { texto = "Señala dónde cayó el bólido de Tunguska en mil novecientos ocho", audio = "b214ceebd62a.mp3" }
 0700129e3cd0 = { texto = "Señala dónde cayó el asteroide que extinguió a los dinosaurios, el cráter de Chicxulub", audio = "0700129e3cd0.mp3" }
 090eabcd17ac = { texto = "Señala dónde descubrió Fleming la penicilina, en un hospital de Londres", audio = "090eabcd17ac.mp3" }
 64ed5b8061d4 = { texto = "Señala dónde voló por primera vez en España el autogiro de Juan de la Cierva", audio = "64ed5b8061d4.mp3" }
 466587f7c9cf = { texto = "Señala el municipio cántabro donde nació Leonardo Torres Quevedo", audio = "466587f7c9cf.mp3" }
 1e4a863d4162 = { texto = "Señala la ciudad escocesa junto a la que se clonó a la oveja Dolly", audio = "1e4a863d4162.mp3" }
-5a47a9246864 = { texto = "Señala dónde está el K2, la segunda montaña más alta del mundo", audio = "5a47a9246864.mp3" }
+5a47a9246864 = { texto = "Señala dónde está el ka dos, la segunda montaña más alta del mundo", audio = "5a47a9246864.mp3" }
 bd5a77149a6d = { texto = "Señala dónde está el Mont Blanc, el pico más alto de los Alpes", audio = "bd5a77149a6d.mp3" }
 17e4a22884dd = { texto = "Señala dónde está el Aneto, el pico más alto de los Pirineos", audio = "17e4a22884dd.mp3" }
 d74bc1280b9d = { texto = "Señala dónde está el Mulhacén, el pico más alto de la península ibérica", audio = "d74bc1280b9d.mp3" }
