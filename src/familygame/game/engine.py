@@ -51,6 +51,8 @@ WORST_HIT, WORST_MISS = 0.5, 0.25  # worst category: points x0.5 on a hit, 25 % 
 SPECIALIST_ID = "_especialista"    # pseudo-category: each player answers a question of their speciality
 LEAD_PAUSE_MS = 700    # silence after a lead-in ending in "…" before the prompt is read
 SPECIALIST_INTRO = 4.0  # seconds announcing the specialist round before the phones open
+SPECIALIST_CHATTER_AFTER = 6.0  # the presenter fills the specialist round's silence this long after it opens…
+SPECIALIST_CHATTER_ROOM = 8.0   # …if at least this many seconds are still left to answer
 # questions about a player (QuestionType.about_chooser): the subject answers, the rest guess
 GUESS_POINTS = 100     # a friend who guesses the subject's answer
 SUBJECT_HIT = 100      # the subject, for each friend who guessed right
@@ -220,6 +222,7 @@ class AskedQuestion:
     rejected: set[str] = field(default_factory=set)
     parts: dict[str, SpecialPart] = field(default_factory=dict)  # specialist round: by category id
     part_of: dict[str, str] = field(default_factory=dict)  # specialist round: player -> category id
+    chatted: bool = False  # specialist round: the presenter already filled the wait
 
 
 @dataclass
@@ -950,6 +953,20 @@ class Game:
         self.deadline = open_at
         self._touch()
         return True
+
+    def _fill_specialist_wait(self, cur: AskedQuestion, now: float) -> None:
+        """While the specialists answer, the presenter says one line (``especialista.espera``).
+
+        Only once per round, a few seconds after the phones open, and only if there is still
+        time left and someone is still answering.
+        """
+        if now < cur.open_at + SPECIALIST_CHATTER_AFTER:
+            return
+        cur.chatted = True
+        if (not cur.unlimited and cur.deadline - now < SPECIALIST_CHATTER_ROOM) or self._everyone_answered():
+            return
+        self._host(self._line("especialista.espera"))
+        self._touch()
 
     def _qs(self, cur: AskedQuestion, pid: str) -> tuple[QuestionType, dict[str, Any]]:
         """The question (and its state) this player answers: their speciality's in a specialist round."""
@@ -2051,6 +2068,8 @@ class Game:
                 self._void(now, penalty=True)
                 return True
             return False
+        if self.phase == ANSWERING and cur and cur.parts and not cur.chatted:
+            self._fill_specialist_wait(cur, now)
         if self.phase == ANSWERING and cur and ((not cur.unlimited and now >= cur.deadline + ANSWER_GRACE) or self._everyone_answered()):
             self._reveal(now)
             return True

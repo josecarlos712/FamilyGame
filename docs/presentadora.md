@@ -144,6 +144,7 @@ frases, el juego prueba con la siguiente más general, y si no hay ninguna, se c
 | `elegir.inicio` | Al empezar, cuando todos eligen estrella, peor y especialidad en el móvil | (ninguno) |
 | `elegir.fin` | Cuando alguien ha elegido su categoría estrella | `{nombre}`, `{categoria}` (su estrella) |
 | `especialista` | Arranca la ronda «Especialista» (frase en lugar de leer preguntas) | (ninguno) o `{nombre}` (quien no tiene especialidad y descansa) |
+| `especialista.espera` | Mientras los especialistas responden: una frase al azar, una vez por ronda, 6 s después de abrirse los móviles si quedan ≥ 8 s y alguien sigue sin responder (hoy solo en el travieso) | (ninguno) |
 | `pregunta.estrella` | La categoría de la pregunta es la estrella de alguien | `{nombre}`, `{categoria}` |
 | `pregunta.peor` | La categoría de la pregunta es la peor de alguien | `{nombre}`, `{categoria}` |
 | `final.ganador` | Gana una persona | `{nombre}` |

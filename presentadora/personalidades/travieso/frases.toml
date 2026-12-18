@@ -342,6 +342,19 @@ a4 = { texto = "Especialistas, a vuestros móviles. Esto es entre vosotros y vue
 t1 = { texto = "{nombre}, esta la ves desde la grada. El abucheo se hace con las dos manos." }
 t2 = { texto = "{nombre}, descansas por falta de especialidad. Te nombro especialista en vigilar que nadie copie." }
 t3 = { texto = "Esta te la saltas, {nombre}. Hoy te toca comentar la jugada desde el sofá." }
+
+[especialista.espera]
+# Mientras los especialistas responden en el móvil (una al azar por ronda, sin huecos).
+t1 = { texto = "Mientras tanto, yo aquí, poniendo cara de que me lo sé." }
+t2 = { texto = "Qué caras de concentración. Ni que estuvierais desactivando una bomba." }
+t3 = { texto = "Nada de mirar el móvil del vecino, que esa pregunta no es la vuestra." }
+t4 = { texto = "Cuánto silencio de repente. Así da gusto presentar." }
+t5 = { texto = "Calma, que yo no juzgo a nadie. Solo tomo nota." }
+t6 = { texto = "Si alguien está buscando la respuesta en internet, que sepa que lo estoy viendo." }
+t7 = { texto = "Esto es como un examen sorpresa, pero de algo que encima os gusta." }
+t8 = { texto = "Me encanta este momento: todo el mundo sufriendo y yo de brazos cruzados." }
+t9 = { texto = "El reloj no espera, y yo tampoco tengo toda la tarde." }
+t10 = { texto = "Luego no vale decir que la pregunta estaba mal hecha." }
 [revelar.todos]
 # Aciertan todos.
 a1 = { texto = "Han acertado todos. Qué familia tan aplicada, a ver si es verdad.", audio = "audio/solucion/todos/a1.mp3" }

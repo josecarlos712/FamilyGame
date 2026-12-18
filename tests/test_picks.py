@@ -13,6 +13,7 @@ from familygame.categories import Category, load_category_file
 from familygame.config import TimingConfig
 from familygame.game import engine as E
 from familygame.game.engine import Game, GameError
+from familygame.host.presenter import Presenter, parse_lines
 from familygame.questions.base import Environment
 from familygame.questions.registry import TypeRegistry
 
@@ -413,3 +414,33 @@ def test_specialist_reveal_has_answer_and_solution_texts(registry: TypeRegistry,
         assert all(text in options for text in part["answerTexts"].values())
     texts = {p: t for part in game.tv_view()["reveal"]["parts"] for p, t in part["answerTexts"].items()}
     assert set(texts) == {a, b}
+
+
+def test_presenter_fills_the_specialist_wait_once(registry: TypeRegistry, clock: Clock) -> None:
+    """While the specialists answer, Alicia says one ``especialista.espera`` line, only once."""
+    game, ids = pgame(registry, players=4)
+    a, b, c, d = ids
+    game.presenter = Presenter(parse_lines({"especialista": {"espera": {"t1": "Qué silencio."}}})[0], rng=Random(0))
+    to_choosing(game, clock, {
+        a: {"star": "c0", "worst": "c1", "specialist": "s0"},
+        b: {"star": "c0", "worst": "c1", "specialist": "s0"},
+        c: {"star": "c0", "worst": "c1", "specialist": "s1"},
+        d: {"star": "c0", "worst": "c1"},
+    })
+    game._ask(E.SPECIALIST_ID, clock())
+    game.current.deadline = game.current.open_at + 30
+    game.tick(clock(E.SPECIALIST_INTRO + 1))
+    assert game.phase == E.ANSWERING and not game.current.chatted
+    game.tick(clock(E.SPECIALIST_CHATTER_AFTER))
+    assert game.current.chatted
+    assert game.host_line["lines"][-1]["cue"] == "especialista.espera"
+    seq = game.host_seq
+    game.tick(clock(3))
+    assert game.host_seq == seq
+
+
+def test_no_specialist_wait_line_when_time_is_short(registry: TypeRegistry, clock: Clock) -> None:
+    game, ids = specialist_round(registry, clock)  # deadline only a few seconds away
+    game.presenter = Presenter(parse_lines({"especialista": {"espera": {"t1": "Qué silencio."}}})[0], rng=Random(0))
+    game.tick(clock(1))
+    assert all(line["cue"] != "especialista.espera" for line in (game.host_line or {}).get("lines", []))
